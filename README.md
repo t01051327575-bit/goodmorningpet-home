@@ -7,6 +7,7 @@ GitHub Pages로 배포됩니다: <https://t01051327575-bit.github.io/goodmorning
 
 - `index.html` — 한 장짜리 안내 페이지 (병원 소개 · 작은 팀과 G-시리즈 A~Z · 진료 안내 · 내원 전 준비 · 수상·언론 · 오시는 길 · 문의 · FAQ)
 - `styles.css` — 아이보리 `#F7F5F0` · 딥 네이비 `#1E3A5F` · 민트 `#2D7A6E` 팔레트, 모바일 우선 반응형
+- `class-apply.html` — 보호자 원데이 클래스 신청 페이지 (신청 버튼 → Google Form `1nwauyz5…` 응답 전송)
 - `app.js` — 헤더 상태, 모바일 메뉴, 카카오톡 ID 복사, 한국 시간 기준 오늘 진료 상태, 스크롤 등장
 - `assets/img/` — 실제 병원 사진(수상·방문단·강연·봉사), 병원 소개 영상(29초), OG 이미지
 
