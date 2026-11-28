@@ -26,10 +26,15 @@ GitHub Pages로 배포됩니다: <https://t01051327575-bit.github.io/goodmorning
 
 ## 수정 방법
 
-`index.html`의 문구를 고치고 커밋하면 GitHub Pages에 1~2분 안에 반영됩니다.
+`index.html`의 문구를 고치고 커밋한 뒤 푸시하면 GitHub Pages에 1~2분 안에 반영됩니다.
+**현재 Pages 게시 소스는 `gh-pages` 브랜치(`/`)** 이므로 `main`과 `gh-pages` 두 곳에 푸시합니다.
 
 ```
-git add -A && git commit -m "문구 수정" && git push
+git add -A && git commit -m "문구 수정" && git push origin main
+git push origin main:gh-pages
 ```
+
+(저장소 Settings → Pages에서 Source를 `main` / `(root)`로 바꾸면 `main` 한 곳만 푸시해도 됩니다.
+다만 Pickle의 GitHub 앱에는 Pages 설정 권한이 없어 자동으로 바꾸지 못해 `gh-pages`로 게시 중입니다.)
 
 사진을 바꾸려면 `assets/img/`에 같은 파일명으로 덮어쓰면 됩니다.

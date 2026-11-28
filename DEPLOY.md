@@ -1,29 +1,48 @@
-# goodmorningpet-home 저장소로 옮기는 절차 (대기 중)
+# 배포 기록 — goodmorningpet-home
 
-현재 라이브: https://t01051327575-bit.github.io/petmate-guide/home/
-목표 라이브: https://t01051327575-bit.github.io/goodmorningpet-home/
+- **정식 주소(라이브):** <https://t01051327575-bit.github.io/goodmorningpet-home/> (HTTP 200)
+- **저장소:** <https://github.com/t01051327575-bit/goodmorningpet-home> (Public)
+- **Pages 게시 소스:** `gh-pages` 브랜치 / `(root)` · build_type `legacy` · `https_enforced: true`
+- **첫 배포:** 2026-11-28 22:52 KST (커밋 `12e8e66`)
 
-저장소 생성은 Pickle의 GitHub 연결 권한(403 createRepository)으로 불가 → 사용자가 빈 저장소를 만들거나 권한을 켠 뒤 아래 실행.
+## 왜 gh-pages로 게시하나
 
-## 1. 저장소가 준비되면
+Pickle의 GitHub 앱 설치 토큰에는 Pages/Workflows 쓰기 권한이 없습니다.
+
+| 시도 | 결과 |
+| --- | --- |
+| `POST /repos/…/pages` (main / /) | 403 `Resource not accessible by integration` |
+| `PUT /repos/…/pages` (소스 변경) | 403 `Resource not accessible by integration` |
+| `.github/workflows/pages.yml` 푸시 | `refusing to allow a GitHub App to create or update workflow … without workflows permission` |
+| `gh-pages` 브랜치 푸시 | ✅ 공개 저장소라 Pages가 자동 활성화됨 (source = gh-pages / root) |
+
+`https://github.com/apps/pickle/installations/new`에서 저장소를 추가하는 것으로는 해결되지 않습니다(앱 자체의 권한 문제).
+Pages 소스를 `main / (root)`로 바꾸려면 저장소 **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save** 한 번이면 됩니다.
+
+## 수정 → 배포
 
 ```bash
-cd /workspace/work_goodmorningpet_home
-git remote add origin https://github.com/t01051327575-bit/goodmorningpet-home.git 2>/dev/null || true
-git push -u origin main
-gh api -X POST /repos/t01051327575-bit/goodmorningpet-home/pages \
-  -f "source[branch]=main" -f "source[path]=/"
+git add -A && git commit -m "문구 수정"
+git push origin main
+git push origin main:gh-pages   # 현재 Pages 소스
 ```
 
-Pages 첫 배포에 1~2분 걸린다. `curl -s -o /dev/null -w "%{http_code}" https://t01051327575-bit.github.io/goodmorningpet-home/` 로 200 확인.
+반영 확인: 1~2분 뒤 `curl -s -o /dev/null -w "%{http_code}" https://t01051327575-bit.github.io/goodmorningpet-home/`
 
-## 2. 절대 주소 4곳 바꾸기
+## 절대 주소가 들어간 곳 (2026-11-28 교체 완료)
 
-index.html에서 `petmate-guide/home` → `goodmorningpet-home` (og:image, og:url, canonical, JSON-LD url/image).
-이후 커밋·푸시하고 OG 이미지 200 확인:
-`curl -s -o /dev/null -w "%{http_code}" https://t01051327575-bit.github.io/goodmorningpet-home/assets/img/og.jpg`
+`index.html` 5곳 — `og:image`, `og:url`, `canonical`, JSON-LD `url`, JSON-LD `image`.
+이전 임시 주소 `https://t01051327575-bit.github.io/petmate-guide/home/` → `https://t01051327575-bit.github.io/goodmorningpet-home/`.
+(`petmate-guide/ghn.html`·`gen.html`·`net.html` 링크는 G-시리즈 페이지라 그대로 둡니다.)
 
-## 3. 정리
+## 확인 체크리스트 (2026-11-28 실측)
 
-- `/petmate-guide/home/`은 그대로 두어도 되고, 새 주소로 안내가 끝나면 `home/index.html`만 새 주소로 리다이렉트하는 한 줄로 바꿔도 된다.
-- 스크린샷 다시: 1440×900, 390×844 (DSR2) → downloads/goodmorningpet-home-*.png
+- [x] 정식 주소 HTTP 200, 라이브 HTML = 커밋본과 동일(md5 일치)
+- [x] 자산 12종 200 — css·js·폰트·favicon·이미지 6장(og·hero·hospital-front·lecture·award·volunteer·video-poster)·영상 2.0MB
+- [x] 외부 링크 3종(petmate-guide ghn/gen/net) 200, 카카오맵 302(정상 리다이렉트)
+- [x] 내부 앵커 9개 전부 대상 id 존재
+- [x] 영상: H.264(avc1)+AAC, 29.3초, faststart(moov 선행) → 모바일 즉시 재생 가능
+- [x] 카카오톡 ID 복사 버튼 → 클립보드 `goodpet`, 토스트 "카카오톡 ID goodpet 을 복사했습니다"
+- [x] 모바일 390px 가로 스크롤 0(scrollWidth 390), 메뉴 열림 동작, PC 1440px 가로 스크롤 0
+- [x] 콘솔 오류 0건, 실패 요청 0건
+- [x] 단축 링크 <https://is.gd/RvjTCn> → 정식 주소 301
