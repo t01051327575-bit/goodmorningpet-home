@@ -1207,3 +1207,144 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   outline-offset: 3px;
   border-radius: 3px;
 }
+
+/* ==========================================================================
+   색상 테마 — 🌸 핑크·하늘(기본) / 🌿 아이보리·네이비
+   html[data-theme] 로 전환하고 선택은 localStorage 에 남깁니다.
+   ========================================================================== */
+:root {
+  --pink: #F6B8C8;
+  --pink-soft: #FDF2F5;
+  --pink-deep: #E38AA5;
+  --sky: #7EC8E3;
+  --sky-soft: #EEF8FC;
+}
+
+/* 아이보리·네이비 = 기존 팔레트 그대로 (변수 상속) */
+html[data-theme="ivory"] { color-scheme: light; }
+
+html[data-theme="pink"] {
+  --ivory: #FDF2F5;
+  --ivory-2: #FBE8EE;
+  --ivory-3: #F6DAE4;
+  --navy: #1F2A37;
+  --navy-deep: #18212C;
+  --navy-ink: #141C25;
+  --mint: #2A7EA6;
+  --mint-soft: #E8F5FB;
+  --ink: #1F2A37;
+  --muted: #6B7683;
+  --line: #EFD9E3;
+}
+
+html[data-theme="pink"] body { background: #FDF2F5; }
+html[data-theme="pink"] .btn-primary:hover { background: #226B8C; }
+html[data-theme="pink"] body.scrolled .site-head {
+  background: rgba(253,242,245,.94);
+  box-shadow: 0 1px 0 rgba(31,42,55,.1);
+}
+html[data-theme="pink"] .hero::after {
+  background:
+    linear-gradient(180deg, rgba(20,28,37,.62) 0%, rgba(20,28,37,.3) 32%, rgba(20,28,37,.72) 74%, rgba(20,28,37,.94) 100%),
+    radial-gradient(120% 90% at 15% 90%, rgba(126,200,227,.34), transparent 60%);
+}
+html[data-theme="pink"] .today::before {
+  background: #F6B8C8;
+  box-shadow: 0 0 0 4px rgba(246,184,200,.22);
+}
+html[data-theme="pink"] .today.is-off::before {
+  background: #F0B37E;
+  box-shadow: 0 0 0 4px rgba(240,179,126,.18);
+}
+html[data-theme="pink"] .open-surgery p { color: #26353F; }
+html[data-theme="pink"] .vc-tag { color: #F6B8C8; }
+html[data-theme="pink"] .vc-stats strong { color: #F6C9D8; }
+html[data-theme="pink"] .flow .fc { color: #A9DCF0; }
+html[data-theme="pink"] .prep-main .pc-tag { color: #A9DCF0; }
+html[data-theme="pink"] .prep-main .pc-go { color: #F6C9D8; }
+html[data-theme="pink"] .gseries {
+  background:
+    radial-gradient(90% 70% at 80% 0%, rgba(126,200,227,.3), transparent 62%),
+    var(--navy-ink);
+}
+html[data-theme="pink"] .gseries .eyebrow { color: #A9DCF0; }
+html[data-theme="pink"] .netmap a:hover {
+  background: rgba(126,200,227,.16);
+  border-color: rgba(126,200,227,.5);
+}
+html[data-theme="pink"] .netmap .is-key a {
+  background: rgba(42,126,166,.45);
+  border-color: rgba(126,200,227,.6);
+}
+html[data-theme="pink"] .netmap .is-key .nm-role { color: #E3F4FC; }
+html[data-theme="pink"] .contact {
+  background:
+    radial-gradient(80% 80% at 85% 10%, rgba(126,200,227,.34), transparent 60%),
+    var(--navy);
+}
+html[data-theme="pink"] .phone-link:hover { color: #F6C9D8; }
+html[data-theme="pink"] .quickbar { background: rgba(253,242,245,.96); }
+
+/* ---------- 색상 선택 알약 버튼 ---------- */
+.theme-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid rgba(255,255,255,.34);
+  background: rgba(255,255,255,.14);
+  border-radius: 999px;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  transition: background .35s ease, border-color .35s ease;
+}
+.ts-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255,255,255,.82);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  transition: background .22s ease, color .22s ease, box-shadow .22s ease;
+}
+.ts-btn .dot {
+  width: 13px; height: 13px; flex: none;
+  border-radius: 50%;
+  opacity: .62;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,.08);
+  transition: opacity .22s ease;
+}
+.ts-btn[aria-pressed="true"] .dot { opacity: 1; }
+.ts-btn[data-theme-set="pink"] .dot { background: linear-gradient(135deg, #F6B8C8 0 50%, #7EC8E3 50% 100%); }
+.ts-btn[data-theme-set="ivory"] .dot { background: linear-gradient(135deg, #EFEBE3 0 50%, #1E3A5F 50% 100%); }
+.ts-btn[aria-pressed="true"] {
+  background: #fff;
+  color: #1F2A37;
+  box-shadow: 0 1px 4px rgba(16,31,49,.18);
+}
+.ts-label { display: none; }
+
+body.scrolled .theme-switch {
+  border-color: rgba(31,42,55,.18);
+  background: rgba(31,42,55,.05);
+}
+body.scrolled .ts-btn { color: rgba(31,42,55,.72); }
+body.scrolled .ts-btn[aria-pressed="true"] { background: var(--navy); color: #fff; }
+body.scrolled .ts-btn[aria-pressed="true"] .dot { opacity: 1; }
+
+@media (min-width: 900px) {
+  .ts-label { display: inline; }
+  .ts-btn { height: 28px; padding: 0 9px; font-size: 11px; }
+}
+@media (max-width: 389px) {
+  .theme-switch { padding: 2px; gap: 0; }
+  .ts-btn { height: 24px; padding: 0 4px; }
+  .ts-btn .dot { width: 10px; height: 10px; }
+}

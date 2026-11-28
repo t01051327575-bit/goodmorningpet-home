@@ -3,9 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+/* 색상 테마를 첫 페인트 전에 적용해 깜빡임을 막습니다. 기본값은 핑크·하늘. */
+(function () {
+  var t = "pink";
+  try {
+    var q = new URLSearchParams(location.search).get("theme");
+    var v = (q || localStorage.getItem("gmp-theme") || "").toLowerCase();
+    if (v === "ivory" || v === "navy" || v === "default") t = "ivory";
+    else if (v === "pink" || v === "pink-sky") t = "pink";
+  } catch (e) {}
+  document.documentElement.setAttribute("data-theme", t);
+})();
+</script>
 <title>분당 굿모닝펫동물병원 | 스무 살까지, 함께 걷는 병원</title>
 <meta name="description" content="2003년 분당에서 시작해 23년째 같은 자리를 지키는 평생 주치의. 수의사 1명·근무자 2명·주 2.5일 진료로도 G-시리즈 A~Z 그물망으로 빈틈없이 돌아가는 분당 굿모닝펫동물병원입니다. 진료 안내, 오시는 길, 내원 전 건강관리표, 카카오톡 문의.">
-<meta name="theme-color" content="#1E3A5F">
+<meta name="theme-color" content="#FDF2F5">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="분당 굿모닝펫동물병원">
 <meta property="og:title" content="분당 굿모닝펫동물병원 | 스무 살까지, 함께 걷는 병원">
@@ -75,6 +88,14 @@
     </nav>
 
     <div class="head-cta">
+      <div class="theme-switch" id="themeSwitch" role="group" aria-label="색상 테마 선택">
+        <button type="button" class="ts-btn" data-theme-set="pink" aria-pressed="true" aria-label="핑크·하늘 색상">
+          <span class="dot" aria-hidden="true"></span><span class="ts-label">핑크</span>
+        </button>
+        <button type="button" class="ts-btn" data-theme-set="ivory" aria-pressed="false" aria-label="아이보리·네이비 색상">
+          <span class="dot" aria-hidden="true"></span><span class="ts-label">아이보리</span>
+        </button>
+      </div>
       <a class="btn btn-kakao btn-sm" href="#contact">
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3C6.9 3 3 6.2 3 10.1c0 2.4 1.6 4.6 4 5.9-.2.7-.7 2.4-.8 2.8 0 .4.3.5.6.4.3-.1 2.4-1.6 3.2-2.2.6.1 1.3.2 2 .2 5.1 0 9-3.2 9-7.1S17.1 3 12 3Z"/></svg>
         <span class="btn-label">카톡 상담</span>

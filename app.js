@@ -205,4 +205,68 @@
       try { video.setAttribute("preload", "auto"); } catch (e) {}
     });
   }
+
+  /* ---------- 8. 색상 테마 (핑크·하늘 / 아이보리·네이비) ---------- */
+  var THEME_KEY = "gmp-theme";
+  var THEME_META = { pink: "#FDF2F5", ivory: "#F7F5F0" };
+  var THEME_NAME = { pink: "핑크·하늘", ivory: "아이보리·네이비" };
+  var root = document.documentElement;
+  var themeBtns = document.querySelectorAll("[data-theme-set]");
+  var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+  function normalizeTheme(value) {
+    if (!value) return null;
+    value = String(value).toLowerCase();
+    if (value === "pink" || value === "pink-sky") return "pink";
+    if (value === "ivory" || value === "navy" || value === "default") return "ivory";
+    return null;
+  }
+
+  function paintTheme(theme, announce) {
+    root.setAttribute("data-theme", theme);
+    if (themeColorMeta) themeColorMeta.setAttribute("content", THEME_META[theme] || "#FDF2F5");
+    themeBtns.forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-theme-set") === theme ? "true" : "false");
+    });
+    if (announce) showToast("색상을 " + THEME_NAME[theme] + "로 바꿨습니다");
+  }
+
+  function applyTheme(theme) {
+    paintTheme(theme, false);
+    try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+    clearThemeParam();
+  }
+
+  // 버튼으로 직접 고른 뒤에는 주소의 ?theme= 를 지워, 새로고침해도 고른 색이 유지되게 합니다.
+  function clearThemeParam() {
+    try {
+      var u = new URL(location.href);
+      if (!u.searchParams.has("theme")) return;
+      u.searchParams.delete("theme");
+      var qs = u.searchParams.toString();
+      history.replaceState(null, "", u.pathname + (qs ? "?" + qs : "") + u.hash);
+    } catch (e) {}
+  }
+
+  // 첫 페인트 전 인라인 스크립트가 못 돌았을 때를 대비해 한 번 더 확인
+  (function initTheme() {
+    var fromUrl = null;
+    try { fromUrl = normalizeTheme(new URLSearchParams(location.search).get("theme")); } catch (e) {}
+    if (fromUrl) {
+      paintTheme(fromUrl, false);
+      return;
+    }
+    var saved = null;
+    try { saved = normalizeTheme(localStorage.getItem(THEME_KEY)); } catch (e) {}
+    paintTheme(saved || normalizeTheme(root.getAttribute("data-theme")) || "pink", false);
+  })();
+
+  themeBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var next = normalizeTheme(btn.getAttribute("data-theme-set")) || "pink";
+      if (root.getAttribute("data-theme") === next) return;
+      applyTheme(next);
+      paintTheme(next, true);
+    });
+  });
 })();

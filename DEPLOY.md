@@ -48,7 +48,6 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - 새 응답 알림: `scheduled-actions/📋-보호자-클래스-신청-알림` (15분 간격, 시트 기록 + 채팅 보고). 메일 알림은 구글 폼 `응답 → ⋮ → 새 응답 이메일 알림 받기` 를 켜면 Google이 직접 보낸다.
 
 ## 확인 체크리스트 (2026-11-28 실측)
-
 - [x] 정식 주소 HTTP 200, 라이브 HTML = 커밋본과 동일(md5 일치)
 - [x] 자산 12종 200 — css·js·폰트·favicon·이미지 6장(og·hero·hospital-front·lecture·award·volunteer·video-poster)·영상 2.0MB
 - [x] 외부 링크 3종(petmate-guide ghn/gen/net) 200, 카카오맵 302(정상 리다이렉트)
@@ -58,3 +57,22 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - [x] 모바일 390px 가로 스크롤 0(scrollWidth 390), 메뉴 열림 동작, PC 1440px 가로 스크롤 0
 - [x] 콘솔 오류 0건, 실패 요청 0건
 - [x] 단축 링크 <https://is.gd/RvjTCn> → 정식 주소 301
+
+## 색상 테마 선택 (핑크·하늘 / 아이보리·네이비) — 2026-11-28 추가
+
+- `index.html` 헤더 우측 상단 알약 버튼(`.theme-switch`)으로 두 팔레트를 고른다. 기본값은 **핑크·하늘**.
+- `html[data-theme="pink" | "ivory"]` 로 CSS 변수만 갈아 끼우고, 고른 값은 `localStorage['gmp-theme']` 에 남는다.
+  GitHub Pages 가 `t01051327575-bit.github.io` 한 호스트라 `petmate-guide/class.html`·`class-apply.html` 과 같은 키를 공유한다.
+- 주소 파라미터: `?theme=pink`(또는 `pink-sky`) / `?theme=navy`(=`ivory`, `default` 도 같은 뜻).
+  파라미터는 **그 방문에만** 적용하고 저장값을 덮어쓰지 않는다. 버튼으로 직접 고르면 주소의 `?theme=` 를 지워 새로고침해도 유지된다.
+- 첫 페인트 전에 `<head>` 인라인 스크립트가 `data-theme` 을 붙여 색이 깜빡이지 않는다.
+- 테마를 바꾸면 `meta[name=theme-color]` 도 함께 바뀐다(핑크 `#FDF2F5` / 아이보리 `#F7F5F0`).
+- pink 팔레트: 배경 `#FDF2F5`, 카드 `#fff`, 본문 `#1F2A37` 딥 차콜, 포인트 `#2A7EA6`(하늘 `#7EC8E3` 를 눌러 흰 글자 대비 확보), 장식 `#F6B8C8`.
+- `class-apply.html` 은 같은 파일 안에서 CSS 변수(`--accent` 등)로 테마를 처리한다.
+
+## class-apply.html 링크 미리보기(OG) 이미지 — 2026-11-28 교체
+
+- 기존에는 본 홈페이지와 같은 `assets/img/og.jpg`(네이비 + ‘스무 살까지, 함께 걷는 병원’)라서 링크를 붙이면 두 페이지가 구분되지 않았다.
+- `assets/img/class-apply-poster.jpg` 를 잘라 **`assets/img/og-class-apply.jpg`(1200×630, 151KB)** 를 새로 만들고 `og:image`·`twitter:image` 만 교체했다. `index.html` 의 `og.jpg` 는 그대로 둔다.
+- 다시 만들 때: `python3 make_og_class.py` (포스터 크롭 범위는 스크립트의 `box` 값).
+
