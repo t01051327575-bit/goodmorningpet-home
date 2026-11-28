@@ -74,5 +74,5 @@ git push origin main:gh-pages   # 현재 Pages 소스
 
 - 기존에는 본 홈페이지와 같은 `assets/img/og.jpg`(네이비 + ‘스무 살까지, 함께 걷는 병원’)라서 링크를 붙이면 두 페이지가 구분되지 않았다.
 - `assets/img/class-apply-poster.jpg` 를 잘라 **`assets/img/og-class-apply.jpg`(1200×630, 151KB)** 를 새로 만들고 `og:image`·`twitter:image` 만 교체했다. `index.html` 의 `og.jpg` 는 그대로 둔다.
-- 다시 만들 때: `python3 make_og_class.py` (포스터 크롭 범위는 스크립트의 `box` 값).
+- 다시 만들 때: 저장소 루트에서 `python3 tools/make_og_class.py` (포스터 크롭 범위는 스크립트의 `box` 값). 같은 파일이 바이트까지 같게 나온다.
 
