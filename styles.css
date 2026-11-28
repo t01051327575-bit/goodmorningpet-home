@@ -1343,6 +1343,16 @@ body.scrolled .ts-btn[aria-pressed="true"] .dot { opacity: 1; }
   .ts-label { display: inline; }
   .ts-btn { height: 28px; padding: 0 9px; font-size: 11px; }
 }
+@media (max-width: 899px) and (min-width: 390px) {
+  .head-inner { gap: 8px; }
+  .head-cta { gap: 6px; }
+  .brand { flex: 0 0 auto; }
+  .brand-text strong { white-space: nowrap; }
+  .theme-switch { padding: 2px; gap: 1px; }
+  .ts-btn { height: 26px; padding: 0 4px; }
+  .ts-btn .dot { width: 12px; height: 12px; }
+  .btn-kakao.btn-sm { padding: 10px 14px; white-space: nowrap; }
+}
 @media (max-width: 389px) {
   .theme-switch { padding: 2px; gap: 0; }
   .ts-btn { height: 24px; padding: 0 4px; }
