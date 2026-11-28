@@ -47,6 +47,20 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - **질문을 고치면 entry ID가 바뀔 수 있으니**, 폼 편집 후 `viewform` HTML의 `FB_PUBLIC_LOAD_DATA_` 에서 entry ID를 다시 확인해 `class-apply.html` 의 `name="entry.…"` 를 맞춰야 한다.
 - 새 응답 알림: `scheduled-actions/📋-보호자-클래스-신청-알림` (15분 간격, 시트 기록 + 채팅 보고). 메일 알림은 구글 폼 `응답 → ⋮ → 새 응답 이메일 알림 받기` 를 켜면 Google이 직접 보낸다.
 
+## 오픈 수술실 실제 사진 반영 — 2026-11-29
+
+- `index.html` 병원 소개 섹션의 ‘오픈 수술실’ 안내 상자를 텍스트 박스 → 사진 카드(`figure.open-surgery`)로 바꿨다.
+- 사진 원본: `attachments/2026-11-29/temp_1795908933929.-956235407-7f48eeb650dd4fb7948c11473c5c94e7.jpg` (2048×1536, 유리창 너머에서 촬영 — ‘최첨단 오픈 수술실 OPERATION ROOM’ 문구·무영등·수술 현미경·마취 모니터·장봉환 원장님 집도).
+- 보정: 평균 밝기가 66/255 로 어두워 gamma 1.55 · 대비 1.12 · 채도 1.10 만 적용(구도·인물·장비는 손대지 않음).
+- 웹 자산: `assets/img/open-surgery-room.jpg` 1400×1050 (202KB) · `open-surgery-room-700.jpg` 700×525 (59KB), JPEG q82 progressive. `srcset`+`sizes`(데스크톱 540px 슬롯 / 모바일 100vw)로 390px 폰에서는 1400w, 데스크톱 1x 에서는 700w 를 받는다.
+- 표시: `aspect-ratio: 4/3` + `object-fit: cover` — 원본이 4:3 이라 잘림 0. 좌하단 ‘실제 수술실’ 배지, 아래 `os-body` 에 기존 안내문 + “사진은 유리창 너머에서 촬영한 실제 오픈 수술실입니다.” 한 줄.
+- 테마: 카드 배경 `#fff` 고정이라 핑크·하늘 / 아이보리·네이비 양쪽에서 동일하게 읽힌다(테두리만 `--line`).
+
+### 실측 (2026-11-29, 커밋 `2985e1c` → main·gh-pages)
+- 라이브 index.html·styles.css md5 = 로컬과 일치, 이미지 2종 HTTP 200(202,063 / 59,043 bytes).
+- 폭 320·360·390·414·600·768·900·1024·1280·1920px 전부 `scrollWidth == innerWidth`(가로 스크롤 0), 사진 박스 비율 4:3 유지.
+- 콘솔 오류·실패 요청 0건. 390px 캡처: `downloads/goodmorningpet-home-surgery-390.png`.
+
 ## 확인 체크리스트 (2026-11-28 실측)
 - [x] 정식 주소 HTTP 200, 라이브 HTML = 커밋본과 동일(md5 일치)
 - [x] 자산 12종 200 — css·js·폰트·favicon·이미지 6장(og·hero·hospital-front·lecture·award·volunteer·video-poster)·영상 2.0MB

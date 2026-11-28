@@ -9,7 +9,8 @@ GitHub Pages로 배포됩니다: <https://t01051327575-bit.github.io/goodmorning
 - `styles.css` — 아이보리 `#F7F5F0` · 딥 네이비 `#1E3A5F` · 민트 `#2D7A6E` 팔레트, 모바일 우선 반응형
 - `class-apply.html` — 보호자 원데이 클래스 신청 페이지 (신청 버튼 → Google Form `1nwauyz5…` 응답 전송)
 - `app.js` — 헤더 상태, 모바일 메뉴, 카카오톡 ID 복사, 한국 시간 기준 오늘 진료 상태, 스크롤 등장
-- `assets/img/` — 실제 병원 사진(수상·방문단·강연·봉사), 병원 소개 영상(29초), OG 이미지
+- `assets/img/` — 실제 병원 사진(수상·방문단·강연·봉사·오픈 수술실), 병원 소개 영상(29초), OG 이미지
+  - `open-surgery-room.jpg`(1400×1050, 202KB) / `open-surgery-room-700.jpg`(700×525, 59KB) — 병원 소개 ‘오픈 수술실’ 카드용. 원본은 2026-11-29 유리창 너머에서 촬영한 사진이고, 어둡게 찍힌 것을 gamma 1.55·대비 1.12로만 밝게 보정했다.
 
 ## 링크
 
