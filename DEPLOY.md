@@ -35,6 +35,18 @@ git push origin main:gh-pages   # 현재 Pages 소스
 이전 임시 주소 `https://t01051327575-bit.github.io/petmate-guide/home/` → `https://t01051327575-bit.github.io/goodmorningpet-home/`.
 (`petmate-guide/ghn.html`·`gen.html`·`net.html` 링크는 G-시리즈 페이지라 그대로 둡니다.)
 
+
+## 보호자 원데이 클래스 신청 페이지 (class-apply.html) — 2026-11-28 추가
+
+- 페이지: <https://t01051327575-bit.github.io/goodmorningpet-home/class-apply.html> (단축 <https://is.gd/MZFG8P>)
+- 원본: ChatGPT가 만들어 준 단일 HTML(`attachments/2026-11-28/Index-5b70a85…html`). 포스터가 base64 2.9MB로 박혀 있어 `assets/img/class-apply-poster.jpg`(298KB)로 분리했다.
+- 신청 접수: **Google Form** `1nwauyz5rYHnlB_q4VeQ0_gHz_b5cv9bMcA-f5r9MgOY`
+  - 응답 페이지: <https://docs.google.com/forms/d/e/1FAIpQLSc20V1fXjBVDYwqwe-HkXeDKm1RFRx0r-fM78Uq76oZkmkauw/viewform>
+  - 응답 시트: `1TNtEbsFv6DYKYi7hdKsUbSWRe-5Hf4KFnDlB3rhSRms` (`시트1`)
+- 페이지의 `<form>` 은 GAS가 아니라 이 폼의 `formResponse` 로 `method=post` + 숨은 iframe 전송을 한다. 필드 이름(`entry.1156570607` 등)은 폼 질문의 entry ID와 1:1이다.
+- **질문을 고치면 entry ID가 바뀔 수 있으니**, 폼 편집 후 `viewform` HTML의 `FB_PUBLIC_LOAD_DATA_` 에서 entry ID를 다시 확인해 `class-apply.html` 의 `name="entry.…"` 를 맞춰야 한다.
+- 새 응답 알림: `scheduled-actions/📋-보호자-클래스-신청-알림` (15분 간격, 시트 기록 + 채팅 보고). 메일 알림은 구글 폼 `응답 → ⋮ → 새 응답 이메일 알림 받기` 를 켜면 Google이 직접 보낸다.
+
 ## 확인 체크리스트 (2026-11-28 실측)
 
 - [x] 정식 주소 HTTP 200, 라이브 HTML = 커밋본과 동일(md5 일치)
