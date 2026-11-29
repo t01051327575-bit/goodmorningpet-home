@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>수의사·병원 참관 신청 | 분당 굿모닝펫동물병원</title>
+<meta name="description" content="주 2.5일 진료로 23년을 이어 온 1인 동물병원의 운영과 시스템을 직접 보는 참관 프로그램. 수의사·병원 참관 신청서 — 참관은 화요일 10:00~16:00, 신청 후 일정을 확정해 안내드립니다.">
+<meta name="theme-color" content="#F7F5F0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="분당 굿모닝펫동물병원">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="수의사·병원 참관 신청 | 분당 굿모닝펫동물병원">
+<meta property="og:description" content="10분 진료·100분 준비, 주 2.5일 진료, G-시리즈 그물망 — 23년의 운영을 그대로 보여 드리는 참관 프로그램 신청서입니다.">
+<meta property="og:url" content="https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<style>
+@font-face{font-family:"GMP Serif";src:url("assets/fonts/gmp-serif-700.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"GMP Serif";src:url("assets/fonts/gmp-serif-800.ttf") format("truetype");font-weight:800;font-style:normal;font-display:swap}
+:root{
+  --ivory:#F7F5F0;--ivory-2:#EFEBE3;--navy:#1E3A5F;--navy-deep:#16293F;--mint:#2D7A6E;--mint-soft:#E3EEEA;
+  --ink:#1C232B;--muted:#6C7480;--line:#DCD6CB;--white:#fff;
+  --serif:"GMP Serif","Nanum Myeongjo","Noto Serif KR",Batang,serif;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  --r:6px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:var(--mint)}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(247,245,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:760px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:12px}
+.topbar a.back{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--navy);text-decoration:none;padding:6px 10px;border:1px solid var(--line);border-radius:99px;background:var(--white)}
+.topbar .who{margin-left:auto;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px 72px}
+header.head{padding:34px 0 6px}
+.eyebrow{margin:0 0 10px;font-size:11.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
+h1{margin:0 0 12px;font-family:var(--serif);font-weight:800;font-size:30px;line-height:1.3;letter-spacing:-.035em;color:var(--navy);word-break:keep-all}
+.lede{margin:0;font-size:15px;line-height:1.85;color:#3B4652;word-break:keep-all}
+.lede strong{color:var(--navy)}
+.facts{margin:22px 0 0;padding:16px 18px;background:var(--white);border:1px solid var(--line);border-radius:var(--r)}
+.facts dl{margin:0;display:grid;grid-template-columns:74px 1fr;gap:8px 12px;font-size:13.5px;line-height:1.65}
+.facts dt{margin:0;font-weight:700;color:var(--mint);font-size:12.5px;letter-spacing:.02em}
+.facts dd{margin:0;color:#3B4652}
+form{margin-top:26px}
+fieldset{margin:0 0 16px;padding:20px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--white)}
+legend{padding:0 6px;margin-left:-6px;font-family:var(--serif);font-size:16px;font-weight:700;color:var(--navy);letter-spacing:-.02em}
+.legend-num{display:inline-block;min-width:20px;color:var(--mint);font-family:var(--sans);font-size:12px;font-weight:800;letter-spacing:.04em;vertical-align:2px}
+.hint{margin:0 0 14px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.field{margin:0 0 14px}
+.field:last-child{margin-bottom:0}
+.field > label,.field > .lab{display:block;margin-bottom:6px;font-size:13px;font-weight:700;color:#2A3540}
+.req{color:#C2445B;font-weight:800}
+.opt{margin-left:4px;font-size:11px;font-weight:600;color:var(--muted)}
+input[type=text],input[type=tel],input[type=date],textarea{width:100%;font-family:inherit;font-size:16px;line-height:1.5;color:var(--ink);background:var(--ivory);border:1px solid var(--line);border-radius:var(--r);padding:12px 13px;transition:border-color .15s,box-shadow .15s}
+input[type=date]{padding:11px 12px}
+textarea{min-height:74px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--mint);box-shadow:0 0 0 3px rgba(45,122,110,.14);background:var(--white)}
+input::placeholder,textarea::placeholder{color:#9AA1AA}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{position:relative;display:inline-flex}
+.pill input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.pill span{display:inline-block;padding:9px 14px;font-size:13.5px;font-weight:600;color:#3B4652;background:var(--ivory);border:1px solid var(--line);border-radius:99px;cursor:pointer;transition:.15s}
+.pill input:checked+span{background:var(--mint);border-color:var(--mint);color:#fff}
+.pill input:focus-visible+span{box-shadow:0 0 0 3px rgba(45,122,110,.22)}
+.checks{display:grid;gap:8px}
+.check{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--ivory);font-size:13.5px;line-height:1.55;color:#3B4652;cursor:pointer}
+.check input{margin:3px 0 0;width:17px;height:17px;accent-color:var(--mint);flex:none}
+.check b{color:var(--navy);font-weight:700}
+.check:has(input:checked){border-color:var(--mint);background:var(--mint-soft)}
+.three{display:grid;gap:8px}
+.consent{display:grid;gap:10px}
+.consent label{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:13.5px;line-height:1.6;color:#3B4652}
+.consent input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--mint)}
+.consent .txt{display:block}
+.consent .detail{display:block;margin-top:2px;font-size:12px;color:var(--muted)}
+.actions{margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:16px 20px;font-family:inherit;font-size:16px;font-weight:700;color:#fff;background:var(--navy);border:0;border-radius:var(--r);cursor:pointer;transition:.15s;letter-spacing:-.01em}
+.btn:hover{background:var(--navy-deep)}
+.btn[disabled]{opacity:.55;cursor:progress}
+.btn-sub{margin:12px 0 0;font-size:12px;line-height:1.6;color:var(--muted);text-align:center}
+.err{margin:12px 0 0;padding:12px 14px;border-radius:var(--r);background:#FCEEF1;border:1px solid #E7B9C4;color:#8E2740;font-size:13.5px;line-height:1.6}
+.err:empty{display:none}
+.warn{margin:6px 0 0;font-size:12.5px;color:#8A6220}
+/* 완료 화면 */
+.done{display:none;margin-top:26px;padding:26px 20px;background:var(--white);border:1px solid var(--line);border-top:3px solid var(--mint);border-radius:var(--r)}
+.done.on{display:block}
+.done h2{margin:0 0 8px;font-family:var(--serif);font-size:22px;color:var(--navy);letter-spacing:-.03em}
+.done p{margin:0 0 12px;font-size:14px;line-height:1.8;color:#3B4652}
+.code{margin:16px 0;padding:16px;border-radius:var(--r);background:var(--mint-soft);text-align:center}
+.code small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--mint);text-transform:uppercase}
+.code b{display:block;margin-top:4px;font-family:var(--serif);font-size:34px;letter-spacing:.08em;color:var(--navy)}
+.done ul{margin:6px 0 16px;padding-left:18px;font-size:13.5px;line-height:1.85;color:#3B4652}
+.done .again{font-size:13px}
+footer.site{max-width:760px;margin:0 auto;padding:26px 20px 40px;border-top:1px solid var(--line);font-size:12px;line-height:1.8;color:var(--muted)}
+footer.site b{display:block;color:var(--navy);font-size:13px}
+@media (min-width:720px){
+  h1{font-size:38px}
+  fieldset{padding:26px 26px}
+  .three{grid-template-columns:1fr 1fr 1fr}
+  .btn{width:auto;min-width:280px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-in">
+    <a class="back" href="./">← 병원 홈페이지</a>
+    <span class="who">FOR VETERINARIANS</span>
+  </div>
+</div>
+
+<main class="wrap">
+  <header class="head">
+    <p class="eyebrow">참관 신청서</p>
+    <h1>수의사·병원 참관 신청</h1>
+    <p class="lede">1인 동물병원이 <strong>주 2.5일 진료</strong>로 23년을 이어 오는 방법을 그대로 보여 드립니다. 진료실·기록·사람·보호자 관리·운영까지, 오시는 날 하루를 함께 보시는 참관 프로그램입니다. 아래 신청서를 남겨 주시면 일정을 확정해 안내드립니다.</p>
+    <div class="facts">
+      <dl>
+        <dt>참관 일시</dt><dd>화요일 10:00 ~ 16:00 (오전 외래 진료 · 오후 수술과 원내 시스템 투어)</dd>
+        <dt>오시는 길</dt><dd>경기 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 · 신분당·수인분당 <b>미금역 7·8번 출구 도보 10분</b></dd>
+        <dt>준비물</dt><dd>원내 근무복(스크럽·실습복)과 실내화, 기록용 필기도구, 나에게 도움이 될 질문 1~2가지</dd>
+        <dt>문의</dt><dd>카카오톡 <b>goodpet</b> · 010-5132-7575 (진료 중에는 연결이 어려울 수 있습니다)</dd>
+      </dl>
+    </div>
+  </header>
+
+  <form id="apply" novalidate>
+    <fieldset>
+      <legend><span class="legend-num">01</span>나를 소개해 주세요</legend>
+      <p class="hint">참관 준비와 일정 안내에 꼭 필요한 정보입니다.</p>
+
+      <div class="field">
+        <label for="name">이름 <span class="req">*</span></label>
+        <input id="name" name="name" type="text" autocomplete="name" required placeholder="예: 김영준">
+      </div>
+
+      <div class="field">
+        <label for="phone">연락처 <span class="req">*</span></label>
+        <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="예: 010-1234-5678">
+      </div>
+
+      <div class="field">
+        <label for="clinic">병원 이름 <span class="req">*</span><span class="opt">학생은 학교</span></label>
+        <input id="clinic" name="clinic" type="text" required placeholder="예: 바오밥동물병원 / 건국대학교 수의과대학">
+      </div>
+
+      <div class="field">
+        <span class="lab">지금 자리 <span class="req">*</span></span>
+        <div class="pills" id="roles">
+          <label class="pill"><input type="radio" name="role" value="원장님" required><span>원장님</span></label>
+          <label class="pill"><input type="radio" name="role" value="수의사"><span>수의사</span></label>
+          <label class="pill"><input type="radio" name="role" value="실장·원무"><span>실장·원무</span></label>
+          <label class="pill"><input type="radio" name="role" value="테크니션·보건사"><span>테크니션·보건사</span></label>
+          <label class="pill"><input type="radio" name="role" value="학생"><span>학생</span></label>
+          <label class="pill"><input type="radio" name="role" value="기타"><span>기타</span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="years">연차 <span class="opt">학생은 학년</span></label>
+        <input id="years" name="years" type="text" placeholder="예: 3년차 / 본과 2학년">
+      </div>
+
+      <div class="field">
+        <label for="date">참관 희망일 <span class="req">*</span></label>
+        <input id="date" name="date" type="date" required min="2026-12-01">
+        <p class="hint" style="margin:6px 0 0">참관은 <b>화요일에만</b> 진행합니다. 다른 요일이 필요하시면 아래 ‘그 밖에 궁금한 것’에 적어 주세요.</p>
+        <p class="warn" id="dateWarn" hidden>선택하신 날은 화요일이 아닙니다. 화요일로 맞춰 주시면 확정이 빠릅니다.</p>
+      </div>
+
+      <div class="field">
+        <label for="people">함께 오시는 분</label>
+        <input id="people" name="people" type="text" placeholder="예: 원장님 1 · 실장 1">
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="legend-num">02</span>배우고 싶은 것</legend>
+      <p class="hint">굿모닝펫이 실제로 하고 있는 것들입니다. 보고 싶은 것을 모두 골라 주세요.</p>
+
+      <div class="checks" id="topics">
+        <label class="check"><input type="checkbox" name="learn" value="진료실 10분 진료·100분 준비"><span><b>진료실</b> — 10분 진료·100분 준비, 원장님은 진료와 판단만</span></label>
+        <label class="check"><input type="checkbox" name="learn" value="한 줄 진료 기록"><span><b>기록</b> — 보·검사·진료·준비를 놓치지 않는 한 줄 진료 기록</span></label>
+        <label class="check"><input type="checkbox" name="learn" value="팀 소통·업무표"><span><b>사람</b> — 같은 말·같은 기록, 근무자 업무표와 신입 성장표</span></label>
+        <label class="check"><input type="checkbox" name="learn" value="원장님 진료철학·직원 교육"><span><b>사람</b> — “내 아이라면?” 진료철학과 직원 채용·교육 4단계</span></label>
+        <label class="check"><input type="checkbox" name="learn" value="보호자 평생관리(VRM)"><span><b>보호자</b> — 항체·검진·재검으로 이어지는 평생 주치의 관리</span></label>
+        <label class="check"><input type="checkbox" name="learn" value="카톡 그물망 안내"><span><b>보호자</b> — 진료 전 3번·진료 후 코멘트·매달 안내의 카톡 그물망</span></label>
+        <label class="check"><input type="checkbox" name="learn" value="주 2.5일 운영 구조"><span><b>운영</b> — 주 2.5일 진료로 기존 보호자 예약이 마감되는 구조</span></label>
+        <label class="check"><input type="checkbox" name="learn" value="AI 업무 도구"><span><b>운영</b> — 2명이 해내는 AI 업무 도구와 근무자 퀴즈</span></label>
+        <label class="check"><input type="checkbox" name="learn" value="개원 3·3·3"><span><b>개원</b> — 병원·원장님·직원이 각자 세 가지를 갖추는 오픈 3·3·3</span></label>
+      </div>
+
+      <div class="field" style="margin-top:16px">
+        <label for="top1">가장 보고 싶은 1가지 <span class="req">*</span></label>
+        <input id="top1" name="top1" type="text" required placeholder="예: 진료실 10분 진료·100분 준비">
+      </div>
+
+      <div class="field">
+        <label for="etc">그 밖에 궁금한 것 <span class="opt">선택</span></label>
+        <textarea id="etc" name="etc" placeholder="예: 대학병원 경력 후 저자본으로 개원할 때 차별화, 직원 이직을 줄이는 방법 등"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="legend-num">03</span>지금의 나 <span class="opt">선택</span></legend>
+      <p class="hint">참관 자료를 미리 준비하는 데 씁니다. 비워 두셔도 신청은 됩니다.</p>
+
+      <div class="field">
+        <span class="lab">잘하는 것 3가지</span>
+        <div class="three">
+          <input type="text" name="good1" aria-label="잘하는 것 1" placeholder="예: 보호자 설명">
+          <input type="text" name="good2" aria-label="잘하는 것 2" placeholder="예: 수술 전 준비">
+          <input type="text" name="good3" aria-label="잘하는 것 3" placeholder="예: 아이 다루기">
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="lab">어려운 것 3가지</span>
+        <div class="three">
+          <input type="text" name="hard1" aria-label="어려운 것 1" placeholder="예: 예약 관리">
+          <input type="text" name="hard2" aria-label="어려운 것 2" placeholder="예: 직원 교육">
+          <input type="text" name="hard3" aria-label="어려운 것 3" placeholder="예: 거절하는 말">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="keyword">나를 표현하는 단어</label>
+        <input id="keyword" name="keyword" type="text" placeholder="예: 꼼꼼함, 느긋함">
+      </div>
+
+      <div class="field">
+        <label for="me">나를 한 문장으로</label>
+        <input id="me" name="me" type="text" placeholder="예: 아이 이야기를 끝까지 듣는 수의사입니다">
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="legend-num">04</span>참관 앞에서 <span class="opt">선택</span></legend>
+      <p class="hint">참관 뒤 코칭 리포트의 재료가 됩니다.</p>
+
+      <div class="field">
+        <label for="y1">1년 뒤의 나</label>
+        <input id="y1" name="y1" type="text" placeholder="예: 예약이 차는 병원">
+      </div>
+
+      <div class="field">
+        <label for="y10">10년 뒤의 나</label>
+        <input id="y10" name="y10" type="text" placeholder="예: 후배를 가르치는 병원">
+      </div>
+
+      <div class="field">
+        <label for="takeaway">우리 병원에 있는 것 중 가져가고 싶은 것</label>
+        <input id="takeaway" name="takeaway" type="text" placeholder="예: 진료 기록 방식">
+      </div>
+
+      <div class="field">
+        <label for="day">요즘 하루 일과</label>
+        <input id="day" name="day" type="text" placeholder="예: 09시 진료 시작, 저녁 8시 마감">
+      </div>
+
+      <div class="field">
+        <label for="heart">참관 전 마음</label>
+        <input id="heart" name="heart" type="text" placeholder="예: 기대 반 걱정 반">
+      </div>
+
+      <div class="field">
+        <label for="worry">걱정되는 것 <span class="opt">선택</span></label>
+        <textarea id="worry" name="worry" placeholder="예: 보호자가 늘지 않는 것, 직원과의 거리"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="legend-num">05</span>동의하고 신청</legend>
+      <div class="consent">
+        <label><input type="checkbox" id="agreeInfo" required>
+          <span class="txt"><b>[필수]</b> 이름·연락처·병원·신청 내용을 참관 접수와 일정 안내 목적으로 수집·이용하는 데 동의합니다.
+          <span class="detail">목적 달성 후 지체 없이 파기하며, 동의를 거두시면 접수 내용을 삭제합니다.</span></span></label>
+        <label><input type="checkbox" id="agreePhoto">
+          <span class="txt">[선택] 참관 사진과 후기를 병원 소개에 사용하는 데 동의합니다.
+          <span class="detail">동의하지 않으셔도 참관과 신청에는 아무 영향이 없습니다.</span></span></label>
+      </div>
+      <div class="actions">
+        <button class="btn" id="submitBtn" type="submit">참관 신청서 보내기</button>
+        <p class="btn-sub">신청은 접수이며, 참관 확정은 일정을 확인한 뒤 따로 안내드립니다.</p>
+        <p class="err" id="err" role="alert" aria-live="assertive"></p>
+      </div>
+    </fieldset>
+  </form>
+
+  <section class="done" id="done" aria-live="polite">
+    <h2>신청서를 받았습니다</h2>
+    <p>아래 참관코드를 기억해 주세요. 참관 뒤 소감과 코칭 리포트를 볼 때 필요합니다. 남겨 주신 연락처로 일정을 확인해 안내드립니다.</p>
+    <div class="code"><small>참관코드</small><b id="doneCode">0000</b></div>
+    <ul>
+      <li>참관은 화요일 10:00~16:00, 오전 외래 진료와 오후 수술·시스템 투어로 진행합니다.</li>
+      <li>원내 근무복(스크럽·실습복)과 실내화, 필기도구를 챙겨 주세요.</li>
+      <li>주차는 분당두산위브 상가 주차장 3시간 무료입니다. 인터폰에 “굿모닝펫 방문차량입니다”라고 말씀해 주세요.</li>
+      <li>급한 문의는 카카오톡 <b>goodpet</b>으로 주세요.</li>
+    </ul>
+    <p class="again"><a href="./">병원 홈페이지로 돌아가기</a></p>
+  </section>
+</main>
+
+<footer class="site">
+  <b>분당 굿모닝펫동물병원</b>
+  장봉환 대표원장 · 진심경영멘토 유희진 경영부원장<br>
+  경기 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동 192)
+</footer>
+
+<script>
+(function () {
+  var API = "https://script.google.com/macros/s/AKfycbyH07bAIOhfGeQ2RZeGJRN1ZTsz2xh6k2XHGZZ2eF8VV9TBeSRXrQ__GUUvzItZ1v1h/exec";
+  var form = document.getElementById("apply");
+  var btn = document.getElementById("submitBtn");
+  var err = document.getElementById("err");
+  var done = document.getElementById("done");
+  var dateInput = document.getElementById("date");
+
+  function v(name) {
+    var el = form.querySelector('[name="' + name + '"]');
+    return el ? String(el.value || "").trim() : "";
+  }
+  function radio(name) {
+    var el = form.querySelector('[name="' + name + '"]:checked');
+    return el ? el.value : "";
+  }
+  function checks(name) {
+    return Array.prototype.slice
+      .call(form.querySelectorAll('[name="' + name + '"]:checked'))
+      .map(function (el) { return el.value; });
+  }
+
+  // 화요일이 아니면 부드럽게 알려 줍니다(막지는 않습니다).
+  dateInput.addEventListener("change", function () {
+    var warn = document.getElementById("dateWarn");
+    if (!dateInput.value) { warn.hidden = true; return; }
+    var d = new Date(dateInput.value + "T00:00:00");
+    warn.hidden = d.getDay() === 2;
+  });
+
+  // 고른 항목을 '가장 보고 싶은 1가지' 칸에 바로 넣을 수 있게 도와줍니다.
+  document.getElementById("topics").addEventListener("change", function (e) {
+    var top1 = document.getElementById("top1");
+    if (e.target.checked && !top1.value.trim()) top1.value = e.target.value;
+  });
+
+  function summary(d) {
+    return [
+      "이름: " + d.name, "연락처: " + d.phone, "병원(학교): " + d.clinic, "자리: " + d.role,
+      "연차: " + d.years, "희망일: " + d.date, "함께 오는 분: " + d.people,
+      "배우고 싶은 것: " + d.learn, "가장 보고 싶은 것: " + d.top1, "그 밖에 궁금한 것: " + d.learnEtc,
+      "잘하는 것: " + [d.good1, d.good2, d.good3].filter(Boolean).join(" / "),
+      "어려운 것: " + [d.hard1, d.hard2, d.hard3].filter(Boolean).join(" / "),
+      "나를 표현하는 단어: " + d.keyword, "나를 한 문장으로: " + d.me,
+      "1년 뒤: " + d.y1, "10년 뒤: " + d.y10, "가져가고 싶은 것: " + d.takeaway,
+      "하루 일과: " + d.day, "참관 전 마음: " + d.heart, "걱정: " + d.worryText,
+      "사진·후기 동의: " + (d.agreePhoto ? "Y" : "N")
+    ].join("\n");
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    err.textContent = "";
+
+    var picked = checks("learn");
+    var d = {
+      name: v("name"), phone: v("phone"), clinic: v("clinic"), role: radio("role"),
+      years: v("years"), date: v("date"), people: v("people"),
+      learn: picked.join(", "), top1: v("top1"), learnEtc: v("etc"),
+      worry: v("worry") ? "직접" : "", worryText: v("worry"),
+      good1: v("good1"), good2: v("good2"), good3: v("good3"),
+      hard1: v("hard1"), hard2: v("hard2"), hard3: v("hard3"),
+      keyword: v("keyword"), me: v("me"), y1: v("y1"), y10: v("y10"),
+      takeaway: v("takeaway"), have: "", day: v("day"), heart: v("heart"),
+      agreeInfo: document.getElementById("agreeInfo").checked,
+      agreePhoto: document.getElementById("agreePhoto").checked,
+      learnKeys: picked.join(","), bingo: "", ix: ""
+    };
+    d.full = summary(d);
+
+    var missing = [];
+    if (!d.name) missing.push("이름");
+    if (!d.phone) missing.push("연락처");
+    if (!d.clinic) missing.push("병원 이름");
+    if (!d.role) missing.push("지금 자리");
+    if (!d.date) missing.push("참관 희망일");
+    if (!d.top1) missing.push("가장 보고 싶은 1가지");
+    if (!d.agreeInfo) missing.push("개인정보 수집·이용 동의");
+    if (missing.length) {
+      err.textContent = missing.join(", ") + " — 아직 비어 있어요.";
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = "보내는 중…";
+
+    fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ fn: "submitApply", arg: d })
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (!res || !res.ok || !res.data || !res.data.code) throw new Error("save failed");
+        document.getElementById("doneCode").textContent = res.data.code;
+        form.hidden = true;
+        done.classList.add("on");
+        done.scrollIntoView({ behavior: "smooth", block: "start" });
+      })
+      .catch(function () {
+        err.innerHTML = "지금 접수가 되지 않았습니다. 잠시 뒤 다시 한 번 보내 주시거나, 카카오톡 <b>goodpet</b>으로 이름·연락처·희망일을 남겨 주세요.";
+        btn.disabled = false;
+        btn.textContent = "다시 보내기";
+      });
+  });
+})();
+</script>
+</body>
+</html>
