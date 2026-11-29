@@ -63,7 +63,7 @@ git push origin main:gh-pages   # 현재 Pages 소스
 
 ## 수의사·병원 참관 신청 페이지 (vet-apply.html) — 2026-11-29 추가
 
-- 페이지: <https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html>
+- 페이지: <https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html> (단축 <https://is.gd/Ee1oZJ>)
 - 홈페이지 `FOR VETERINARIANS` 카드(`#vetTitle`)와 풋터 `참관 신청` 이 이 페이지로 바로 연결된다. 이전에는 `petmate-guide/gen.html` 로 보냈고, 그 페이지 맨 위 큰 버튼이 `class.html`(보호자 클래스)이라 수의사가 보호자 안내로 떨어졌다.
 - 신청 접수: 기존 참관 신청 결과 시트 `1zG0FRYddx83a-O0UBV1ciegQQs1kk4QIzgo0SZBVH0g`의 `신청` 탭에 그대로 쌓인다 — 2026-11-21 배포한 Apps Script 저장 서버(`.../AKfycbyH07bAIOhfGeQ2.../exec`)에 `{fn:'submitApply'}` 를 POST 한다. 참관코드(4자리)는 서버가 발급.
 - 전송은 `Content-Type: text/plain;charset=utf-8`(사전 요청 없이 보내는 simple request) + `fetch`. Apps Script 응답에는 `Access-Control-Allow-Origin: *` 가 붙어 있어 GitHub Pages에서 바로 읽힌다(2026-11-29 실측).
