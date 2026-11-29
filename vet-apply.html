@@ -94,6 +94,18 @@ input::placeholder,textarea::placeholder{color:#9AA1AA}
 .code b{display:block;margin-top:4px;font-family:var(--serif);font-size:34px;letter-spacing:.08em;color:var(--navy)}
 .done ul{margin:6px 0 16px;padding-left:18px;font-size:13.5px;line-height:1.85;color:#3B4652}
 .done .again{font-size:13px}
+/* 오시는 길 */
+.way{margin:30px 0 0;padding:22px 20px;background:var(--white);border:1px solid var(--line);border-radius:var(--r)}
+.way h2{margin:0 0 6px;font-family:var(--serif);font-size:21px;font-weight:800;color:var(--navy);letter-spacing:-.03em}
+.way h2 small{margin-left:6px;font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--mint)}
+.way .way-lede{margin:0 0 12px;font-size:13.5px;line-height:1.7;color:#3B4652}
+.way .way-lede b{color:var(--navy)}
+.way .facts{margin:0;padding:0;border:0;background:transparent}
+.way .facts dl{grid-template-columns:68px 1fr;font-size:13px}
+.way .facts dd b{color:var(--navy)}
+.way .btns{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.way .btns a{display:inline-flex;align-items:center;gap:6px;padding:10px 14px;font-size:13px;font-weight:700;color:var(--navy);background:var(--ivory);border:1px solid var(--line);border-radius:99px;text-decoration:none}
+.way .btns a:hover{border-color:var(--mint);color:var(--mint)}
 footer.site{max-width:760px;margin:0 auto;padding:26px 20px 40px;border-top:1px solid var(--line);font-size:12px;line-height:1.8;color:var(--muted)}
 footer.site b{display:block;color:var(--navy);font-size:13px}
 @media (min-width:720px){
@@ -116,13 +128,13 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
 <main class="wrap">
   <header class="head">
-    <p class="eyebrow">참관 신청서</p>
+    <p class="eyebrow">굿모닝펫 동물병원 · 진심 참관</p>
     <h1>수의사·병원 참관 신청</h1>
     <p class="lede">1인 동물병원이 <strong>주 2.5일 진료</strong>로 23년을 이어 오는 방법을 그대로 보여 드립니다. 진료실·기록·사람·보호자 관리·운영까지, 오시는 날 하루를 함께 보시는 참관 프로그램입니다. 아래 신청서를 남겨 주시면 일정을 확정해 안내드립니다.</p>
     <div class="facts">
       <dl>
-        <dt>참관 일시</dt><dd>화요일 10:00 ~ 16:00 (오전 외래 진료 · 오후 수술과 원내 시스템 투어)</dd>
-        <dt>오시는 길</dt><dd>경기 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 · 신분당·수인분당 <b>미금역 7·8번 출구 도보 10분</b></dd>
+        <dt>참관 일시</dt><dd>화요일 10:00 ~ 16:00 / 오전 외래 진료 + 오후 수술 및 원내 시스템 투어</dd>
+        <dt>오시는 길</dt><dd>경기도 성남시 분당구 정자일로 55, 분당두산위브 108동 110호 (금곡동) · 지하철 <b>신분당선·수인분당선 미금역 7·8번 출구, 걸어서 약 10분(약 0.9km)</b></dd>
         <dt>준비물</dt><dd>원내 근무복(스크럽·실습복)과 실내화, 기록용 필기도구, 나에게 도움이 될 질문 1~2가지</dd>
         <dt>문의</dt><dd>카카오톡 <b>goodpet</b> · 010-5132-7575 (진료 중에는 연결이 어려울 수 있습니다)</dd>
       </dl>
@@ -303,6 +315,24 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
       <li>급한 문의는 카카오톡 <b>goodpet</b>으로 주세요.</li>
     </ul>
     <p class="again"><a href="./">병원 홈페이지로 돌아가기</a></p>
+  </section>
+  <section class="way" id="way">
+    <h2>오시는 길 <small>참관 오시는 날</small></h2>
+    <p class="way-lede"><b>경기 성남시 분당구 정자일로 55, 분당두산위브 108동 110호 (금곡동)</b></p>
+    <div class="facts">
+      <dl>
+        <dt>대중교통</dt><dd>지하철 <b>신분당선·수인분당선 미금역 7·8번 출구</b>에서 걸어서 약 10분(약 0.9km)</dd>
+        <dt>SRT</dt><dd>수서역 → 수인분당선 미금역 직통 약 25분</dd>
+        <dt>KTX</dt><dd>서울역·용산역 → 지하철 환승 → 미금역</dd>
+        <dt>자가용</dt><dd>경부고속도로 <b>판교IC</b> 또는 분당수서로 <b>금곡IC</b> → 5~10분<br>(내비게이션: ‘굿모닝펫동물병원’ 또는 ‘분당두산위브 상가주차장’)</dd>
+        <dt>주차</dt><dd>분당두산위브 단지 내 상가 주차장 이용 가능 (무료 주차 3시간까지). 차단기 인터폰에 “굿모닝펫 방문차량입니다”라고 말씀해 주세요.</dd>
+      </dl>
+    </div>
+    <div class="btns">
+      <a href="http://place.map.kakao.com/8218269" target="_blank" rel="noopener">카카오맵</a>
+      <a href="https://map.naver.com/p/search/%EA%B5%BF%EB%AA%A8%EB%8B%9D%ED%8E%AB%EB%8F%99%EB%AC%BC%EB%B3%91%EC%9B%90" target="_blank" rel="noopener">네이버 지도</a>
+      <a href="https://surl.tmap.co.kr/850df45b" target="_blank" rel="noopener">🚗 내비게이션으로 길 안내</a>
+    </div>
   </section>
 </main>
 
