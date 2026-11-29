@@ -61,6 +61,17 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - 폭 320·360·390·414·600·768·900·1024·1280·1920px 전부 `scrollWidth == innerWidth`(가로 스크롤 0), 사진 박스 비율 4:3 유지.
 - 콘솔 오류·실패 요청 0건. 390px 캡처: `downloads/goodmorningpet-home-surgery-390.png`.
 
+## 수의사·병원 참관 신청 페이지 (vet-apply.html) — 2026-11-29 추가
+
+- 페이지: <https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html>
+- 홈페이지 `FOR VETERINARIANS` 카드(`#vetTitle`)와 풋터 `참관 신청` 이 이 페이지로 바로 연결된다. 이전에는 `petmate-guide/gen.html` 로 보냈고, 그 페이지 맨 위 큰 버튼이 `class.html`(보호자 클래스)이라 수의사가 보호자 안내로 떨어졌다.
+- 신청 접수: 기존 참관 신청 결과 시트 `1zG0FRYddx83a-O0UBV1ciegQQs1kk4QIzgo0SZBVH0g`의 `신청` 탭에 그대로 쌓인다 — 2026-11-21 배포한 Apps Script 저장 서버(`.../AKfycbyH07bAIOhfGeQ2.../exec`)에 `{fn:'submitApply'}` 를 POST 한다. 참관코드(4자리)는 서버가 발급.
+- 전송은 `Content-Type: text/plain;charset=utf-8`(사전 요청 없이 보내는 simple request) + `fetch`. Apps Script 응답에는 `Access-Control-Allow-Origin: *` 가 붙어 있어 GitHub Pages에서 바로 읽힌다(2026-11-29 실측).
+- 칸 구성은 `참관신청_Code.txt`의 `H_APPLY` 머리줄과 맞췄다(이름·연락처·병원·자리·연차·희망일·함께 오는 분·배우고 싶은 것·가장 보고 싶은 것·그 밖에 궁금한 것·잘하는 것/어려운 것 3·나를 한 문장으로·1년/10년 뒤·가져가고 싶은 것·하루 일과·참관 전 마음·걱정·개인정보/사진 동의).
+- `have`(우리 병원에 있는 것)·`bingo`·`ix` 는 이 페이지에서 비워 보낸다. 참관 뒤 코칭 리포트에서 채우는 칸이다.
+- 날짜는 `type=date` + `min=2026-12-01`. 화요일이 아니면 경고만 보이고 막지는 않는다(다른 요일 요청은 ‘그 밖에 궁금한 것’으로 받는다).
+- 신청서를 보내면 참관코드와 준비물·주차 안내가 나오는 완료 화면으로 바뀐다.
+
 ## 확인 체크리스트 (2026-11-28 실측)
 - [x] 정식 주소 HTTP 200, 라이브 HTML = 커밋본과 동일(md5 일치)
 - [x] 자산 12종 200 — css·js·폰트·favicon·이미지 6장(og·hero·hospital-front·lecture·award·volunteer·video-poster)·영상 2.0MB

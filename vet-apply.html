@@ -388,7 +388,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
     if (!d.phone) missing.push("연락처");
     if (!d.clinic) missing.push("병원 이름");
     if (!d.role) missing.push("지금 자리");
-    if (!d.date) missing.push("참관 희망일");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d.date)) missing.push("참관 희망일(달력에서 날짜를 골라 주세요)");
     if (!d.top1) missing.push("가장 보고 싶은 1가지");
     if (!d.agreeInfo) missing.push("개인정보 수집·이용 동의");
     if (missing.length) {
