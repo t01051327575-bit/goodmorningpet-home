@@ -33,7 +33,7 @@ git push origin main:gh-pages   # 현재 Pages 소스
 
 `index.html` 5곳 — `og:image`, `og:url`, `canonical`, JSON-LD `url`, JSON-LD `image`.
 이전 임시 주소 `https://t01051327575-bit.github.io/petmate-guide/home/` → `https://t01051327575-bit.github.io/goodmorningpet-home/`.
-(`petmate-guide/ghn.html`·`gen.html`·`net.html` 링크는 G-시리즈 페이지라 그대로 둡니다.)
+(`petmate-guide/ghn.html`·`gen.html` 링크는 그대로 둔다. `net.html`은 2026-11-29부터 보호자용 페이지에서 링크하지 않는다.)
 
 
 ## 보호자 원데이 클래스 신청 페이지 (class-apply.html) — 2026-11-28 추가
@@ -58,6 +58,15 @@ git push origin main:gh-pages   # 현재 Pages 소스
 
 ### 실측 (2026-11-29, 커밋 `2985e1c` → main·gh-pages)
 - 라이브 index.html·styles.css md5 = 로컬과 일치, 이미지 2종 HTTP 200(202,063 / 59,043 bytes).
+
+## 보호자용 페이지 정리 + 평생주치의 반영 — 2026-11-29
+
+- **A to Z 진입 차단:** `index.html`의 26칸 타일을 `<a href=…net.html>` → 클릭 불가 `<li>`(cursor: default)로 바꿨다. 하단 `A~Z 그물망 포털 열기` 버튼과 안내문, 푸터 `G-시리즈 포털` 링크를 지우고, 26칸 아래에 “보기 전용” 한 줄을 남겼다. 03 섹션·타일·내비 `G-시리즈` 앵커는 그대로 유지.
+- **참관 배너 제거:** `index.html`의 `FOR VETERINARIANS / 수의사·병원 참관 신청` 배너와 푸터 `참관 신청` 링크를 뺐다. `vet-apply.html`은 수의사 공유용으로 그대로 배포한다.
+- **평생주치의:** 병원 소개 섹션에 `figure.lifetime` 카드(사진 + “아이의 건강, 그리고 보호자와의 소통” + 진료·검사·수술·경과 확인을 원장이 직접 본다는 본문)를 넣고, 히어로에 `.hero-philosophy` 한 줄을 추가했다. 사진은 `assets/img/lifelong-doctor.jpg`(생성 이미지).
+- **진료 시간표 정정:** 09:00–12:00 = 진료·검진(월·화·수), 14:00–18:00 = 수술(월·화), **수요일 오후 휴진**. 옆 설명(휴진 안내·섹션 도입문)과 JSON-LD `openingHoursSpecification`도 같이 고쳤다.
+- **키오스크 안내 정정:** “모든 제품이 상시 비치되어 있지는 않다”는 조건을 진료 안내 카드와 FAQ 두 곳에 반영.
+- 메타 설명(description·og:description·JSON-LD)에서 G-시리즈 A~Z 문구를 빼고 평생주치의 메시지로 교체.
 - 폭 320·360·390·414·600·768·900·1024·1280·1920px 전부 `scrollWidth == innerWidth`(가로 스크롤 0), 사진 박스 비율 4:3 유지.
 - 콘솔 오류·실패 요청 0건. 390px 캡처: `downloads/goodmorningpet-home-surgery-390.png`.
 
