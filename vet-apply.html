@@ -189,6 +189,11 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
         <label for="people">함께 오시는 분</label>
         <input id="people" name="people" type="text" placeholder="예: 원장님 1 · 실장 1">
       </div>
+
+      <div class="field">
+        <label for="car">차량번호 <span class="opt">자차 방문 시</span></label>
+        <input id="car" name="car" type="text" placeholder="예: 12가 3456 (미리 주차 등록해 드려요)">
+      </div>
     </fieldset>
 
     <fieldset>
@@ -382,7 +387,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
   function summary(d) {
     return [
       "이름: " + d.name, "연락처: " + d.phone, "병원(학교): " + d.clinic, "자리: " + d.role,
-      "연차: " + d.years, "희망일: " + d.date, "함께 오는 분: " + d.people,
+      "연차: " + d.years, "희망일: " + d.date, "함께 오는 분: " + d.people, "차량번호: " + (d.car || "-"),
       "배우고 싶은 것: " + d.learn, "가장 보고 싶은 것: " + d.top1, "그 밖에 궁금한 것: " + d.learnEtc,
       "잘하는 것: " + [d.good1, d.good2, d.good3].filter(Boolean).join(" / "),
       "어려운 것: " + [d.hard1, d.hard2, d.hard3].filter(Boolean).join(" / "),
@@ -400,7 +405,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
     var picked = checks("learn");
     var d = {
       name: v("name"), phone: v("phone"), clinic: v("clinic"), role: radio("role"),
-      years: v("years"), date: v("date"), people: v("people"),
+      years: v("years"), date: v("date"), people: v("people"), car: v("car"),
       learn: picked.join(", "), top1: v("top1"), learnEtc: v("etc"),
       worry: v("worry") ? "직접" : "", worryText: v("worry"),
       good1: v("good1"), good2: v("good2"), good3: v("good3"),
