@@ -1186,6 +1186,11 @@ ul,ol{list-style:none}
   .hero-split{gap:clamp(24px,3.6vw,48px)}
   .hero-portrait{height:clamp(300px,calc(100svh - var(--sbh,0px) - var(--bar-h,214px) - 196px),460px)}
 }
+/* v13 — 작은 PC(1024~1080)에서도 상단 메뉴 8개를 한 줄로 보여 준다(그 미만은 햄버거) */
+@media (min-width:1024px) and (max-width:1080px){
+  .nav{display:flex}
+  .head-cta .menu-btn{display:none}
+}
 /* 태블릿·모바일 — 2단을 상/하로 쌓고 사진을 먼저 보여 준다 */
 @media (max-width:900px){
   .hero-inner{align-items:flex-start;padding:calc(var(--head-h) + 24px) 0 8px}
