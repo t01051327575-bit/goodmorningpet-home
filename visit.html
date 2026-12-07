@@ -122,7 +122,7 @@ main{max-width:var(--shell);margin:0 auto;padding:0 22px 12px}
 .tip b{color:#3B4652}
 
 /* ---------- 시간 ---------- */
-.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:0 0 16px}
+.week{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
 .day{text-align:center;padding:11px 2px 9px;border:1px solid var(--line);border-radius:var(--r);background:var(--white)}
 .day b{display:block;font-size:13px;font-weight:700;color:var(--navy);letter-spacing:0}
 .day span{display:block;margin-top:3px;font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:0}
@@ -319,15 +319,15 @@ footer.site .foot-links a{font-size:12px;color:var(--mint);font-weight:600}
       <h2 id="s4">목요일이 가장 여유롭습니다</h2>
       <p class="desc">방문·미팅은 <b>월–목 09:00–17:00</b>에 가능합니다. 목요일은 진료가 없어 미팅·상담을 비교적 여유롭게 진행할 수 있습니다.</p>
     </div>
-    <div class="week" role="list" aria-label="요일별 방문 가능 여부">
-      <div class="day on" role="listitem"><b>월</b><span>가능</span></div>
-      <div class="day on" role="listitem"><b>화</b><span>가능</span></div>
-      <div class="day on" role="listitem"><b>수</b><span>가능</span></div>
-      <div class="day on" role="listitem"><b>목</b><span>여유</span></div>
-      <div class="day off" role="listitem"><b>금</b><span>휴무</span></div>
-      <div class="day off" role="listitem"><b>토</b><span>휴무</span></div>
-      <div class="day off" role="listitem"><b>일</b><span>휴무</span></div>
-    </div>
+    <ul class="week" aria-label="요일별 방문 가능 여부">
+      <li class="day on"><b>월</b><span>가능</span></li>
+      <li class="day on"><b>화</b><span>가능</span></li>
+      <li class="day on"><b>수</b><span>가능</span></li>
+      <li class="day on"><b>목</b><span>여유</span></li>
+      <li class="day off"><b>금</b><span>휴무</span></li>
+      <li class="day off"><b>토</b><span>휴무</span></li>
+      <li class="day off"><b>일</b><span>휴무</span></li>
+    </ul>
     <ul class="notes">
       <li><b>월·화·수</b> — 오전은 진료·검진, 오후는 수술 시간이라 응대가 잠시 늦을 수 있습니다.</li>
       <li><b>목요일</b> — 진료가 없어 미팅·상담을 여유롭게 잡을 수 있습니다.</li>
