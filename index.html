@@ -3,23 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>
-/* 색상 테마를 첫 페인트 전에 적용해 깜빡임을 막습니다. 기본값은 핑크·하늘. */
-(function () {
-  var t = "pink";
-  try {
-    var q = new URLSearchParams(location.search).get("theme");
-    var v = (q || localStorage.getItem("gmp-theme") || "").toLowerCase();
-    if (v === "ivory" || v === "navy" || v === "default") t = "ivory";
-    else if (v === "pink" || v === "pink-sky") t = "pink";
-  } catch (e) {}
-  document.documentElement.setAttribute("data-theme", t);
-})();
-</script>
+<!--
+  index.html — 분당 굿모닝펫동물병원 정식 홈페이지 (preview-v2 v12 시안을 2026-12-07 정식 메인으로 승격)
+  · 이전 메인은 index-legacy.html 로 보존했습니다.
+  · 원본 시안 파일 preview-v2.html 도 저장소에 그대로 남겨 두었습니다.
+-->
 <title>분당 굿모닝펫동물병원 | 스무 살까지, 함께 걷는 병원</title>
-<meta name="description" content="2003년 분당에서 시작해 23년째 같은 자리를 지키는 평생 주치의. 진료부터 검사·수술, 수술 뒤 경과 확인까지 장봉환 대표원장이 직접 봅니다. 아이의 건강과 보호자와의 소통을 함께 보는 분당 굿모닝펫동물병원입니다.">
-<meta name="theme-color" content="#FDF2F5">
+<meta name="description" content="2003년 분당에서 시작해 23년째 같은 자리를 지키는 평생 주치의. 진료부터 검사·수술, 수술 뒤 경과 확인까지 장봉환 대표원장이 직접 봅니다. 노령견·만성질환과 FMT(분변 미생물 이식) 케어. 아이의 건강과 보호자와의 소통을 함께 보는 분당 굿모닝펫동물병원입니다.">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#F7F4EF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="분당 굿모닝펫동물병원">
 <meta property="og:title" content="분당 굿모닝펫동물병원 | 스무 살까지, 함께 걷는 병원">
@@ -34,7 +26,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/favicon.svg">
 <link rel="preload" href="assets/fonts/gmp-serif-700.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="assets/fonts/gmp-serif-800.ttf" as="font" type="font/ttf" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -53,7 +45,7 @@
       "logo": "https://t01051327575-bit.github.io/goodmorningpet-home/assets/favicon.svg",
       "description": "2003년 경기 성남시 분당구에서 개원해 23년째 같은 자리에서 진료하는 수의사 1인 동물병원. 진료부터 검사·수술, 수술 뒤 경과 확인까지 장봉환 대표원장이 직접 봅니다. 아이의 건강과 보호자와의 소통을 함께 보는 평생주치의 병원입니다.",
       "foundingDate": "2003",
-      "telephone": "+82-31-715-7119",
+      "telephone": "+82-10-5132-7575",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "정자일로 55, 분당두산위브 108동 1층 110호",
@@ -67,59 +59,34 @@
         "latitude": 37.355386,
         "longitude": 127.105716
       },
-      "hasMap": "http://place.map.kakao.com/8218269",
+      "hasMap": "https://map.naver.com/p/entry/place/11570703",
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday"
-          ],
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday"],
           "opens": "09:00",
           "closes": "12:00"
         },
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday"
-          ],
+          "dayOfWeek": ["Monday", "Tuesday"],
           "opens": "14:00",
           "closes": "18:00"
         }
       ],
       "areaServed": [
-        {
-          "@type": "AdministrativeArea",
-          "name": "경기 성남시 분당구"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "경기 성남시"
-        }
+        { "@type": "AdministrativeArea", "name": "경기 성남시 분당구" },
+        { "@type": "AdministrativeArea", "name": "경기 성남시" }
       ],
       "sameAs": [
         "https://blog.naver.com/goodpet7119",
         "https://t01051327575-bit.github.io/goodmorningpet-home/mentor.html",
-        "http://place.map.kakao.com/8218269"
+        "https://map.naver.com/p/entry/place/11570703"
       ],
-      "founder": {
-        "@type": "Person",
-        "name": "장봉환",
-        "jobTitle": "대표원장"
-      },
+      "founder": { "@type": "Person", "name": "장봉환", "jobTitle": "대표원장" },
       "employee": [
-        {
-          "@type": "Person",
-          "name": "장봉환",
-          "jobTitle": "대표원장"
-        },
-        {
-          "@type": "Person",
-          "name": "유희진",
-          "jobTitle": "경영부원장"
-        }
+        { "@type": "Person", "name": "장봉환", "jobTitle": "대표원장" },
+        { "@type": "Person", "name": "유희진", "jobTitle": "경영부원장" }
       ],
       "contactPoint": {
         "@type": "ContactPoint",
@@ -136,6 +103,14 @@
             "@type": "Service",
             "name": "뚜아검진",
             "description": "떠난 반려견 뚜아의 이름을 딴 정기 건강검진. 혈액검사·엑스레이·초음파와 조기진단 검사로 구성하며 1년에 한 번 권장합니다."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "치과정밀케어",
+            "description": "전악 치과 방사선과 치주염 검사로 구강 상태를 확인하고, 스케일링·발치·불소도포·폴리싱을 마취 아래에서 이어 가는 치과 진료. 장봉환 대표원장이 직접 진료합니다."
           }
         },
         {
@@ -213,16 +188,1223 @@
   ]
 }
 </script>
+<style>
+@font-face{
+  font-family:"GMP Serif";src:url("assets/fonts/gmp-serif-700.ttf") format("truetype");
+  font-weight:700;font-display:swap;
+}
+@font-face{
+  font-family:"GMP Serif";src:url("assets/fonts/gmp-serif-800.ttf") format("truetype");
+  font-weight:800;font-display:swap;
+}
+:root{
+  --ivory:#F7F4EF;
+  --ivory-2:#EFEAE1;
+  --paper:#FFFFFF;
+  --ink:#2B2623;
+  --ink-2:#1F1B18;
+  --muted:#7A7065;
+  --line:rgba(43,38,35,.12);
+  --brown:#7C5B38;
+  --brown-2:#5F4426;
+  --dark:#26211D;
+  --serif:"GMP Serif","Nanum Myeongjo",serif;
+  --sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+  --head-h:64px;
+  --sbh:35px; /* 상단 공지 바 높이 — JS가 실측값으로 다시 설정 */
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+section[id],main[id],div[id],figure[id]{scroll-margin-top:calc(var(--sbh,0px) + var(--head-h) + 6px)}
+/* 뚜아검진(#care3): 착지하면 제목이 헤더 바로 아래에 오도록 섹션 상단 여백을 미리 당김(PC 67px·모바일 49px) */
+#care3{scroll-margin-top:calc(var(--sbh,0px) + var(--head-h) - 67px)}
+@media (max-width:959px){#care3{scroll-margin-top:calc(var(--sbh,0px) + var(--head-h) - 49px)}}
+body{
+  font-family:var(--sans);
+  padding-top:var(--sbh,0px);
+  background:var(--ivory);
+  color:var(--ink);
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  word-break:keep-all;
+}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+.wrap{width:min(1200px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px}
+
+/* ───────── 공통 텍스트 ───────── */
+.kicker{
+  font-size:13px;font-weight:600;letter-spacing:.14em;
+  color:var(--brown);text-transform:uppercase;margin-bottom:14px;
+}
+.sec{padding:104px 0}
+.sec-alt{background:var(--paper)}
+.sec-title{
+  font-family:var(--serif);font-weight:800;
+  font-size:clamp(28px,4vw,42px);line-height:1.28;letter-spacing:-.01em;
+}
+.sec-lede{margin-top:18px;max-width:640px;color:var(--muted);font-size:16.5px}
+.sec-head{margin-bottom:56px}
+
+/* ───────── 상단 공지 바 (v11 — 헤더 위 고정 띠) ───────── */
+.notice{
+  position:fixed;top:0;left:0;right:0;z-index:120;
+  background:linear-gradient(90deg,#43301D 0%,#5F4426 50%,#43301D 100%);
+  color:#F7F1E8;font-size:12.5px;letter-spacing:.01em;
+  box-shadow:0 1px 0 rgba(243,237,228,.12);
+}
+.notice-inner{
+  width:min(1320px,95%);margin:0 auto;
+  display:flex;align-items:center;justify-content:center;gap:22px;
+  padding:8px 0;min-height:35px;
+}
+.nt-item{
+  display:inline-flex;align-items:center;gap:7px;white-space:nowrap;
+  color:#FCF7EF;font-weight:600;line-height:1.4;
+}
+.nt-item:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.nt-ico{font-size:13px;line-height:1}
+.nt-sep{width:1px;height:12px;background:rgba(247,241,232,.34);flex-shrink:0}
+.nt-short{display:none}
+
+/* ───────── 헤더 ───────── */
+.site-head{
+  position:fixed;top:var(--sbh,0px);left:0;right:0;z-index:100;height:var(--head-h);
+  background:rgba(247,244,239,.9);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid transparent;
+  transition:border-color .25s,background .25s;
+}
+.site-head.is-scrolled{border-bottom-color:var(--line);background:rgba(247,244,239,.97)}
+.head-inner{
+  width:min(1320px,95%);margin:0 auto;height:100%;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.brand{display:flex;align-items:center;gap:9px;flex-shrink:0}
+.brand-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:var(--brown);color:#F7F1E8;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.brand-text{line-height:1.15}
+.brand-text strong{display:block;font-family:var(--serif);font-size:16px;letter-spacing:.01em}
+.brand-text em{display:block;font-style:normal;font-size:10.5px;color:var(--muted);letter-spacing:.22em}
+.nav{display:flex;gap:24px}
+.nav a.nav-center{color:var(--brown-2);font-weight:700}
+.nav a{
+  font-size:14.5px;font-weight:600;color:var(--ink);
+  padding:6px 0;position:relative;white-space:nowrap;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+  background:var(--brown);transition:width .2s;
+}
+.nav a:hover::after{width:100%}
+.head-cta{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  border-radius:999px;font-weight:700;cursor:pointer;
+  transition:transform .15s,background .2s,color .2s,border-color .2s;
+}
+.btn:active{transform:scale(.97)}
+.btn-sm{font-size:13.5px;padding:9px 16px}
+.btn-lg{font-size:15px;padding:14px 26px}
+.btn-call{border:1px solid rgba(43,38,35,.3);color:var(--ink);background:transparent}
+.btn-call:hover{border-color:var(--ink);background:rgba(43,38,35,.04)}
+.btn-dark{background:var(--brown-2);color:#F7F1E8}
+.btn-dark:hover{background:var(--ink)}
+.btn-ghost{border:1px solid rgba(43,38,35,.3);color:var(--ink);background:rgba(255,255,255,.6)}
+.btn-ghost:hover{border-color:var(--ink)}
+.menu-btn{display:none}
+
+/* ───────── 히어로 ───────── */
+.hero{position:relative;min-height:calc(100svh - var(--sbh, 0px));display:flex;flex-direction:column;overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:0;background:#26211D}
+.hero-media img,.hero-media video{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+/* v11 — 배경 영상을 환하고 선명하게: 흐림·감광 필터 제거 */
+.hero-media .hero-video{
+  position:absolute;inset:0;object-position:center 44%;
+  filter:saturate(1.05) contrast(1.02) brightness(1.05);
+  transform:scale(1.02);
+  opacity:0;transition:opacity 1s ease;
+}
+.hero-media .hero-video.is-playing{opacity:1}
+/* v11 — 어두운 막은 가장자리만 아주 옅게. 가운데는 영상이 그대로 보인다 */
+.hero-video-veil{
+  position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(20,16,13,.34) 0%,rgba(20,16,13,.08) 24%,rgba(20,16,13,.02) 56%,rgba(20,16,13,.24) 100%);
+}
+.hero-veil{
+  position:absolute;inset:0;z-index:1;
+  background:
+    linear-gradient(96deg,rgba(18,14,11,.42) 0%,rgba(18,14,11,.20) 30%,rgba(18,14,11,.02) 54%),
+    radial-gradient(125% 115% at 50% 50%,rgba(15,12,10,0) 64%,rgba(15,12,10,.14) 100%);
+}
+.hero-inner{
+  position:relative;z-index:2;flex:1 1 auto;display:flex;align-items:center;
+  width:min(1200px,92%);margin:0 auto;
+  padding:calc(var(--head-h) + 30px) 0 22px;color:#FFF9F2;
+}
+.hero-split{
+  display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,32vw,460px);
+  align-items:center;gap:clamp(30px,4.6vw,70px);width:100%;
+}
+.hero-copy{min-width:0}
+/* 우측 원장님 실사 카드 */
+.hero-portrait{
+  position:relative;margin:0;justify-self:end;isolation:isolate;
+  width:100%;max-width:460px;
+  height:clamp(340px,calc(100svh - var(--sbh,0px) - var(--bar-h,214px) - 146px),560px);
+  border-radius:26px;overflow:hidden;background:#6C6762;
+  box-shadow:0 30px 64px -22px rgba(10,8,6,.78),0 0 0 1px rgba(255,249,242,.16);
+}
+.hero-portrait img{width:100%;height:100%;object-fit:cover;object-position:center 6%;display:block}
+.hero-portrait::before{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:radial-gradient(125% 95% at 50% 30%,rgba(20,14,10,0) 52%,rgba(20,14,10,.24) 100%),linear-gradient(180deg,rgba(30,22,16,.12),rgba(30,22,16,0) 32%);
+}
+.hero-portrait::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(18,14,11,0) 42%,rgba(18,14,11,.06) 58%,rgba(18,14,11,.86) 100%);
+}
+.hp-caption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 28px 24px;color:#FFF9F2}
+.hp-rule{display:block;width:30px;height:2px;background:#D9B577;margin-bottom:12px}
+.hp-name{font-family:var(--serif);font-weight:800;font-size:clamp(19px,1.7vw,23px);letter-spacing:-.01em;line-height:1.25}
+.hp-name em{font-style:normal;font-weight:700;font-size:.72em;letter-spacing:.02em;color:rgba(255,249,242,.9);margin-left:6px}
+.hp-role{margin-top:6px;font-size:12.5px;font-weight:500;letter-spacing:.02em;color:rgba(255,249,242,.82)}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.22em;font-weight:600;
+  color:rgba(255,249,242,.92);
+  border:1px solid rgba(255,249,242,.45);border-radius:999px;
+  padding:8px 18px;margin-bottom:26px;backdrop-filter:blur(4px);
+}
+.hero-title{
+  font-family:var(--serif);font-weight:800;
+  font-size:clamp(38px,6vw,64px);line-height:1.2;letter-spacing:-.01em;
+  text-shadow:0 2px 24px rgba(31,27,24,.35);
+}
+.hero-sub{
+  margin-top:20px;font-size:clamp(15px,1.6vw,18px);font-weight:500;
+  color:rgba(255,249,242,.94);
+  text-shadow:0 1px 12px rgba(31,27,24,.4);
+}
+.hero-sub small{display:block;margin-top:6px;font-weight:400;font-size:.86em;color:rgba(255,249,242,.82)}
+.hero-actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.hero-actions .btn-light{background:rgba(255,249,242,.95);color:var(--ink)}
+.hero-actions .btn-light:hover{background:#fff}
+.hero-actions .btn-outline{border:1px solid rgba(255,249,242,.65);color:#FFF9F2;background:rgba(31,27,24,.18);backdrop-filter:blur(4px)}
+.hero-actions .btn-outline:hover{background:rgba(31,27,24,.34)}
+.hero-note{margin-top:16px;font-size:13px;line-height:1.7;color:rgba(255,249,242,.86);max-width:520px;word-break:keep-all}
+.hero-note strong{color:#FFF9F2;font-weight:800}
+
+/* v11 — 전체 어두운 막 대신 글자에만 그림자를 줘서 가독성을 지킨다 */
+.hero-eyebrow{background:rgba(18,14,11,.30);text-shadow:0 1px 2px rgba(10,8,6,.55)}
+.hero-title{text-shadow:0 1px 2px rgba(10,8,6,.55),0 6px 26px rgba(10,8,6,.45)}
+/* 히어로 키메시지 칩 — PC·모바일 공통 기본값 */
+.hero-keys{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hero-keys span{
+  display:inline-flex;align-items:center;gap:4px;
+  font-size:13.5px;font-weight:700;color:#FFF9F2;line-height:1.3;
+  background:rgba(18,14,11,.40);border:1px solid rgba(255,249,242,.40);
+  border-radius:999px;padding:7px 15px;backdrop-filter:blur(6px);
+  text-shadow:0 1px 2px rgba(10,8,6,.55);
+}
+.hero-keys b{font-weight:900;color:#F4D19A;text-shadow:0 1px 2px rgba(10,8,6,.5)}
+.hero-sub{text-shadow:0 1px 2px rgba(10,8,6,.72),0 4px 18px rgba(10,8,6,.55)}
+.hero-sub small{text-shadow:inherit}
+.hero-note{text-shadow:0 1px 2px rgba(10,8,6,.72),0 3px 14px rgba(10,8,6,.55)}
+.hero-actions .btn-outline{background:rgba(18,14,11,.42);text-shadow:0 1px 2px rgba(10,8,6,.5)}
+.hero-actions .btn-outline:hover{background:rgba(18,14,11,.58)}
+
+/* 실시간 상태 배지(좌측 키메시지 안) */
+.status-pill{
+  display:inline-flex;align-items:center;gap:9px;
+  background:rgba(255,249,242,.94);backdrop-filter:blur(8px);
+  border-radius:999px;padding:9px 17px;margin-top:20px;
+  font-size:12.5px;font-weight:600;color:var(--ink);
+  box-shadow:0 6px 22px rgba(10,8,6,.26);
+}
+.status-dot{width:8px;height:8px;border-radius:50%;background:#B9AB99;flex-shrink:0}
+.status-dot.is-open{background:#3E7C4F}
+.status-dot.is-lunch{background:#C8862E}
+.status-pill small{font-weight:500;color:var(--muted)}
+
+/* ───────── 히어로 하단 다크 바 ───────── */
+.hero-bar{
+  position:relative;z-index:3;margin-top:auto;
+  background:var(--dark);color:#F3EDE4;
+  box-shadow:0 -1px 0 rgba(243,237,228,.07);
+}
+.hero-bar-inner{
+  width:min(1320px,95%);margin:0 auto;
+  display:grid;grid-template-columns:1.05fr repeat(3,1fr) 64px;
+  align-items:center;gap:30px;
+  padding:38px 0 34px;
+}
+.hb-slogan{
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(21px,1.85vw,27px);line-height:1.42;letter-spacing:-.01em;
+}
+.hb-slogan span{display:block}
+.hb-num{border-left:1px solid rgba(243,237,228,.17);padding-left:30px}
+.hb-num .n{
+  display:flex;align-items:baseline;gap:5px;
+  font-family:var(--serif);font-weight:800;
+  font-size:clamp(46px,4.9vw,64px);
+  letter-spacing:-.02em;line-height:1.02;
+  font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1;
+}
+.hb-num .n small{font-size:.4em;font-weight:700;color:rgba(243,237,228,.86)}
+.hb-num .l{margin-top:11px;font-size:13.5px;color:rgba(243,237,228,.66);letter-spacing:.01em}
+.hb-plus{
+  width:60px;height:60px;border-radius:50%;
+  background:rgba(243,237,228,.1);border:1px solid rgba(243,237,228,.3);
+  color:#F3EDE4;font-size:26px;font-weight:300;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  justify-self:end;transition:background .2s;
+}
+.hb-plus:hover{background:rgba(243,237,228,.24)}
+
+/* 흐르는 시간 — 2003 → 오늘 */
+.hb-timeline{
+  width:min(1320px,95%);margin:0 auto;
+  display:flex;align-items:center;gap:16px;
+  padding:0 0 18px;
+}
+.hb-tl-end{
+  display:inline-flex;align-items:center;gap:7px;flex-shrink:0;
+  font-size:11.5px;font-weight:700;letter-spacing:.12em;
+  color:rgba(243,237,228,.52);white-space:nowrap;
+}
+.hb-tl-end small{font-size:9.5px;font-weight:600;letter-spacing:.08em;color:rgba(243,237,228,.34)}
+.hb-tl-track{
+  position:relative;flex:1 1 auto;height:1px;
+  background:rgba(243,237,228,.16);border-radius:2px;
+}
+.hb-tl-fill{
+  position:absolute;left:0;top:0;bottom:0;width:0;border-radius:2px;
+  background:linear-gradient(90deg,rgba(243,237,228,.2),rgba(219,199,171,.95));
+  transition:width 2.8s cubic-bezier(.22,.7,.25,1);
+}
+.hb-tl-fill.is-on{width:100%}
+.hb-tl-shine{
+  position:absolute;top:-1px;height:3px;width:72px;border-radius:999px;
+  background:linear-gradient(90deg,transparent,rgba(255,247,234,.9),transparent);
+  filter:blur(1.2px);opacity:0;animation:tlflow 7.5s linear infinite;animation-play-state:paused;
+}
+.hb-tl-shine.is-on{animation-play-state:running}
+@keyframes tlflow{
+  0%{left:-8%;opacity:0}
+  14%{opacity:.85}
+  86%{opacity:.85}
+  100%{left:100%;opacity:0}
+}
+.hb-tl-live{
+  width:7px;height:7px;border-radius:50%;background:#9CC6A4;
+  box-shadow:0 0 0 0 rgba(156,198,164,.55);
+  animation:tlpulse 2.8s ease-out infinite;
+}
+@keyframes tlpulse{
+  0%{box-shadow:0 0 0 0 rgba(156,198,164,.5)}
+  72%{box-shadow:0 0 0 8px rgba(156,198,164,0)}
+  100%{box-shadow:0 0 0 0 rgba(156,198,164,0)}
+}
+
+/* ───────── 병원 소개 — 철학 문단 · 방문 사진 · 영상 카드 ───────── */
+.phil{
+  margin:0 0 52px;max-width:780px;
+  border-left:2px solid rgba(124,91,56,.32);
+  padding:2px 0 2px 26px;
+}
+.phil p{font-size:clamp(15.5px,1.5vw,17px);line-height:1.95;color:var(--ink)}
+.phil p+p{margin-top:12px}
+.phil strong{font-weight:800}
+
+.visit-photo{margin-top:56px}
+.vp-frame{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--ivory-2)}
+.visit-photo img{width:100%;height:auto;display:block}
+.visit-photo figcaption{margin-top:12px;font-size:13px;color:var(--muted)}
+
+.video-card{
+  margin-top:56px;display:grid;gap:22px;
+  background:var(--dark);color:#F3EDE4;
+  border-radius:26px;padding:18px;
+  box-shadow:0 24px 60px rgba(38,33,29,.16);
+}
+.vc-frame{border-radius:16px;overflow:hidden;background:#000}
+.vc-frame video{
+  width:100%;height:auto;
+  aspect-ratio:9/16;object-fit:cover;margin:0 auto;display:block;
+}
+.vc-copy{padding:2px 8px 12px}
+.vc-tag{display:inline-block;font-size:11px;letter-spacing:.2em;font-weight:700;color:#D9B98B}
+.vc-title{
+  margin-top:12px;font-family:var(--serif);
+  font-size:clamp(23px,2.8vw,31px);line-height:1.42;letter-spacing:-.01em;color:#FFF9F2;
+}
+.vc-lede{margin-top:14px;font-size:15px;line-height:1.85;color:rgba(243,237,228,.74);max-width:560px}
+.vc-stats{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px 30px}
+.vc-stats li{display:flex;align-items:baseline;gap:3px;font-size:13px;color:rgba(243,237,228,.6)}
+.vc-stats li>span{margin-left:5px}
+.vc-stats strong{
+  font-family:var(--serif);font-weight:800;font-size:clamp(24px,2.6vw,30px);color:#F3EDE4;
+  font-variant-numeric:tabular-nums;
+}
+.vc-stats small{font-size:12px;font-weight:700;color:rgba(243,237,228,.8)}
+@media (min-width:900px){
+  .video-card{grid-template-columns:300px 1fr;align-items:center;gap:36px;padding:22px 34px 22px 22px}
+  .vc-copy{padding:0}
+}
+@media (max-width:640px){
+  .phil{padding-left:16px;margin-bottom:40px}
+  .phil p{font-size:15px;line-height:1.9}
+  .visit-photo{margin-top:40px}
+  .vp-frame{border-radius:16px}
+  .video-card{margin-top:40px;border-radius:20px;padding:14px;gap:16px}
+  .vc-copy{padding:0 4px 6px}
+  .vc-stats{gap:10px 20px;margin-top:16px}
+  /* 모바일 — 영상이 좁은 화면을 거의 다 채워 자막대가 글자와 겹치므로,
+     인물·아이가 있는 위쪽 장면으로 살짝 당겨(wrap 없이 transform 크롭) 자막대를 화면 밖으로 보낸다 */
+  .hero-media .hero-video{
+    filter:saturate(1.05) brightness(1.03);
+    transform:scale(1.85);transform-origin:50% 16%;
+  }
+  .hero-video-veil{
+    background:
+      linear-gradient(180deg,rgba(18,14,11,.38) 0%,rgba(18,14,11,.06) 20%,rgba(18,14,11,.08) 42%,rgba(18,14,11,.34) 70%,rgba(18,14,11,.52) 100%);
+  }
+  /* 공지 바 — 모바일은 한 건씩 얇게, 부드럽게 넘김 */
+  :root{--sbh:30px}
+  .notice{font-size:11.5px}
+  .notice-inner{
+    position:relative;display:block;min-height:30px;padding:6px 10px;overflow:hidden;
+  }
+  .nt-item{
+    position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);
+    justify-content:center;white-space:nowrap;overflow:hidden;
+    opacity:0;transition:opacity .55s ease;pointer-events:none;
+  }
+  .nt-item.is-on{opacity:1;pointer-events:auto}
+  .nt-full{display:none}
+  .nt-short{display:inline}
+  .nt-sep{display:none}
+  .notice.is-static .notice-inner{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:5px 10px}
+  .notice.is-static .nt-item{
+    position:static;transform:none;opacity:1;pointer-events:auto;
+    font-size:10.5px;justify-content:flex-start;white-space:normal;line-height:1.35;
+  }
+  .notice.is-static .nt-full{display:inline}
+  .notice.is-static .nt-short{display:none}
+}
+
+/* ───────── 증상 카드 ───────── */
+.symptom-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.symptom-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:18px;
+  padding:28px 26px 24px;display:flex;flex-direction:column;gap:8px;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.symptom-card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(43,38,35,.1);border-color:rgba(124,91,56,.4)}
+.symptom-card .q{font-size:18px;font-weight:800;line-height:1.45}
+.symptom-card .a{
+  margin-top:auto;padding-top:14px;
+  font-size:13.5px;font-weight:700;color:var(--brown);
+  display:flex;align-items:center;gap:6px;
+}
+.symptom-card .tag{
+  font-size:11.5px;font-weight:600;letter-spacing:.08em;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:3px 10px;align-self:flex-start;
+}
+.symptom-card--wide{grid-column:1 / -1;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px 22px;padding:22px 28px}
+.symptom-card--wide .tag{align-self:center}
+.symptom-card--wide .q{font-size:16.5px}
+.symptom-card--wide .a{margin-top:0;padding-top:0;white-space:nowrap}
+
+/* ───────── 케어 4단계 ───────── */
+.care-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.cs-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.cs-photo{aspect-ratio:4/3;overflow:hidden;background:var(--ivory-2)}
+.cs-photo img{width:100%;height:100%;object-fit:cover}
+.cs-body{padding:22px 22px 24px}
+.cs-no{
+  width:30px;height:30px;border-radius:50%;background:var(--brown);color:#F7F1E8;
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:800;margin-bottom:14px;
+}
+.cs-body h3{font-size:17.5px;font-weight:800;margin-bottom:8px}
+.cs-body p{font-size:14px;color:var(--muted)}
+.principles{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.principles li{
+  font-size:13.5px;font-weight:700;color:var(--brown-2);
+  background:rgba(124,91,56,.08);border:1px solid rgba(124,91,56,.22);
+  border-radius:999px;padding:8px 18px;
+}
+
+/* ───────── 평생주치의 (이미지 + 카피) ───────── */
+.doctor{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.doctor-photo{border-radius:22px;overflow:hidden;position:relative;background:#8A817C;padding-top:18px}
+.doctor-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.doctor-photo .badge{
+  position:absolute;left:16px;top:16px;
+  background:rgba(38,33,29,.82);color:#F3EDE4;font-size:12px;font-weight:700;
+  border-radius:999px;padding:7px 14px;letter-spacing:.06em;
+}
+.doctor-copy .sec-lede{color:var(--ink);opacity:.78}
+.lt-list{margin-top:26px;display:grid;gap:12px}
+.lt-list li{
+  display:flex;gap:14px;align-items:baseline;
+  background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px;
+}
+.lt-list span{
+  flex-shrink:0;font-size:12px;font-weight:800;color:var(--brown);
+  border:1px solid rgba(124,91,56,.3);border-radius:999px;padding:3px 11px;
+}
+.lt-list em{font-style:normal;font-size:14.5px}
+
+/* ───────── 그물망 (팀 · G-시리즈) ───────── */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:56px}
+.team-grid--two{grid-template-columns:repeat(2,1fr)}
+.team-grid--two .team-card{padding:34px 32px}
+.team-grid--two .team-card h3{font-size:18.5px;line-height:1.35}
+.team-grid--two .team-card p{font-size:14.5px;line-height:1.7}
+.team-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px 28px}
+.team-card .t-num{font-family:var(--serif);font-weight:800;font-size:40px;color:var(--brown);line-height:1}
+.team-card h3{margin-top:12px;font-size:16.5px;font-weight:800}
+.team-card p{margin-top:6px;font-size:14px;color:var(--muted)}
+.flow-line{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:fl}
+.flow-line li{
+  background:var(--paper);border:1px solid var(--line);border-radius:16px;
+  padding:20px 18px;position:relative;
+}
+.flow-line .fc{
+  display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.1em;
+  color:var(--brown);background:rgba(124,91,56,.09);
+  border:1px solid rgba(124,91,56,.25);border-radius:8px;padding:3px 9px;
+}
+.flow-line strong{display:block;margin-top:11px;font-size:15.5px}
+.flow-line em{display:block;margin-top:5px;font-style:normal;font-size:13px;color:var(--muted)}
+.netmap{display:grid;grid-template-columns:repeat(13,1fr);gap:8px;margin-top:40px}
+.netmap li{
+  background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  padding:10px 4px 9px;text-align:center;
+}
+.netmap .nm-letter{display:block;font-family:var(--serif);font-weight:800;font-size:17px}
+.netmap .nm-role{display:block;margin-top:3px;font-size:10px;color:var(--muted);letter-spacing:-.02em}
+.netmap li.is-key{border-color:rgba(124,91,56,.5);background:rgba(124,91,56,.06)}
+.net-note{margin-top:22px;font-size:13.5px;color:var(--muted)}
+.net-note a{color:var(--brown);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.net-note strong{color:var(--brown-2);font-weight:800}
+.net-note + .net-note{border-top:none;padding-top:6px}
+
+/* 다섯 칸 — 진료 신청 칸은 누를 수 있게, 건강관리표 칸은 접수 후 열림 안내 */
+.flow-line li.is-link{
+  padding:0;border-color:rgba(124,91,56,.45);background:rgba(124,91,56,.05);
+  transition:transform .18s,box-shadow .18s,border-color .18s,background .18s;
+}
+.flow-line li.is-link:hover{
+  transform:translateY(-3px);border-color:rgba(124,91,56,.75);
+  background:rgba(124,91,56,.085);box-shadow:0 12px 26px rgba(43,38,35,.1);
+}
+.flow-line li.is-link:active{transform:translateY(-1px)}
+.flow-line .fl-link{
+  display:flex;flex-direction:column;height:100%;
+  padding:20px 18px;border-radius:16px;color:inherit;text-decoration:none;
+}
+.flow-line .fl-link:focus-visible{outline:2px solid var(--brown);outline-offset:3px}
+.flow-line li.is-link .fc{background:var(--brown);color:#F7F1E8;border-color:var(--brown)}
+.flow-line .fl-go{
+  margin-top:auto;padding-top:14px;
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:12.5px;font-weight:800;color:var(--brown);line-height:1.3;
+}
+.flow-line .fl-go .arr{transition:transform .18s}
+.flow-line li.is-link:hover .fl-go .arr{transform:translateX(4px)}
+.flow-line .fl-note{
+  display:inline-flex;align-items:center;gap:5px;margin-top:11px;
+  font-size:11.5px;font-weight:800;color:var(--brown-2);
+  background:rgba(124,91,56,.08);border:1px dashed rgba(124,91,56,.45);border-radius:8px;
+  padding:4px 9px;line-height:1.35;
+}
+
+/* 26칸 중 V 진료 신청 칸 = 링크 */
+.netmap li.is-live{
+  padding:0;position:relative;
+  border-color:rgba(124,91,56,.55);background:rgba(124,91,56,.1);
+  transition:transform .18s,box-shadow .18s,border-color .18s,background .18s;
+}
+.netmap .nm-link{
+  display:flex;flex-direction:column;height:100%;
+  padding:10px 4px 9px;border-radius:12px;color:inherit;text-decoration:none;
+}
+.netmap .nm-link:focus-visible{outline:2px solid var(--brown);outline-offset:2px}
+.netmap .nm-go{
+  position:absolute;top:4px;right:5px;
+  font-size:10px;font-weight:800;color:var(--brown);opacity:.55;
+  transition:transform .18s,opacity .18s;
+}
+.netmap li.is-live .nm-letter{color:var(--brown)}
+.netmap li.is-live:hover{
+  transform:translateY(-2px);border-color:rgba(124,91,56,.85);
+  background:rgba(124,91,56,.17);box-shadow:0 8px 18px rgba(43,38,35,.09);
+}
+.netmap li.is-live:hover .nm-go{opacity:1;transform:translate(1px,-1px)}
+.netmap li.is-live:active{transform:scale(.97)}
+.netmap .nm-note{
+  display:block;margin-top:4px;
+  font-size:8.5px;font-weight:800;letter-spacing:-.03em;line-height:1.15;
+  color:var(--brown);opacity:.85;
+}
+@media (hover:none){
+  .netmap .nm-go{opacity:1}
+  .flow-line .fl-go{text-decoration:underline;text-underline-offset:3px}
+}
+
+/* ───────── 보호자와의 소통 ───────── */
+.comm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.comm-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px 24px}
+.comm-card .ic{
+  width:42px;height:42px;border-radius:12px;background:rgba(124,91,56,.09);
+  display:flex;align-items:center;justify-content:center;margin-bottom:16px;color:var(--brown);
+}
+.comm-card h3{font-size:16px;font-weight:800}
+.comm-card p{margin-top:7px;font-size:13.5px;color:var(--muted)}
+
+/* ───────── FMT ───────── */
+.fmt-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.fmt-steps{display:grid;gap:12px;counter-reset:fmt}
+.fmt-steps li{
+  counter-increment:fmt;display:flex;gap:16px;align-items:baseline;
+  background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 22px;
+}
+.fmt-steps li::before{
+  content:"0" counter(fmt);font-family:var(--serif);font-weight:800;
+  font-size:19px;color:var(--brown);flex-shrink:0;
+}
+.fmt-steps strong{font-size:15.5px}
+.fmt-steps em{display:block;font-style:normal;font-size:13.5px;color:var(--muted);margin-top:3px}
+.fmt-facts{background:var(--dark);color:#F3EDE4;border-radius:22px;padding:38px 36px}
+.fmt-facts .ff-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px 20px}
+.fmt-facts .f-big{font-family:var(--serif);font-weight:800;font-size:clamp(32px,5.2vw,40px);line-height:1.05;font-variant-numeric:tabular-nums}
+.fmt-facts .f-big small{font-size:.4em;font-weight:700;color:rgba(243,237,228,.8)}
+.fmt-facts .f-cap{margin-top:6px;font-size:12px;line-height:1.45;color:rgba(243,237,228,.66)}
+.fmt-facts hr{border:none;border-top:1px solid rgba(243,237,228,.16);margin:24px 0}
+.fmt-facts p{font-size:14px;color:rgba(243,237,228,.86)}
+.fmt-facts p b{color:#F3EDE4}
+.fmt-facts .ff-kicker{font-size:11.5px;font-weight:800;letter-spacing:.16em;color:rgba(243,237,228,.55);margin:0 0 20px}
+.fmt-facts .ff-ratio{font-size:13px;line-height:1.7;color:rgba(243,237,228,.72)}
+.fmt-facts .ff-ratio b{color:#F3EDE4}
+.stem-facts{margin-bottom:28px}
+.stem-facts .ff-grid{grid-template-columns:repeat(4,1fr)}
+.fmt-facts .ff-asof{display:block;margin-top:10px;font-size:11px;letter-spacing:.04em;color:rgba(243,237,228,.42)}
+
+/* 줄기세포 케어 */
+.stem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.stem-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:18px;
+  padding:26px 24px;display:flex;flex-direction:column;gap:9px;
+}
+.stem-card .tag{
+  font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--brown);
+  background:rgba(124,91,56,.08);border:1px solid rgba(124,91,56,.22);
+  border-radius:999px;padding:3px 10px;align-self:flex-start;
+}
+.stem-card h3{font-size:17px;font-weight:800;line-height:1.4}
+.stem-card p{font-size:13.8px;color:var(--muted)}
+.stem-note,.dental-note,.care3-note{
+  margin-top:20px;padding:15px 18px;border-radius:14px;
+  background:rgba(124,91,56,.06);border:1px solid rgba(124,91,56,.18);
+  font-size:12.8px;line-height:1.7;color:var(--muted);
+}
+.stem-note strong,.dental-note strong,.care3-note strong{color:var(--ink)}
+
+/* ───────── 치과정밀케어센터 ───────── */
+.dental-flow,.visit-steps{
+  display:grid;grid-template-columns:repeat(5,1fr);gap:12px;
+  margin:0 0 26px;counter-reset:df;
+}
+.dental-flow li,.visit-steps li{
+  counter-increment:df;position:relative;
+  background:var(--paper);border:1px solid var(--line);border-radius:14px;
+  padding:16px 16px 18px;
+}
+.dental-flow li::before,.visit-steps li::before{
+  content:counter(df);display:flex;align-items:center;justify-content:center;
+  width:22px;height:22px;border-radius:50%;margin-bottom:10px;
+  background:var(--brown);color:#F7F1E8;
+  font-family:var(--serif);font-weight:800;font-size:12.5px;line-height:1;
+}
+.dental-flow b,.visit-steps b{display:block;font-size:14.5px;font-weight:800;line-height:1.35}
+.dental-flow em,.visit-steps em{display:block;font-style:normal;font-size:12.2px;color:var(--muted);margin-top:4px;line-height:1.5}
+.visit-steps{grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:0}
+.care-extra{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;margin-top:30px}
+.care-extra .kicker{margin-bottom:12px}
+.prep-list{display:grid;gap:9px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.prep-list li{position:relative;padding-left:14px;font-size:13.2px;line-height:1.6;color:var(--muted)}
+.prep-list li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:rgba(124,91,56,.5)}
+.prep-list b{color:var(--ink);font-weight:800}
+.dental-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:26px}
+.dental-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:18px;
+  padding:24px 24px 26px;display:flex;flex-direction:column;gap:10px;
+}
+.dental-card .tag{
+  font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--brown);
+  background:rgba(124,91,56,.08);border:1px solid rgba(124,91,56,.22);
+  border-radius:999px;padding:3px 10px;align-self:flex-start;
+}
+.dental-card h3{font-size:17px;font-weight:800;line-height:1.4}
+.dental-card p{font-size:13.8px;color:var(--muted)}
+.dental-facts .ff-grid{grid-template-columns:repeat(4,1fr)}
+.dental-links{
+  margin-top:18px;padding:20px 22px;border-radius:16px;
+  background:var(--paper);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+.dental-links p{font-size:13px;line-height:1.6;color:var(--muted);max-width:640px;margin:0}
+.dental-links p strong{color:var(--ink)}
+
+/* 치과 처치·수술 후 약·가정 관리 */
+.dental-meds{margin-top:24px;padding:24px 26px;border-radius:18px;background:var(--paper);border:1px solid var(--line)}
+.dental-meds .kicker{margin-bottom:6px}
+.dental-meds h3{font-size:18px;font-weight:800;line-height:1.4}
+.dm-list{margin-top:16px;display:grid;gap:0}
+.dm-list li{display:grid;grid-template-columns:88px 1fr;gap:14px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line);font-size:13.4px;line-height:1.6;color:var(--muted)}
+.dm-list li:first-child{border-top:none;padding-top:0}
+.dm-list b{font-size:13px;font-weight:800;color:var(--brown-2);white-space:nowrap}
+.dental-meds .btn{margin-top:14px}
+.care3-btns{display:flex;gap:10px;flex-wrap:wrap}
+
+/* ───────── 진료 안내 ───────── */
+.care-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ct-wrap{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.ct-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}
+.ct-table col.c-time{width:22%}
+.ct-table col.c-day{width:14.5%}
+.ct-table col.c-thu{width:20%}
+.ct-table col.c-last{width:14.5%}
+.ct-table thead th{
+  padding:12px 6px;background:var(--ivory-2);border:0;
+  font-size:14px;font-weight:800;color:var(--ink);text-align:center;white-space:nowrap;
+}
+.ct-table thead th.ct-thu{background:#E9F1EE;color:#2C6B5F}
+.ct-table tbody th,.ct-table tbody td{border-top:1px solid var(--line);padding:13px 8px;text-align:center;vertical-align:middle}
+.ct-table tbody th{text-align:left;padding-left:20px;color:var(--muted);font-size:13px;font-weight:600;white-space:nowrap}
+.ct-table tbody td{font-weight:800;color:var(--brown-2);font-size:13px}
+.ct-table tbody td.dim,.ct-table tbody td.off{color:#B9AB99;font-weight:500;font-size:13px}
+.ct-table tbody td.ct-thu{background:rgba(45,122,110,.055);padding:10px 6px}
+.ct-thu-in{display:flex;flex-direction:column;align-items:center;gap:3px;line-height:1.5}
+.ct-thu-in small{font-size:11px;font-weight:600;color:#8C8175;letter-spacing:.02em}
+.ct-thu-in b{font-size:13.5px;font-weight:800;color:#2C6B5F}
+.ct-thu-in em{font-style:normal;font-size:10.5px;font-weight:600;color:#93A79F;letter-spacing:.02em}
+.note-cards{display:grid;gap:12px}
+.note-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.note-card .nc-tag{
+  font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--brown);margin-bottom:5px;
+}
+.note-card p{font-size:14px;color:var(--muted)}
+.note-card p strong{color:var(--ink)}
+/* 비예약 대기 안내 */
+.nonres{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px 32px 32px;margin-bottom:26px}
+.nonres .kicker{margin:0 0 8px}
+.nr-title{font-size:clamp(19px,2.1vw,22.5px);font-weight:800;line-height:1.45;color:var(--ink)}
+.nr-lede{margin-top:8px;font-size:14px;color:var(--muted)}
+.nr-alert{margin-top:18px;background:rgba(124,91,56,.08);border:1px solid rgba(124,91,56,.24);border-radius:14px;padding:15px 20px;display:grid;gap:7px}
+.nr-alert > span{display:flex;gap:9px;font-size:14px;line-height:1.6;color:var(--ink)}
+.nr-alert > span::before{content:"!";flex:0 0 auto;width:17px;height:17px;margin-top:2px;border-radius:50%;background:var(--brown);color:#F7F1E8;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.nr-alert b{color:var(--brown-2)}
+.nr-grid{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 30px;margin:24px 0 0;padding:0;counter-reset:nr}
+.nr-grid li{counter-increment:nr;position:relative;padding-left:36px;font-size:13.8px;line-height:1.68;color:var(--muted)}
+.nr-grid li::before{content:counter(nr);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--brown);color:#F7F1E8;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.nr-grid b{display:block;margin-bottom:3px;font-size:14.5px;font-weight:800;color:var(--ink)}
+.nr-grid strong{color:var(--ink)}
+.prep-strip{margin-top:22px}
+.prep-card{
+  display:block;
+  background:rgba(124,91,56,.07);border:1px solid rgba(124,91,56,.25);
+  border-radius:16px;padding:20px 26px;
+}
+.prep-card .pc-title{display:block;font-weight:800;font-size:15.5px}
+.prep-card .pc-desc{display:block;font-size:13.5px;color:var(--muted);margin-top:4px}
+.prep-card .pc-lock{
+  display:flex;gap:8px;align-items:flex-start;margin-top:10px;
+  font-size:12.5px;font-weight:800;color:var(--brown-2);line-height:1.55;
+}
+.prep-card .pc-lock svg{flex-shrink:0;margin-top:2px;color:var(--brown)}
+.prep-card .pc-lock small{font-size:12px;font-weight:500;color:var(--muted)}
+
+/* ───────── 수상 ───────── */
+.award-band{background:var(--dark);color:#F3EDE4;padding:64px 0}
+.award-inner{display:flex;align-items:center;gap:32px;flex-wrap:wrap}
+.award-inner .ab-icon{
+  width:58px;height:58px;border-radius:50%;flex-shrink:0;
+  background:rgba(243,237,228,.1);border:1px solid rgba(243,237,228,.3);
+  display:flex;align-items:center;justify-content:center;
+}
+.award-copy{flex:1;min-width:260px}
+.award-copy .ab-kicker{color:rgba(243,237,228,.66);letter-spacing:.12em;font-size:12px;font-weight:700;margin-bottom:6px}
+.award-copy .ab-title{font-family:var(--serif);font-weight:800;font-size:24px}
+.award-copy .ab-title span{font-size:14px;font-weight:400;color:rgba(243,237,228,.66);margin-left:8px}
+.award-meta{font-size:13px;color:rgba(243,237,228,.66);text-align:right;line-height:1.7}
+.history{margin-top:52px;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 40px}
+.history li{display:flex;gap:16px;font-size:14px;padding:9px 0;border-bottom:1px solid var(--line)}
+.history span{flex-shrink:0;width:76px;font-weight:800;color:var(--brown);font-size:13px}
+
+/* ───────── 커뮤니티 ───────── */
+.commu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.commu-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:18px;
+  padding:30px 28px;display:flex;flex-direction:column;gap:8px;
+  transition:transform .2s,box-shadow .2s;
+}
+.commu-card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(43,38,35,.1)}
+.commu-card .tag{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--brown)}
+.commu-card h3{font-size:18px;font-weight:800}
+.commu-card p{font-size:14px;color:var(--muted)}
+.commu-card .go{margin-top:auto;padding-top:14px;font-size:13.5px;font-weight:800;color:var(--brown)}
+
+/* 대상 구분 — 보호자용 / 수의사·동물보건사·학생용 */
+.aud-group{margin-top:38px}
+.aud-group:first-of-type{margin-top:0}
+.aud-head{
+  display:flex;align-items:center;flex-wrap:wrap;gap:10px;
+  margin:0 0 15px;font-size:13.5px;font-weight:700;color:var(--muted);
+}
+.aud-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:11.5px;font-weight:800;letter-spacing:.04em;
+  border-radius:999px;padding:5px 13px;line-height:1.3;white-space:nowrap;
+}
+.aud-badge.is-owner{background:rgba(124,91,56,.13);color:var(--brown-2);border:1px solid rgba(124,91,56,.34)}
+.aud-badge.is-pro{background:var(--ink);color:#F6F1E9;border:1px solid var(--ink)}
+.aud-note{
+  margin:16px 0 0;font-size:13px;line-height:1.65;color:var(--muted);
+}
+.aud-note strong{color:var(--ink)}
+.aud-note a{color:var(--brown);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+.surgery-video{position:relative;border-radius:22px;overflow:hidden;background:#26211D;box-shadow:0 20px 46px -26px rgba(20,16,13,.5)}
+.surgery-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#000}
+
+/* 오픈 수술실 갤러리 */
+.surg-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.sg-item{
+  display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;background:var(--ivory-2);cursor:zoom-in;position:relative;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.sg-item img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.sg-item:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(43,38,35,.12);border-color:rgba(124,91,56,.45)}
+.sg-item:hover img{transform:scale(1.04)}
+.sg-item:focus-visible{outline:2px solid var(--brown);outline-offset:3px}
+.sg-cap{
+  display:block;padding:9px 11px;text-align:left;
+  font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:-.01em;
+  background:var(--paper);border-top:1px solid var(--line);
+}
+.sg-zoom{
+  position:absolute;right:9px;top:9px;width:26px;height:26px;border-radius:50%;
+  background:rgba(31,27,24,.62);color:#FFF;font-size:13px;line-height:26px;text-align:center;
+}
+.lb{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:24px}
+.lb.is-on{display:flex}
+.lb-bg{position:absolute;inset:0;background:rgba(20,17,15,.9);backdrop-filter:blur(3px)}
+.lb-fig{position:relative;max-width:min(1180px,94vw);max-height:90vh;margin:0}
+.lb-fig img{display:block;max-width:100%;max-height:80vh;border-radius:10px}
+.lb-cap{margin:12px 0 0;text-align:center;font-size:13px;color:rgba(255,249,242,.86)}
+.lb-close{
+  position:absolute;right:-6px;top:-40px;width:36px;height:36px;border-radius:50%;
+  background:rgba(255,249,242,.16);border:1px solid rgba(255,249,242,.4);color:#FFF9F2;
+  font-size:18px;line-height:1;cursor:pointer;
+}
+.lb-close:hover{background:rgba(255,249,242,.3)}
+@media (max-width:640px){
+  .surg-gallery{grid-template-columns:1fr 1fr;gap:10px}
+  .surg-gallery .sg-item:last-child{grid-column:1/-1}
+  .lb-close{right:0;top:-44px}
+}
+
+/* ───────── 오시는 길 ───────── */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.visit-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px 30px}
+.visit-card h3{font-size:16.5px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.visit-card h3 svg{color:var(--brown)}
+.visit-card p,.visit-card li{font-size:14px;color:var(--muted)}
+.visit-card strong{color:var(--ink)}
+.dot-list li{padding:5px 0 5px 14px;position:relative;word-break:keep-all;line-height:1.6}
+.dot-list li::before{content:"·";position:absolute;left:0;top:5px;color:var(--brown);font-weight:800}
+.addr-line{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:8px}
+.visit-actions{margin-top:28px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.visit-hint{font-size:13px;color:var(--muted);max-width:520px}
+
+/* ───────── 보호자님께 드리는 글 · 올해 마감 인사 ───────── */
+.letter-band{background:var(--ivory)}
+.letter-card{
+  max-width:820px;margin:0 auto;background:var(--paper);border:1px solid var(--line);
+  border-radius:22px;padding:52px 56px;box-shadow:0 18px 44px rgba(43,38,35,.06);
+}
+.lt-kicker{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--brown)}
+.lt-title{font-family:var(--serif);font-weight:800;font-size:clamp(24px,3.1vw,31px);line-height:1.44;letter-spacing:-.02em;margin:14px 0 26px}
+.lt-body p{font-size:15px;line-height:1.95;color:var(--ink);margin-bottom:14px}
+.lt-body p:last-child{margin-bottom:0}
+.lt-body strong{color:var(--brown-2)}
+.lt-facts{list-style:none;margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--line);display:grid;gap:10px}
+.lt-facts li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.75;color:var(--muted)}
+.lt-facts li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--brown)}
+.lt-facts strong{color:var(--ink);font-weight:800}
+.lt-sign{margin-top:26px;font-family:var(--serif);font-weight:700;font-size:13.5px;color:var(--brown-2);text-align:right;letter-spacing:-.01em}
+@media (max-width:640px){
+  .letter-card{padding:34px 24px;border-radius:18px}
+  .lt-body p{font-size:14.5px;line-height:1.88}
+  .lt-sign{text-align:left}
+}
+
+/* ───────── 문의 ───────── */
+.contact-band{background:var(--ivory-2)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.kakao-card{background:var(--dark);color:#F3EDE4;border-radius:22px;padding:40px 38px}
+.phone-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:40px 38px}
+.kc-label{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+.kakao-card .kc-label{color:rgba(243,237,228,.6)}
+.kc-id{font-family:var(--serif);font-weight:800;font-size:42px;margin:10px 0 18px}
+.phone-link{font-family:var(--serif);font-weight:800;font-size:34px;display:block;margin:10px 0 18px}
+.kc-hint{margin-top:16px;font-size:13px;color:var(--muted)}
+.kakao-card .kc-hint{color:rgba(243,237,228,.66)}
+.btn-copy{background:rgba(243,237,228,.12);border:1px solid rgba(243,237,228,.34);color:#F3EDE4}
+.btn-copy:hover{background:rgba(243,237,228,.24)}
+.btn-call-dark{border:1px solid rgba(43,38,35,.3)}
+.contact-facts{
+  margin-top:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+  background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px 28px;
+}
+.contact-facts dt{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--brown)}
+.contact-facts dd{margin-top:4px;font-size:13.5px;font-weight:600}
+
+/* ───────── FAQ ───────── */
+.faq-list{max-width:820px;margin:0 auto}
+.faq-list details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:0 24px;margin-bottom:10px}
+.faq-list summary{
+  list-style:none;cursor:pointer;padding:19px 0;font-weight:700;font-size:15.5px;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";font-size:20px;font-weight:400;color:var(--brown)}
+.faq-list details[open] summary::after{content:"−"}
+.faq-list details p{padding:0 0 20px;font-size:14px;color:var(--muted)}
+.faq-list details p strong{color:var(--ink)}
+
+/* ───────── 푸터 ───────── */
+.site-foot{background:var(--ink-2);color:rgba(243,237,228,.72);padding:64px 0 0;font-size:13px}
+.foot-inner{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;padding-bottom:44px}
+.foot-brand .fb-name{font-family:var(--serif);font-weight:800;font-size:20px;color:#F3EDE4}
+.foot-brand .fb-people{margin-top:6px;color:rgba(243,237,228,.86);font-weight:600}
+.foot-brand .fb-addr{margin-top:10px;line-height:1.7}
+.foot-links{display:grid;gap:9px;align-content:start}
+.foot-links a:hover{color:#F3EDE4}
+.foot-links .fl-cap{font-size:11px;font-weight:800;letter-spacing:.14em;color:rgba(243,237,228,.5);margin-bottom:4px}
+.foot-bottom{border-top:1px solid rgba(243,237,228,.14);padding:20px 0 26px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot-note{color:rgba(243,237,228,.5)}
+
+/* ───────── 모바일 퀵바 · 토스트 ───────── */
+.quickbar{
+  display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;
+  background:rgba(255,255,255,.96);backdrop-filter:blur(10px);
+  border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px;
+  transition:transform .28s ease,opacity .28s ease;
+}
+.quickbar.is-away{transform:translateY(112%);opacity:0;pointer-events:none}
+.quickbar .qb-btn{
+  flex:1;justify-content:center;border-radius:12px;padding:13px 10px;font-size:14px;font-weight:800;}
+.quickbar .qb-kakao{background:var(--brown-2);color:#F7F1E8}
+.quickbar .qb-call{border:1.5px solid var(--line);color:var(--ink)}
+
+/* ───────── 등장 애니메이션 ───────── */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+
+/* ───────── 반응형 ───────── */
+@media (max-width:1080px){
+  .nav{display:none}
+  .menu-btn{
+    display:flex;flex-direction:column;justify-content:center;gap:6px;
+    width:42px;height:42px;border:1px solid var(--line);border-radius:10px;
+    background:transparent;cursor:pointer;align-items:center;
+  }
+  .menu-btn span{width:18px;height:2px;background:var(--ink);transition:transform .2s}
+  .menu-btn[aria-expanded="true"] span:first-child{transform:translateY(4px) rotate(45deg)}
+  .menu-btn[aria-expanded="true"] span:last-child{transform:translateY(-4px) rotate(-45deg)}
+  .nav.is-open{
+    display:flex;flex-direction:column;gap:0;
+    position:fixed;top:var(--head-h);left:0;right:0;
+    background:rgba(247,244,239,.98);backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);padding:10px 5% 18px;
+  }
+  .nav.is-open a{padding:13px 4px;border-bottom:1px solid var(--line);font-size:15.5px}
+  .nav.is-open a:last-child{border-bottom:none}
+  .hero-bar-inner{grid-template-columns:repeat(3,1fr);gap:24px;padding:32px 0 28px}
+  .hb-slogan{grid-column:1/-1;text-align:center;margin-bottom:2px}
+  .hb-slogan span{display:inline}
+  .hb-plus{display:none}
+  .hb-num{padding-left:18px}
+  .hb-num:first-of-type{border-left:none;padding-left:0}
+  .hb-num .n{font-size:clamp(40px,4.9vw,58px)}
+  .hb-timeline{padding:0 0 20px}
+  .symptom-grid,.care-steps,.commu-grid,.stem-grid,.dental-grid{grid-template-columns:repeat(2,1fr)}
+  .dental-flow{grid-template-columns:repeat(3,1fr)}
+  .symptom-card--wide{grid-template-columns:1fr auto;gap:6px 18px;padding:22px 24px}
+  .symptom-card--wide .tag{grid-column:1/-1}
+  .symptom-card--wide .q{font-size:16px}
+  .care-steps{grid-template-columns:repeat(2,1fr)}
+  .doctor,.fmt-wrap,.care-grid,.visit-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .comm-grid{grid-template-columns:repeat(2,1fr)}
+  .netmap{grid-template-columns:repeat(9,1fr)}
+  .flow-line{grid-template-columns:repeat(2,1fr)}
+  .history{grid-template-columns:1fr}
+  .contact-facts{grid-template-columns:repeat(2,1fr)}
+  .quickbar{display:flex}
+  .foot-inner{grid-template-columns:1fr}
+  .hero-title{font-size:clamp(36px,5.2vw,54px)}
+  .hero-split{gap:clamp(24px,3.6vw,48px)}
+  .hero-portrait{height:clamp(300px,calc(100svh - var(--sbh,0px) - var(--bar-h,214px) - 196px),460px)}
+}
+/* 태블릿·모바일 — 2단을 상/하로 쌓고 사진을 먼저 보여 준다 */
+@media (max-width:900px){
+  .hero-inner{align-items:flex-start;padding:calc(var(--head-h) + 24px) 0 8px}
+  .hero-split{grid-template-columns:1fr;gap:26px}
+  .hero-copy{display:flex;flex-direction:column;align-items:flex-start;width:100%}
+  .hero-portrait{
+    order:-1;justify-self:center;width:min(100%,460px);
+    height:clamp(270px,40vh,360px);border-radius:22px;
+    box-shadow:0 22px 46px -20px rgba(10,8,6,.7),0 0 0 1px rgba(255,249,242,.14);
+  }
+  .hp-caption{padding:0 22px 18px}
+  .status-pill{margin-top:18px}
+}
+/* 짧은 화면(노트북 1366×768 등) — 첫 화면 안에 바와 배지가 함께 들어오게 */
+@media (min-width:641px) and (max-height:830px){
+  .hero-inner{padding:calc(var(--head-h) + 8px) 0 12px}
+  .hero-eyebrow{margin-bottom:16px}
+  .hero-title{font-size:clamp(32px,4.1vw,48px)}
+  .hero-sub{margin-top:12px}
+  .hero-actions{margin-top:18px}
+  .status-pill{margin-top:12px;padding:7px 14px;font-size:12px}
+  .hero-note{margin-top:8px;font-size:12.5px;line-height:1.55}
+  .hero-bar-inner{padding:30px 0 26px}
+  .hb-timeline{padding:0 0 14px}
+}
+@media (min-width:641px) and (max-height:760px){
+  .hero-inner{padding:calc(var(--head-h) + 10px) 0 12px}
+  .hero-title{font-size:clamp(30px,3.9vw,44px)}
+  .hero-eyebrow{margin-bottom:14px}
+  .hero-sub{margin-top:10px;font-size:14.5px}
+  .hero-sub small{font-size:.82em;margin-top:4px}
+  .hero-actions{margin-top:16px}
+  .hero-note{margin-top:8px;font-size:12px;line-height:1.5}
+  .hero-bar-inner{padding:24px 0 20px}
+  .hb-timeline{padding:0 0 12px}
+}
+
+@media (max-width:640px){
+  .sec{padding:72px 0}
+  .head-cta .btn-call,.head-cta .btn-dark{display:none}
+  .hero-inner{padding:calc(var(--head-h) + 18px) 0 10px}
+  .hero-eyebrow{margin-bottom:18px;padding:7px 14px;font-size:11.5px}
+  .hero-sub{margin-top:14px}
+  .hero-actions{margin-top:24px}
+  .status-pill{margin:16px 0 0;font-size:12px;padding:8px 14px;max-width:100%}
+  .status-pill small{display:none}
+  #statusText{white-space:nowrap}
+  .hero-bar-inner{grid-template-columns:1fr 1fr;gap:16px 18px;padding:24px 0 20px}
+  .hb-slogan{font-size:19px}
+  .hb-num{padding-left:0;border-left:none;text-align:center}
+  .hb-num-year{grid-column:1/-1;padding-bottom:14px;border-bottom:1px solid rgba(243,237,228,.14)}
+  .hb-num-year .n{font-size:clamp(48px,13vw,60px)}
+  .hb-num .n{justify-content:center;font-size:clamp(38px,10.4vw,46px)}
+  .hb-num .l{font-size:11.5px;line-height:1.35;margin-top:8px}
+  .hb-timeline{gap:10px;padding:0 0 18px}
+  .hb-tl-end{font-size:10px;letter-spacing:.06em}
+  .symptom-grid,.care-steps,.comm-grid,.commu-grid,.flow-line,.stem-grid,.dental-grid{grid-template-columns:1fr}
+  .dental-flow{grid-template-columns:repeat(2,1fr);gap:9px}
+  .dental-flow li{padding:12px 13px 14px}
+  .visit-steps{grid-template-columns:repeat(2,1fr);gap:9px}
+  .visit-steps li{padding:12px 13px 14px}
+  .care-extra{grid-template-columns:minmax(0,1fr);gap:18px}
+  .visit-grid,.dental-grid{grid-template-columns:minmax(0,1fr)}
+  .visit-card{padding:22px 20px}
+  .dental-links{flex-direction:column;align-items:flex-start}
+  .nonres{padding:24px 20px 26px}
+  .nr-alert{padding:13px 16px}
+  .nr-grid{grid-template-columns:1fr;gap:14px;margin-top:20px}
+  .nr-grid li{padding-left:32px}
+  .symptom-card--wide{grid-template-columns:1fr;gap:8px;padding:24px 22px}
+  .symptom-card--wide .tag{grid-column:auto}
+  .symptom-card--wide .a{margin-top:auto;padding-top:14px;white-space:normal}
+  .stem-facts .ff-grid,.dental-facts .ff-grid{grid-template-columns:repeat(2,1fr)}
+  .team-grid{grid-template-columns:1fr}
+  .netmap{grid-template-columns:repeat(6,1fr)}
+  .contact-facts{grid-template-columns:1fr 1fr;padding:18px 20px}
+  .kakao-card,.phone-card{padding:30px 26px}
+  .kc-id{font-size:34px}
+  .award-meta{text-align:left}
+  .ct-table{font-size:12px}
+  .ct-table col.c-time{width:15%}
+  .ct-table col.c-day{width:17%}
+  .ct-table col.c-thu{width:17%}
+  .ct-table col.c-last{width:17%}
+  .ct-table thead th{padding:9px 2px;font-size:10.5px;letter-spacing:-.3px}
+  .ct-table tbody th,.ct-table tbody td{padding:10px 3px}
+  .ct-table tbody th{padding-left:7px;font-size:10px;letter-spacing:-.4px;white-space:normal}
+  .ct-table tbody td{font-size:10.5px;letter-spacing:-.3px}
+  .ct-table tbody td.dim,.ct-table tbody td.off{font-size:10px}
+  .ct-table tbody td.ct-thu{padding:8px 4px}
+  .ct-thu-in{gap:2px}
+  .ct-thu-in small{font-size:9px}
+  .ct-thu-in b{font-size:10px;letter-spacing:-.3px}
+  .ct-thu-in em{font-size:8.5px;letter-spacing:-.2px}
+  .prep-card{padding:18px 20px}
+  .prep-card .pc-title{font-size:14.5px}
+  .prep-card .pc-desc{font-size:13px}
+}
+
+/* ───────── v11 — PC(≥960): 장튼튼처럼 풀스크린 히어로, 숫자 바는 화면 바닥에 ───────── */
+@media (min-width:960px){
+  .hero{min-height:calc(100svh - var(--sbh,0px))}
+  .hero-inner{padding:calc(var(--head-h) + 26px) 0 22px}
+  .hero-portrait{height:clamp(380px,calc(100svh - var(--sbh,0px) - var(--bar-h,214px) - 150px),600px)}
+  .hero-title{font-size:clamp(44px,4.7vw,66px);line-height:1.16}
+  .hero-eyebrow{margin-bottom:22px}
+  .hero-sub{margin-top:18px}
+  .hero-actions{margin-top:26px}
+  .status-pill{margin-top:18px}
+  .hero-note{margin-top:16px}
+  .hero-bar-inner{padding:30px 0 26px}
+  #symptom{padding-top:104px}
+}
+
+/* v11 — 노트북(높이 860px 이하): 풀스크린은 유지하되 숫자 바가 화면 바닥에 들어오게 압축 */
+@media (min-width:960px) and (max-height:879px){
+  .hero-inner{padding:calc(var(--head-h) + 4px) 0 10px}
+  .hero-eyebrow{margin-bottom:14px}
+  .hero-title{font-size:clamp(28px,3vw,44px);line-height:1.14}
+  .hero-keys{margin-top:10px}
+  .hero-sub{margin-top:12px;font-size:15px}
+  .hero-sub small{display:none}
+  .hero-actions{margin-top:12px}
+  .status-pill{margin-top:12px}
+  .hero-note{margin-top:8px;font-size:12px}
+  .hero-portrait{height:clamp(240px,calc(100svh - var(--sbh,0px) - var(--bar-h,214px) - 96px),520px)}
+  .hero-bar-inner{padding:20px 0 16px}
+  .hb-num .n{font-size:clamp(34px,3.2vw,50px)}
+  .hb-timeline{padding:0 0 10px}
+}
+
+/* ───────── 첫 화면 콤팩트 (v10) — 모바일·태블릿은 첫 화면에 히어로+숫자 바+증상 시작 ───────── */
+@media (max-width:959px){
+  .hero{min-height:0}
+  .hero-inner{padding:calc(var(--head-h) + 6px) 0 10px}
+  .hero-portrait{height:clamp(240px,calc(100svh - var(--sbh,0px) - 600px),300px)}
+  .hero-title{font-size:clamp(34px,3.9vw,46px)}
+  .hero-keys{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .hero-keys span{
+    display:inline-flex;align-items:center;gap:3px;
+    font-size:12.5px;font-weight:700;color:#FFF9F2;
+    background:rgba(18,14,11,.40);border:1px solid rgba(255,249,242,.44);
+    border-radius:999px;padding:5px 12px;backdrop-filter:blur(6px);
+  }
+  .hero-keys b{font-weight:900;color:#F4D19A}
+  .hero-sub{margin-top:12px;font-size:clamp(14px,1.4vw,16px)}
+  .hero-actions{margin-top:12px}
+  .hero-actions .btn-lg{padding:12px 22px;font-size:14px}
+  .status-pill{margin-top:10px;padding:7px 14px;font-size:12px}
+  .hero-note{margin-top:8px;font-size:12px;line-height:1.55}
+  .hero-bar-inner{padding:18px 0 14px;gap:24px}
+  .hb-slogan{font-size:clamp(16px,1.35vw,20px)}
+  .hb-num .n{font-size:clamp(32px,3.4vw,44px)}
+  .hb-num .l{margin-top:6px;font-size:11.5px}
+  .hb-timeline{padding:0 0 12px}
+}
+@media (min-width:641px) and (max-width:959px){
+  #symptom{padding-top:56px}
+}
+
+@media (max-width:640px){
+  .hero-inner{padding:calc(var(--head-h) + 6px) 0 8px}
+  .hero-split{gap:8px}
+  /* 모바일 카드 — 원본 비율(4:5) 그대로라 머리 위 여백과 상반신이 잘리지 않는다 */
+  .hero-portrait{
+    width:min(150px,42%);height:auto;aspect-ratio:4/5;
+    justify-self:end;border-radius:16px;
+  }
+  .hero-portrait img{object-position:center top}
+  .hp-caption{padding:0 12px 11px}
+  .hp-caption .hp-rule{width:16px;margin-bottom:5px}
+  .hp-name{font-size:12.5px}
+  .hp-name em{font-size:.68em;margin-left:4px}
+  .hp-role{font-size:9px;line-height:1.35;letter-spacing:0}
+  .hp-rule{width:20px;margin-bottom:6px}
+  .hp-name{font-size:15px}
+  .hp-role{margin-top:2px;font-size:10.5px}
+  .hero-eyebrow{font-size:10px;letter-spacing:.16em;padding:5px 11px;margin-bottom:8px}
+  .hero-title{font-size:clamp(26px,7.4vw,33px);line-height:1.15}
+  .hero-keys{margin-top:7px;gap:5px}
+  .hero-keys span{font-size:10.5px;padding:4px 9px}
+  .hero-sub{margin-top:7px;font-size:12.5px;line-height:1.45}
+  .hero-sub small{display:none}
+  .hero-actions{margin-top:10px;gap:8px}
+  .hero-actions .btn-lg{padding:9px 16px;font-size:13px}
+  .status-pill{margin-top:8px;padding:5px 11px;font-size:10.5px;gap:6px}
+  .status-pill small{display:none}
+  .hero-note{margin-top:7px;font-size:11px;line-height:1.45}
+  /* v11 — 첫 화면 아래 증상 섹션: 흐림 없이 즉시 선명하게 + 첫 카드 상단이 걸쳐 보이게 */
+  #symptom .sec-lede{display:none}
+  #symptom .kicker{font-size:13.5px;font-weight:700;color:var(--brown-2);letter-spacing:.05em;margin-bottom:9px}
+  .hero-bar-inner{grid-template-columns:repeat(3,1fr);gap:0;padding:11px 0 9px}
+  .hb-slogan{grid-column:1/-1;text-align:center;margin-bottom:7px;font-size:13.5px;line-height:1.3}
+  .hb-slogan span{display:inline}
+  .hb-num{border-left:1px solid rgba(243,237,228,.17);border-top:none;padding:0 6px;text-align:center}
+  .hb-num:first-of-type{border-left:none}
+  .hb-num-year{grid-column:auto;padding-bottom:0;border-bottom:none}
+  .hb-num .n,.hb-num-year .n{justify-content:center;font-size:clamp(23px,6.6vw,27px);gap:3px}
+  .hb-num .l{margin-top:4px;font-size:9.5px;line-height:1.3}
+  .hb-timeline,.hb-plus{display:none}
+  #symptom{padding-top:14px}
+  #symptom .sec-head{margin-bottom:12px}
+}
+/* v11 — 짧은 화면(툴바 포함 780px 안팎): 첫 화면에 숫자 바 + 증상 카드 시작까지 */
+@media (max-width:640px) and (max-height:800px){
+  .hero-keys{margin-top:5px}
+  .hero-sub{display:none}
+  .hero-bar-inner{padding:9px 0 8px}
+  #symptom{padding-top:14px}
+}
+</style>
 </head>
 <body>
 
 <a class="skip" href="#main">본문으로 바로가기</a>
 
+<div class="notice" id="notice" role="region" aria-label="이달의 주요 소식">
+  <div class="notice-inner">
+    <a class="nt-item is-on" href="#letter"><span class="nt-ico" aria-hidden="true">🏆</span><span class="nt-full">원장님 대상 수상 기념, 12월 내원하시는 분들께 감사 떡 증정</span><span class="nt-short">대상 수상 기념, 12월 내원 시 감사 떡 증정</span></a>
+    <span class="nt-sep" aria-hidden="true"></span>
+    <a class="nt-item" href="#care"><span class="nt-ico" aria-hidden="true">📢</span> 12월 22일(화)은 세미나 일정으로 휴진합니다</a>
+  </div>
+</div>
+
 <header class="site-head" id="siteHead">
   <div class="head-inner">
     <a class="brand" href="#top" aria-label="분당 굿모닝펫동물병원 처음으로">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 32 32" width="22" height="22"><path d="M16 19.2c3.1 0 6.4 3 6.4 5.6 0 1.9-1.6 3.2-3.6 3.2-1.2 0-1.9-.5-2.8-.5s-1.6.5-2.8.5c-2 0-3.6-1.3-3.6-3.2 0-2.6 3.3-5.6 6.4-5.6Z"/><ellipse cx="8.6" cy="15.1" rx="2.5" ry="3.3"/><ellipse cx="14.1" cy="10.4" rx="2.4" ry="3.4"/><ellipse cx="20" cy="10.4" rx="2.4" ry="3.4"/><ellipse cx="25.1" cy="15.1" rx="2.5" ry="3.3"/></svg>
+        <svg viewBox="0 0 32 32" width="19" height="19" fill="currentColor"><path d="M16 19.2c3.1 0 6.4 3 6.4 5.6 0 1.9-1.6 3.2-3.6 3.2-1.2 0-1.9-.5-2.8-.5s-1.6.5-2.8.5c-2 0-3.6-1.3-3.6-3.2 0-2.6 3.3-5.6 6.4-5.6Z"/><ellipse cx="8.6" cy="15.1" rx="2.5" ry="3.3"/><ellipse cx="14.1" cy="10.4" rx="2.4" ry="3.4"/><ellipse cx="20" cy="10.4" rx="2.4" ry="3.4"/><ellipse cx="25.1" cy="15.1" rx="2.5" ry="3.3"/></svg>
       </span>
       <span class="brand-text">
         <strong>굿모닝펫</strong>
@@ -230,28 +1412,19 @@
       </span>
     </a>
 
-    <nav class="nav" id="nav" aria-label="주요 메뉴">
+    <nav class="nav" id="nav" aria-label="주 메뉴">
       <a href="#about">병원 소개</a>
+      <a class="nav-center" href="#stem">튼튼줄기</a>
+      <a class="nav-center" href="#dental">치과정밀</a>
+      <a class="nav-center" href="#care3">뚜아검진</a>
+      <a class="nav-center" href="#surgery">오픈수술센터</a>
       <a href="#care">진료 안내</a>
-      <a href="#gseries">G-시리즈</a>
-      <a href="#record">수상·언론</a>
-      <a href="#visit">오시는 길</a>
-      <a href="#contact">문의</a>
+      <a href="#community">커뮤니티</a>
     </nav>
 
     <div class="head-cta">
-      <div class="theme-switch" id="themeSwitch" role="group" aria-label="색상 테마 선택">
-        <button type="button" class="ts-btn" data-theme-set="pink" aria-pressed="true" aria-label="핑크·하늘 색상">
-          <span class="dot" aria-hidden="true"></span><span class="ts-label">핑크</span>
-        </button>
-        <button type="button" class="ts-btn" data-theme-set="ivory" aria-pressed="false" aria-label="아이보리·네이비 색상">
-          <span class="dot" aria-hidden="true"></span><span class="ts-label">아이보리</span>
-        </button>
-      </div>
-      <a class="btn btn-kakao btn-sm" href="#contact">
-        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3C6.9 3 3 6.2 3 10.1c0 2.4 1.6 4.6 4 5.9-.2.7-.7 2.4-.8 2.8 0 .4.3.5.6.4.3-.1 2.4-1.6 3.2-2.2.6.1 1.3.2 2 .2 5.1 0 9-3.2 9-7.1S17.1 3 12 3Z"/></svg>
-        <span class="btn-label">카톡 상담</span>
-      </a>
+      <a class="btn btn-sm btn-ghost" href="#contact">카카오톡 문의</a>
+      <a class="btn btn-sm btn-dark" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener">진료 신청</a>
       <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">
         <span></span><span></span>
       </button>
@@ -261,501 +1434,954 @@
 
 <main id="main">
 
+<!-- ───────── 히어로 ───────── -->
 <section class="hero" id="top">
   <div class="hero-media" aria-hidden="true">
-    <img src="assets/img/hero.jpg" alt="" width="1400" height="998" fetchpriority="high">
+    <img class="hero-still" src="assets/img/hero.jpg" alt="" width="1400" height="998" fetchpriority="high">
+    <video class="hero-video" id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/img/hero.jpg" aria-hidden="true" tabindex="-1">
+      <source src="assets/img/hospital-intro.mp4" type="video/mp4">
+    </video>
   </div>
-  <div class="hero-inner wrap">
-    <p class="eyebrow eyebrow-light">SINCE 2003 · 경기 성남시 분당구</p>
-    <h1 class="hero-title">스무 살까지,<br>함께 걷는 병원</h1>
-    <p class="hero-lede">2003년 분당의 작은 1인 동물병원에서 시작해, 23년째 같은 자리를 지키고 있습니다.<br class="pc-only"> 아이를 끝까지 보는 평생 주치의, 분당 굿모닝펫동물병원입니다.</p>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="hero-video-veil" aria-hidden="true"></div>
 
-    <p class="hero-philosophy">
-      <span class="hp-line">아이의 건강, 그리고 보호자와의 소통</span>
-      <span class="hp-sub">진료부터 검사·수술, 수술 뒤 경과 확인까지 장봉환 대표원장이 직접 봅니다.</span>
-    </p>
+  <div class="hero-inner">
+    <div class="hero-split">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">SINCE 2003 · 경기 성남시 분당구</p>
+        <h1 class="hero-title">스무 살까지,<br>함께 걷는 병원</h1>
+        <p class="hero-keys">
+          <span><b>평생 주치의</b></span>
+          <span>원장님 <b>직접</b> 진료·수술</span>
+          <span><b>오픈</b> 수술실</span>
+        </p>
+        <p class="hero-sub">
+          한 아이의 오늘이 조금 더 편안하도록.<br>분당 굿모닝펫동물병원 · 노령견·만성질환·FMT
+          <small>수술 뒤 경과 확인까지 장봉환 대표원장이 직접 봅니다.</small>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-lg btn-light" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>
+            진료 신청
+          </a>
+          <a class="btn btn-lg btn-outline" href="#care">진료 안내 보기</a>
+        </div>
+        <p class="status-pill" id="statusPill" aria-live="polite">
+          <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+          <span id="statusText">지금 운영 상태를 확인하고 있습니다.</span>
+          <small>월·화·수 진료 · 목 물품 구매 · 금~일 휴진</small>
+        </p>
+        <p class="hero-note">2026년 진료·검진 예약 마감 · 내년 일정·비예약 문의는 카카오톡&nbsp;<strong>goodpet</strong></p>
+      </div>
 
-    <p class="award-badge">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v4a4 4 0 0 1-8 0V4Z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4M9 20h6M10 20l.5-4h3l.5 4"/></svg>
-      <span>2026 대한민국 반려동물 문화대상 <b>교육 부문 대상</b></span>
-    </p>
+      <figure class="hero-portrait">
+        <img src="assets/img/hero-doctor.jpg"
+             srcset="assets/img/hero-doctor-640.jpg 640w, assets/img/hero-doctor.jpg 940w"
+             sizes="(min-width: 901px) 460px, 100vw"
+             width="940" height="1175" fetchpriority="high" decoding="async"
+             alt="하얀 의사 가운을 입고 팔짱을 낀 채 정면을 바라보는 장봉환 대표원장">
+        <figcaption class="hp-caption">
+          <span class="hp-rule" aria-hidden="true"></span>
+          <p class="hp-name">장봉환 <em>대표원장</em></p>
+          <p class="hp-role">23년 한결같은 평생 주치의</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
 
-    <ul class="hero-chips">
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2M17 2v2M3.5 9h17M5 5h14a1.5 1.5 0 0 1 1.5 1.5v13A1.5 1.5 0 0 1 19 21H5a1.5 1.5 0 0 1-1.5-1.5v-13A1.5 1.5 0 0 1 5 5Z"/></svg>월·화·수 진료</li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>당일 비대기 08:30–11:00</li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16V8l4-3 4 3v8M12 16V8l4-3 4 3v8"/><path d="M3 20h18"/></svg>주차 3시간 무료</li>
-    </ul>
+  <!-- 하단 다크 신뢰 바 -->
+  <div class="hero-bar">
+    <div class="hero-bar-inner">
+      <p class="hb-slogan"><span>한 아이의 평생을</span> <span>오래 지켜봅니다</span></p>
+      <div class="hb-num hb-num-year">
+        <p class="n"><span class="n-v" data-to="23">23</span><small>년</small></p>
+        <p class="l">함께한 시간 · 2003년 개원</p>
+      </div>
+      <div class="hb-num">
+        <p class="n"><span class="n-v" data-to="21425">21,425</span><small>건</small></p>
+        <p class="l">원장님이 직접 집도한 수술</p>
+      </div>
+      <div class="hb-num">
+        <p class="n"><span class="n-v" data-to="19617">19,617</span><small>건</small></p>
+        <p class="l">원내에서 직접 한 건강검진</p>
+      </div>
+      <button class="hb-plus" type="button" aria-label="진료 안내로 이동" onclick="document.getElementById('care').scrollIntoView({behavior:'smooth'})">+</button>
+    </div>
+    <div class="hb-timeline" aria-hidden="true">
+      <span class="hb-tl-end">2003<small>개원</small></span>
+      <span class="hb-tl-track">
+        <span class="hb-tl-fill"></span>
+        <span class="hb-tl-shine"></span>
+      </span>
+      <span class="hb-tl-end"><span class="hb-tl-live"></span><span id="hbTlNow">2026</span> · 오늘</span>
+    </div>
+  </div>
+</section>
 
-    <p class="today" id="todayStatus" aria-live="polite"><span>오늘 진료 상태를 확인하고 있습니다.</span></p>
-
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#visit-prep">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h5M10 16.5h5"/></svg>
-        내원 전 건강관리표 쓰기
+<!-- ───────── 어떤 증상으로 오셨나요 ───────── -->
+<section class="sec" id="symptom">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">어떤 증상으로 오셨나요?</p>
+      <h2 class="sec-title">아이의 증상과 가까운 항목을<br>먼저 골라 보세요</h2>
+      <p class="sec-lede">고르면 진료 안내와 내원 전 준비로 이어집니다. 진료는 월·화·수, 진료와 검사·수술을 한 곳에서 이어 봅니다.</p>
+    </header>
+    <div class="symptom-grid">
+      <a class="symptom-card" href="#stem">
+        <span class="tag">노령견 · 만성질환 · 줄기세포</span>
+        <p class="q">나이 들어 관절·신장·심장 관리가 걱정돼요</p>
+        <span class="a">평생주치의·줄기세포 케어 →</span>
       </a>
-      <a class="btn btn-ghost" href="#care">진료 안내 보기</a>
+      <a class="symptom-card" href="#care3">
+        <span class="tag">뚜아검진센터</span>
+        <p class="q">1년에 한 번, 건강검진으로 몸속까지 확인하고 싶어요</p>
+        <span class="a">뚜아검진·검사 안내 →</span>
+      </a>
+      <a class="symptom-card" href="#about">
+        <span class="tag">수술센터</span>
+        <p class="q">수술이 필요할 것 같아요. 원칙과 마취·멸균이 궁금해요</p>
+        <span class="a">수술 원칙·오픈 수술실 →</span>
+      </a>
+      <a class="symptom-card" href="#dental">
+        <span class="tag">치과정밀케어센터</span>
+        <p class="q">스케일링·불소·치주염까지 치과 정밀케어를 받고 싶어요</p>
+        <span class="a">치과정밀케어 보기 →</span>
+      </a>
+      <a class="symptom-card" href="#fmt">
+        <span class="tag">FMT · 장내 미생물</span>
+        <p class="q">만성 설사·구토로 분변 미생물 이식을 알아봐요</p>
+        <span class="a">FMT 장 케어 →</span>
+      </a>
+      <a class="symptom-card" href="#care">
+        <span class="tag">피부 · 가려움</span>
+        <p class="q">피부가 가렵고 긁어서 검사를 받고 싶어요</p>
+        <span class="a">진료 안내 →</span>
+      </a>
+      <a class="symptom-card symptom-card--wide" href="#contact">
+        <span class="tag">처음 내원</span>
+        <p class="q">어디서부터 검사해야 할지 모르겠어요</p>
+        <span class="a">카톡으로 먼저 물어보기 →</span>
+      </a>
     </div>
-  </div>
-  <p class="hero-scroll" aria-hidden="true"><span></span>SCROLL</p>
-</section>
-
-<section class="numbers" aria-label="병원 기록">
-  <div class="wrap numbers-grid">
-    <div class="num">
-      <p class="num-label">개원</p>
-      <p class="num-value">2003<span>년</span></p>
-      <p class="num-note">분당에서 첫 진료</p>
-    </div>
-    <div class="num">
-      <p class="num-label">함께한 시간</p>
-      <p class="num-value">23<span>년</span></p>
-      <p class="num-note">한 아이를 끝까지 보는 시간</p>
-    </div>
-    <div class="num">
-      <p class="num-label">수술</p>
-      <p class="num-value">21,425<span>건</span></p>
-      <p class="num-note">원장님이 직접 집도</p>
-    </div>
-    <div class="num">
-      <p class="num-label">건강검진</p>
-      <p class="num-value">19,617<span>건</span></p>
-      <p class="num-note">원내에서 직접 검사</p>
-    </div>
-  </div>
-</section>
-
-<section class="award-band" aria-label="수상 안내">
-  <div class="wrap award-band-inner">
-    <span class="ab-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24"><path d="M8 4h8v4a4 4 0 0 1-8 0V4Z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4M9 20h6M10 20l.5-4h3l.5 4"/></svg>
-    </span>
-    <div class="ab-text">
-      <p class="ab-kicker">2026 대한민국 반려동물 문화대상</p>
-      <p class="ab-title">교육 부문 대상 <span>(뉴스1 대표이사상)</span></p>
-    </div>
-    <p class="ab-meta">2026. 11. 26<br>한국프레스센터</p>
-    <a class="ab-link" href="#record">수상 소식 보기 →</a>
   </div>
 </section>
 
-<section class="section about" id="about">
+<!-- ───────── 병원 소개 · 수술 원칙 ───────── -->
+<section class="sec sec-alt" id="about">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="eyebrow">01 — 병원 소개</p>
+      <p class="kicker">01 — 병원 소개</p>
       <h2 class="sec-title">내 아이라면, 나라면.</h2>
       <p class="sec-lede">말 못 하는 아이의 입장과 엄마·아빠 보호자의 입장에서 먼저 판단합니다. 그 기준 하나로 23년을 지켜 왔습니다.</p>
     </header>
 
-    <div class="about-grid">
-      <div class="about-copy reveal">
-        <p class="lede-p">2003년 분당에서 첫 진료를 시작했습니다. 그때부터 지금까지, 아이를 끝까지 보는 <strong>평생 주치의</strong>로 같은 자리를 지키고 있습니다. 보호자님의 소개로 이어진 시간이 23년입니다.</p>
-        <p class="lede-p">수술은 원칙과 기본에 충실합니다. 아이마다 상태가 다르니, 같은 수술도 그 아이에게 맞는 방법으로 합니다.</p>
-
-        <ol class="principle">
-          <li><span>01</span><strong>최다 경험</strong><em>23년, 원장님이 직접 집도해 온 기록</em></li>
-          <li><span>02</span><strong>최소 절개</strong><em>아이에게 필요한 만큼만</em></li>
-          <li><span>03</span><strong>최단 시간</strong><em>마취 시간을 짧게</em></li>
-          <li><span>04</span><strong>완벽 봉합</strong><em>회복까지 생각한 마무리</em></li>
-          <li><span>05</span><strong>완전 무통</strong><em>통증 없이 지낼 수 있도록</em></li>
-        </ol>
-
-        <figure class="open-surgery reveal">
-          <div class="os-photo">
-            <img src="assets/img/open-surgery-room.jpg"
-                 srcset="assets/img/open-surgery-room-700.jpg 700w, assets/img/open-surgery-room.jpg 1400w"
-                 sizes="(min-width: 900px) 540px, 100vw"
-                 width="1400" height="1050" loading="lazy" decoding="async"
-                 alt="유리창 너머로 보이는 굿모닝펫동물병원 오픈 수술실 — '최첨단 오픈 수술실 OPERATION ROOM' 문구 아래 무영등과 수술 현미경, 마취 모니터가 있고 장봉환 대표원장이 집도하고 있습니다">
-            <span class="os-badge">실제 수술실</span>
-          </div>
-          <figcaption class="os-body">
-            <p class="os-tag">오픈 수술실</p>
-            <p>수술실을 유리창으로 열어 두어, 보호자님이 수술 과정을 지켜보실 수 있습니다. <strong>공개 여부는 보호자님이 결정</strong>하십니다.</p>
-            <p class="os-meta">사진은 유리창 너머에서 촬영한 실제 오픈 수술실입니다.</p>
-          </figcaption>
-        </figure>
-      </div>
-
-      <figure class="about-figure reveal">
-        <div class="figure-frame">
-          <img src="assets/img/hospital-front.jpg" alt="굿모닝펫동물병원 병원 앞에서 중국 루이첸 동물병원 방문단 35명과 함께 찍은 단체 사진" width="1200" height="709" loading="lazy">
-        </div>
-        <figcaption>2026년 9월, 중국 루이첸 동물병원 수의사 35명이 병원을 찾았습니다.</figcaption>
-      </figure>
+    <div class="phil reveal">
+      <p>2003년 분당에서 첫 진료를 시작했습니다. 그때부터 지금까지, 아이를 끝까지 보는 <strong>평생 주치의</strong>로 같은 자리를 지키고 있습니다. 보호자님의 소개로 이어진 시간이 23년입니다.</p>
+      <p>수술은 원칙과 기본에 충실합니다. 아이마다 상태가 다르니, 같은 수술도 그 아이에게 맞는 방법으로 합니다.</p>
     </div>
 
-    <figure class="lifetime reveal">
-      <div class="lt-photo">
+    <div class="doctor reveal">
+      <figure class="doctor-photo">
         <img src="assets/img/lifelong-doctor.jpg"
              srcset="assets/img/lifelong-doctor-700.jpg 700w, assets/img/lifelong-doctor.jpg 1200w"
-             sizes="(min-width: 900px) 560px, 100vw"
+             sizes="(min-width: 900px) 480px, 100vw"
              width="1200" height="1680" loading="lazy" decoding="async"
              alt="하얀 의사 가운을 입고 팔짱을 낀 채 정면을 바라보는 장봉환 대표원장의 프로필 사진">
-        <span class="lt-badge">평생주치의</span>
-      </div>
-      <figcaption class="lt-body">
-        <p class="lt-tag">아이의 건강, 그리고 보호자와의 소통</p>
-        <h3 class="lt-title">한 아이의 처음부터 끝까지,<br>같은 사람이 봅니다</h3>
-        <p>장봉환 대표원장이 증상을 직접 듣고, 검사 결과를 직접 읽고, 수술이 필요하면 직접 집도합니다. 수술 뒤 경과 확인과 다음 진료까지 같은 사람이 이어서 봅니다.</p>
-        <p>아이마다 상태가 다르고, 보호자님이 궁금해하시는 지점도 다릅니다. 그래서 진료할 때는 증상만이 아니라 그 아이가 집에서 어떻게 지내는지, 무엇이 걱정이신지까지 함께 듣습니다. <strong>아이의 건강과 보호자와의 소통</strong>을 같이 봐야 다음 진료가 정확해지기 때문입니다.</p>
-        <p>중간에 담당이 바뀌지 않으니, 아이의 지난 일을 기억한 채로 지금을 판단합니다. 그 시간이 쌓여 <strong>평생 주치의</strong>가 됩니다. 23년 동안 분당 한자리에서 그렇게 봐 왔습니다.</p>
-        <ul class="lt-steps">
-          <li><span>진료·검진</span>증상과 생활을 직접 듣고 살핍니다</li>
-          <li><span>검사</span>원내에서 직접 검사하고 결과를 직접 읽습니다</li>
-          <li><span>수술</span>필요하면 원장님이 직접 집도합니다</li>
-          <li><span>경과 확인</span>회복과 다음 진료까지 이어서 봅니다</li>
+        <span class="badge">평생주치의</span>
+      </figure>
+      <div class="doctor-copy">
+        <p class="kicker">아이의 건강, 그리고 보호자와의 소통</p>
+        <h3 class="sec-title" style="font-size:clamp(24px,3vw,32px)">한 아이의 처음부터 끝까지,<br>같은 사람이 봅니다</h3>
+        <p class="sec-lede">장봉환 대표원장이 증상을 직접 듣고, 검사 결과를 직접 읽고, 수술이 필요하면 직접 집도합니다. 중간에 담당이 바뀌지 않으니, 아이의 지난 일을 기억한 채로 지금을 판단합니다.</p>
+        <ul class="lt-list">
+          <li><span>진료·검진</span><em>증상과 생활을 직접 듣고 살핍니다</em></li>
+          <li><span>검사</span><em>원내에서 직접 검사하고 결과를 직접 읽습니다</em></li>
+          <li><span>수술</span><em>필요하면 원장님이 직접 집도합니다</em></li>
+          <li><span>경과 확인</span><em>회복과 다음 진료까지 이어서 봅니다</em></li>
         </ul>
-        <p class="lt-meta">사진은 굿모닝펫동물병원 장봉환 대표원장입니다.</p>
-      </figcaption>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:64px">
+      <p class="kicker">진료·수술의 기준</p>
+      <h3 class="sec-title" style="font-size:clamp(24px,3vw,32px)">수술 다섯 가지 원칙과 오픈 수술실</h3>
+      <ul class="principles">
+        <li>01 최다 경험 — 23년, 원장님이 직접 집도</li>
+        <li>02 최소 절개 — 아이에게 필요한 만큼만</li>
+        <li>03 최단 시간 — 마취 시간을 짧게</li>
+        <li>04 완벽 봉합 — 회복까지 생각한 마무리</li>
+        <li>05 완전 무통 — 통증 없이 지낼 수 있도록</li>
+      </ul>
+    </div>
+
+    <figure class="reveal surgery-fig" id="surgery" style="margin-top:36px">
+      <div class="surgery-video">
+        <video id="surgeryVideo" autoplay muted loop playsinline webkit-playsinline controls preload="metadata"
+               poster="assets/img/open-surgery-room.jpg" width="1280" height="720"
+               aria-label="굿모닝펫동물병원 오픈 수술실 실제 영상 — 유리창 밖 보호자 자리, 무영등·수술 현미경·마취 모니터, 집도 장면">
+          <source src="assets/video/open-surgery.mp4" type="video/mp4">
+          영상을 재생할 수 없는 브라우저입니다. <a href="assets/video/open-surgery.mp4">수술실 영상 파일 열기</a>
+        </video>
+        <span class="badge" style="position:absolute;left:16px;top:16px;background:rgba(38,33,29,.82);color:#F3EDE4;font-size:12px;font-weight:700;border-radius:999px;padding:7px 14px;letter-spacing:.06em;pointer-events:none">실제 수술실 · 영상</span>
+      </div>
+      <figcaption style="margin-top:14px;font-size:13px;color:var(--muted)">수술실을 유리창으로 열어 두어, 보호자님이 수술 과정을 지켜보실 수 있습니다. 공개 여부는 보호자님이 결정하십니다. 영상과 사진은 모두 유리창 너머에서 촬영한 실제 오픈 수술실입니다. (13초 · 무음 반복 재생, 소리는 없습니다)</figcaption>
     </figure>
 
-    <figure class="video-block reveal">
-      <div class="video-frame">
+    <div class="reveal" style="margin-top:22px">
+      <p class="kicker" style="margin-bottom:6px">오픈 수술실 공개 자료</p>
+      <p style="font-size:13.5px;color:var(--muted);margin:0">보호자가 서는 자리, 유리창 너머 집도 장면, 마취 모니터까지 — 같은 수술실을 각도만 바꾸어 찍은 실제 사진입니다. 누르면 크게 볼 수 있습니다.</p>
+      <div class="surg-gallery">
+        <button class="sg-item" type="button" data-full="assets/img/surgery/outside.jpg" data-cap="유리창 밖에서 본 오픈 수술실 — 보호자님이 서는 자리">
+          <span class="sg-zoom" aria-hidden="true">+</span>
+          <img src="assets/img/surgery/outside-640.jpg" width="640" height="480" loading="lazy" decoding="async"
+               alt="복도에서 유리창 너머로 본 굿모닝펫 오픈 수술실 — ‘최첨단 오픈 수술실 OPERATION ROOM’ 표지와 집도 중인 모습">
+          <span class="sg-cap">창 밖에서 본 수술실</span>
+        </button>
+        <button class="sg-item" type="button" data-full="assets/img/surgery/inside-wide.jpg" data-cap="유리창 너머 집도 장면 — 무영등·수술 현미경·마취 모니터">
+          <span class="sg-zoom" aria-hidden="true">+</span>
+          <img src="assets/img/surgery/inside-wide-640.jpg" width="640" height="480" loading="lazy" decoding="async"
+               alt="수술대와 무영등, 수술 현미경, 마취 모니터가 보이는 오픈 수술실 집도 장면">
+          <span class="sg-cap">집도 중 — 무영등·현미경</span>
+        </button>
+        <button class="sg-item" type="button" data-full="assets/img/surgery/close.jpg" data-cap="마취 모니터와 집도 손 — 유리창 너머에서 촬영">
+          <span class="sg-zoom" aria-hidden="true">+</span>
+          <img src="assets/img/surgery/close-640.jpg" width="640" height="480" loading="lazy" decoding="async"
+               alt="마취 모니터 수치와 수술 기구, 집도 중인 장봉환 대표원장의 모습을 가까이서 본 오픈 수술실">
+          <span class="sg-cap">마취 모니터·집도 손</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="video-card reveal">
+      <div class="vc-frame">
         <video id="introVideo" controls preload="none" playsinline poster="assets/img/video-poster.jpg" width="720" height="1280">
           <source src="assets/img/hospital-intro.mp4" type="video/mp4">
           영상을 재생할 수 없는 브라우저입니다. <a href="assets/img/hospital-intro.mp4">영상 파일 열기</a>
         </video>
       </div>
-      <div class="video-cap">
+      <div class="vc-copy">
         <span class="vc-tag">병원 소개 영상 · 29초</span>
         <h3 class="vc-title">숫자는 자랑이 아니라<br>경험의 깊이입니다.</h3>
-        <p style="margin:0">2003년 분당의 작은 1인 동물병원에서 시작한 시간이 지금도 이어지고 있습니다. 숫자는 자랑이 아니라, 아이를 끝까지 보겠다는 약속의 깊이입니다.</p>
+        <p class="vc-lede">2003년 분당의 작은 1인 동물병원에서 시작한 시간이 지금도 이어지고 있습니다. 숫자는 자랑이 아니라, 아이를 끝까지 보겠다는 약속의 깊이입니다.</p>
         <ul class="vc-stats">
-          <li><strong>21,425</strong>건 수술</li>
-          <li><strong>19,617</strong>건 건강검진</li>
-          <li><strong>23</strong>년 한 자리</li>
+          <li><strong>23</strong><small>년</small><span>한 자리 · 2003년 개원</span></li>
+          <li><strong>21,425</strong><small>건</small><span>원장님이 직접 집도한 수술</span></li>
+          <li><strong>19,617</strong><small>건</small><span>원내에서 직접 한 건강검진</span></li>
         </ul>
       </div>
+    </div>
+
+    <figure class="visit-photo reveal">
+      <div class="vp-frame">
+        <img src="assets/img/hospital-front.jpg" width="1200" height="709" loading="lazy" decoding="async"
+             alt="굿모닝펫동물병원 병원 앞에서 중국 루이첸 동물병원 방문단 35명과 함께 찍은 단체 사진">
+      </div>
+      <figcaption>2026년 9월, 중국 루이첸 동물병원 수의사 35명이 병원을 찾았습니다.</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="section team" id="team">
+<!-- ───────── 한 아이를, 끝까지 한 사람이 (평생 주치의 · 케어 시스템) ───────── -->
+<section class="sec" id="team">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="eyebrow">02 — 작은 팀, 빈틈없는 하루</p>
-      <h2 class="sec-title">사람은 셋,<br>일은 그물망으로.</h2>
-      <p class="sec-lede">원장 1명, 근무자 2명. 진료는 주 2.5일. 이 작은 팀이 23년째 빈틈없이 돌아가는 이유는, 일하는 방식을 종이와 기억이 아니라 <strong>서로 맞물린 26칸의 그물망</strong>으로 만들어 두었기 때문입니다.</p>
+      <p class="kicker">02 — 평생 주치의, 빈틈없는 케어</p>
+      <h2 class="sec-title">한 아이를,<br>끝까지 한 사람이.</h2>
+      <p class="sec-lede">처음 진료부터 검사·수술, 퇴원 후 경과 확인까지 장봉환 대표원장이 직접 봅니다. 그 진료가 중간에 끊기지 않도록, 진료검사·원무 전담 팀과 26가지 전산 기록이 앞뒤를 빈틈없이 이어 줍니다.</p>
     </header>
 
-    <div class="stat-cards reveal">
-      <div class="stat-card">
-        <p class="sc-num">1</p>
-        <p class="sc-label">수의사</p>
-        <p class="sc-desc">장봉환 대표원장이 진료와 수술을 직접 봅니다.</p>
+    <div class="team-grid team-grid--two reveal">
+      <div class="team-card">
+        <p class="t-num">1</p>
+        <h3>평생 주치의 직접 케어</h3>
+        <p>장봉환 대표원장이 내원 전 기록 확인부터 진료·수술, 퇴원 후 경과까지 중간에 주치의가 바뀌지 않고 끝까지 직접 봅니다.</p>
       </div>
-      <div class="stat-card">
-        <p class="sc-num">2</p>
-        <p class="sc-label">근무자</p>
-        <p class="sc-desc">진료검사과 1명, 원무과 1명. 두 사람이 접수부터 안내까지 이어받습니다.</p>
-      </div>
-      <div class="stat-card">
-        <p class="sc-num">2.5</p>
-        <p class="sc-label">일 진료</p>
-        <p class="sc-desc">월·화·수 진료. 목요일은 연구와 정리, 남은 날은 배움에 씁니다.</p>
+      <div class="team-card">
+        <p class="t-num">2</p>
+        <h3>빈틈없이 이어지는 케어 시스템</h3>
+        <p>진료검사·원무 전담 팀과 26가지 디지털 기록이 원장님의 진료를 앞뒤로 받쳐, 작은 변화도 놓치지 않고 이어 갑니다.</p>
       </div>
     </div>
 
-    <div class="flow reveal">
-      <p class="flow-title">한 번의 방문을 오래 이어 주는 다섯 칸</p>
+    <div class="reveal">
+      <p class="kicker">한 번의 방문을 오래 이어 주는 다섯 칸</p>
       <ol class="flow-line">
-        <li><span class="fc">GVN</span><strong>진료 신청</strong><em>증상과 희망일을 남기면 확인 문구까지</em></li>
-        <li><span class="fc">GHN</span><strong>건강관리표</strong><em>내원 전에 적어 오면 진료가 빨라집니다</em></li>
+        <li class="is-link">
+          <a class="fl-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener" aria-label="진료 신청 — 진료 신청서(구글 폼)를 새 창에서 열기">
+            <span class="fc">GVN</span><strong>진료 신청</strong><em>증상과 희망일을 남기면 확인 문구까지</em>
+            <span class="fl-go">진료 신청 바로가기 <span class="arr" aria-hidden="true">→</span></span>
+          </a>
+        </li>
+        <li><span class="fc">GHN</span><strong>건강관리표</strong><em>내원 전에 적어 오면 진료가 빨라집니다</em>
+          <span class="fl-note">신규 접수가 완료되면 열립니다</span></li>
         <li><span class="fc">GCN</span><strong>진료보드</strong><em>오늘 누가 왜 오는지 한눈에</em></li>
         <li><span class="fc">GTN</span><strong>진료 코멘트</strong><em>진료 후 소견을 카톡으로</em></li>
         <li><span class="fc">GSN</span><strong>재구매·재고</strong><em>다음 방문까지 끊기지 않게</em></li>
       </ol>
-      <p class="flow-note">이 다섯 칸이 병원 일의 뼈대입니다. 한 칸이 비면 그물이 풀리기에, 서로를 연결해 두었습니다.</p>
     </div>
 
-    <div class="editorial-pair reveal">
-      <figure class="pair-figure">
-        <img src="assets/img/lecture.jpg" alt="중국 루이첸 동물병원 방문단에게 병원 운영 시스템을 설명하는 모습" width="1000" height="613" loading="lazy">
-        <figcaption>운영 시스템을 다른 병원에 소개하는 자리 — 2026년 중국 루이첸 방문단 연수</figcaption>
-      </figure>
-      <div class="pair-copy">
-        <p class="quote">“직원도 편하고, 보호자도 편하고, 병원에도 좋은.”</p>
-        <p>좋은 시스템은 한 사람이 없으면 무너지는 구조가 아니라, 누가 쉬어도 돌아가는 구조라고 믿습니다. 그래서 굿모닝펫은 병원이 커지는 대신 <strong>일이 흐르는 길</strong>을 넓혀 왔습니다.</p>
-        <p>그 결과가 진료 신청부터 건강관리표, 진료보드, 코멘트, 재구매까지 이어지는 다섯 칸의 흐름입니다.</p>
+    <div class="reveal">
+      <p class="kicker" style="margin-top:56px">G-시리즈 A~Z · 26칸이 서로를 연결한 그물망</p>
+      <ol class="netmap" aria-label="G-시리즈 26종 목록">
+        <li><span class="nm-letter">A</span><span class="nm-role">사입·정산</span></li>
+        <li><span class="nm-letter">B</span><span class="nm-role">미용</span></li>
+        <li><span class="nm-letter">C</span><span class="nm-role">진료보드</span></li>
+        <li><span class="nm-letter">D</span><span class="nm-role">검사 해설</span></li>
+        <li><span class="nm-letter">E</span><span class="nm-role">참관·교육</span></li>
+        <li><span class="nm-letter">F</span><span class="nm-role">사료·급여</span></li>
+        <li><span class="nm-letter">G</span><span class="nm-role">이용 가이드</span></li>
+        <li class="is-key"><span class="nm-letter">H</span><span class="nm-role">건강관리표</span><span class="nm-note">신규 접수 후 열림</span></li>
+        <li><span class="nm-letter">I</span><span class="nm-role">질문 수첩</span></li>
+        <li><span class="nm-letter">J</span><span class="nm-role">생일 카드</span></li>
+        <li><span class="nm-letter">K</span><span class="nm-role">처방 해설</span></li>
+        <li><span class="nm-letter">L</span><span class="nm-role">검사실</span></li>
+        <li><span class="nm-letter">M</span><span class="nm-role">매뉴얼</span></li>
+        <li><span class="nm-letter">N</span><span class="nm-role">자동화</span></li>
+        <li><span class="nm-letter">O</span><span class="nm-role">개원 스토리</span></li>
+        <li><span class="nm-letter">P</span><span class="nm-role">포지션</span></li>
+        <li><span class="nm-letter">Q</span><span class="nm-role">보고 퀴즈</span></li>
+        <li><span class="nm-letter">R</span><span class="nm-role">채용</span></li>
+        <li><span class="nm-letter">S</span><span class="nm-role">재고·재구매</span></li>
+        <li><span class="nm-letter">T</span><span class="nm-role">카톡 안내</span></li>
+        <li><span class="nm-letter">U</span><span class="nm-role">응급 대처</span></li>
+        <li class="is-live"><a class="nm-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener" aria-label="V 진료 신청 — 진료 신청서를 새 창에서 열기"><span class="nm-go" aria-hidden="true">↗</span><span class="nm-letter">V</span><span class="nm-role">진료 신청</span></a></li>
+        <li><span class="nm-letter">W</span><span class="nm-role">체중·만성질환</span></li>
+        <li><span class="nm-letter">X</span><span class="nm-role">미내원 관리</span></li>
+        <li><span class="nm-letter">Y</span><span class="nm-role">백신·검진</span></li>
+        <li><span class="nm-letter">Z</span><span class="nm-role">마감·청소</span></li>
+      </ol>
+      <p class="net-note">위 26칸은 병원 안에서 이렇게 쓰이고 있습니다 — <strong>V(진료 신청)</strong> 칸을 누르면 진료 신청서(구글 폼)가 새 창에서 열리고, <strong>H(건강관리표)</strong>는 신규 접수가 완료되면 보내드리는 링크입니다.</p>
+      <p class="net-note">이 26칸과 운영 방식을 만든 사람 — <a href="mentor.html">유희진 진심경영멘토 소개 →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 보호자와의 소통 ───────── -->
+<section class="sec sec-alt" id="comm">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">보호자와의 소통</p>
+      <h2 class="sec-title">진료가 끝나도,<br>돌아간 뒤에도 이어집니다</h2>
+      <p class="sec-lede">굿모닝펫은 보호자 후기를 모으지 않습니다. 대신 진료가 끝난 뒤에도 아이의 기록과 소통이 이어지도록, 이 네 가지를 23년째 지키고 있습니다.</p>
+    </header>
+    <div class="comm-grid reveal">
+      <div class="comm-card">
+        <span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></span>
+        <h3>진료 후 카톡 소견</h3>
+        <p>검사 결과(PDF)·영상 사진·진료 소견과 주의사항을 카카오톡으로 보내드립니다.</p>
+      </div>
+      <div class="comm-card">
+        <span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h5M10 16.5h5"/></svg></span>
+        <h3>건강관리표 GHN</h3>
+        <p>내원 전날 링크를 카톡으로 보내드립니다. 미리 적어 오시면 증상 설명이 빨라집니다.</p>
+      </div>
+      <div class="comm-card">
+        <span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 2v2M17 2v2M3.5 9h17M5 5h14a1.5 1.5 0 0 1 1.5 1.5v13A1.5 1.5 0 0 1 19 21H5a1.5 1.5 0 0 1-1.5-1.5v-13A1.5 1.5 0 0 1 5 5Z"/></svg></span>
+        <h3>정기 예약 · 생일 카드</h3>
+        <p>꾸준히 다니는 아이는 1년치 정기 예약(얼리버드)을 잡고, 아이 생달에는 생일 카드를 챙깁니다.</p>
+      </div>
+      <div class="comm-card">
+        <span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg></span>
+        <h3>경과까지 같은 사람이</h3>
+        <p>좋아진 뒤에도 재발 신호를 함께 살핍니다. 담당이 바뀌지 않으니 기록이 다음 진료까지 이어집니다.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section gseries" id="gseries">
+<!-- ───────── FMT · 장 케어 ───────── -->
+<section class="sec" id="fmt">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="eyebrow">03 — G-시리즈 A~Z</p>
-      <h2 class="sec-title">26칸이 서로를<br>연결한 그물망</h2>
-      <p class="sec-lede">진료·안내·재방문을 하나로 잇는 굿모닝펫의 운영 시스템입니다. A부터 Z까지 26칸이 각자 맡은 자리에 놓여, 한 칸이 비면 다음 칸이 받아 냅니다. 아래 26칸은 병원 안에서 이렇게 쓰인다는 것을 보여드리는 안내입니다.</p>
+      <p class="kicker">대표 치료 · FMT (분변 미생물 이식)</p>
+      <h2 class="sec-title">무너진 장내 균형을<br>건강한 장내 미생물로 되찾도록 돕습니다</h2>
+      <p class="sec-lede">분변 미생물 이식(FMT)은 장내 환경이 무너진 아이에게 유익균이 풍부한 건강한 공여견의 분변을 이식해 장내 균형을 회복하도록 돕는 치료입니다. 만성 설사·구토가 이어질 때 검토합니다.</p>
     </header>
 
-    <ol class="netmap reveal" aria-label="G-시리즈 26종 목록">
-      <li><span class="nm-letter">A</span><span class="nm-role">사입·정산</span></li>
-      <li><span class="nm-letter">B</span><span class="nm-role">미용</span></li>
-      <li><span class="nm-letter">C</span><span class="nm-role">진료보드</span></li>
-      <li><span class="nm-letter">D</span><span class="nm-role">검사 해설</span></li>
-      <li><span class="nm-letter">E</span><span class="nm-role">참관·교육</span></li>
-      <li><span class="nm-letter">F</span><span class="nm-role">사료·급여</span></li>
-      <li><span class="nm-letter">G</span><span class="nm-role">이용 가이드</span></li>
-      <li class="is-key"><span class="nm-letter">H</span><span class="nm-role">건강관리표</span></li>
-      <li><span class="nm-letter">I</span><span class="nm-role">질문 수첩</span></li>
-      <li><span class="nm-letter">J</span><span class="nm-role">생일 카드</span></li>
-      <li><span class="nm-letter">K</span><span class="nm-role">처방 해설</span></li>
-      <li><span class="nm-letter">L</span><span class="nm-role">검사실</span></li>
-      <li><span class="nm-letter">M</span><span class="nm-role">매뉴얼</span></li>
-      <li><span class="nm-letter">N</span><span class="nm-role">자동화</span></li>
-      <li><span class="nm-letter">O</span><span class="nm-role">개원 스토리</span></li>
-      <li><span class="nm-letter">P</span><span class="nm-role">포지션·일보고</span></li>
-      <li><span class="nm-letter">Q</span><span class="nm-role">보고 퀴즈</span></li>
-      <li><span class="nm-letter">R</span><span class="nm-role">채용</span></li>
-      <li><span class="nm-letter">S</span><span class="nm-role">재고·재구매</span></li>
-      <li><span class="nm-letter">T</span><span class="nm-role">카톡 안내</span></li>
-      <li><span class="nm-letter">U</span><span class="nm-role">응급 대처</span></li>
-      <li class="is-live"><a class="nm-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener" aria-label="V 진료 신청 — 진료 신청서 열기"><span class="nm-go" aria-hidden="true">↗</span><span class="nm-letter">V</span><span class="nm-role">진료 신청</span></a></li>
-      <li><span class="nm-letter">W</span><span class="nm-role">체중·만성질환</span></li>
-      <li><span class="nm-letter">X</span><span class="nm-role">미내원 관리</span></li>
-      <li><span class="nm-letter">Y</span><span class="nm-role">백신·검진</span></li>
-      <li><span class="nm-letter">Z</span><span class="nm-role">마감·청소</span></li>
-    </ol>
-    <p class="net-note reveal">위 26칸은 병원 안에서 이렇게 쓰이고 있습니다 — <a class="net-note-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener">V(진료 신청)</a> 칸을 누르면 진료 신청서로 바로 이동합니다.</p>
-    <p class="net-note reveal" style="border-top:none;padding-top:6px;">이 26칸과 운영 방식을 만든 사람 — <a class="net-note-link" href="mentor.html">유희진 진심경영멘토 소개 →</a></p>
+    <div class="fmt-wrap">
+      <ol class="fmt-steps reveal" aria-label="FMT 네 단계">
+        <li>
+          <div><strong>건강한 공여견</strong><em>건강 상태와 감염 검사를 확인한 공여견을 고르고, 분변을 채취합니다.</em></div>
+        </li>
+        <li>
+          <div><strong>정제</strong><em>채취한 분변을 걸러 정제합니다. 장에 투여할 수 있도록 준비합니다.</em></div>
+        </li>
+        <li>
+          <div><strong>장에 투여</strong><em>아이의 장에 투여합니다. 투여 방법은 아이 상태에 맞춰 정합니다.</em></div>
+        </li>
+        <li>
+          <div><strong>장내 균형 회복</strong><em>유익균이 장에 자리 잡도록 돕습니다. 이후 장 상태의 변화를 살핍니다.</em></div>
+        </li>
+      </ol>
 
+      <aside class="fmt-facts reveal">
+        <p class="ff-kicker">숫자로 보는 굿모닝펫</p>
+        <div class="ff-grid">
+          <div>
+            <p class="f-big">356<small>건</small></p>
+            <p class="f-cap">누적 FMT 진료 이력</p>
+          </div>
+          <div>
+            <p class="f-big">476<small>마리</small></p>
+            <p class="f-cap">단골 주치의 (전체 44.5%)</p>
+          </div>
+          <div>
+            <p class="f-big">1,069<small>마리</small></p>
+            <p class="f-cap">등록 환자</p>
+          </div>
+          <div>
+            <p class="f-big">23<small>년</small></p>
+            <p class="f-cap">2003년 개원 이후 같은 자리</p>
+          </div>
+          <div>
+            <p class="f-big">19,617<small>건</small></p>
+            <p class="f-cap">원내에서 직접 한 건강검진</p>
+          </div>
+          <div>
+            <p class="f-big">42<small>명</small></p>
+            <p class="f-cap">2024~2026 무료 참관</p>
+          </div>
+        </div>
+        <hr>
+        <p class="ff-ratio">전체 환자의 <b>33.3%</b>가 FMT 이력이 있고, <b>44.5%</b>가 다시 오는 단골입니다. 참관은 동물병원 <b>15곳</b>·수의대 <b>3곳</b>에서 왔습니다.</p>
+        <p>소형 노령견과 만성 장 질환 아이들이 멀리서도 다시 찾아오는 이유는, 한 번 진료로 끝내지 않고 장 상태를 오래 함께 지켜보기 때문입니다.</p>
+        <span class="ff-asof">2026년 12월 기준 · 원내 전산 기록</span>
+      </aside>
+    </div>
   </div>
 </section>
 
-<section class="section care" id="care">
+<!-- ───────── 줄기세포 케어 ───────── -->
+<section class="sec" id="stem" style="border-top:1px solid var(--line)">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="eyebrow">04 — 진료 안내</p>
-      <h2 class="sec-title">오시기 전에<br>이것만 확인하세요</h2>
-      <p class="sec-lede">진료는 월·화·수. 오전 9시부터 12시까지는 진료와 검진을, 오후 2시부터는 수술을 합니다. 수요일 오후는 휴진입니다. 당일 접수는 선착순이라 일찍 마감될 수 있으니, 내원 전에 카카오톡으로 먼저 물어봐 주세요.</p>
+      <p class="kicker">대표 치료 · 줄기세포</p>
+      <h2 class="sec-title">노령견·만성질환 아이의<br>줄기세포 치료도 함께 봅니다</h2>
+      <p class="sec-lede">줄기세포·엑소좀 처치는 노령견과 만성질환 아이의 관리에 함께 씁니다. 처치와 재검·경과 관리를 같은 원장님이 이어서 보되, 적용 여부와 방법은 검사 결과를 보고 정합니다.</p>
     </header>
+
+    <aside class="fmt-facts stem-facts reveal">
+      <p class="ff-kicker">숫자로 보는 굿모닝펫</p>
+      <div class="ff-grid">
+        <div>
+          <p class="f-big">268<small>건</small></p>
+          <p class="f-cap">누적 줄기세포·엑소좀 처치<br>튼튼프로그램·수액·주사 포함</p>
+        </div>
+        <div>
+          <p class="f-big">105<small>마리</small></p>
+          <p class="f-cap">실제 치료받은 아이들</p>
+        </div>
+        <div>
+          <p class="f-big">43.8<small>%</small></p>
+          <p class="f-cap">2회 이상 반복·경과 치료 (46마리)</p>
+        </div>
+        <div>
+          <p class="f-big">23<small>년</small></p>
+          <p class="f-cap">같은 원장님이 처음부터 경과까지</p>
+        </div>
+      </div>
+      <hr>
+      <p class="ff-ratio">치료받은 105마리 중 <b>46마리(43.8%)</b>는 첫 처치 뒤에도 같은 원장님과 경과를 보며 <b>2회 이상</b> 이어 갔습니다.</p>
+      <p>줄기세포·엑소좀 처치는 한 번으로 끝내지 않고, 재검과 경과 관리를 같은 원장님이 이어서 봅니다.</p>
+      <span class="ff-asof">2024.12 ~ 2026.11 원내 전산 기록 기준 · 고유 방문일 225회 · 최근 한 달(11/2~12/3) 튼튼수액·튼튼주사 영수증 9건 별도 확인</span>
+    </aside>
+
+    <div class="stem-grid reveal">
+      <article class="stem-card">
+        <span class="tag">어떤 아이에게</span>
+        <h3>노령견 · 만성질환</h3>
+        <p>관절이 불편한 노령견, 신장·피부·만성 염증을 관리 중인 아이에게 진료 후 상담으로 줄기세포 치료 적용 여부를 정합니다.</p>
+      </article>
+      <article class="stem-card">
+        <span class="tag">어떻게 이어가나</span>
+        <h3>처치와 재검을 같은 원장님이</h3>
+        <p>줄기세포·엑소좀 처치는 보통 주 1회씩 한 달 정도 이어가고, 반응은 1~2달 뒤 재검에서 수치와 함께 확인합니다.</p>
+      </article>
+      <article class="stem-card">
+        <span class="tag">무엇과 함께</span>
+        <h3>뚜아검진 · FMT와 함께</h3>
+        <p>뚜아검진으로 바뀐 수치를 확인하고, 장내 균형이 무너진 아이는 FMT와 함께 봅니다. 아이 상태에 따라 순서를 정합니다.</p>
+      </article>
+    </div>
+
+    <p class="stem-note reveal">
+      <strong>안내.</strong> 줄기세포 치료는 아이의 나이·체중·검사 결과에 따라 적용 방법과 기간이 달라집니다. 같은 진단이라도 반응은 아이마다 다르며, 완치를 보장하는 치료가 아닙니다. 진료 후 장봉환 대표원장이 직접 상담해 정하고, 비용과 일정도 그 자리에서 안내드립니다.
+    </p>
+  </div>
+</section>
+
+<!-- ───────── 치과정밀케어센터 ───────── -->
+<section class="sec" id="dental" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">대표 진료 · 치과정밀케어센터</p>
+      <h2 class="sec-title">잇몸선 아래 치석까지,<br>마취가 필요한 날도 안전하게</h2>
+      <p class="sec-lede">스케일링의 핵심은 눈에 보이는 치석이 아니라, 잇몸선 아래에 붙은 치태와 치석입니다. 아이가 의식이 있으면 손댈 수 없는 자리라 굿모닝펫은 전신마취 아래에서 전악 치과 방사선으로 숨은 병변을 먼저 확인하고, 스케일링·폴리싱·불소도포를 한 번에 이어 갑니다. 필요하면 그 자리에서 발치와 치주 치료까지 마칩니다.</p>
+    </header>
+
+    <ol class="dental-flow reveal" aria-label="스케일링 진행 순서">
+      <li><b>전신마취</b><em>건강 상태를 확인하고 마취</em></li>
+      <li><b>치과 방사선</b><em>CT·X-RAY로 숨은 병변 확인</em></li>
+      <li><b>스케일링</b><em>잇몸선 아래 치태·치석 제거</em></li>
+      <li><b>폴리싱</b><em>치아 표면을 매끈하게</em></li>
+      <li><b>불소도포</b><em>pH 조절·표면 회복</em></li>
+    </ol>
+
+    <div class="dental-grid reveal">
+      <article class="dental-card">
+        <span class="tag">진단</span>
+        <h3>마취한 김에, 구강 전체를 봅니다</h3>
+        <p>전신마취를 한 뒤에는 스케일링만 하지 않습니다. 치과 방사선(CT·X-RAY)으로 치아뿌리와 잇몸뼈에 숨은 병변이 없는지 먼저 확인하고, 턱뼈가 얇은 아이는 발치 전에 위험을 미리 안내드립니다.</p>
+      </article>
+      <article class="dental-card">
+        <span class="tag">처치</span>
+        <h3>스케일링 · 폴리싱 · 불소를 한 번에</h3>
+        <p>초음파·핸드 스케일러로 잇몸선 아래 치태와 치석을 제거한 뒤 폴리싱으로 표면을 다듬고, 불소 코팅으로 마무리합니다. 마취는 그 한 번으로 끝냅니다.</p>
+      </article>
+      <article class="dental-card">
+        <span class="tag">안전</span>
+        <h3>1마리 1멸균 · 원장님 직접</h3>
+        <p>치과 처치에 쓰는 기구는 일회용이거나 아이마다 새로 멸균해 사용합니다. 마취 전에는 뚜아검진 혈액검사로 위험을 확인하고 용량·시간을 아이에 맞춰 정합니다. 진단부터 처치까지 장봉환 대표원장이 직접 봅니다.</p>
+      </article>
+    </div>
+
+    <aside class="fmt-facts dental-facts reveal">
+      <p class="ff-kicker">숫자로 보는 굿모닝펫 치과</p>
+      <div class="ff-grid">
+        <div>
+          <p class="f-big">5,809<small>건</small></p>
+          <p class="f-cap">누적 치과수술<br>2024.10.31 기준</p>
+        </div>
+        <div>
+          <p class="f-big">88<small>건</small></p>
+          <p class="f-cap">최근 한 달 치과 처치·검사<br>(57마리 · 결제 55건)</p>
+        </div>
+        <div>
+          <p class="f-big">46<small>건</small></p>
+          <p class="f-cap">불소도포 · 2달에 한 번<br>구강관리 (46마리)</p>
+        </div>
+        <div>
+          <p class="f-big">43<small>건</small></p>
+          <p class="f-cap">치과정밀 연간 케어<br>(42마리)</p>
+        </div>
+      </div>
+      <hr>
+      <p class="ff-ratio">최근 한 달 치과 처치·검사 <b>88건</b> 가운데 불소도포 <b>46건(52.3%)</b>, 치주염 검사 <b>18건</b>, 폴리싱 <b>6건</b>, 치과 방사선 <b>6건</b>, 스케일링 <b>5건</b>, 발치 <b>5건(치아 13개)</b>이었습니다. 검사로 상태를 확인하고, 그날 필요한 처치만 이어서 합니다.</p>
+      <p>정기 구강관리는 2달에 한 번 불소도포로 이어 가고, 1년에 한 번은 치과정밀 케어로 구강 상태를 다시 확인합니다. 스케일링 주기는 1~2년에 한 번, 치아 관리가 어려운 아이는 6~8개월에 한 번을 기준으로 상담해 정합니다.</p>
+      <span class="ff-asof">2026.11.02~12.02 원내 수납 전산(품목별 매출 상세) · 치과정밀 케어 2025.09~2026.09 판매 전산 · 누적 치과수술은 2024.10.31 펫메이트 병원 안내 기준</span>
+    </aside>
+
+    <div class="dental-links reveal">
+      <p><strong>그림으로 보는 치과 안내.</strong> 스케일링 5단계와 마취가 필요한 이유, 스케일링 뒤 칫솔질 방법과 적정 주기를 펫메이트 병원 안내에 정리해 두었습니다. 수술 전 준비와 주의사항은 <a href="http://good.pet-mate.net/op/" target="_blank" rel="noopener" style="color:var(--brown);font-weight:700">수술 가이드</a>에서 이어집니다.</p>
+      <a class="btn btn-sm btn-ghost" href="http://good.pet-mate.net/op5/" target="_blank" rel="noopener">펫메이트 치과 안내 보기 →</a>
+    </div>
+
+    <div class="dental-meds reveal">
+      <p class="kicker">치과 처치 · 수술 후</p>
+      <h3>약과 집에서의 관리</h3>
+      <ul class="dm-list">
+        <li><b>복용 약</b><span>진통소염제는 식후 30분 · [조제약] 오랄리스(구강 관리)·밸런스(면역·장 회복)는 안내대로 급여</span></li>
+        <li><b>치아 관리</b><span>덴탈벡스 매일 · 인터페론 3일 1회(실온) · 덴탈필름 1주 뒤부터 3일분</span></li>
+        <li><b>마취 후</b><span>눈 젖음(액상 겔) · 1~2일 침·켁켁거림 · 수액 후 소변 변화는 자연스러운 회복 과정</span></li>
+      </ul>
+      <a class="btn btn-sm btn-ghost" href="https://m.pet-mate.net/g8uofgk7" target="_blank" rel="noopener">수술 후 상세 안내문 보기 →</a>
+    </div>
+
+    <p class="dental-note reveal">
+      <strong>안내.</strong> 치과 처치는 마취가 필요한 경우가 많아, 아이의 나이·체중·심장·신장 상태와 검사 결과에 따라 범위와 방법이 달라집니다. 잇몸과 치아뿌리에 혈관이 많아 스케일링·발치 때 출혈이 있고, 에나멜이 얇은 아이는 치석을 일부 남기는 경우도 있습니다. 발치·스케일링 여부와 비용은 방사선 확인과 진료 뒤 장봉환 대표원장이 직접 설명드리고, 그 자리에서 일정을 정합니다.
+    </p>
+  </div>
+</section>
+
+<!-- ───────── 뚜아검진센터 ───────── -->
+<section class="sec" id="care3" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">대표 검진 · 뚜아검진센터</p>
+      <h2 class="sec-title">한 번의 방문으로 몸속까지,<br>굿모닝펫 No.1 뚜아검진</h2>
+      <p class="sec-lede">뚜아검진은 떠난 반려견 ‘뚜아’의 이름을 딴 굿모닝펫의 정기 건강검진입니다. 대학병원급 원내 검사장비로 혈액검사 45종과 방사선·초음파, 소변·대변 검사를 한곳에서 하고 장봉환 대표원장이 직접 판독합니다. 아이들이 스트레스 받지 않도록, 안전하고 신속하게 검사합니다. 1년에 한 번, 우리 아이의 기준값을 만들어 두는 검진입니다.</p>
+    </header>
+
+    <ol class="dental-flow reveal" aria-label="뚜아검진 진행 순서">
+      <li><b>문진·신체검사</b><em>증상과 생활, 지난 기록부터</em></li>
+      <li><b>혈액검사 45종</b><em>원내 장비로 직접 검사</em></li>
+      <li><b>방사선·초음파</b><em>가슴·배 속 장기까지</em></li>
+      <li><b>소변·대변 검사</b><em>신장·소화기 상태 확인</em></li>
+      <li><b>원장님 판독</b><em>결과보고서·카톡 소견</em></li>
+    </ol>
+
+    <div class="dental-grid reveal">
+      <article class="dental-card">
+        <span class="tag">원내 검사</span>
+        <h3>외부 의뢰 없이, 원내에서</h3>
+        <p>혈액검사 45종과 방사선·초음파, 소변·대변 검사를 원내 검사장비로 한 번에 진행합니다. 외부 기관에 맡기지 않고, 2003년부터 진료해 온 장봉환 대표원장이 결과를 직접 판독합니다.</p>
+      </article>
+      <article class="dental-card">
+        <span class="tag">맞춤 구성</span>
+        <h3>나이와 증상에 맞춰 고릅니다</h3>
+        <p>5세 이상은 심장·당뇨·호르몬 같은 성인병 감별을 더합니다. 치과·비강·심장·비뇨기·소화기·알레르기·VDI·장내미생물·항체가 검사까지, 아이의 상태와 궁금한 부분에 맞춰 항목을 정합니다.</p>
+      </article>
+      <article class="dental-card">
+        <span class="tag">결과 · 후속 케어</span>
+        <h3>결과보고서와 소견까지</h3>
+        <p>검사 결과는 결과보고서 파일(PDF)과 카카오톡 소견·주의사항으로 안내드립니다. 검진 뒤 처방이 필요하면 원내 픽업이나 택배로 이어지고, 다음 진료에서는 지난 수치와 나란히 놓고 설명드립니다.</p>
+      </article>
+    </div>
+
+    <aside class="fmt-facts dental-facts reveal">
+      <p class="ff-kicker">숫자로 보는 뚜아검진</p>
+      <div class="ff-grid">
+        <div>
+          <p class="f-big">19,617<small>건</small></p>
+          <p class="f-cap">2003~2026 원내에서<br>직접 한 건강검진</p>
+        </div>
+        <div>
+          <p class="f-big">218<small>건</small></p>
+          <p class="f-cap">뚜아검진<br>203마리</p>
+        </div>
+        <div>
+          <p class="f-big">45<small>종</small></p>
+          <p class="f-cap">1회 혈액검사 항목<br>+ 방사선·초음파</p>
+        </div>
+        <div>
+          <p class="f-big">1<small>년</small></p>
+          <p class="f-cap">권장 검진 주기<br>같은 기준으로 다시 비교</p>
+        </div>
+      </div>
+      <hr>
+      <p class="ff-ratio">건강검진 <b>19,617건</b>은 2003년 개원부터 원내에서 직접 해 온 검진입니다. 뚜아검진은 <b>2024년 12월 이후 218건 · 203마리</b>가 받았고, 그 결과를 파일과 카톡으로 보호자님께 남겨 드립니다.</p>
+      <p>검진은 치료가 아니라 기준을 만드는 일입니다. 1년에 한 번 같은 항목으로 다시 재면, 지난해와 달라진 작은 숫자를 먼저 알아차릴 수 있습니다.</p>
+      <span class="ff-asof">2003~2026 원내 전산 기록 · 뚜아검진 2024.12 ~ 2026.12 원내 전산 기준</span>
+    </aside>
+
+    <div class="dental-links reveal">
+      <p><strong>뚜아검진 안내.</strong> 뚜아검진이 무엇을 어떻게 보는지, 검진 항목을 어떻게 고르는지 그림으로 정리해 두었습니다. 업그레이드된 뚜아검진 소개와 전체 건강검진 가이드로 이어집니다.</p>
+      <div class="care3-btns">
+        <a class="btn btn-sm btn-ghost" href="http://good.pet-mate.net/hc2/" target="_blank" rel="noopener">뚜아검진 상세 안내 보기 →</a>
+        <a class="btn btn-sm btn-ghost" href="http://good.pet-mate.net/hc/" target="_blank" rel="noopener">전체 건강검진 가이드 보기 →</a>
+      </div>
+    </div>
+
+    <p class="care3-note reveal">
+      <strong>안내.</strong> 검진 항목과 주기는 아이의 나이·체중·병력과 보호자님이 궁금한 부분에 따라 달라집니다. 같은 검진도 아이마다 필요한 범위가 다르며, 검진만으로 모든 병을 찾을 수 있는 것은 아닙니다. 항목과 비용은 진료 전에 정하고 미리 안내드리며, 결과 해석과 다음 계획은 장봉환 대표원장이 직접 설명드립니다.
+    </p>
+  </div>
+</section>
+
+<!-- ───────── 진료 안내 ───────── -->
+<section class="sec sec-alt" id="care">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">03 — 진료 안내</p>
+      <h2 class="sec-title">오시기 전에<br>이것만 확인하세요</h2>
+      <p class="sec-lede">진료는 월·화·수. 오전 9시부터 12시까지는 진료와 검진을, 오후 2시부터는 수술을 합니다. 수요일 오후는 휴진입니다. 목요일은 진료 없이 사료·약·영양제 등 물품 구매만 가능합니다.</p>
+    </header>
+
+    <aside class="nonres reveal" aria-label="비예약 대기 안내">
+      <p class="kicker">비예약 대기 안내</p>
+      <h3 class="nr-title">예약이 없어도, 비예약 대기로 진료받을 수 있습니다</h3>
+      <p class="nr-lede">월·화·수 진료일에 현장 접수로 대기하실 수 있습니다. 접수는 오전 08:30–11:00 선착순입니다.</p>
+      <div class="nr-alert">
+        <span><span><b>대기 시간은 최소 1시간 이상</b> 걸릴 수 있습니다. 예약 환자 진료와 오후 수술 사이에 순서대로 들어갑니다.</span></span>
+        <span><span>당일 예약·대기 상황에 따라 <b>조기 마감</b>될 수 있으니, 방문 전에 카카오톡 <b>goodpet</b>으로 먼저 확인해 주세요.</span></span>
+      </div>
+      <ol class="nr-grid">
+        <li><b>대상 · 운영일</b>월·화·수 진료일에 비예약 대기 접수를 받습니다. 예약이 마감됐거나 당일 내원이 필요할 때 현장에서 접수하실 수 있고, <strong>목요일은 진료 없이 물품 구매만</strong> 가능합니다.</li>
+        <li><b>진료 순서</b><strong>① 응급 ② 확정 예약 ③ 비예약 대기</strong> 순서로 진행합니다. 접수는 08:30–11:00 선착순이며, 예약 환자 진료와 오후 수술 시간 사이에 들어가 대기가 길어질 수 있습니다.</li>
+        <li><b>빠른 접수 팁</b>오시기 전이나 대기 중에 카카오톡 <strong>goodpet</strong>으로 아이 이름과 증상을 미리 남겨 주시면, 진료 준비가 한층 빨라집니다.</li>
+        <li><b>응급일 때</b>즉각적인 처치가 필요하면 대기 없이 <strong>바로 내원</strong>해 주세요. 진료가 없는 날·시간에는 차트가 연동된 <strong>서현 해마루이차진료동물병원(24시간 · 031-781-2992)</strong>에서 봅니다.</li>
+      </ol>
+    </aside>
 
     <div class="care-grid">
-      <div class="care-table reveal">
-        <div class="ct-row ct-head">
-          <span></span><span>월</span><span>화</span><span>수</span><span>목–일</span>
+      <div class="reveal">
+        <div class="ct-wrap">
+          <table class="ct-table">
+            <caption class="sr-only">요일별 운영 시간표 — 월·화·수 진료, 목요일은 진료 휴진·물품 구매만, 금·토·일 휴진</caption>
+            <colgroup>
+              <col class="c-time"><col class="c-day"><col class="c-day"><col class="c-day"><col class="c-thu"><col class="c-last">
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr-only">시간</span></th>
+                <th scope="col">월</th>
+                <th scope="col">화</th>
+                <th scope="col">수</th>
+                <th scope="col" class="ct-thu">목</th>
+                <th scope="col">금·토·일</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">09:00–12:00</th>
+                <td>진료·검진</td><td>진료·검진</td><td>진료·검진</td>
+                <td class="ct-thu" rowspan="3">
+                  <span class="ct-thu-in"><small>진료 휴진</small><b>물품 구매만</b><em>사료·약·영양제</em></span>
+                </td>
+                <td class="off">휴진</td>
+              </tr>
+              <tr>
+                <th scope="row">12:00–14:00</th>
+                <td class="dim">점심</td><td class="dim">점심</td><td class="dim">점심</td>
+                <td class="off">휴진</td>
+              </tr>
+              <tr>
+                <th scope="row">14:00–18:00</th>
+                <td>수술</td><td>수술</td><td class="off">휴진</td>
+                <td class="off">휴진</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-        <div class="ct-row">
-          <span>09:00 – 12:00</span><b>진료·검진</b><b>진료·검진</b><b>진료·검진</b><i>휴진</i>
-        </div>
-        <div class="ct-row">
-          <span>12:00 – 14:00</span><b class="dim">점심</b><b class="dim">점심</b><b class="dim">점심</b><i>휴진</i>
-        </div>
-        <div class="ct-row">
-          <span>14:00 – 18:00</span><b>수술</b><b>수술</b><i>휴진</i><i>휴진</i>
+
+        <div class="prep-strip">
+          <div class="prep-card">
+            <span>
+              <span class="pc-title">한 장 미리 적어 두면 진료가 달라집니다 · GHN 건강관리표</span>
+              <span class="pc-desc">증상·식욕·배변·복용 중인 약까지 8개 항목. 적어서 카톡이나 GHN(건강관리표)으로 보내 주시면 접수 때 함께 확인합니다.</span>
+            </span>
+            <span class="pc-lock">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.2"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/></svg>
+              <span>신규 접수가 완료되면 열립니다 <small>· 접수 완료 시 카톡으로 링크를 보내드립니다</small></span>
+            </span>
+          </div>
         </div>
       </div>
 
-      <div class="care-notes reveal">
-        <div class="note-card">
-          <p class="nc-tag">당일 접수 (비대기)</p>
-          <p><strong>오전 08:30 – 11:00</strong> 선착순. 수술·진료 상황에 따라 일찍 마감될 수 있으니, 오시기 전에 카톡으로 가능한지 먼저 확인해 주세요.</p>
-        </div>
-        <div class="note-card">
-          <p class="nc-tag">진료 순서</p>
-          <p><strong>① 응급 ② 확정 예약 ③ 당일 비대기</strong>. 예약 없이 오시면 진료가 어려울 수 있습니다.</p>
-        </div>
+      <div class="note-cards reveal">
         <div class="note-card">
           <p class="nc-tag">휴진 안내</p>
-          <p>수요일 오후와 목·금·토·일·공휴일은 휴진입니다. 목요일은 연구일, 금요일은 분야별 전문병원 탐방, 토요일은 국제 소동물 외과 인증 과정 이수로 자리를 비웁니다.</p>
+          <p>수요일 오후와 목·금·토·일·공휴일은 진료를 하지 않습니다. 금요일은 분야별 전문병원 탐방, 토요일은 국제 소동물 외과 인증 과정 이수로 자리를 비웁니다.</p>
+        </div>
+        <div class="note-card">
+          <p class="nc-tag">목요일 · 물품 구매</p>
+          <p><strong>목요일은 진료 없이 사료·약·영양제 등 물품 구매만</strong> 가능합니다. 재고와 준비 상황을 확인해 드리니, 오시기 전에 카카오톡으로 먼저 알려 주세요.</p>
         </div>
         <div class="note-card">
           <p class="nc-tag">응급일 때</p>
           <p>생명이 위급하면 <strong>바로 내원</strong>해 주세요. 진료가 없는 날은 차트가 연동된 <strong>서현 해마루이차진료동물병원(031-781-2992)</strong>에서 봅니다.</p>
         </div>
         <div class="note-card">
-          <p class="nc-tag">처방약·용품 픽업</p>
-        <p>진료 시간 외에는 사전에 안내·준비된 처방약과 키오스크에 비치된 일부 품목에 한해 건물 외부 키오스크에서 <strong>365일 24시간</strong> 받으실 수 있습니다. 모든 제품이 상시 비치되어 있지는 않으니, 방문 전에 카카오톡으로 먼저 재고·준비 여부를 확인해 주세요.</p>
+          <p class="nc-tag">무인 키오스크 · 365일 24시간</p>
+          <p>진료 시간과 상관없이 <strong>건물 외부 무인 키오스크는 365일 24시간</strong> 열려 있습니다. 사전에 안내·준비된 처방약과 키오스크에 비치된 일부 용품은 언제든 받으실 수 있습니다. 모든 제품이 상시 비치되어 있지는 않으니, 방문 전에 카카오톡으로 먼저 확인해 주세요.</p>
         </div>
         <div class="note-card">
-          <p class="nc-tag">진료 중 전화</p>
-          <p>진료 중에는 전화 연결이 어려울 수 있습니다. 카카오톡에 <strong>‘전화 필요’</strong>라고 남겨 주시면 확인 후 연락드립니다.</p>
+          <p class="nc-tag">줄기세포 · 엑소좀</p>
+          <p>노령견·만성질환 아이의 줄기세포·엑소좀 처치는 <strong>진료와 상담 후</strong> 진행합니다. 처치 일정과 비용은 검사 결과를 보고 안내드립니다.</p>
         </div>
       </div>
     </div>
-  </div>
-</section>
 
-<section class="section prep" id="visit-prep">
-  <div class="wrap">
-    <header class="sec-head reveal">
-      <p class="eyebrow">05 — 내원 전 준비</p>
-      <h2 class="sec-title">한 장 미리 적어 두면<br>진료가 달라집니다</h2>
-      <p class="sec-lede">증상을 말로 설명하기 어려운 날이 많습니다. 건강관리표를 미리 적어 오시면 무엇을 물어야 할지 정리된 채로 진료를 시작할 수 있습니다.</p>
-    </header>
-
-    <div class="prep-grid">
-      <a class="prep-card prep-main reveal" href="https://t01051327575-bit.github.io/petmate-guide/ghn.html" target="_blank" rel="noopener">
-        <span class="pc-tag">GHN · 내원 전 건강관리표</span>
-        <span class="pc-title">건강관리표 미리 쓰기</span>
-        <span class="pc-desc">증상·식욕·배변·복용 중인 약까지 8개 항목. 적어서 카톡으로 보내 주시면 접수 때 함께 확인합니다.</span>
-        <span class="pc-go">바로 작성하기 →</span>
-      </a>
-
-      <div class="prep-card reveal">
-        <span class="pc-tag">수술·검사</span>
-        <span class="pc-title">금식 6시간 · 금수 3시간</span>
-        <span class="pc-desc">수술 전 <strong>혈액검사 45종</strong>을 하고, 필요하면 방사선·초음파를 더합니다. 전날 금식·금수·안정제 안내를 카톡으로 다시 보내드립니다.</span>
+    <div class="care-extra">
+      <div class="reveal">
+        <p class="kicker">첫 내원 순서</p>
+        <ol class="visit-steps" aria-label="첫 내원 순서">
+          <li><b>주차</b><em>차단기 인터폰에 “굿모닝펫 방문차량” · 3시간 무료</em></li>
+          <li><b>키오스크 접수</b><em>전화번호 입력 → 체중 측정 → 접수완료</em></li>
+          <li><b>대기</b><em>나만의 대기실 · 도서관 책과 패드</em></li>
+          <li><b>진료</b><em>원장님 진료 후 소견을 카톡으로</em></li>
+          <li><b>결제</b><em>키오스크 또는 원무과에서</em></li>
+          <li><b>주차 인증</b><em>원무과 또는 대기실 패드에서</em></li>
+        </ol>
       </div>
-
-      <div class="prep-card reveal">
-        <span class="pc-tag">미용</span>
-        <span class="pc-title">예약제로 운영합니다</span>
-        <span class="pc-desc">예약 전 아이의 진료 이력과 접종 상태를 확인합니다. 컨디션에 따라 미용이 어려울 수 있어 카톡으로 먼저 문의해 주세요.</span>
-      </div>
-
-      <div class="prep-card reveal">
-        <span class="pc-tag">지참</span>
-        <span class="pc-title">집 냄새가 밴 담요 한 장</span>
-        <span class="pc-desc">낯선 곳에서 아이가 마음을 편히 갖도록, 집 냄새가 밴 담요·수건·옷을 챙겨 주세요. 대기실에서는 아이를 품에 안고 기다려 주시면 좋습니다.</span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="section record" id="record">
-  <div class="wrap">
-    <header class="sec-head reveal">
-      <p class="eyebrow">06 — 수상·언론</p>
-      <h2 class="sec-title">교육 부문 대상,<br>그리고 23년의 기록</h2>
-      <p class="sec-lede">2026년 11월 26일, 뉴스1이 주최한 「2026 대한민국 반려동물 문화대상」에서 <strong>교육 부문 대상(뉴스1 대표이사상)</strong>을 받았습니다. 지난해에 이어 2년 연속입니다. 작은 병원이지만 배우고 나누는 일에는 먼저 손을 들었고, 그 시간이 기록으로 남았습니다.</p>
-    </header>
-
-    <div class="record-main reveal">
-      <figure class="award-figure">
-        <img src="assets/img/award.jpg" alt="2026 대한민국 반려동물 문화대상 시상식에서 교육 부문 대상을 받은 장봉환 원장과 유희진 경영부원장" width="1200" height="824" loading="lazy">
-        <figcaption>2026.11.26 · 한국프레스센터 20층 프레스클럽</figcaption>
-      </figure>
-      <div class="award-copy">
-        <p class="award-kicker">2026 대한민국 반려동물 문화대상</p>
-        <h3 class="award-title">교육 부문 대상<br><span>(뉴스1 대표이사상)</span></h3>
-        <p>동물을 위한 일이 곧 사람을 위한 일이라는 마음으로 해 온 교육과 나눔을 인정받았습니다. 상은 병원이 아니라, 23년 동안 아이를 데리고 와 주신 보호자님들의 것입니다.</p>
-        <ul class="award-list">
-          <li><span>2023</span>MBN 뉴스7 · 서울수의컨퍼런스에 소개된 1인 동물병원</li>
-          <li><span>2024.03</span>전 세계수의사회(WVA) 회장 존슨 창(Johnson Chiang) 병원 방문</li>
-          <li><span>2025</span>JVIM 국제학술지 논문 게재(암 조기진단) · 조에티스·벡플러스 글로벌 임원 방문</li>
-          <li><span>2025.12</span>「2025 대한민국 반려동물 문화대상」 수상 (뉴스1)</li>
-          <li><span>2026.01</span>포천 유기견 입양카페 ‘너와함개냥’ 46마리 의료봉사 (뉴스1 보도)</li>
-          <li><span>2026.06</span>건국대 수의학도를 위한 경영학 세미나 발표</li>
-          <li><span>2026.08</span>부산 수의사 컨퍼런스(BVC) — 주 2.5일 진료 운영 발표</li>
-          <li><span>2026.09</span>중국 루이첸 동물병원 수의사 35명 방문·연수</li>
-          <li><span>2026.10</span>뉴스1 보도 — ‘대를 이은 동물 사랑’ 새끼 비둘기 구조</li>
-          <li><span>2026.11</span>킨텍스 동물보건사 연수교육 300명 강연</li>
-          <li><span>2026.11.26</span>「2026 대한민국 반려동물 문화대상」 교육 부문 대상 (뉴스1 대표이사상 · 2년 연속)</li>
-          <li><span>상시</span>전국 수의사 참관 39명+ · 수의대생 실습 / 2003년부터 매달 사료 기부</li>
-          <li><span>연재</span>헬스경향 — 장봉환 원장 칼럼</li>
+      <div class="reveal">
+        <p class="kicker">검사 · 수술 전 준비</p>
+        <ul class="prep-list">
+          <li><b>금식 6시간 · 금수 3시간</b> — 내원 전부터 지켜 주세요.</li>
+          <li><b>종합검진은 보지 않고</b> 오세요. 대소변 검사를 하기 때문입니다.</li>
+          <li><b>집 냄새가 밴 담요·수건</b>을 챙기면 아이가 마음을 편히 합니다.</li>
+          <li><b>수술 전 혈액검사 45종</b> 뒤 필요하면 방사선·초음파를 더합니다.</li>
+          <li>전날 <b>금식·금수·안정제 안내를 카톡</b>으로 다시 보내드립니다.</li>
         </ul>
       </div>
     </div>
+  </div>
+</section>
 
-    <div class="record-sub reveal">
-      <figure>
-        <img src="assets/img/volunteer.jpg" alt="입양카페 너와함개냥에서 의료봉사를 마치고 찍은 기념 사진" width="1000" height="648" loading="lazy">
-        <figcaption>2026.01 · 입양카페 ‘너와함개냥’ 의료봉사</figcaption>
-      </figure>
-      <div class="record-sub-copy">
-        <p class="eyebrow">나눔</p>
-        <p class="rs-title">개원한 해부터 매달 빠짐없이</p>
-        <p>2003년 첫 진료를 시작한 그해부터 사료 기부와 봉사를 이어 오고 있습니다. 아이들이 건강하게, 그리고 조금 더 많은 아이들이 가족을 만날 수 있도록.</p>
+<!-- ───────── 수상 ───────── -->
+<section class="award-band" aria-label="수상 안내">
+  <div class="wrap">
+    <div class="award-inner reveal">
+      <span class="ab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 4h8v4a4 4 0 0 1-8 0V4Z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4M9 20h6M10 20l.5-4h3l.5 4"/></svg>
+      </span>
+      <div class="award-copy">
+        <p class="ab-kicker">2026 대한민국 반려동물 문화대상</p>
+        <p class="ab-title">교육 부문 대상<span>(뉴스1 대표이사상 · 2년 연속)</span></p>
       </div>
+      <p class="award-meta">2026. 11. 26<br>한국프레스센터</p>
+    </div>
+
+    <ul class="history reveal">
+      <li><span>2003</span>분당에서 첫 진료 · 매달 사료 기부 시작</li>
+      <li><span>2023</span>MBN 뉴스7 · 서울수의컨퍼런스에 소개된 1인 동물병원</li>
+      <li><span>2024.03</span>전 세계수의사회(WVA) 회장 병원 방문</li>
+      <li><span>2025</span>JVIM 국제학술지 논문 게재(암 조기진단)</li>
+      <li><span>2025.12</span>「2025 대한민국 반려동물 문화대상」 수상 (뉴스1)</li>
+      <li><span>2026.01</span>포천 유기견 입양카페 46마리 의료봉사 (뉴스1 보도)</li>
+      <li><span>2026.08</span>부산 수의사 컨퍼런스 — 주 2.5일 진료 운영 발표</li>
+      <li><span>2026.09</span>중국 루이첸 동물병원 수의사 35명 방문·연수</li>
+      <li><span>2026.11</span>킨텍스 동물보건사 연수교육 300명 강연</li>
+      <li><span>2026.11.26</span>「2026 대한민국 반려동물 문화대상」 교육 부문 대상</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ───────── 커뮤니티 ───────── -->
+<section class="sec" id="community">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">04 — 커뮤니티 · 대상별 안내</p>
+      <h2 class="sec-title">보호자를 위한 안내와,<br>동료 전문가를 위한 나눔</h2>
+      <p class="sec-lede">보호자용과 수의사·동물보건사·학생용을 나눠 두었습니다. 아이와 함께 오시는 분은 보호자용을, 병원 운영을 배우러 오시는 분은 전문가용을 눌러 주세요. 참관과 교육은 돈을 받지 않습니다.</p>
+    </header>
+
+    <div class="aud-group reveal">
+      <p class="aud-head"><span class="aud-badge is-owner">보호자용</span>아이와 함께 병원을 이용하시는 분</p>
+      <div class="commu-grid">
+        <a class="commu-card" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener">
+          <span class="tag">보호자용 · 진료 신청</span>
+          <h3>진료 신청서</h3>
+          <p>증상과 희망일을 적어 제출하시면 접수 확인 문구까지 받으실 수 있습니다. 진료 신청서(구글 폼)가 새 창에서 열립니다.</p>
+          <span class="go">진료 신청서 작성하기 →</span>
+        </a>
+        <a class="commu-card" href="class-apply.html">
+          <span class="tag">보호자용 · 보호자 클래스</span>
+          <h3>보호자 원데이 클래스</h3>
+          <p>위생미용·반려견 CPR·무지개다리 펫로스 돌봄·병원 투어. 신청 후 추첨으로 선정합니다.</p>
+          <span class="go">클래스 신청 →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="aud-group reveal">
+      <p class="aud-head"><span class="aud-badge is-pro">수의사 · 동물보건사 · 학생용</span>동료 병원과 관련 학과를 위한 나눔</p>
+      <div class="commu-grid">
+        <a class="commu-card" href="vet-apply.html">
+          <span class="tag">전문가용 · 무료 참관</span>
+          <h3>굿모닝펫 투어·참관</h3>
+          <p>진료·수술·병원 운영을 직접 봅니다. 화요일 10:00–16:00, 비용은 받지 않습니다.</p>
+          <span class="go">전문가 참관 신청 →</span>
+        </a>
+        <a class="commu-card" href="mentor.html">
+          <span class="tag">전문가용 · 멘토링 · G-시리즈</span>
+          <h3>유희진 진심경영멘토</h3>
+          <p>26칸의 그물망과 진심경영. 아이해듀 원내 실무과정 1~6기 연자, 킨텍스·서울수의임상컨퍼런스 강연.</p>
+          <span class="go">소개 보기 →</span>
+        </a>
+      </div>
+      <p class="aud-note">참관은 <strong>수의사 · 동물보건사 · 관련학과 학생</strong>을 위한 프로그램입니다. 보호자님은 <a href="class-apply.html">보호자용 참관 프로그램(보호자 원데이 클래스) →</a></p>
     </div>
   </div>
 </section>
 
-<section class="section visit" id="visit">
+<!-- ───────── 오시는 길 ───────── -->
+<section class="sec sec-alt" id="visit">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="eyebrow">07 — 오시는 길</p>
+      <p class="kicker">05 — 오시는 길</p>
       <h2 class="sec-title">분당두산위브<br>108동 1층</h2>
-      <p class="sec-lede">경기 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동 192). 주차는 <strong>3시간 무료</strong>입니다.</p>
+      <p class="sec-lede">경기 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동 192). 주차는 3시간 무료입니다.</p>
     </header>
 
     <div class="visit-grid">
       <div class="visit-card reveal">
-        <h3>주차</h3>
-        <p>분당두산위브 단지 내 상가 주차장(지상 1층·지하 1층)을 쓰시면 3시간까지 무료입니다. 차단기 인터폰에 <strong>“굿모닝펫 방문차량입니다”</strong>라고 말씀하시면 열립니다. 인증은 원무과에서 하시거나 대기실 패드에서 직접 하실 수 있습니다. 내비게이션에는 <strong>‘굿모닝펫동물병원’</strong> 또는 <strong>‘분당두산위브 상가주차장’</strong>을 입력하세요.</p>
-      </div>
-      <div class="visit-card reveal">
-        <h3>대중교통</h3>
+        <h3><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>대중교통 · 주차</h3>
         <ul class="dot-list">
-          <li><strong>미금역</strong> (신분당선·수인분당선) 7·8번 출구 → 걸어서 약 10분 (약 0.9km)</li>
-          <li><strong>정자역</strong> 3번 출구 앞 마을버스 2번 → 5분</li>
-          <li>마을버스 1·2번 → ‘두산위브’ 정류장 하차, 바로 앞</li>
-          <li>일반·광역버스 → ‘분당경영고·청솔중’ 하차 후 도보 5분</li>
+          <li><strong>미금역</strong>(신분당선·수인분당선) 7·8번 출구 → 걸어서 약 10분 (약 0.9km)</li>
+          <li><strong>강남역</strong> 약 40분 · <strong>고속터미널역</strong> 약 45분 · <strong>성남종합버스터미널</strong> 약 25분</li>
+          <li><strong>SRT 수서역</strong> 약 40분 — 수서역에서 수인분당선 미금역 직통 25분 + 도보 10분</li>
+          <li><strong>KTX 서울역·용산역</strong> → 지하철 환승 → 미금역 (약 1시간)</li>
+          <li><strong>공항</strong> 김포 약 1시간 20분 · 인천공항 리무진 5400-1번 약 1시간 45분</li>
+          <li><strong>자가용</strong> → 판교IC·금곡IC에서 5~10분, 내비 ‘굿모닝펫동물병원’</li>
+          <li><strong>주차</strong> → 분당두산위브 상가 주차장 3시간 무료 · 차단기 인터폰에 “굿모닝펫 방문차량입니다”</li>
         </ul>
+        <p class="visit-hint" style="margin-top:10px">소요 시간은 2026.11.28 평일 오전 9시 30분 출발 기준입니다. 당일 운행·교통 상황에 따라 달라질 수 있습니다.</p>
+        <div class="visit-actions">
+          <a class="btn btn-sm btn-ghost" href="https://map.naver.com/p/entry/place/11570703" target="_blank" rel="noopener">네이버 지도로 길 안내</a>
+          <p class="visit-hint">멀리서 오시는 날은 출발 전에 카카오톡 <strong>goodpet</strong>으로 도착 시간을 알려 주시면 대기 상황을 미리 확인해 드립니다.</p>
+        </div>
       </div>
-      <div class="visit-card visit-wide reveal">
-        <h3>지방에서 오시는 길</h3>
-        <ul class="route-list">
-          <li><span class="route-name">강남역</span><span class="route-time">약 40분</span><span class="route-desc">신분당선 → 미금역(21분) → 도보 10분</span></li>
-          <li><span class="route-name">고속터미널역</span><span class="route-time">약 45분</span><span class="route-desc">3호선 → 양재에서 신분당선 환승 → 미금역</span></li>
-          <li><span class="route-name">SRT 수서역</span><span class="route-time">약 40분</span><span class="route-desc">수서역 → 수인분당선 미금역 직통 약 25분 → 도보 10분</span></li>
-          <li><span class="route-name">KTX 서울역·용산역</span><span class="route-time">약 1시간</span><span class="route-desc">서울역·용산역 → 지하철 환승 → 미금역 (신분당선 또는 수인분당선)</span></li>
-          <li><span class="route-name">자가용</span><span class="route-time">5~10분</span><span class="route-desc">경부고속도로 판교IC 또는 분당수서로 금곡IC → 5~10분 (내비 ‘굿모닝펫동물병원’ 또는 ‘분당두산위브 상가주차장’)</span></li>
-          <li><span class="route-name">성남종합버스터미널</span><span class="route-time">약 25분</span><span class="route-desc">야탑역 → 수인분당선 미금역 11분</span></li>
-          <li><span class="route-name">김포공항</span><span class="route-time">약 1시간 20분</span><span class="route-desc">9호선 → 신논현에서 신분당선 환승 → 미금역</span></li>
-          <li><span class="route-name">인천공항 T1</span><span class="route-time">약 1시간 45분</span><span class="route-desc">리무진 5400-1번 → 미금역·청솔마을 하차</span></li>
-        </ul>
-        <p class="route-note">소요 시간은 평일 오전 9시 30분 출발 기준입니다. 당일 운행·교통 상황에 따라 달라질 수 있습니다. 기차로 오시면 SRT 수서역에서 수인분당선으로 환승 없이 미금역까지 오시는 길이 가장 편합니다.</p>
-      </div>
-    </div>
 
-    <div class="visit-actions reveal">
-      <a class="btn btn-primary" href="http://place.map.kakao.com/8218269" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        카카오맵으로 길 안내
-      </a>
-      <p class="visit-hint">멀리서 오시는 날은 비대기 접수 마감을 놓치지 않도록, 출발 전에 카카오톡 <strong>goodpet</strong>으로 도착 시간을 알려 주세요. 대기 상황을 미리 확인해 드립니다.</p>
+      <div class="visit-card reveal">
+        <h3><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>병원 정보 한눈에</h3>
+        <ul class="dot-list">
+          <li><strong>카카오톡</strong> goodpet — 문의·예약·대기 확인은 카톡이 가장 빠릅니다</li>
+          <li><strong>네이버 톡톡</strong> talk.naver.com/WA91S63</li>
+          <li><strong>운영</strong> 월–목 09:00–17:00 (직원 업무 시간)</li>
+          <li><strong>진료</strong> 월·화·수 09:00–12:00 / 월·화 14:00–18:00 수술</li>
+          <li><strong>응급 협력</strong> 서현 해마루이차진료동물병원 031-781-2992</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section contact" id="contact">
+<!-- ───────── 보호자님께 드리는 글 · 올해 예약 마감 ───────── -->
+<section class="sec letter-band" id="letter">
   <div class="wrap">
-    <header class="sec-head sec-head-light reveal">
-      <p class="eyebrow eyebrow-light">08 — 문의</p>
+    <div class="letter-card reveal">
+      <p class="lt-kicker">보호자님께 드리는 글</p>
+      <h2 class="lt-title">올 한 해, 함께해 주셔서<br>진심으로 감사합니다</h2>
+      <div class="lt-body">
+        <p>소중한 보호자님, 안녕하세요. 분당 굿모닝펫동물병원 유희진 경영부원장입니다.</p>
+        <p><strong>2026년 진료·검진 예약이 모두 마감되었습니다.</strong> 송구하게도 지금은 <strong>비예약 대기 접수</strong>만 받고 있습니다. 내년 일정과 신규 진료 문의는 카카오톡 <strong>goodpet</strong>으로 남겨 주세요.</p>
+        <p>전국에 수많은 동물병원 중에, 이렇게 평생 예약 일정을 잡고 내원할 날을 손꼽아 주시는 곳이 없다는 것, 잘 알고 있습니다. 올해 예약을 마감하면서 저와 장봉환 대표원장, 그리고 스태프 모두는 무한한 감사와 함께 다시 한 번 책임감을 느꼈습니다.</p>
+        <p>2003년부터 20년 넘게 한결같은 저희 마음을 굳이 말하지 않아도 알아주시는 보호자님이 계셔서, 오늘도 마음 한쪽이 따스해집니다. 앞으로도 최상의 진료와 최선의 진료에는 타협 없이, 하루하루를 채워 나가겠습니다.</p>
+      </div>
+      <ul class="lt-facts">
+        <li><strong>원장님 대상 수상 기념</strong> 12월 내원하시는 보호자님께 감사 떡을 드립니다. (2026 대한민국 반려동물 문화대상 교육 부문 대상 · 뉴스1 대표이사상)</li>
+        <li><strong>새 일정·신규 진료 문의</strong> 카카오톡 goodpet으로 남겨 주시면 내년 일정과 비예약 접수를 순서대로 안내드립니다.</li>
+        <li><strong>아이가 갑자기 아프면</strong> 바로 내원하셔도 됩니다. 모든 진료의 최우선은 응급입니다. (휴진일에는 서현 해마루이차진료동물병원 031-781-2992)</li>
+        <li><strong>예약 없이 오시면</strong> 진료일 08:30–11:00 당일 접수(선착순)로 진료합니다. 조기 마감될 수 있어 오시기 전 카카오톡으로 먼저 확인해 주세요.</li>
+      </ul>
+      <p class="lt-sign">굿모닝펫동물병원 · 장봉환 대표원장 · 유희진 경영부원장 올림</p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 문의 ───────── -->
+<section class="sec contact-band" id="contact">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">진료 신청 · 문의</p>
       <h2 class="sec-title">예약과 문의는<br>카카오톡이 가장 빠릅니다</h2>
-      <p class="sec-lede">진료 중에는 전화를 받기 어렵습니다. 카카오톡으로 남겨 주시면 확인 후 순서대로 답 드립니다.</p>
+      <p class="sec-lede">예약과 문의는 카카오톡으로 남겨 주시면 확인 후 순서대로 답 드립니다. 네이버 톡톡도 같은 창구입니다.</p>
     </header>
 
-    <div class="contact-grid">
-      <div class="kakao-card reveal">
+    <div class="contact-grid reveal">
+      <div class="kakao-card">
         <p class="kc-label">카카오톡 ID</p>
         <p class="kc-id" id="kakaoId">goodpet</p>
-        <button class="btn btn-light kc-copy" id="copyKakao" type="button">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+        <button class="btn btn-sm btn-copy" id="copyKakao" type="button">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
           ID 복사
         </button>
         <p class="kc-hint">카카오톡에서 <strong>goodpet</strong>을 검색해 친구 추가 후 메시지를 보내 주세요.</p>
       </div>
 
-      <div class="phone-card reveal">
-        <p class="kc-label">유희진 경영부원장 직통</p>
-        <a class="phone-link" href="tel:01051327575">010-5132-7575</a>
-        <a class="btn btn-outline-light" href="tel:01051327575">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h3l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5L16 12l4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 5.2 2 2 0 0 1 6.5 3Z"/></svg>
-          전화 걸기
-        </a>
-        <p class="kc-hint">운영 안내 · 참관 · 협업 문의. 진료 중에는 연결이 어려울 수 있습니다.</p>
+      <div class="phone-card">
+        <p class="kc-label">운영 · 참관 · 협업 문의</p>
+        <p class="phone-link">010-5132-7575</p>
+        <a class="btn btn-sm btn-dark" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener">진료 신청서 작성 →</a>
+        <p class="kc-hint">진료·예약 문의는 카카오톡 <strong>goodpet</strong> 또는 네이버 톡톡(<a href="https://talk.naver.com/WA91S63" target="_blank" rel="noopener">talk.naver.com/WA91S63</a>)으로 주세요. 운영 안내·참관·협업 문의는 010-5132-7575 (유희진 경영부원장)로 연락 주셔도 됩니다.</p>
       </div>
     </div>
 
     <dl class="contact-facts reveal">
       <div><dt>진료일</dt><dd>월 · 화 · 수</dd></div>
       <div><dt>당일 접수</dt><dd>08:30 – 11:00 (선착순)</dd></div>
-      <div><dt>운영</dt><dd>월 – 목 09:00 – 17:00</dd></div>
-      <div><dt>주소</dt><dd>성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호</dd></div>
+      <div><dt>주소</dt><dd>분당구 정자일로 55, 두산위브 108동 110호</dd></div>
+      <div><dt>주차</dt><dd>상가 주차장 3시간 무료</dd></div>
     </dl>
   </div>
 </section>
 
-<section class="section faq" id="faq">
-  <div class="wrap wrap-narrow">
-    <header class="sec-head reveal">
-      <p class="eyebrow">자주 묻는 질문</p>
+<!-- ───────── FAQ ───────── -->
+<section class="sec" id="faq">
+  <div class="wrap wrap-narrow" style="max-width:860px">
+    <header class="sec-head reveal" style="text-align:center">
+      <p class="kicker">자주 묻는 질문</p>
       <h2 class="sec-title">보호자님이 가장 많이<br>물으시는 것</h2>
     </header>
 
@@ -774,7 +2400,7 @@
       </details>
       <details>
         <summary>건강관리표를 미리 작성해야 하나요?</summary>
-        <p>필수는 아니지만, 내원 전에 건강관리표를 미리 적어 오시면 증상 설명이 빨라져 진료가 수월합니다. 내원 전날 링크를 카카오톡으로 함께 보내드립니다. <a href="https://t01051327575-bit.github.io/petmate-guide/ghn.html" target="_blank" rel="noopener">건강관리표 미리 쓰기</a></p>
+        <p>필수는 아니지만, 내원 전에 건강관리표를 미리 적어 오시면 증상 설명이 빨라져 진료가 수월합니다. 내원 전날 링크를 카카오톡으로 함께 보내드립니다. <a href="https://t01051327575-bit.github.io/petmate-guide/ghn.html" target="_blank" rel="noopener" style="color:var(--brown);font-weight:700">건강관리표 미리 쓰기 →</a></p>
       </details>
       <details>
         <summary>미용도 예약해야 하나요?</summary>
@@ -798,14 +2424,17 @@
   <div class="wrap foot-inner">
     <div class="foot-brand">
       <p class="fb-name">분당 굿모닝펫동물병원</p>
-      <p class="fb-people">장봉환 대표원장 · 유희진 진심경영멘토</p>
-      <p class="fb-addr">경기 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동 192)</p>
+      <p class="fb-people">굿모닝펫동물병원 유희진 진심경영멘토 · 장봉환 대표원장</p>
+      <p class="fb-addr">경기 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동 192)<br>카카오톡 goodpet · 네이버 톡톡</p>
     </div>
     <div class="foot-links">
-      <a href="https://t01051327575-bit.github.io/petmate-guide/ghn.html" target="_blank" rel="noopener">건강관리표</a>
+      <p class="fl-cap">바로가기</p>
+      <a href="https://t01051327575-bit.github.io/petmate-guide/ghn.html" target="_blank" rel="noopener">건강관리표(GHN)</a>
+      <a href="https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html">참관 신청</a>
       <a href="class-apply.html">보호자 클래스 신청</a>
       <a href="mentor.html">진심경영멘토 소개</a>
-      <a href="http://place.map.kakao.com/8218269" target="_blank" rel="noopener">카카오맵</a>
+      <a href="https://map.naver.com/p/entry/place/11570703" target="_blank" rel="noopener">네이버 지도 오시는 길</a>
+      <a href="https://blog.naver.com/goodpet7119" target="_blank" rel="noopener">네이버 블로그</a>
     </div>
   </div>
   <div class="wrap foot-bottom">
@@ -815,18 +2444,295 @@
 </footer>
 
 <div class="quickbar" id="quickbar" aria-label="빠른 문의">
-  <a class="qb-btn qb-kakao" href="#contact">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.9 3 3 6.2 3 10.1c0 2.4 1.6 4.6 4 5.9-.2.7-.7 2.4-.8 2.8 0 .4.3.5.6.4.3-.1 2.4-1.6 3.2-2.2.6.1 1.3.2 2 .2 5.1 0 9-3.2 9-7.1S17.1 3 12 3Z"/></svg>
-    카카오톡 문의
-  </a>
-  <a class="qb-btn qb-call" href="tel:01051327575">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h3l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5L16 12l4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 5.2 2 2 0 0 1 6.5 3Z"/></svg>
-    전화
-  </a>
+  <a class="qb-btn qb-kakao" href="#contact">카카오톡 문의</a>
 </div>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="오픈 수술실 사진 크게 보기">
+  <div class="lb-bg" data-lb-close></div>
+  <figure class="lb-fig">
+    <button class="lb-close" type="button" data-lb-close aria-label="닫기">×</button>
+    <img id="lbImg" alt="">
+    <figcaption class="lb-cap" id="lbCap"></figcaption>
+  </figure>
+</div>
 
-<script src="app.js" defer></script>
+<script>
+(function () {
+  /* 헤더 그림자 */
+  var head = document.getElementById("siteHead");
+  var quickbar = document.getElementById("quickbar");
+  var noticeBar = document.querySelector(".notice");
+  function syncViewportOffsets() {
+    if (noticeBar) { document.documentElement.style.setProperty("--sbh", noticeBar.offsetHeight + "px"); }
+  }
+  syncViewportOffsets();
+  window.addEventListener("resize", syncViewportOffsets);
+  window.addEventListener("load", syncViewportOffsets);
+  if ("ResizeObserver" in window && noticeBar) { new ResizeObserver(syncViewportOffsets).observe(noticeBar); }
+
+  /* 상단 공지 바 — 모바일은 주요 소식 2건을 5초마다 부드럽게 번갈아 보여 준다 */
+  var noticeItems = [].slice.call(document.querySelectorAll(".notice .nt-item"));
+  var reduceMotionMQ = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (noticeItems.length > 1) {
+    if (reduceMotionMQ && reduceMotionMQ.matches) {
+      noticeBar.classList.add("is-static");
+    } else {
+      var ntIdx = 0;
+      var ntTimer = setInterval(function () {
+        noticeItems[ntIdx].classList.remove("is-on");
+        ntIdx = (ntIdx + 1) % noticeItems.length;
+        noticeItems[ntIdx].classList.add("is-on");
+      }, 5000);
+      /* 화면 밖·백그라운드에서는 멈춘다 */
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) { clearInterval(ntTimer); }
+      });
+    }
+  }
+  function onScroll() {
+    head.classList.toggle("is-scrolled", window.scrollY > 8);
+    if (quickbar) { quickbar.classList.toggle("is-away", window.scrollY < window.innerHeight * 0.55); }
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* 모바일 메뉴 */
+  var menuBtn = document.getElementById("menuBtn");
+  var nav = document.getElementById("nav");
+  menuBtn.addEventListener("click", function () {
+    var open = nav.classList.toggle("is-open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
+  });
+  nav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A" && nav.classList.contains("is-open")) {
+      nav.classList.remove("is-open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* 등장 애니메이션 */
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.01, rootMargin: "0px 0px -6% 0px" });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("is-in"); });
+  }
+
+  /* 카톡 ID 복사 */
+  var copyBtn = document.getElementById("copyKakao");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var done = function () {
+        var t = copyBtn.querySelector("svg");
+        copyBtn.childNodes.forEach(function (n) { if (n.nodeType === 3) n.textContent = " 복사됨"; });
+        setTimeout(function () { copyBtn.childNodes.forEach(function (n) { if (n.nodeType === 3) n.textContent = " ID 복사"; }); }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText("goodpet").then(done);
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = "goodpet"; document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta); done();
+      }
+    });
+  }
+
+  /* 신뢰 숫자 카운트업 + 흐르는 시간 바 */
+  var nf = new Intl.NumberFormat("ko-KR");
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var statNums = document.querySelectorAll(".hb-num .n-v");
+  var barEl = document.querySelector(".hero-bar");
+
+  function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+  function countTo(el, to, delay, dur) {
+    el.textContent = "0";
+    setTimeout(function () {
+      var start = null;
+      function frame(ts) {
+        if (start === null) start = ts;
+        var p = Math.min(1, (ts - start) / dur);
+        el.textContent = nf.format(Math.round(to * easeOutCubic(p)));
+        if (p < 1) { requestAnimationFrame(frame); }
+        else { el.textContent = nf.format(to); }
+      }
+      requestAnimationFrame(frame);
+    }, delay);
+  }
+  function playStats() {
+    statNums.forEach(function (el, i) {
+      var to = Number(el.getAttribute("data-to"));
+      if (reduceMotion) { el.textContent = nf.format(to); return; }
+      countTo(el, to, i * 180, to > 999 ? 2100 : 1500);
+    });
+    document.querySelectorAll(".hb-tl-fill, .hb-tl-shine").forEach(function (e) { e.classList.add("is-on"); });
+  }
+  if (statNums.length) {
+    var statsStarted = false;
+    var startStats = function () { if (statsStarted) return; statsStarted = true; playStats(); };
+    if ("IntersectionObserver" in window && barEl) {
+      var bio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { startStats(); bio.disconnect(); } });
+      }, { threshold: 0.25 });
+      bio.observe(barEl);
+      setTimeout(startStats, 1800);
+    } else { startStats(); }
+  }
+  /* 타임라인 오른쪽 끝 = 지금 연도 */
+  var tlNow = document.getElementById("hbTlNow");
+  if (tlNow) {
+    tlNow.textContent = String(new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Seoul", year: "numeric" }).format(new Date()));
+  }
+  /* 다크 바 높이를 재서 상태 배지 위치를 맞춘다 */
+  if (barEl) {
+    var syncBarH = function () {
+      document.documentElement.style.setProperty("--bar-h", Math.round(barEl.getBoundingClientRect().height) + "px");
+    };
+    syncBarH();
+    window.addEventListener("resize", syncBarH);
+    window.addEventListener("load", syncBarH);
+    if ("ResizeObserver" in window) { new ResizeObserver(syncBarH).observe(barEl); }
+  }
+
+  /* 히어로 배경 영상 — 조용히 자동 재생, 안 보이면 정지 (v11: 모바일·인앱에서도 바로 재생) */
+  var heroVideo = document.getElementById("heroVideo");
+  if (heroVideo) {
+    heroVideo.muted = true;
+    heroVideo.setAttribute("muted", "");
+    var conn = navigator.connection || {};
+    var saveData = !!conn.saveData;
+    if (reduceMotion || saveData) {
+      heroVideo.removeAttribute("autoplay");
+      try { heroVideo.pause(); } catch (e) {}
+    } else {
+      var heroPlay = function () {
+        if (!heroVideo.paused) return;
+        var p = heroVideo.play();
+        if (p && p.catch) { p.catch(function () {}); }
+      };
+      heroVideo.addEventListener("playing", function () { heroVideo.classList.add("is-playing"); });
+      heroVideo.addEventListener("pause", function () { heroVideo.classList.remove("is-playing"); });
+      /* 원본 29초에는 중간 암전·엔드 카드가 있어, 밝은 장면(0.4~5.6초)만 반복한다 */
+      heroVideo.addEventListener("timeupdate", function () {
+        if (heroVideo.currentTime > 5.6) { try { heroVideo.currentTime = 0.4; } catch (e) {} }
+      });
+      heroPlay();
+      ["loadedmetadata", "loadeddata", "canplay", "canplaythrough"].forEach(function (ev) {
+        heroVideo.addEventListener(ev, heroPlay);
+      });
+      window.addEventListener("load", heroPlay);
+      document.addEventListener("DOMContentLoaded", heroPlay);
+      document.addEventListener("visibilitychange", function () { if (!document.hidden) { heroPlay(); } });
+      /* 카킴 인앱·절전 모드에서 첫 터치/페이지 복귀 시 한 번 더 */
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { heroPlay(); } else { try { heroVideo.pause(); } catch (e) {} }
+          });
+        }, { threshold: 0.05 }).observe(heroVideo);
+      }
+      window.addEventListener("pageshow", heroPlay);
+      document.addEventListener("touchstart", heroPlay, { passive: true });
+      document.addEventListener("pointerdown", heroPlay, { passive: true });
+    }
+  }
+
+  /* 오픈 수술실 영상 — 보일 때 재생, 벗어나면 정지 */
+  var surgeryVideo = document.getElementById("surgeryVideo");
+  if (surgeryVideo) {
+    var svPlay = function () {
+      if (!surgeryVideo.paused) return;
+      var p = surgeryVideo.play();
+      if (p && p.catch) { p.catch(function () {}); }
+    };
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { svPlay(); } else { try { surgeryVideo.pause(); } catch (e) {} }
+        });
+      }, { threshold: 0.25 }).observe(surgeryVideo);
+    } else { svPlay(); }
+    surgeryVideo.addEventListener("click", svPlay);
+  }
+
+  /* 오픈 수술실 갤러리 — 크게 보기 */
+  var lb = document.getElementById("lightbox");
+  if (lb) {
+    var lbImg = document.getElementById("lbImg");
+    var lbCap = document.getElementById("lbCap");
+    var closeLb = function () { lb.classList.remove("is-on"); document.body.style.overflow = ""; };
+    document.querySelectorAll(".sg-item").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var inner = btn.querySelector("img");
+        lbImg.src = btn.getAttribute("data-full");
+        lbImg.alt = inner ? inner.alt : "";
+        lbCap.textContent = btn.getAttribute("data-cap") || "";
+        lb.classList.add("is-on");
+        document.body.style.overflow = "hidden";
+      });
+    });
+    lb.querySelectorAll("[data-lb-close]").forEach(function (e) { e.addEventListener("click", closeLb); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && lb.classList.contains("is-on")) { closeLb(); }
+    });
+  }
+
+  /* 실시간 운영 상태 (한국 시간 기준) */
+  function seoulNow() {
+    try {
+      var parts = new Intl.DateTimeFormat("en-US", {
+        timeZone: "Asia/Seoul", hour: "numeric", minute: "numeric",
+        hour12: false, weekday: "short"
+      }).formatToParts(new Date());
+      var map = {};
+      parts.forEach(function (p) { map[p.type] = p.value; });
+      var wd = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(map.weekday);
+      return { day: wd, hour: Number(map.hour) % 24, minute: Number(map.minute) };
+    } catch (err) {
+      var d = new Date();
+      return { day: d.getDay(), hour: d.getHours(), minute: d.getMinutes() };
+    }
+  }
+  function hangle(n) { return (n < 12 ? "오전 " : "오후 ") + (n % 12 === 0 ? 12 : n % 12); }
+  function updateStatus() {
+    var now = seoulNow();
+    var txt = document.getElementById("statusText");
+    var dot = document.getElementById("statusDot");
+    var min = String(now.minute).padStart(2, "0");
+    var clock = "현재 " + hangle(now.hour) + ":" + min;
+    var d = now.day, h = now.hour + now.minute / 60;
+    var state = "closed", label = "휴진";
+    if (d >= 1 && d <= 3) {
+      if (h >= 9 && h < 12) { state = "open"; label = "진료·검진 중"; }
+      else if (h >= 12 && h < 14) {
+        state = "lunch";
+        label = (d === 3) ? "점심시간 · 오후 휴진" : "점심시간 (1–2시) · 2시 수술";
+      }
+      else if (h >= 14 && h < 18) {
+        if (d === 3) { state = "closed"; label = "오후 휴진"; }
+        else { state = "open"; label = "수술 중"; }
+      }
+      else if (h < 9) { state = "lunch"; label = "진료 전 · 오전 9시 시작"; }
+      else { state = "closed"; label = "오늘 진료 종료"; }
+    } else if (d === 4) {
+      if (h >= 9 && h < 17) { state = "lunch"; label = "진료 휴진 · 물품 구매만"; }
+      else if (h < 9) { state = "lunch"; label = "물품 구매 전 · 오전 9시부터"; }
+    }
+    var next = clock + " · " + label;
+    if (txt.textContent !== next) { txt.textContent = next; }
+    txt.style.color = state === "open" ? "#2E5B3C" : (state === "lunch" ? "#8A5A24" : "");
+    dot.classList.toggle("is-open", state === "open");
+    dot.classList.toggle("is-lunch", state === "lunch");
+  }
+  updateStatus();
+  setInterval(updateStatus, 30000);
+})();
+</script>
 </body>
 </html>

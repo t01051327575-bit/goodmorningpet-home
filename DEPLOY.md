@@ -312,3 +312,22 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - 내비 `뚜아검진` 클릭 → `#care3` 착지: PC 소제목 top 137(헤더 bottom 99)·제목 top 172, 모바일 118(94). 증상 카드 `뚜아검진센터` 클릭도 동일(137).
 - 가로 스크롤 0(전 해상도), 중복 id 0, 끊긴 앵커 0, 콘솔 에러 0(폰트 CORS는 `file://` 한정).
 - `.dental-meds` PC 1200×297 · 모바일 1열(라벨 88px + 본문) 가로 넘침 0.
+
+## 정식 메인 교체: preview-v2 v12 → index.html — 2026-12-07 18:2x
+
+사용자 지시(`[#124168]`) "정식 홈페이지(`index.html`)를 v12 시안(`preview-v2.html`)으로 교체·배포" + 같은 시각 추가 문구 "아이들 스트레스 없게 안전하게 신속하게 검사한다" 반영.
+
+### 1) 백업
+- 기존 메인 `index.html`(49,791B, md5 `f74be578fd9c7e29f6ef8402acbf2324`)을 **`index-legacy.html`** 로 보존. 저장소에 기존 백업 파일이 없어 새로 만들었고, 덮어쓴 파일은 없음.
+
+### 2) index.html = preview-v2 v12 내용
+- `preview-v2.html`(v12, 2026-12-07 17:5x) 전문을 그대로 `index.html`로 옮기고, 아래 4곳만 정식 메인 기준으로 정리.
+  - `robots` `noindex, nofollow` → `index, follow, max-image-preview:large` (이전 메인과 동일)
+  - `og:url` `…/preview-v2.html` → `…/goodmorningpet-home/`
+  - `canonical` `…/preview-v2.html` → `…/goodmorningpet-home/`
+  - 상단 주석의 "프리뷰 페이지" 문구 → 정식 홈페이지·백업 안내로 교체
+- 앵커는 그대로: `#top #main #stem #dental #care3 #care #surgery #fmt #about #letter #community #contact` — 12개 모두 대상 id 존재, 중복 id 0, 끊긴 앵커 0.
+- `preview-v2.html`은 저장소에 그대로 남겨 두고, 같은 문구 변경만 동기화(내용은 index.html과 헤더 주석·메타 4곳 외 동일).
+
+### 3) 뚜아검진센터(#care3) 문구
+- 리드 문단(`#care3 .sec-lede`)에 **"아이들이 스트레스 받지 않도록, 안전하고 신속하게 검사합니다."** 문장을 원장님 판독 설명 뒤에 추가. 3장 카드·팩트 박스·안내 문구는 손대지 않음(같은 문장 중복 방지).
