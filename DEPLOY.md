@@ -337,3 +337,13 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - **#dental 약·홈케어 카드(`.dental-meds`)에 30일 체크표 링크:** `수술 후 상세 안내문 보기 →` 옆에 **`📋 30일 복약·홈케어 체크표 열기 →`** (`https://t01051327575-bit.github.io/petmate-guide/care30.html`, 새 창) 추가. 지시받은 앵커에 사이트 기본 버튼 클래스(`btn btn-sm btn-ghost`)만 붙여 기존 버튼과 같은 모양으로 두었고, 두 버튼은 `.dm-btns`(flex·wrap, gap 10px)로 감싸 PC는 한 줄·모바일은 두 줄로 자연스럽게 접히게 했다.
 - care30.html 라이브 확인: HTTP 200, 33,149B, `<title>30일 복약·홈케어 체크표 | 굿모닝펫 G-시리즈</title>`.
 - 가로 스크롤 0(파일:// 1440·390), `.dental-meds` PC 1200×297 · 모바일 359×456, 버튼 겹침 0.
+
+### 라이브 검수 (2026-12-07 18:1x, https://t01051327575-bit.github.io/goodmorningpet-home/)
+- 커밋 `45d2903` (main = gh-pages 동일). 라이브 `index.html` md5 = 로컬 `590e5f6dac0cd33a979a42650fb06e5e`, HTTP 200.
+- PC 1440×900 / 모바일 390×844(DPR2): 콘솔 에러 **0**, pageerror **0**, 4xx/5xx **0**, 가로 스크롤 **0**. 히어로 PC 35→900(화면 꽉 참)·모바일 30→689.
+- 메타: `robots` = `index, follow, max-image-preview:large`, `canonical`·`og:url` = `https://t01051327575-bit.github.io/goodmorningpet-home/`.
+- `#care3` 리드에 새 문장 라이브 확인(PC·모바일 동일). 내비 착지: 뚜아검진 112(헤더 99)·치과정밀 198·튼튼줄기 188 (모바일 176·189·193 / 헤더 94).
+- `.dental-meds` `📋 30일 복약·홈케어 체크표 열기 →` → 새 창 `care30.html` 실제 열림(`<title>30일 복약·홈케어 체크표 · G-시리즈</title>`, 가로 스크롤 0).
+- 단축 주소 `https://is.gd/xp82l7` → 301 → 정식 홈페이지, 새 문장·care30 링크 노출, 콘솔 에러 0.
+- `index-legacy.html` 라이브 200(49,791B, md5 `f74be578fd9c7e29f6ef8402acbf2324` = 교체 전 index.html), `preview-v2.html` 라이브 md5 로컬 일치. mentor·class-apply·vet-apply·visit·og.jpg·sitemap·robots 모두 200.
+- 스크린샷: `downloads/index_live_pc.png`(1440×900), `downloads/index_live_mobile.png`(390×844), `downloads/index_live_shortlink.png`, `downloads/index_live_care3.png`, `downloads/index_live_dmeds.png`.
