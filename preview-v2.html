@@ -546,6 +546,10 @@ ul,ol{list-style:none}
   font-size:11.5px;font-weight:600;letter-spacing:.08em;color:var(--muted);
   border:1px solid var(--line);border-radius:999px;padding:3px 10px;align-self:flex-start;
 }
+.symptom-card--wide{grid-column:1 / -1;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px 22px;padding:22px 28px}
+.symptom-card--wide .tag{align-self:center}
+.symptom-card--wide .q{font-size:16.5px}
+.symptom-card--wide .a{margin-top:0;padding-top:0;white-space:nowrap}
 
 /* ───────── 케어 4단계 ───────── */
 .care-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
@@ -1007,6 +1011,9 @@ ul,ol{list-style:none}
   .hb-num .n{font-size:clamp(40px,4.9vw,58px)}
   .hb-timeline{padding:0 0 20px}
   .symptom-grid,.care-steps,.commu-grid,.stem-grid{grid-template-columns:repeat(2,1fr)}
+  .symptom-card--wide{grid-template-columns:1fr auto;gap:6px 18px;padding:22px 24px}
+  .symptom-card--wide .tag{grid-column:1/-1}
+  .symptom-card--wide .q{font-size:16px}
   .care-steps{grid-template-columns:repeat(2,1fr)}
   .doctor,.fmt-wrap,.care-grid,.visit-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
   .comm-grid{grid-template-columns:repeat(2,1fr)}
@@ -1077,6 +1084,9 @@ ul,ol{list-style:none}
   .hb-timeline{gap:10px;padding:0 0 18px}
   .hb-tl-end{font-size:10px;letter-spacing:.06em}
   .symptom-grid,.care-steps,.comm-grid,.commu-grid,.flow-line,.stem-grid{grid-template-columns:1fr}
+  .symptom-card--wide{grid-template-columns:1fr;gap:8px;padding:24px 22px}
+  .symptom-card--wide .tag{grid-column:auto}
+  .symptom-card--wide .a{margin-top:auto;padding-top:14px;white-space:normal}
   .stem-facts .ff-grid{grid-template-columns:repeat(2,1fr)}
   .team-grid{grid-template-columns:1fr}
   .netmap{grid-template-columns:repeat(6,1fr)}
@@ -1241,15 +1251,20 @@ ul,ol{list-style:none}
         <p class="q">나이 들어 관절·신장·심장 관리가 걱정돼요</p>
         <span class="a">평생주치의·줄기세포 케어 →</span>
       </a>
+      <a class="symptom-card" href="#care3">
+        <span class="tag">뚜아검진센터</span>
+        <p class="q">1년에 한 번, 건강검진으로 몸속까지 확인하고 싶어요</p>
+        <span class="a">뚜아검진·검사 안내 →</span>
+      </a>
       <a class="symptom-card" href="#about">
-        <span class="tag">수술 · 치과</span>
-        <p class="q">수술이나 스케일링·치아 검진이 필요해요</p>
+        <span class="tag">수술센터</span>
+        <p class="q">수술이 필요할 것 같아요. 원칙과 마취·멸균이 궁금해요</p>
         <span class="a">수술 원칙·오픈 수술실 →</span>
       </a>
-      <a class="symptom-card" href="#care3">
-        <span class="tag">건강검진 · 초음파</span>
-        <p class="q">1년에 한 번 건강검진을 받아 보고 싶어요</p>
-        <span class="a">뚜아검진·검사 안내 →</span>
+      <a class="symptom-card" href="#contact">
+        <span class="tag">치과정밀케어센터</span>
+        <p class="q">스케일링·불소·치주염까지 치과 정밀케어를 받고 싶어요</p>
+        <span class="a">치과 진료 상담 →</span>
       </a>
       <a class="symptom-card" href="#fmt">
         <span class="tag">FMT · 장내 미생물</span>
@@ -1261,7 +1276,7 @@ ul,ol{list-style:none}
         <p class="q">피부가 가렵고 긁어서 검사를 받고 싶어요</p>
         <span class="a">진료 안내 →</span>
       </a>
-      <a class="symptom-card" href="#contact">
+      <a class="symptom-card symptom-card--wide" href="#contact">
         <span class="tag">처음 내원</span>
         <p class="q">어디서부터 검사해야 할지 모르겠어요</p>
         <span class="a">카톡으로 먼저 물어보기 →</span>
