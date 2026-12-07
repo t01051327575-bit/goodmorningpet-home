@@ -463,7 +463,7 @@ ul,ol{list-style:none}
 }
 .vc-frame{border-radius:16px;overflow:hidden;background:#000}
 .vc-frame video{
-  width:100%;height:auto;max-height:520px;
+  width:100%;height:auto;
   aspect-ratio:9/16;object-fit:cover;margin:0 auto;display:block;
 }
 .vc-copy{padding:2px 8px 12px}
@@ -474,7 +474,8 @@ ul,ol{list-style:none}
 }
 .vc-lede{margin-top:14px;font-size:15px;line-height:1.85;color:rgba(243,237,228,.74);max-width:560px}
 .vc-stats{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px 30px}
-.vc-stats li{display:flex;align-items:baseline;gap:7px;font-size:13px;color:rgba(243,237,228,.6)}
+.vc-stats li{display:flex;align-items:baseline;gap:3px;font-size:13px;color:rgba(243,237,228,.6)}
+.vc-stats li>span{margin-left:5px}
 .vc-stats strong{
   font-family:var(--serif);font-weight:800;font-size:clamp(24px,2.6vw,30px);color:#F3EDE4;
   font-variant-numeric:tabular-nums;
@@ -482,7 +483,6 @@ ul,ol{list-style:none}
 .vc-stats small{font-size:12px;font-weight:700;color:rgba(243,237,228,.8)}
 @media (min-width:900px){
   .video-card{grid-template-columns:300px 1fr;align-items:center;gap:36px;padding:22px 34px 22px 22px}
-  .vc-frame video{max-height:460px}
   .vc-copy{padding:0}
 }
 @media (max-width:640px){
@@ -491,7 +491,6 @@ ul,ol{list-style:none}
   .visit-photo{margin-top:40px}
   .vp-frame{border-radius:16px}
   .video-card{margin-top:40px;border-radius:20px;padding:14px;gap:16px}
-  .vc-frame video{max-height:420px}
   .vc-copy{padding:0 4px 6px}
   .vc-stats{gap:10px 20px;margin-top:16px}
   .hero-media .hero-video{filter:blur(1.8px) saturate(.92) brightness(.9)}
@@ -1295,9 +1294,9 @@ ul,ol{list-style:none}
         <h3 class="vc-title">숫자는 자랑이 아니라<br>경험의 깊이입니다.</h3>
         <p class="vc-lede">2003년 분당의 작은 1인 동물병원에서 시작한 시간이 지금도 이어지고 있습니다. 숫자는 자랑이 아니라, 아이를 끝까지 보겠다는 약속의 깊이입니다.</p>
         <ul class="vc-stats">
-          <li><strong>23</strong><small>년</small> 한 자리 · 2003년 개원</li>
-          <li><strong>21,425</strong><small>건</small> 원장님이 직접 집도한 수술</li>
-          <li><strong>19,617</strong><small>건</small> 원내에서 직접 한 건강검진</li>
+          <li><strong>23</strong><small>년</small><span>한 자리 · 2003년 개원</span></li>
+          <li><strong>21,425</strong><small>건</small><span>원장님이 직접 집도한 수술</span></li>
+          <li><strong>19,617</strong><small>건</small><span>원내에서 직접 한 건강검진</span></li>
         </ul>
       </div>
     </div>
