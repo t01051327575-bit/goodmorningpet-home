@@ -369,3 +369,5 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - 앵커 착지(클릭): `#about`·`#stem`·`#dental`·`#surgery`·`#fmt`·`#care`·`#community` 전부 섹션 top 105(헤더 bottom 99), `#care3`는 설계값 32. 끊긴 앵커 0.
 - 모바일 390×844(DPR2): 햄버거 8개 노출, `FMT·장 케어` 클릭 → `#fmt` 착지(top 100 / 헤더 94, kicker 172), 메뉴 자동 닫힘, 콘솔 에러 0.
 - 스크린샷: `downloads/index_live_pc_v2.png`(1440×900, 강아지 얼굴 온전), `downloads/index_live_pc_v2_closeup.png`, `downloads/index_live_pc_nav_v2.png`, `downloads/index_live_mobile_menu_v2.png`, `downloads/index_live_mobile_fmt_landed.png`, `downloads/index_live_pc_fmt_landed.png`.
+- 최종 빌드(1024~1080 내비 노출 추가, `3251ba1`) 라이브 `index.html` md5 `91b6aa55bf339190f11945d7e5a0a50c` = 로컬 일치. 라이브 재검수: 1024·1440 내비 8개 1줄, 768·390 햄버거 8개 → `FMT·장 케어` 클릭 시 `#fmt` 착지(100/105, 헤더 94/99), 콘솔 에러 0, 가로 스크롤 0.
+- 스크린샷 추가: `downloads/index_live_pc_1024_v2.png`(1024×768).
