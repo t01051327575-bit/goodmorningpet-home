@@ -217,6 +217,9 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 section[id],main[id],div[id],figure[id]{scroll-margin-top:calc(var(--sbh,0px) + var(--head-h) + 6px)}
+/* 뚜아검진(#care3): 착지하면 제목이 헤더 바로 아래에 오도록 섹션 상단 여백 80px을 미리 당김 */
+#care3{scroll-margin-top:calc(var(--sbh,0px) + var(--head-h) - 67px)}
+@media (max-width:959px){#care3{scroll-margin-top:calc(var(--sbh,0px) + var(--head-h) - 49px)}}
 body{
   font-family:var(--sans);
   padding-top:var(--sbh,0px);
@@ -645,8 +648,8 @@ ul,ol{list-style:none}
 
 /* ───────── 평생주치의 (이미지 + 카피) ───────── */
 .doctor{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
-.doctor-photo{border-radius:22px;overflow:hidden;position:relative}
-.doctor-photo img{width:100%;height:100%;object-fit:cover}
+.doctor-photo{border-radius:22px;overflow:hidden;position:relative;background:#8A817C;padding-top:18px}
+.doctor-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
 .doctor-photo .badge{
   position:absolute;left:16px;top:16px;
   background:rgba(38,33,29,.82);color:#F3EDE4;font-size:12px;font-weight:700;
@@ -813,12 +816,12 @@ ul,ol{list-style:none}
 }
 .stem-card h3{font-size:17px;font-weight:800;line-height:1.4}
 .stem-card p{font-size:13.8px;color:var(--muted)}
-.stem-note,.dental-note{
+.stem-note,.dental-note,.care3-note{
   margin-top:20px;padding:15px 18px;border-radius:14px;
   background:rgba(124,91,56,.06);border:1px solid rgba(124,91,56,.18);
   font-size:12.8px;line-height:1.7;color:var(--muted);
 }
-.stem-note strong,.dental-note strong{color:var(--ink)}
+.stem-note strong,.dental-note strong,.care3-note strong{color:var(--ink)}
 
 /* ───────── 치과정밀케어센터 ───────── */
 .dental-flow,.visit-steps{
@@ -865,6 +868,17 @@ ul,ol{list-style:none}
 }
 .dental-links p{font-size:13px;line-height:1.6;color:var(--muted);max-width:640px;margin:0}
 .dental-links p strong{color:var(--ink)}
+
+/* 치과 처치·수술 후 약·가정 관리 */
+.dental-meds{margin-top:24px;padding:24px 26px;border-radius:18px;background:var(--paper);border:1px solid var(--line)}
+.dental-meds .kicker{margin-bottom:6px}
+.dental-meds h3{font-size:18px;font-weight:800;line-height:1.4}
+.dm-list{margin-top:16px;display:grid;gap:0}
+.dm-list li{display:grid;grid-template-columns:88px 1fr;gap:14px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line);font-size:13.4px;line-height:1.6;color:var(--muted)}
+.dm-list li:first-child{border-top:none;padding-top:0}
+.dm-list b{font-size:13px;font-weight:800;color:var(--brown-2);white-space:nowrap}
+.dental-meds .btn{margin-top:14px}
+.care3-btns{display:flex;gap:10px;flex-wrap:wrap}
 
 /* ───────── 진료 안내 ───────── */
 .care-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
@@ -1576,7 +1590,7 @@ ul,ol{list-style:none}
              alt="하얀 의사 가운을 입고 팔짱을 낀 채 정면을 바라보는 장봉환 대표원장의 프로필 사진">
         <span class="badge">평생주치의</span>
       </figure>
-      <div class="doctor-copy" id="care3">
+      <div class="doctor-copy">
         <p class="kicker">아이의 건강, 그리고 보호자와의 소통</p>
         <h3 class="sec-title" style="font-size:clamp(24px,3vw,32px)">한 아이의 처음부터 끝까지,<br>같은 사람이 봅니다</h3>
         <p class="sec-lede">장봉환 대표원장이 증상을 직접 듣고, 검사 결과를 직접 읽고, 수술이 필요하면 직접 집도합니다. 중간에 담당이 바뀌지 않으니, 아이의 지난 일을 기억한 채로 지금을 판단합니다.</p>
@@ -1963,8 +1977,94 @@ ul,ol{list-style:none}
       <a class="btn btn-sm btn-ghost" href="http://good.pet-mate.net/op5/" target="_blank" rel="noopener">펫메이트 치과 안내 보기 →</a>
     </div>
 
+    <div class="dental-meds reveal">
+      <p class="kicker">치과 처치 · 수술 후</p>
+      <h3>약과 집에서의 관리</h3>
+      <ul class="dm-list">
+        <li><b>복용 약</b><span>진통소염제는 식후 30분 · [조제약] 오랄리스(구강 관리)·밸런스(면역·장 회복)는 안내대로 급여</span></li>
+        <li><b>치아 관리</b><span>덴탈벡스 매일 · 인터페론 3일 1회(실온) · 덴탈필름 1주 뒤부터 3일분</span></li>
+        <li><b>마취 후</b><span>눈 젖음(액상 겔) · 1~2일 침·켁켁거림 · 수액 후 소변 변화는 자연스러운 회복 과정</span></li>
+      </ul>
+      <a class="btn btn-sm btn-ghost" href="https://m.pet-mate.net/g8uofgk7" target="_blank" rel="noopener">수술 후 상세 안내문 보기 →</a>
+    </div>
+
     <p class="dental-note reveal">
       <strong>안내.</strong> 치과 처치는 마취가 필요한 경우가 많아, 아이의 나이·체중·심장·신장 상태와 검사 결과에 따라 범위와 방법이 달라집니다. 잇몸과 치아뿌리에 혈관이 많아 스케일링·발치 때 출혈이 있고, 에나멜이 얇은 아이는 치석을 일부 남기는 경우도 있습니다. 발치·스케일링 여부와 비용은 방사선 확인과 진료 뒤 장봉환 대표원장이 직접 설명드리고, 그 자리에서 일정을 정합니다.
+    </p>
+  </div>
+</section>
+
+<!-- ───────── 뚜아검진센터 ───────── -->
+<section class="sec" id="care3" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">대표 검진 · 뚜아검진센터</p>
+      <h2 class="sec-title">한 번의 방문으로 몸속까지,<br>굿모닝펫 No.1 뚜아검진</h2>
+      <p class="sec-lede">뚜아검진은 떠난 반려견 ‘뚜아’의 이름을 딴 굿모닝펫의 정기 건강검진입니다. 대학병원급 원내 검사장비로 혈액검사 45종과 방사선·초음파, 소변·대변 검사를 한곳에서 하고 장봉환 대표원장이 직접 판독합니다. 1년에 한 번, 우리 아이의 기준값을 만들어 두는 검진입니다.</p>
+    </header>
+
+    <ol class="dental-flow reveal" aria-label="뚜아검진 진행 순서">
+      <li><b>문진·신체검사</b><em>증상과 생활, 지난 기록부터</em></li>
+      <li><b>혈액검사 45종</b><em>원내 장비로 직접 검사</em></li>
+      <li><b>방사선·초음파</b><em>가슴·배 속 장기까지</em></li>
+      <li><b>소변·대변 검사</b><em>신장·소화기 상태 확인</em></li>
+      <li><b>원장님 판독</b><em>결과보고서·카톡 소견</em></li>
+    </ol>
+
+    <div class="dental-grid reveal">
+      <article class="dental-card">
+        <span class="tag">원내 검사</span>
+        <h3>외부 의뢰 없이, 원내에서</h3>
+        <p>혈액검사 45종과 방사선·초음파, 소변·대변 검사를 원내 검사장비로 한 번에 진행합니다. 외부 기관에 맡기지 않고, 2003년부터 진료해 온 장봉환 대표원장이 결과를 직접 판독합니다.</p>
+      </article>
+      <article class="dental-card">
+        <span class="tag">맞춤 구성</span>
+        <h3>나이와 증상에 맞춰 고릅니다</h3>
+        <p>5세 이상은 심장·당뇨·호르몬 같은 성인병 감별을 더합니다. 치과·비강·심장·비뇨기·소화기·알레르기·VDI·장내미생물·항체가 검사까지, 아이의 상태와 궁금한 부분에 맞춰 항목을 정합니다.</p>
+      </article>
+      <article class="dental-card">
+        <span class="tag">결과 · 후속 케어</span>
+        <h3>결과보고서와 소견까지</h3>
+        <p>검사 결과는 결과보고서 파일(PDF)과 카카오톡 소견·주의사항으로 안내드립니다. 검진 뒤 처방이 필요하면 원내 픽업이나 택배로 이어지고, 다음 진료에서는 지난 수치와 나란히 놓고 설명드립니다.</p>
+      </article>
+    </div>
+
+    <aside class="fmt-facts dental-facts reveal">
+      <p class="ff-kicker">숫자로 보는 뚜아검진</p>
+      <div class="ff-grid">
+        <div>
+          <p class="f-big">19,617<small>건</small></p>
+          <p class="f-cap">2003~2026 원내에서<br>직접 한 건강검진</p>
+        </div>
+        <div>
+          <p class="f-big">218<small>건</small></p>
+          <p class="f-cap">뚜아검진<br>203마리</p>
+        </div>
+        <div>
+          <p class="f-big">45<small>종</small></p>
+          <p class="f-cap">1회 혈액검사 항목<br>+ 방사선·초음파</p>
+        </div>
+        <div>
+          <p class="f-big">1<small>년</small></p>
+          <p class="f-cap">권장 검진 주기<br>같은 기준으로 다시 비교</p>
+        </div>
+      </div>
+      <hr>
+      <p class="ff-ratio">건강검진 <b>19,617건</b>은 2003년 개원부터 원내에서 직접 해 온 검진입니다. 뚜아검진은 <b>2024년 12월 이후 218건 · 203마리</b>가 받았고, 그 결과를 파일과 카톡으로 보호자님께 남겨 드립니다.</p>
+      <p>검진은 치료가 아니라 기준을 만드는 일입니다. 1년에 한 번 같은 항목으로 다시 재면, 지난해와 달라진 작은 숫자를 먼저 알아차릴 수 있습니다.</p>
+      <span class="ff-asof">2003~2026 원내 전산 기록 · 뚜아검진 2024.12 ~ 2026.12 원내 전산 기준</span>
+    </aside>
+
+    <div class="dental-links reveal">
+      <p><strong>뚜아검진 안내.</strong> 뚜아검진이 무엇을 어떻게 보는지, 검진 항목을 어떻게 고르는지 그림으로 정리해 두었습니다. 업그레이드된 뚜아검진 소개와 전체 건강검진 가이드로 이어집니다.</p>
+      <div class="care3-btns">
+        <a class="btn btn-sm btn-ghost" href="http://good.pet-mate.net/hc2/" target="_blank" rel="noopener">뚜아검진 상세 안내 보기 →</a>
+        <a class="btn btn-sm btn-ghost" href="http://good.pet-mate.net/hc/" target="_blank" rel="noopener">전체 건강검진 가이드 보기 →</a>
+      </div>
+    </div>
+
+    <p class="care3-note reveal">
+      <strong>안내.</strong> 검진 항목과 주기는 아이의 나이·체중·병력과 보호자님이 궁금한 부분에 따라 달라집니다. 같은 검진도 아이마다 필요한 범위가 다르며, 검진만으로 모든 병을 찾을 수 있는 것은 아닙니다. 항목과 비용은 진료 전에 정하고 미리 안내드리며, 결과 해석과 다음 계획은 장봉환 대표원장이 직접 설명드립니다.
     </p>
   </div>
 </section>
