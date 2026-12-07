@@ -293,10 +293,10 @@ ul,ol{list-style:none}
 .brand-text{line-height:1.15}
 .brand-text strong{display:block;font-family:var(--serif);font-size:16px;letter-spacing:.01em}
 .brand-text em{display:block;font-style:normal;font-size:10.5px;color:var(--muted);letter-spacing:.22em}
-.nav{display:flex;gap:24px}
+.nav{display:flex;gap:clamp(13px,1.55vw,24px)}
 .nav a.nav-center{color:var(--brown-2);font-weight:700}
 .nav a{
-  font-size:14.5px;font-weight:600;color:var(--ink);
+  font-size:clamp(13.5px,1.02vw,14.5px);font-weight:600;color:var(--ink);
   padding:6px 0;position:relative;white-space:nowrap;
 }
 .nav a::after{
@@ -333,6 +333,13 @@ ul,ol{list-style:none}
   opacity:0;transition:opacity 1s ease;
 }
 .hero-media .hero-video.is-playing{opacity:1}
+/* v13 — PC는 세로 영상(720×1280)을 가로로 넓게 덮어 깔아 세로의 1/3만 보인다.
+   44%에서는 강아지 눈·이마가 헤더에 가려지고 코만 크게 남으므로,
+   눈·이마·코가 헤더 아래로 온전히 들어오도록 위치를 위로 당긴다(22%). 정지 이미지도 함께 맞춤 */
+@media (min-width:900px){
+  .hero-media .hero-still{object-position:center 50%}
+  .hero-media .hero-video{object-position:center 22%}
+}
 /* v11 — 어두운 막은 가장자리만 아주 옅게. 가운데는 영상이 그대로 보인다 */
 .hero-video-veil{
   position:absolute;inset:0;z-index:1;pointer-events:none;
@@ -1421,6 +1428,7 @@ ul,ol{list-style:none}
       <a class="nav-center" href="#dental">치과정밀</a>
       <a class="nav-center" href="#care3">뚜아검진</a>
       <a class="nav-center" href="#surgery">오픈수술센터</a>
+      <a class="nav-center" href="#fmt">FMT·장 케어</a>
       <a href="#care">진료 안내</a>
       <a href="#community">커뮤니티</a>
     </nav>
