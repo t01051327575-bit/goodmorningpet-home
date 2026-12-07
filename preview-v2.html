@@ -212,6 +212,7 @@
   --serif:"GMP Serif","Nanum Myeongjo",serif;
   --sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
   --head-h:64px;
+  --sbh:35px; /* 상단 공지 바 높이 — JS가 실측값으로 다시 설정 */
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -575,6 +576,7 @@ ul,ol{list-style:none}
       linear-gradient(180deg,rgba(18,14,11,.38) 0%,rgba(18,14,11,.06) 20%,rgba(18,14,11,.08) 42%,rgba(18,14,11,.34) 70%,rgba(18,14,11,.52) 100%);
   }
   /* 공지 바 — 모바일은 한 건씩 얇게, 부드럽게 넘김 */
+  :root{--sbh:30px}
   .notice{font-size:11.5px}
   .notice-inner{
     position:relative;display:block;min-height:30px;padding:6px 10px;overflow:hidden;

@@ -258,4 +258,11 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - `#symptom .sec-head`·`.symptom-grid`의 `.reveal`(opacity 0 → 0.7s 페이드)을 제거해 첫 화면에서 100% 불투명으로 즉시 표시. 나머지 섹션 reveal은 `threshold 0.01 + rootMargin -6%`로 완화(빠른 스크롤에서도 놓치지 않게).
 - 모바일: `#symptom` padding-top 44→18px, head margin 34→12px, 모바일에서는 `.sec-lede` 숨김, kicker 13.5px/700/`--brown-2`로 진하게. 히어로 여백·숫자 바 패딩도 조금 줄여 **390×844에서 첫 증상 카드 상단이 68px 걸쳐 보인다**(776px에서 시작). 780px 높이 화면은 `@media (max-height:800px)`에서 히어로 부제를 접어 67px 확보.
 
-### 라이브 검수 (배포 후 실측)
+### 라이브 검수 (2026-12-07 17:2x, 1440×900 · 390×844)
+- 라이브 md5 = 로컬 `preview-v2.html` `f8a6158280e80098824a8635d4756869`. main·gh-pages 동일 커밋.
+- PC: 공지 바 35px·헤더 top 35 / hero 35→900(화면 꽉 참) / 숫자 바 709→900(바닥에 붙음) / `#symptom` 900부터(아래로 스크롤해야 나옴).
+- 모바일: 공지 바 30px·헤더 top 30 / hero 30→643 / 바 543→643 / `#symptom` 643 / 증상 카드 776에서 시작 → 390×844에서 카드 상단 68px 노출. 360×740은 제목까지 보이고 카드 4px, 390×670은 제목까지.
+- 배경 영상: `paused=false readyState=4`(PC·모바일), 3초 사이 currentTime 1.76→4.77초로 실제 재생 확인. 필터 `saturate(1.05) contrast(1.02) brightness(1.05)`(모바일 brightness 1.03), opacity 1.
+- `#symptom` sec-head·grid opacity 1 즉시 표시, 가로 스크롤 0, 콘솔 에러 0, 실패 요청 0.
+- 공지 클릭: `#letter` 착지 105px(공지+헤더 아래), 모바일 공지 2건 5초 크로스페이드 실측(`[1,0]→[0,1]`).
+- 스크린샷: `downloads/pv2_v11_pc.png`(1440×900), `downloads/pv2_v11_mobile.png`(390×844).
