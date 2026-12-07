@@ -293,7 +293,7 @@ ul,ol{list-style:none}
 .menu-btn{display:none}
 
 /* ───────── 히어로 ───────── */
-.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
+.hero{position:relative;min-height:calc(100svh - var(--sbh, 0px));display:flex;flex-direction:column;overflow:hidden}
 .hero-media{position:absolute;inset:0;z-index:0}
 .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .hero-veil{
@@ -304,7 +304,7 @@ ul,ol{list-style:none}
 .hero-inner{
   position:relative;z-index:2;flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;
   width:min(1200px,92%);margin:0 auto;
-  padding:calc(var(--head-h) + 56px) 0 56px;color:#FFF9F2;
+  padding:calc(var(--head-h) + 56px) 0 24px;color:#FFF9F2;
 }
 .hero-eyebrow{
   display:inline-flex;align-items:center;gap:8px;
@@ -353,7 +353,7 @@ ul,ol{list-style:none}
   width:min(1320px,95%);margin:0 auto;
   display:grid;grid-template-columns:1.05fr repeat(3,1fr) 64px;
   align-items:center;gap:30px;
-  padding:42px 0 40px;
+  padding:38px 0 34px;
 }
 .hb-slogan{
   font-family:var(--serif);font-weight:700;
@@ -383,7 +383,7 @@ ul,ol{list-style:none}
 .hb-timeline{
   width:min(1320px,95%);margin:0 auto;
   display:flex;align-items:center;gap:16px;
-  padding:0 0 24px;
+  padding:0 0 18px;
 }
 .hb-tl-end{
   display:inline-flex;align-items:center;gap:7px;flex-shrink:0;
@@ -815,10 +815,11 @@ ul,ol{list-style:none}
   display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;
   background:rgba(255,255,255,.96);backdrop-filter:blur(10px);
   border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px;
+  transition:transform .28s ease,opacity .28s ease;
 }
+.quickbar.is-away{transform:translateY(112%);opacity:0;pointer-events:none}
 .quickbar .qb-btn{
-  flex:1;justify-content:center;border-radius:12px;padding:13px 10px;font-size:14px;font-weight:800;
-}
+  flex:1;justify-content:center;border-radius:12px;padding:13px 10px;font-size:14px;font-weight:800;}
 .quickbar .qb-kakao{background:var(--brown-2);color:#F7F1E8}
 .quickbar .qb-call{border:1.5px solid var(--line);color:var(--ink)}
 
@@ -871,7 +872,7 @@ ul,ol{list-style:none}
 @media (max-width:640px){
   .sec{padding:72px 0}
   .head-cta .btn-call,.head-cta .btn-dark{display:none}
-  .hero-inner{padding-bottom:48px}
+  .hero-inner{padding:calc(var(--head-h) + 20px) 0 24px}
   .status-pill{bottom:calc(var(--bar-h, 300px) + 14px);right:5%;font-size:12px;padding:8px 14px}
   .hero-bar-inner{grid-template-columns:1fr 1fr;gap:16px 18px;padding:24px 0 20px}
   .hb-slogan{font-size:19px}
@@ -1141,7 +1142,7 @@ ul,ol{list-style:none}
       <div class="team-card">
         <p class="t-num">2.5</p>
         <h3>일 진료</h3>
-        <p>월·화·수 진료. 목요일은 연구와 정리, 남은 날은 배움에 씁니다.</p>
+        <p>월·화·수 진료. 목요일은 진료 없이 물품 구매만, 남은 날은 배움과 연구에 씁니다.</p>
       </div>
     </div>
 
@@ -1639,7 +1640,18 @@ ul,ol{list-style:none}
 (function () {
   /* 헤더 그림자 */
   var head = document.getElementById("siteHead");
-  function onScroll() { head.classList.toggle("is-scrolled", window.scrollY > 8); }
+  var quickbar = document.getElementById("quickbar");
+  var noticeBar = document.querySelector(".notice");
+  function syncViewportOffsets() {
+    if (noticeBar) { document.documentElement.style.setProperty("--sbh", noticeBar.offsetHeight + "px"); }
+  }
+  syncViewportOffsets();
+  window.addEventListener("resize", syncViewportOffsets);
+  window.addEventListener("load", syncViewportOffsets);
+  function onScroll() {
+    head.classList.toggle("is-scrolled", window.scrollY > 8);
+    if (quickbar) { quickbar.classList.toggle("is-away", window.scrollY < window.innerHeight * 0.55); }
+  }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
