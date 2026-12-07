@@ -294,8 +294,20 @@ ul,ol{list-style:none}
 
 /* ───────── 히어로 ───────── */
 .hero{position:relative;min-height:calc(100svh - var(--sbh, 0px));display:flex;flex-direction:column;overflow:hidden}
-.hero-media{position:absolute;inset:0;z-index:0}
-.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero-media{position:absolute;inset:0;z-index:0;background:#26211D}
+.hero-media img,.hero-media video{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero-media .hero-video{
+  position:absolute;inset:0;object-position:center 44%;
+  filter:saturate(.94) contrast(.98);
+  opacity:0;transition:opacity 1.2s ease;
+}
+.hero-media .hero-video.is-playing{opacity:1}
+.hero-video-veil{
+  position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:
+    radial-gradient(115% 85% at 24% 42%,rgba(24,19,16,.78) 0%,rgba(24,19,16,.5) 44%,rgba(24,19,16,.24) 72%,rgba(24,19,16,.4) 100%),
+    linear-gradient(180deg,rgba(24,19,16,.55) 0%,rgba(24,19,16,.3) 40%,rgba(38,33,29,.58) 100%);
+}
 .hero-veil{
   position:absolute;inset:0;z-index:1;
   background:
@@ -425,6 +437,62 @@ ul,ol{list-style:none}
   0%{box-shadow:0 0 0 0 rgba(156,198,164,.5)}
   72%{box-shadow:0 0 0 8px rgba(156,198,164,0)}
   100%{box-shadow:0 0 0 0 rgba(156,198,164,0)}
+}
+
+/* ───────── 병원 소개 — 철학 문단 · 방문 사진 · 영상 카드 ───────── */
+.phil{
+  margin:0 0 52px;max-width:780px;
+  border-left:2px solid rgba(124,91,56,.32);
+  padding:2px 0 2px 26px;
+}
+.phil p{font-size:clamp(15.5px,1.5vw,17px);line-height:1.95;color:var(--ink)}
+.phil p+p{margin-top:12px}
+.phil strong{font-weight:800}
+
+.visit-photo{margin-top:56px}
+.vp-frame{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--ivory-2)}
+.visit-photo img{width:100%;height:auto;display:block}
+.visit-photo figcaption{margin-top:12px;font-size:13px;color:var(--muted)}
+
+.video-card{
+  margin-top:56px;display:grid;gap:22px;
+  background:var(--dark);color:#F3EDE4;
+  border-radius:26px;padding:18px;
+  box-shadow:0 24px 60px rgba(38,33,29,.16);
+}
+.vc-frame{border-radius:16px;overflow:hidden;background:#000}
+.vc-frame video{
+  width:100%;height:auto;max-height:520px;
+  aspect-ratio:9/16;object-fit:cover;margin:0 auto;display:block;
+}
+.vc-copy{padding:2px 8px 12px}
+.vc-tag{display:inline-block;font-size:11px;letter-spacing:.2em;font-weight:700;color:#D9B98B}
+.vc-title{
+  margin-top:12px;font-family:var(--serif);
+  font-size:clamp(23px,2.8vw,31px);line-height:1.42;letter-spacing:-.01em;color:#FFF9F2;
+}
+.vc-lede{margin-top:14px;font-size:15px;line-height:1.85;color:rgba(243,237,228,.74);max-width:560px}
+.vc-stats{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px 30px}
+.vc-stats li{display:flex;align-items:baseline;gap:7px;font-size:13px;color:rgba(243,237,228,.6)}
+.vc-stats strong{
+  font-family:var(--serif);font-weight:800;font-size:clamp(24px,2.6vw,30px);color:#F3EDE4;
+  font-variant-numeric:tabular-nums;
+}
+.vc-stats small{font-size:12px;font-weight:700;color:rgba(243,237,228,.8)}
+@media (min-width:900px){
+  .video-card{grid-template-columns:300px 1fr;align-items:center;gap:36px;padding:22px 34px 22px 22px}
+  .vc-frame video{max-height:460px}
+  .vc-copy{padding:0}
+}
+@media (max-width:640px){
+  .phil{padding-left:16px;margin-bottom:40px}
+  .phil p{font-size:15px;line-height:1.9}
+  .visit-photo{margin-top:40px}
+  .vp-frame{border-radius:16px}
+  .video-card{margin-top:40px;border-radius:20px;padding:14px;gap:16px}
+  .vc-frame video{max-height:420px}
+  .vc-copy{padding:0 4px 6px}
+  .vc-stats{gap:10px 20px;margin-top:16px}
 }
 
 /* ───────── 증상 카드 ───────── */
@@ -1020,9 +1088,13 @@ ul,ol{list-style:none}
 <!-- ───────── 히어로 ───────── -->
 <section class="hero" id="top">
   <div class="hero-media" aria-hidden="true">
-    <img src="assets/img/hero.jpg" alt="" width="1400" height="998" fetchpriority="high">
+    <img class="hero-still" src="assets/img/hero.jpg" alt="" width="1400" height="998" fetchpriority="high">
+    <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="assets/img/hero.jpg" tabindex="-1">
+      <source src="assets/img/hospital-intro.mp4" type="video/mp4">
+    </video>
   </div>
   <div class="hero-veil" aria-hidden="true"></div>
+  <div class="hero-video-veil" aria-hidden="true"></div>
 
   <div class="hero-inner">
     <p class="hero-eyebrow">SINCE 2003 · 경기 성남시 분당구</p>
@@ -1128,6 +1200,11 @@ ul,ol{list-style:none}
       <p class="sec-lede">말 못 하는 아이의 입장과 엄마·아빠 보호자의 입장에서 먼저 판단합니다. 그 기준 하나로 23년을 지켜 왔습니다.</p>
     </header>
 
+    <div class="phil reveal">
+      <p>2003년 분당에서 첫 진료를 시작했습니다. 그때부터 지금까지, 아이를 끝까지 보는 <strong>평생 주치의</strong>로 같은 자리를 지키고 있습니다. 보호자님의 소개로 이어진 시간이 23년입니다.</p>
+      <p>수술은 원칙과 기본에 충실합니다. 아이마다 상태가 다르니, 같은 수술도 그 아이에게 맞는 방법으로 합니다.</p>
+    </div>
+
     <div class="doctor reveal">
       <figure class="doctor-photo">
         <img src="assets/img/lifelong-doctor.jpg"
@@ -1198,6 +1275,33 @@ ul,ol{list-style:none}
         </button>
       </div>
     </div>
+
+    <div class="video-card reveal">
+      <div class="vc-frame">
+        <video id="introVideo" controls preload="none" playsinline poster="assets/img/video-poster.jpg" width="720" height="1280">
+          <source src="assets/img/hospital-intro.mp4" type="video/mp4">
+          영상을 재생할 수 없는 브라우저입니다. <a href="assets/img/hospital-intro.mp4">영상 파일 열기</a>
+        </video>
+      </div>
+      <div class="vc-copy">
+        <span class="vc-tag">병원 소개 영상 · 29초</span>
+        <h3 class="vc-title">숫자는 자랑이 아니라<br>경험의 깊이입니다.</h3>
+        <p class="vc-lede">2003년 분당의 작은 1인 동물병원에서 시작한 시간이 지금도 이어지고 있습니다. 숫자는 자랑이 아니라, 아이를 끝까지 보겠다는 약속의 깊이입니다.</p>
+        <ul class="vc-stats">
+          <li><strong>23</strong><small>년</small> 한 자리 · 2003년 개원</li>
+          <li><strong>21,425</strong><small>건</small> 원장님이 직접 집도한 수술</li>
+          <li><strong>19,617</strong><small>건</small> 원내에서 직접 한 건강검진</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="visit-photo reveal">
+      <div class="vp-frame">
+        <img src="assets/img/hospital-front.jpg" width="1200" height="709" loading="lazy" decoding="async"
+             alt="굿모닝펫동물병원 병원 앞에서 중국 루이첸 동물병원 방문단 35명과 함께 찍은 단체 사진">
+      </div>
+      <figcaption>2026년 9월, 중국 루이첸 동물병원 수의사 35명이 병원을 찾았습니다.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -1888,6 +1992,32 @@ ul,ol{list-style:none}
     window.addEventListener("resize", syncBarH);
     window.addEventListener("load", syncBarH);
     if ("ResizeObserver" in window) { new ResizeObserver(syncBarH).observe(barEl); }
+  }
+
+  /* 히어로 배경 영상 — 조용히 자동 재생, 안 보이면 정지 */
+  var heroVideo = document.getElementById("heroVideo");
+  if (heroVideo) {
+    var conn = navigator.connection || {};
+    var saveData = !!conn.saveData;
+    if (reduceMotion || saveData) {
+      heroVideo.removeAttribute("autoplay");
+      try { heroVideo.pause(); } catch (e) {}
+    } else {
+      var heroPlay = function () {
+        var p = heroVideo.play();
+        if (p && p.catch) { p.catch(function () {}); }
+      };
+      heroVideo.addEventListener("playing", function () { heroVideo.classList.add("is-playing"); });
+      heroVideo.addEventListener("pause", function () { heroVideo.classList.remove("is-playing"); });
+      heroPlay();
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { heroPlay(); } else { try { heroVideo.pause(); } catch (e) {} }
+          });
+        }, { threshold: 0.05 }).observe(heroVideo);
+      }
+    }
   }
 
   /* 오픈 수술실 갤러리 — 크게 보기 */
