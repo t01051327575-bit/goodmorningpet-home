@@ -258,6 +258,29 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - `#symptom .sec-head`·`.symptom-grid`의 `.reveal`(opacity 0 → 0.7s 페이드)을 제거해 첫 화면에서 100% 불투명으로 즉시 표시. 나머지 섹션 reveal은 `threshold 0.01 + rootMargin -6%`로 완화(빠른 스크롤에서도 놓치지 않게).
 - 모바일: `#symptom` padding-top 44→18px, head margin 34→12px, 모바일에서는 `.sec-lede` 숨김, kicker 13.5px/700/`--brown-2`로 진하게. 히어로 여백·숫자 바 패딩도 조금 줄여 **390×844에서 첫 증상 카드 상단이 68px 걸쳐 보인다**(776px에서 시작). 780px 높이 화면은 `@media (max-height:800px)`에서 히어로 부제를 접어 67px 확보.
 
+## preview-v2 v11 추가: 대표 센터 내비 · 오픈 수술실 영상 · 원장님 카드 비율 — 2026-12-07 17:3x
+
+### 1) 상단 내비게이션에 대표 센터 4곳
+- `병원 소개 · **튼튼줄기** · **치과정밀** · **뚜아검진** · **오픈수술센터** · 진료 안내 · 커뮤니티` 7개로 교체(간격 34→24px, 센터 4곳은 `--brown-2` 굵게).
+- 링크: 튼튼줄기 `#stem` / 치과정밀 `#dental` / 뚜아검진 `#care3`(진료·검진 설명 블록) / 오픈수술센터 `#surgery`(수술실 영상 figure에 새 id).
+- `scroll-margin-top` 규칙을 `section[id],main[id],div[id],figure[id]`로 넓혀 `#care3`·`#surgery`도 공지 바+헤더 아래(PC 105px·모바일 100px)에 정확히 안착 — 네 곳 모두 실측 확인.
+- 모바일 햄버거 메뉴는 같은 `#nav`를 쓰므로 자동 반영. 헤더 폭 1080~1440에서 넘침 없음(실측 `navRight` 951 < 1380).
+
+### 2) 오픈 수술실 — 사진 → 실제 영상(`assets/video/open-surgery.mp4`)
+- `surgery/outside.jpg` → `inside-wide.jpg` → `close.jpg` → `open-surgery-room.jpg` 4장을 ffmpeg `zoompan`(켄번즈) + `xfade`(0.8초 크로스페이드)로 16:9 · 1280×720 · 25fps · 13.6초 · H.264(CRF 26, 1.6MB, `+faststart`, 무음).
+- 페이지: 정지 사진 figure를 `#surgery` 영상 figure로 교체. `<video autoplay muted loop playsinline webkit-playsinline controls preload="metadata" poster="open-surgery-room.jpg">`, 배지 `실제 수술실 · 영상`. 캡션에 "13초 · 무음 반복 재생" 명시.
+- 재생: 화면에 25% 이상 보일 때 재생, 벗어나면 정지(IntersectionObserver) — 히어로 영상과 동시 재생으로 인한 부담 완화. 모바일 실측 `readyState 4 · playing`, 렌더 359×202(16:9).
+
+### 3) 원장님 카드가 잘리지 않게
+- 원본 `hero-doctor.jpg`가 940×1175 = **4:5**. PC는 `object-position:center 25%→6%`로 머리 위 여백 확보(1440×900 카드 460×523에서 위 잘림 0).
+- 모바일은 배너 크롭이 아니라 **원본 비율 4:5 카드**(`width:min(150px,42%);aspect-ratio:4/5;justify-self:end`)로 바꿔 머리 위 여백과 상반신이 모두 보이게 했다(390×844 카드 150×188, 잘림 0). 이름표는 카드 하단 그라데이션 위로.
+- 그만큼 첫 화면이 길어져, 모바일 히어로 위 여백(12→6px)과 `#symptom` 위 여백(18→14px)을 줄여 **390×844에서 증상 카드 상단 26px 노출** 유지.
+
+### 4) 노트북(높이 880px 이하) 히어로
+- PC 풀스크린 규칙 때문에 1366×768·1280×800에서 숫자 바가 화면 밖으로 밀리던 문제 수정: `@media (min-width:960px) and (max-height:879px)`에서 제목·여백·카드 높이를 압축. 1024×768·1280×720·1366×768·1536×864·1440×900·1920×1080 모두 `heroBottom = 뷰포트` (넘침 0) 실측.
+
+### 라이브 검수 (2026-12-07 17:4x)
+
 ### 라이브 검수 (2026-12-07 17:2x, 1440×900 · 390×844)
 - 라이브 md5 = 로컬 `preview-v2.html` `f8a6158280e80098824a8635d4756869`. main·gh-pages 동일 커밋.
 - PC: 공지 바 35px·헤더 top 35 / hero 35→900(화면 꽉 참) / 숫자 바 709→900(바닥에 붙음) / `#symptom` 900부터(아래로 스크롤해야 나옴).
