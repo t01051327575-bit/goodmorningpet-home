@@ -149,3 +149,13 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - **연말 인사 배너(섹션 #letter):** 오시는 길과 문의 사이에 ‘보호자님께 드리는 글’ 카드 추가 — 네이버 진료 신청 폼(`naver.me/5NM19PEH` → `form.naver.com/response/yq-Imw5UCockjl2Piki1Cg`) 표지 편지를 바탕으로 2026년 예약 마감·비예약 대기 접수·감사 인사·최상/최선의 진료 원칙·응급(해마루 031-781-2992)·당일 접수 안내를 담았다. 서명 ‘장봉환 대표원장 · 유희진 경영부원장 올림’.
 - **히어로 안내문:** CTA 아래 “2026년 진료·검진 예약은 마감되었습니다 · 비예약 당일 접수와 내년 일정 문의는 카카오톡 goodpet”.
 - **검수(2026-12-07 13:34, 1440·390):** 가로 스크롤 0, 콘솔 에러 0, 진료 신청 링크 6/6 `petmate-guide/gvn.html`, 구글 폼 링크 0. main·gh-pages 동일 커밋(`bfde9d7`).
+
+## preview-v2: 병원 철학·루이첸 방문 사진·소개 영상 카드·히어로 배경 영상 — 2026-12-07
+
+- **병원 철학 문단 (#about):** index.html `01 — 병원 소개`의 두 문단(2003년 분당에서 첫 진료… 23년입니다 / 수술은 원칙과 기본에 충실합니다…)을 `sec-lede` 아래 `.phil` 블록(왼쪽 2px 규칙선)으로 옮겼다. 「내 아이라면, 나라면.」 제목과 첫 문장은 preview-v2에 이미 있어 그대로 두고 아래에 붙였다.
+- **중국 루이첸 방문 사진:** `assets/img/hospital-front.jpg`(1200×709, index.html과 같은 파일)를 소개 섹션 마지막에 폭 전체 `figure.visit-photo`로 넣었다. `height:auto`로 원본 비율 유지(실측 1176×695 = 1.693, 원본 1200/709 = 1.693 — 왜곡 0). 캡션 `2026년 9월, 중국 루이첸 동물병원 수의사 35명이 병원을 찾았습니다.`
+- **소개 영상 다크 카드:** index.html의 `video-block`을 preview-v2 팔레트로 옮겨 `.video-card`(다크 #26211D, radius 26px)로 추가. 왼쪽 300px 9:16 영상(controls·preload=none·poster `video-poster.jpg`), 오른쪽 「병원 소개 영상 · 29초」·「숫자는 자랑이 아니라 경험의 깊이입니다.」·설명·숫자 3개. 숫자는 히어로 다크 바와 통일 — **23년 한 자리(2003년 개원) / 21,425건 원장님이 직접 집도한 수술 / 19,617건 원내에서 직접 한 건강검진**.
+- **히어로 배경 영상:** `.hero-media`에 `hospital-intro.mp4`를 `autoplay muted loop playsinline preload=metadata poster=hero.jpg`로 깔고, 정지 이미지 `hero.jpg`를 그 아래 fallback으로 남겼다. 가독성 때문에 `filter: blur(2.6px) saturate(.92) brightness(.9)` + 추가 어두운 오버레이(`.hero-video-veil`)를 얹어 ‘은은한 배경’으로만 보이게 했다(모바일 blur 1.8px).
+  - 원본 29초에는 10.5~16.5초 암전 장면과 25.5~29초 엔드 카드가 있어, **0.4~5.6초(따뜻한 첫 장면)만 반복**하도록 `timeupdate`에서 currentTime을 되돌린다. 전체 영상은 다크 카드에서 소리 켜고 볼 수 있다.
+  - `prefers-reduced-motion` 또는 `navigator.connection.saveData`면 재생하지 않고 정지 이미지(hero.jpg)를 보여 준다. 히어로가 화면 밖으로 나가면 일시정지하고, 돌아오면 다시 재생.
+- **검수(2026-12-07 14:0x, 1280·390):** 라이브 preview-v2.html md5 로컬과 일치, 가로 스크롤 0, 콘솔 에러 0, 4xx/5xx 0, 히어로 영상 `readyState 4 · paused false · 720×1280`(반복 재생 확인: 5.6초→0.4초 리셋), reduced-motion에서 paused·정지 이미지. main·gh-pages 동일 커밋(`414adb6`).
