@@ -869,6 +869,17 @@ ul,ol{list-style:none}
   .quickbar{display:flex}
   .foot-inner{grid-template-columns:1fr}
 }
+/* 짧은 화면(노트북 1366×768 등) — 첫 화면 안에 바와 배지가 함께 들어오게 */
+@media (min-width:641px) and (max-height:830px){
+  .hero-inner{padding:calc(var(--head-h) + 22px) 0 18px}
+  .hero-eyebrow{margin-bottom:18px}
+  .hero-title{font-size:clamp(34px,4.4vw,52px)}
+  .hero-sub{margin-top:14px}
+  .hero-actions{margin-top:22px}
+  .hero-bar-inner{padding:30px 0 26px}
+  .hb-timeline{padding:0 0 14px}
+}
+
 @media (max-width:640px){
   .sec{padding:72px 0}
   .head-cta .btn-call,.head-cta .btn-dark{display:none}
