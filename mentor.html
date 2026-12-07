@@ -423,6 +423,11 @@
   }
   .hosp li small{display:block;color:var(--muted);font-size:12px;margin-top:3px;}
   .hosp-note{margin:14px 0 0;color:var(--muted);font-size:13px;line-height:1.65;}
+  .obs-list{display:flex;flex-wrap:wrap;gap:7px 8px;margin:20px 0 0;padding:0;list-style:none;}
+  .obs-list li{
+    font-size:12.5px;line-height:1.4;color:#3A4841;letter-spacing:-.01em;
+    background:rgba(255,255,255,.72);border:1px solid var(--cream-3);border-radius:999px;padding:6px 12px;
+  }
   .visit-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px;}
   .visit-stats>div{background:var(--white);border:1px solid var(--cream-3);border-radius:12px;padding:18px 16px;}
   .visit-stats .vs-n{margin:0;font-family:var(--serif);font-weight:800;font-size:34px;line-height:1;color:var(--green);}
@@ -889,13 +894,7 @@
         <h3>함께 쓰고 있는 병원</h3>
         <span>2026년 12월 기준</span>
       </div>
-      <ul class="hosp">
-        <li>전남 S지역 개원 준비 병원<small>개원 준비 · 1인 병원</small></li>
-        <li>경기 H시 B병원<small>1~2인 동물병원</small></li>
-        <li>전남 B군 B병원<small>1~2인 동물병원</small></li>
-        <li>강원 W시 B병원<small>1~2인 동물병원</small></li>
-      </ul>
-      <p class="hosp-note">정보 공개에 동의해 주신 병원만 실명으로 소개합니다. 동의 전에는 지역과 이니셜로만 적습니다.</p>
+      <p class="hosp-note" style="margin:0">개원 준비 병원부터 1~2인 동물병원까지, 각 병원 이름으로 바꾼 G-시리즈를 함께 쓰고 있습니다. 그 병원에서 참관 오신 분들은 아래에 적었습니다.</p>
 
       <div class="subhead" style="margin-top:44px;">
         <h3>참관 다녀간 곳</h3>
@@ -907,7 +906,49 @@
         <div><p class="vs-n">3<small>곳</small></p><p class="vs-l">수의대 — 건국대·경북대·충남대, 학생 7명</p></div>
         <div><p class="vs-n">11<small>명</small></p><p class="vs-l">원장님 · 그 밖에 실장·테크니션 등 24명</p></div>
       </div>
-      <p class="hosp-note">참관 기록은 병원·학교 실명 없이 인원과 지역으로만 적었습니다. 실명 소개는 정보 공개에 동의해 주신 병원만 합니다.</p>
+      <ul class="obs-list" aria-label="참관 다녀가신 분들">
+          <li>포●브동물병원 백●수</li>
+          <li>경북대 김●원</li>
+          <li>충남대 이●준</li>
+          <li>충남대 정●석</li>
+          <li>건국대 서●민</li>
+          <li>건국대 이●현</li>
+          <li>방●웃는동물병원 원●재</li>
+          <li>방●웃는동물병원 김●영</li>
+          <li>방●웃는동물병원 김●실</li>
+          <li>우●종합동물병원 허●림</li>
+          <li>우●종합동물병원 박●지</li>
+          <li>우●종합동물병원 최●영</li>
+          <li>안산 반●동물의료센터 임●민</li>
+          <li>반●동물의료센터 권●영</li>
+          <li>반●동물병원 송●솔</li>
+          <li>반●동물의료센터 김●림</li>
+          <li>반●동물의료센터 백●연</li>
+          <li>안산 반●동물의료센터 황●태</li>
+          <li>파●동물병원 오●영</li>
+          <li>건국대 김●준</li>
+          <li>보●통증동물병원 서●윤</li>
+          <li>블●베어동물병원 양●비</li>
+          <li>블●베어동물병원 주●슬</li>
+          <li>블●베어동물병원 윤●인</li>
+          <li>블●베어동물병원 김●인</li>
+          <li>고양 우●아이동물병원 신●만</li>
+          <li>고양 우●아이동물병원 박●빈</li>
+          <li>내●동물병원 노●희</li>
+          <li>내●동물병원 김●중</li>
+          <li>내●동물병원 김●리</li>
+          <li>내●동물병원 김●원</li>
+          <li>경북대 유●인</li>
+          <li>오●동물의료센터 김●성</li>
+          <li>리●동물의료센터 김●찬</li>
+          <li>닥●차동물병원 차●중</li>
+          <li>원주 문●동물병원 유●나</li>
+          <li>원주 문●동물병원 김●림</li>
+          <li>문●동물병원 소●영</li>
+          <li>늘●동물병원 오●람</li>
+      </ul>
+      <p class="hosp-note">참관 다녀가신 분들입니다. 병원명·성함은 가운데 글자만 가려 적었습니다.</p>
+
     </div>
   </section>
 
