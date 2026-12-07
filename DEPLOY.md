@@ -215,3 +215,20 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - 라이브 md5 = 로컬 : `preview-v2.html` `67718f5c210ba57b533e6b84dd8014ba`, `mentor.html` `0d61dc7cea742389c2f70b2a82663c08`.
 - 가로 스크롤 0(전 폭), 콘솔 에러·경고 0, `031-715-7119`·`tel:` 0건, 카카오맵 링크 0건, 네이버 지도 링크 2건, 031-781-2992 4건 유지, 참관 칩 39개. 깨진 이미지 0(라이트박스 빈 `#lbImg` 제외).
 - 스크린샷: `downloads/pv2_sec02_pc.png`·`pv2_sec02_mobile.png`(02섹션), `pv2_stem_pc.png`·`pv2_stem_mobile.png`, `pv2_sym_pc.png`·`pv2_sym_mobile.png`, `pv2_nonres_pc.png`·`pv2_nonres_mobile.png`, `pv2_contact_pc.png`, `pv2_observers_pc.png`·`pv2_observers_mobile.png`. 섹션 캡처용으로 고정 헤더·하단 퀵바만 숨겼다.
+
+## 외부 방문·거래처·미팅 안내 페이지 (visit.html) — 2026-12-07 (16:5x)
+
+사용자 요청: "외부에서 오시는 분들을 위한 안내도 하나 필요해. 업체분이나 거래처 사장님이나 미팅을 위한 분들이나."
+
+- 페이지: <https://t01051327575-bit.github.io/goodmorningpet-home/visit.html> (단축 <https://is.gd/gmpvisit>)
+- 성격: 보호자용 `index.html`·`preview-v2.html`과 분리된 **외부 방문자 전용** 한 장 안내. `preview-v2.html`은 손대지 않고 새 파일만 추가했다.
+- 구성: 히어로(외부 방문·미팅 안내 + 4칸 요약: 방문 가능/주차/가까운 역/도착 전 연락) → 01 주소(네이버 지도 · 티맵 · 주소 복사) → 02 주차 STEP 3(인터폰 멘트 · 상가 주차장 · 원무과 인증 3시간 무료) → 03 오시는 길(미금역 7·8번 출구 도보 10분 / SRT 수서역 25분+도보 10분 / 판교·금곡IC 5~10분) → 04 방문·미팅 시간(월–목 09:00–17:00, 목요일 여유, 금·토·일·공휴일 휴무) + 도착 전 연락(010-5132-7575 · 카톡 goodpet) → 05 카톡 400자 복사 박스.
+- 카톡 문구: 297자, 앞뒤 따옴표 없이, 문단 사이 빈 줄. 끝줄 링크는 이 페이지로 가는 `https://is.gd/gmpvisit`.
+- 디자인: `vet-apply.html`과 같은 아이보리·네이비·민트 토큰에 GMP Serif 제목. 자체 CSS(외부 의존 없음). 복사 버튼은 Clipboard API + `execCommand` 폴백, 토스트로 결과 표시.
+- `031-715-7119`·`카카오맵` 링크 0건. 지도는 네이버 플레이스 11570703, 내비는 사용자가 준 티맵 공유 링크(`surl.tmap.co.kr/850df45b`).
+
+### 라이브 검수 (2026-12-07, 1440·390)
+- 라이브 md5 = 로컬. 가로 스크롤 0(320·360·390·414·600·768·900·1024·1280·1440·1920). 콘솔 에러·실패 요청 0.
+- 버튼 실측: 네이버 지도 → `map.naver.com/p/entry/place/11570703`(굿모닝펫동물병원 플레이스 열림) / 티맵 → `poi.tmobiweb.com` 장소 공유 페이지(같은 주소) / 전화 → `tel:01051327575` / 카톡 ID·주소·안내문 복사 모두 클립보드 297자 확인.
+- 스크린샷: `downloads/visit_pc.png`(full), `downloads/visit_mobile.png`(full), `downloads/visit_mobile_top.png`.
+- 남은 것: 티맵 공유 페이지에는 2020년에 만들어진 장소 정보라 **031-715-7119가 버튼으로 남아 있다**(우리 페이지 HTML에는 0건). 티맵 지도 정보 자체를 고치지 않는 한 없애기 어렵다.
