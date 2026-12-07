@@ -2016,6 +2016,10 @@ ul,ol{list-style:none}
       };
       heroVideo.addEventListener("playing", function () { heroVideo.classList.add("is-playing"); });
       heroVideo.addEventListener("pause", function () { heroVideo.classList.remove("is-playing"); });
+      /* 원본 29초에는 중간 암전·엔드 카드가 있어, 밝은 장면(0.4~5.6초)만 반복한다 */
+      heroVideo.addEventListener("timeupdate", function () {
+        if (heroVideo.currentTime > 5.6) { try { heroVideo.currentTime = 0.4; } catch (e) {} }
+      });
       heroPlay();
       if ("IntersectionObserver" in window) {
         new IntersectionObserver(function (entries) {
