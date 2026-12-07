@@ -232,3 +232,30 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - 버튼 실측: 네이버 지도 → `map.naver.com/p/entry/place/11570703`(굿모닝펫동물병원 플레이스 열림) / 티맵 → `poi.tmobiweb.com` 장소 공유 페이지(같은 주소) / 전화 → `tel:01051327575` / 카톡 ID·주소·안내문 복사 모두 클립보드 297자 확인.
 - 스크린샷: `downloads/visit_pc.png`(full), `downloads/visit_mobile.png`(full), `downloads/visit_mobile_top.png`.
 - 남은 것: 티맵 공유 페이지에는 2020년에 만들어진 장소 정보라 **031-715-7119가 버튼으로 남아 있다**(우리 페이지 HTML에는 0건). 티맵 지도 정보 자체를 고치지 않는 한 없애기 어렵다.
+## preview-v2 v11: 상단 공지 바 · PC 풀스크린 히어로 · 배경 영상 선명도 · 첫 화면 선명도 — 2026-12-07 17:2x
+
+사용자 지시 4건(모바일 사진 "골라 보세요 글씨가 흐려짐" → PC 사진 "뒤에가 안보여" → 장튼튼 비교 "사이즈 다시 확인" → 상단 공지 바)을 `preview-v2.html` 한 파일에 반영했다.
+
+### 1) 상단 공지 바 (`.notice`) — 헤더 위 고정 띠
+- 기존 `.notice`는 문서 맨 위 정적 띠라 고정 헤더에 가려 화면에서 보이지 않았다. `position:fixed;top:0;z-index:120`으로 올리고 헤더를 `top:var(--sbh)`, `body`에 `padding-top:var(--sbh)`를 줘 겹침 0(실측 notice 35px/모바일 30px = header top).
+- 12월 주요 소식 2건: `🏆 원장님 대상 수상 기념, 12월 내원하시는 분들께 감사 떡 증정`(→ `#letter`) / `📢 12월 22일(화)은 세미나 일정으로 휴진합니다`(→ `#care`).
+- PC는 두 건을 가운데 정렬로 나란히(구분선 1px). 모바일은 30px 높이에 한 건씩 5초마다 크로스페이드(`.is-on`), 모바일용 짧은 문구(`.nt-short`)로 교체해 줄바꿈 없이 한 줄. `prefers-reduced-motion`이면 `.is-static`으로 두 건을 10.5px 두 줄로 모두 보여 준다.
+- `#letter` 감사 인사 첫 항목에 "원장님 대상 수상 기념 12월 내원하시는 보호자님께 감사 떡을 드립니다.(2026 대한민국 반려동물 문화대상 교육 부문 대상 · 뉴스1 대표이사상)"를 추가해 공지 클릭 지점과 내용을 맞췄다.
+- `section[id]` scroll-margin-top에 `--sbh`를 더해 앵커 이동이 공지 바+헤더 아래(모바일 100px, PC 105px)에 정확히 안착. 모바일 메뉴(`.nav.is-open`)는 헤더가 backdrop-filter로 fixed 자식의 기준이 되므로 `top:var(--head-h)`만 유지(중복 계산 금지).
+
+### 2) PC(≥960) 풀스크린 히어로 복원
+- v10의 첫 화면 컴팩트 규칙(`.hero{min-height:0}` 등)을 `@media (max-width:959px)`로 가두고, PC는 `min-height:calc(100svh - var(--sbh))` + `.hero-bar{margin-top:auto}`로 **숫자 바가 화면 바닥에 딱 붙게** 복원(1440×900 실측: hero 35→900, bar 709→900, `#symptom`은 900부터 = 스크롤해야 나옴).
+- 제목 `clamp(44px,4.7vw,66px)`, 히어로 inner 여백 head-h+26/22, 키메시지 칩(PC에 스타일이 없어 맨글자로 보이던 것) 기본 스타일을 공통 규칙으로 승격.
+
+### 3) 배경 영상 — 어둡게 덮지 않고 환하게
+- `.hero-video`: `blur(2.6px) brightness(.9)` 제거 → `saturate(1.05) contrast(1.02) brightness(1.05)`, `transform:scale(1.02)`.
+- `.hero-video-veil`: 0.78 방사형 + 0.55 세로 그라데이션 → 위 0.34/중앙 0.02~0.08/아래 0.24의 얇은 가장자리만. `.hero-veil`: 좌측 0.34→0(52%) 소프트 스크림 + 0.14 비네트.
+- 가독성은 전체 막 대신 글자 그림자로: `.hero-title/sub/note/eyebrow-keys`에 `text-shadow` 2겹, 칩·eyebrow·아웃라인 버튼은 반투명 알약 배경.
+- 재생: `<video autoplay muted loop playsinline webkit-playsinline preload="auto">` + `heroVideo.muted=true` 확정, `loadedmetadata/loadeddata/canplay/canplaythrough`·`load`·`DOMContentLoaded`·`visibilitychange`·`pageshow`·첫 터치/포인터에서 `play().catch()=>{}` 재시도(카톡 인앱·절전 대응).
+- 모바일은 9:16 영상이 화면을 거의 다 채워 영상 자체 자막("SINCE 2003 · 23년차 / 분당 굿모닝펫동물병원…")이 히어로 글자와 겹쳤다. `transform:scale(1.85);transform-origin:50% 16%`로 인물·아이 장면만 잡아 자막대를 화면 밖으로 보냈다(1.0/3.0/5.2초 프레임 확인).
+
+### 4) 첫 화면 하단 `#symptom` 선명도·여백
+- `#symptom .sec-head`·`.symptom-grid`의 `.reveal`(opacity 0 → 0.7s 페이드)을 제거해 첫 화면에서 100% 불투명으로 즉시 표시. 나머지 섹션 reveal은 `threshold 0.01 + rootMargin -6%`로 완화(빠른 스크롤에서도 놓치지 않게).
+- 모바일: `#symptom` padding-top 44→18px, head margin 34→12px, 모바일에서는 `.sec-lede` 숨김, kicker 13.5px/700/`--brown-2`로 진하게. 히어로 여백·숫자 바 패딩도 조금 줄여 **390×844에서 첫 증상 카드 상단이 68px 걸쳐 보인다**(776px에서 시작). 780px 높이 화면은 `@media (max-height:800px)`에서 히어로 부제를 접어 67px 확보.
+
+### 라이브 검수 (배포 후 실측)
