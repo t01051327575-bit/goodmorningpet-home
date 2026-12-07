@@ -636,16 +636,27 @@ ul,ol{list-style:none}
 
 /* ───────── 진료 안내 ───────── */
 .care-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
-.ct-table{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;font-size:14px}
-.ct-row{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr 1fr;align-items:center}
-.ct-row+.ct-row{border-top:1px solid var(--line)}
-.ct-row>span,.ct-row>b,.ct-row>i{padding:13px 10px;text-align:center;font-style:normal}
-.ct-row>span:first-child{text-align:left;padding-left:20px;color:var(--muted);font-size:13px;font-weight:600}
-.ct-head{background:var(--ivory-2);font-weight:800}
-.ct-head span{font-size:14px;color:var(--ink)}
-.ct-row b{font-weight:800;color:var(--brown-2)}
-.ct-row i{color:#B9AB99;font-size:13px}
-.ct-row .dim{color:#B9AB99;font-weight:500;font-size:13px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ct-wrap{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.ct-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}
+.ct-table col.c-time{width:22%}
+.ct-table col.c-day{width:14.5%}
+.ct-table col.c-thu{width:20%}
+.ct-table col.c-last{width:14.5%}
+.ct-table thead th{
+  padding:12px 6px;background:var(--ivory-2);border:0;
+  font-size:14px;font-weight:800;color:var(--ink);text-align:center;white-space:nowrap;
+}
+.ct-table thead th.ct-thu{background:#E9F1EE;color:#2C6B5F}
+.ct-table tbody th,.ct-table tbody td{border-top:1px solid var(--line);padding:13px 8px;text-align:center;vertical-align:middle}
+.ct-table tbody th{text-align:left;padding-left:20px;color:var(--muted);font-size:13px;font-weight:600;white-space:nowrap}
+.ct-table tbody td{font-weight:800;color:var(--brown-2);font-size:13px}
+.ct-table tbody td.dim,.ct-table tbody td.off{color:#B9AB99;font-weight:500;font-size:13px}
+.ct-table tbody td.ct-thu{background:rgba(45,122,110,.055);padding:10px 6px}
+.ct-thu-in{display:flex;flex-direction:column;align-items:center;gap:3px;line-height:1.5}
+.ct-thu-in small{font-size:11px;font-weight:600;color:#8C8175;letter-spacing:.02em}
+.ct-thu-in b{font-size:13.5px;font-weight:800;color:#2C6B5F}
+.ct-thu-in em{font-style:normal;font-size:10.5px;font-weight:600;color:#93A79F;letter-spacing:.02em}
 .note-cards{display:grid;gap:12px}
 .note-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
 .note-card .nc-tag{
@@ -655,13 +666,18 @@ ul,ol{list-style:none}
 .note-card p strong{color:var(--ink)}
 .prep-strip{margin-top:22px}
 .prep-card{
-  display:flex;align-items:center;justify-content:space-between;gap:18px;
+  display:block;
   background:rgba(124,91,56,.07);border:1px solid rgba(124,91,56,.25);
   border-radius:16px;padding:20px 26px;
 }
-.prep-card .pc-title{font-weight:800;font-size:15.5px}
-.prep-card .pc-desc{font-size:13.5px;color:var(--muted);margin-top:3px}
-.prep-card .pc-go{flex-shrink:0;font-size:13.5px;font-weight:800;color:var(--brown)}
+.prep-card .pc-title{display:block;font-weight:800;font-size:15.5px}
+.prep-card .pc-desc{display:block;font-size:13.5px;color:var(--muted);margin-top:4px}
+.prep-card .pc-lock{
+  display:flex;gap:8px;align-items:flex-start;margin-top:10px;
+  font-size:12.5px;font-weight:800;color:var(--brown-2);line-height:1.55;
+}
+.prep-card .pc-lock svg{flex-shrink:0;margin-top:2px;color:var(--brown)}
+.prep-card .pc-lock small{font-size:12px;font-weight:500;color:var(--muted)}
 
 /* ───────── 수상 ───────── */
 .award-band{background:var(--dark);color:#F3EDE4;padding:64px 0}
@@ -910,6 +926,24 @@ ul,ol{list-style:none}
   .kakao-card,.phone-card{padding:30px 26px}
   .kc-id{font-size:34px}
   .award-meta{text-align:left}
+  .ct-table{font-size:12px}
+  .ct-table col.c-time{width:15%}
+  .ct-table col.c-day{width:17%}
+  .ct-table col.c-thu{width:17%}
+  .ct-table col.c-last{width:17%}
+  .ct-table thead th{padding:9px 2px;font-size:10.5px;letter-spacing:-.3px}
+  .ct-table tbody th,.ct-table tbody td{padding:10px 3px}
+  .ct-table tbody th{padding-left:7px;font-size:10px;letter-spacing:-.4px;white-space:normal}
+  .ct-table tbody td{font-size:10.5px;letter-spacing:-.3px}
+  .ct-table tbody td.dim,.ct-table tbody td.off{font-size:10px}
+  .ct-table tbody td.ct-thu{padding:8px 4px}
+  .ct-thu-in{gap:2px}
+  .ct-thu-in small{font-size:9px}
+  .ct-thu-in b{font-size:10px;letter-spacing:-.3px}
+  .ct-thu-in em{font-size:8.5px;letter-spacing:-.2px}
+  .prep-card{padding:18px 20px}
+  .prep-card .pc-title{font-size:14.5px}
+  .prep-card .pc-desc{font-size:13px}
 }
 </style>
 </head>
@@ -982,7 +1016,7 @@ ul,ol{list-style:none}
   <p class="status-pill" id="statusPill" aria-live="polite">
     <span class="status-dot" id="statusDot" aria-hidden="true"></span>
     <span id="statusText">지금 운영 상태를 확인하고 있습니다.</span>
-    <small>월·화·수 진료 · 목~일 휴진</small>
+    <small>월·화·수 진료 · 목 물품 구매 · 금~일 휴진</small>
   </p>
 
   <!-- 하단 다크 신뢰 바 -->
@@ -1353,34 +1387,61 @@ ul,ol{list-style:none}
     <header class="sec-head reveal">
       <p class="kicker">03 — 진료 안내</p>
       <h2 class="sec-title">오시기 전에<br>이것만 확인하세요</h2>
-      <p class="sec-lede">진료는 월·화·수. 오전 9시부터 12시까지는 진료와 검진을, 오후 2시부터는 수술을 합니다. 수요일 오후는 휴진입니다.</p>
+      <p class="sec-lede">진료는 월·화·수. 오전 9시부터 12시까지는 진료와 검진을, 오후 2시부터는 수술을 합니다. 수요일 오후는 휴진입니다. 목요일은 진료 없이 사료·약·영양제 등 물품 구매만 가능합니다.</p>
     </header>
 
     <div class="care-grid">
       <div class="reveal">
-        <div class="ct-table">
-          <div class="ct-row ct-head">
-            <span></span><span>월</span><span>화</span><span>수</span><span>목–일</span>
-          </div>
-          <div class="ct-row">
-            <span>09:00 – 12:00</span><b>진료·검진</b><b>진료·검진</b><b>진료·검진</b><i>휴진</i>
-          </div>
-          <div class="ct-row">
-            <span>12:00 – 14:00</span><b class="dim">점심</b><b class="dim">점심</b><b class="dim">점심</b><i>휴진</i>
-          </div>
-          <div class="ct-row">
-            <span>14:00 – 18:00</span><b>수술</b><b>수술</b><i>휴진</i><i>휴진</i>
-          </div>
+        <div class="ct-wrap">
+          <table class="ct-table">
+            <caption class="sr-only">요일별 운영 시간표 — 월·화·수 진료, 목요일은 진료 휴진·물품 구매만, 금·토·일 휴진</caption>
+            <colgroup>
+              <col class="c-time"><col class="c-day"><col class="c-day"><col class="c-day"><col class="c-thu"><col class="c-last">
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr-only">시간</span></th>
+                <th scope="col">월</th>
+                <th scope="col">화</th>
+                <th scope="col">수</th>
+                <th scope="col" class="ct-thu">목</th>
+                <th scope="col">금·토·일</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">09:00–12:00</th>
+                <td>진료·검진</td><td>진료·검진</td><td>진료·검진</td>
+                <td class="ct-thu" rowspan="3">
+                  <span class="ct-thu-in"><small>진료 휴진</small><b>물품 구매만</b><em>사료·약·영양제</em></span>
+                </td>
+                <td class="off">휴진</td>
+              </tr>
+              <tr>
+                <th scope="row">12:00–14:00</th>
+                <td class="dim">점심</td><td class="dim">점심</td><td class="dim">점심</td>
+                <td class="off">휴진</td>
+              </tr>
+              <tr>
+                <th scope="row">14:00–18:00</th>
+                <td>수술</td><td>수술</td><td class="off">휴진</td>
+                <td class="off">휴진</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
 
         <div class="prep-strip">
-          <a class="prep-card" href="https://t01051327575-bit.github.io/petmate-guide/ghn.html" target="_blank" rel="noopener">
+          <div class="prep-card">
             <span>
               <span class="pc-title">한 장 미리 적어 두면 진료가 달라집니다 · GHN 건강관리표</span>
-              <span class="pc-desc">증상·식욕·배변·복용 중인 약까지 8개 항목. 적어서 카톡으로 보내 주시면 접수 때 함께 확인합니다. 신규 접수가 완료되면 이 링크를 보내드립니다.</span>
+              <span class="pc-desc">증상·식욕·배변·복용 중인 약까지 8개 항목. 적어서 카톡이나 GHN(건강관리표)으로 보내 주시면 접수 때 함께 확인합니다.</span>
             </span>
-            <span class="pc-go">바로 작성하기 →</span>
-          </a>
+            <span class="pc-lock">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.2"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/></svg>
+              <span>신규 접수가 완료되면 열립니다 <small>· 접수 완료 시 카톡으로 링크를 보내드립니다</small></span>
+            </span>
+          </div>
         </div>
       </div>
 
