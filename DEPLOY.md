@@ -347,3 +347,24 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - 단축 주소 `https://is.gd/xp82l7` → 301 → 정식 홈페이지, 새 문장·care30 링크 노출, 콘솔 에러 0.
 - `index-legacy.html` 라이브 200(49,791B, md5 `f74be578fd9c7e29f6ef8402acbf2324` = 교체 전 index.html), `preview-v2.html` 라이브 md5 로컬 일치. mentor·class-apply·vet-apply·visit·og.jpg·sitemap·robots 모두 200.
 - 스크린샷: `downloads/index_live_pc.png`(1440×900), `downloads/index_live_mobile.png`(390×844), `downloads/index_live_shortlink.png`, `downloads/index_live_care3.png`, `downloads/index_live_dmeds.png`.
+
+## v13: PC 히어로 강아지 머리 잘림 수정 + 상단 메뉴 FMT·장 케어 복구 — 2026-12-07 18:4x
+
+사용자 지시 두 건을 한 커밋(`e29254b`, main = gh-pages)으로 반영.
+
+### 1) PC 히어로 배경 잘림 (`[#124294]`)
+- 원인: 배경 영상 `hospital-intro.mp4`는 **세로 720×1280**인데 PC 히어로는 가로로 넓다(1440×865). `object-fit:cover`는 폭 기준으로 2배 확대되어 세로의 약 1/3(≈305px)만 창에 들어온다. `object-position:center 44%`에서는 그 창이 강아지 코에 걸려 눈·이마가 헤더(하단 99px)에 가려졌다.
+- 수정: `@media (min-width:900px)`에서 영상 `object-position` **44% → 22%**, 정지 이미지 `hero-still` **30% → 50%**. 모바일(≤640)은 자체 `transform:scale(1.85)` 크롭을 쓰므로 영향 없음(변경 전후 동일).
+- 검증(정지 프레임 고정 촬영): 1440×900·1280×800·1920×1080·1024×768에서 강아지 두 눈·이마·코가 헤더 아래에 들어옴. 영상 8개 장면(0.5~28s) 전수 프레임 대조로 22%가 장면별 얼굴이 가장 안정적(20% 이하=코가 스탯바에 걸림, 27% 이상=이마가 헤더에 걸림).
+
+### 2) 상단 메뉴 `FMT·장 케어`(`#fmt`) 복구 (`[#124306]`)
+- 7개로 줄면서 빠졌던 `#fmt` 링크를 `오픈수술센터` 뒤에 복구 → 8개(`병원 소개·튼튼줄기·치과정밀·뚜아검진·오픈수술센터·FMT·장 케어·진료 안내·커뮤니티`). 대표 센터와 같은 `nav-center` 굵기.
+- 8개가 한 줄에 들어오도록 `.nav` gap `24px → clamp(13px,1.55vw,24px)`, `.nav a` font `14.5px → clamp(13.5px,1.02vw,14.5px)`.
+- 측정: 1440=667×36(1줄), 1280=615, 1100=595, 1081=593 (가용 709) — 1081~1440 전 구간 줄바꿈 0. 1080 이하는 기존대로 햄버거(같은 8개).
+
+### 3) 라이브 검수 (2026-12-07 18:3x, https://t01051327575-bit.github.io/goodmorningpet-home/)
+- 라이브 `index.html` md5 `e0a0dd6f827a32dae412bb6b2898575e` = 로컬 일치(154,470B). HTTP 200.
+- PC 1440×900: 내비 8개 1줄(667×36), `object-position` 50% 22% 적용, 콘솔 에러 0, 4xx/5xx 0.
+- 앵커 착지(클릭): `#about`·`#stem`·`#dental`·`#surgery`·`#fmt`·`#care`·`#community` 전부 섹션 top 105(헤더 bottom 99), `#care3`는 설계값 32. 끊긴 앵커 0.
+- 모바일 390×844(DPR2): 햄버거 8개 노출, `FMT·장 케어` 클릭 → `#fmt` 착지(top 100 / 헤더 94, kicker 172), 메뉴 자동 닫힘, 콘솔 에러 0.
+- 스크린샷: `downloads/index_live_pc_v2.png`(1440×900, 강아지 얼굴 온전), `downloads/index_live_pc_v2_closeup.png`, `downloads/index_live_pc_nav_v2.png`, `downloads/index_live_mobile_menu_v2.png`, `downloads/index_live_mobile_fmt_landed.png`, `downloads/index_live_pc_fmt_landed.png`.
