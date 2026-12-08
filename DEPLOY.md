@@ -371,3 +371,22 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - 스크린샷: `downloads/index_live_pc_v2.png`(1440×900, 강아지 얼굴 온전), `downloads/index_live_pc_v2_closeup.png`, `downloads/index_live_pc_nav_v2.png`, `downloads/index_live_mobile_menu_v2.png`, `downloads/index_live_mobile_fmt_landed.png`, `downloads/index_live_pc_fmt_landed.png`.
 - 최종 빌드(1024~1080 내비 노출 추가, `3251ba1`) 라이브 `index.html` md5 `91b6aa55bf339190f11945d7e5a0a50c` = 로컬 일치. 라이브 재검수: 1024·1440 내비 8개 1줄, 768·390 햄버거 8개 → `FMT·장 케어` 클릭 시 `#fmt` 착지(100/105, 헤더 94/99), 콘솔 에러 0, 가로 스크롤 0.
 - 스크린샷 추가: `downloads/index_live_pc_1024_v2.png`(1024×768).
+
+## 세미나 휴진 공지 12/22·23 확대 + 히어로에 `뚜아검진` — 2026-12-08 21:2x
+
+사용자 지시 두 건. `index.html`·`preview-v2.html` 동일하게 수정(정식 메인과 v2 시안은 헤더 주석·메타 4곳 외 동일 유지).
+
+### 1) 상단 공지 바 — `12월 22일(화)은 세미나 일정으로 휴진합니다` → 22·23일 병기 (`7f1d010`)
+- 새 문구: `12월 22일(화)·23일(수) 세미나 일정으로 휴진합니다` (→ `#care`).
+- 모바일은 한 줄 nowrap이라 넘침을 막으려고 PC와 같은 `nt-full`/`nt-short` 구조를 이 항목에도 적용 — 모바일 문구 `12월 22(화)·23(수) 세미나로 휴진`.
+- 실측(로컬): 1440(공지 2건 합 666px/1320)·1280·1024(973px)·900·768(739px/730 컨테이너, 넘침 0)·390·360 모두 가로 스크롤 0, 모바일 짧은 문구 잘림 0. 공지 바 높이 PC 35px / 모바일 30px(변화 없음).
+
+### 2) 히어로 문구 — `분당 굿모닝펫동물병원 · 노령견·만성질환·FMT` → `분당 굿모닝펫동물병원 · 뚜아검진 · 노령견·만성질환·FMT` (`e056e49`)
+- `hero-sub` 둘째 줄, 다른 페이지 동일 문구 없음(grep: index·preview-v2 2곳뿐).
+- 실측: 1440 두 줄 그대로, 1024·768·430·390 한 줄 유지(390에서 줄바꿈 0), 360×780은 기존 규칙대로 `hero-sub` 숨김. 히어로 높이 증가 없음(390 히어로 bottom 689 / 뷰포트 844).
+
+### 3) 라이브 검수 (2026-12-08 21:3x, https://t01051327575-bit.github.io/goodmorningpet-home/)
+- main = gh-pages = `e056e49`. 라이브 md5 = 로컬: `index.html` `2abd0aaddb696276b261e12c712ab828`(154,820B), `preview-v2.html` `e9c04693293baca4d6cd7fa70e01dcdf`(154,913B). HTTP 200.
+- 라이브 1440·1024·390: 공지 바 PC `12월 22일(화)·23일(수) 세미나 일정으로 휴진합니다` / 모바일 `12월 22(화)·23(수) 세미나로 휴진`, 히어로 `분당 굿모닝펫동물병원 · 뚜아검진 · 노령견·만성질환·FMT`, 가로 스크롤 0, 콘솔 에러 0, 4xx/5xx 0. 옛 문구 `22일(화)은` 잔존 0.
+- 스크린샷: `downloads/live_pv2_1440_top.png`·`live_pv2_1024_top.png`·`live_pv2_390_top.png`, `live_idx_*` 동일 3종, 공지 바 확대 `live_pv2_1440_notice.png`·`live_pv2_390_notice.png`, 로컬 대조 `hero_pc1440.png`·`hero_tab768.png`·`hero_m390.png`.
+
