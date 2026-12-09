@@ -131,6 +131,7 @@ A. 소형견은 7세, 대형견은 5~6세부터 노령기로 보고 1년에 1~2�
 ## 주요 페이지
 
 - [병원 소개](https://t01051327575-bit.github.io/goodmorningpet-home/): 진료 안내·오시는 길·자주 묻는 질문
+- [진료 신청](https://t01051327575-bit.github.io/goodmorningpet-home/apply.html): 비대기 접수 안내·진심 빙고·검사·수술 안내·신청서
 - [유희진 진심경영멘토](https://t01051327575-bit.github.io/goodmorningpet-home/mentor.html): 경영 철학·G-시리즈·참관
 - [보호자 원데이 클래스 신청](https://t01051327575-bit.github.io/goodmorningpet-home/class-apply.html)
 - [수의사·병원 참관 신청](https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html)
