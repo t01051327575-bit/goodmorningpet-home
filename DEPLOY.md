@@ -19,6 +19,19 @@ Pickle의 GitHub 앱 설치 토큰에는 Pages/Workflows 쓰기 권한이 없습
 `https://github.com/apps/pickle/installations/new`에서 저장소를 추가하는 것으로는 해결되지 않습니다(앱 자체의 권한 문제).
 Pages 소스를 `main / (root)`로 바꾸려면 저장소 **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save** 한 번이면 됩니다.
 
+## 참관 전 사전 숙제 + AI 인터뷰 프롬프트 — 2026-12-10 추가
+
+- 대상: `vet-apply.html`(참관 신청서, 단축 <https://is.gd/Ee1oZJ>). `visit.html`은 거래처·업체 담당자용 **외부 방문·미팅 안내**라 숙제는 넣지 않고, 풋터 링크만 `vet-apply.html#hw`로 바꿨다.
+- 헤더 facts 다음, `<form id="apply">` 앞에 `<section class="hw" id="hw">`를 넣었다. 도입 질문 제목 “원장님, 병원에 매뉴얼이 있나요?” + 숙제 4가지 카드.
+  1. 내가 좋아하는 것·싫어하는 것(잘하는 것은 신청서 03 ‘잘하는 것 3가지’ 칸으로 안내)
+  2. 우리 병원 강점(자랑거리)
+  3. 우리 병원 SWOT + 10년 뒤 모습·가장 걱정되는 것(신청서 04 ‘10년 뒤의 나’·‘걱정되는 것’ 칸으로 안내)
+  4. 직원에게 “무엇을 잘하고, 무엇을 좋아하나요?” 물어 지금 맡은 업무와 맞는지 점검
+- 기존 신청서 칸(03 잘하는 것/어려운 것, 04 1년·10년 뒤·걱정)과 중복되지 않게, 숙제 설명에서 그 칸으로 넘겨 적게 안내했다. 03·04 hint에도 숙제 연결 한 줄을 넣었다.
+- `.aibox`: ChatGPT·Claude 새 대화창에 붙여넣는 인터뷰 프롬프트(900자, `pre#aiPrompt`) + `AI 질문 복사`·`숙제 목록 복사` 버튼(Clipboard API + `execCommand` 폴백, `.toast`로 결과 안내). 프롬프트는 ① 기본 매뉴얼 초안 ② 강점 5가지 ③ SWOT+10년 뒤 ④ 직원 점검표 ⑤ 참관 전 질문 3가지를 표로 뽑게 되어 있고, 기존 병원·개원 준비 모두에 쓰인다.
+- 신청서에 `05 참관 전 숙제(선택)` fieldset(체크 4개 `name="hw"` + `hwMemo` 메모·공유 링크)을 넣고 동의를 `06`으로 밀었다. 접수 시 `hw`·`hwMemo` 키를 그대로 보내고, 시트에 해당 열이 없으므로 `learnEtc`(그 밖에 궁금한 것) 끝에 `[참관 전 숙제] …` 한 줄로 붙여 `그밖에궁금한것`·`신청서전체` 열에 남게 했다.
+- 검증(로컬 headless Chromium, 360·390·768·1440px): 가로 스크롤 0, 콘솔 오류·경고 0, 복사 900자/278자, `#apply` 이동 정상. 제출 payload에 `hw`·`hwMemo`·`learnEtc` 확인(응답은 목으로 대체, 실제 시트에는 쓰지 않음). 라이브 md5 = 로컬 일치(vet-apply.html·visit.html).
+
 ## 수정 → 배포
 
 ```bash
