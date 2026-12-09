@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>굿모닝펫 외부참관 발표자료 · 발표 모드</title>
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{margin:0;padding:0;height:100%;background:#0B162B;overflow:hidden}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+    color:#E8EEF9;
+    display:flex;align-items:center;justify-content:center;
+    -webkit-tap-highlight-color:transparent;
+    user-select:none;
+  }
+  #stage{
+    position:relative;
+    width:min(100vw, 177.7778vh);
+    aspect-ratio:16/9;
+    background:#0B162B;
+    box-shadow:0 24px 70px rgba(0,0,0,.55);
+    overflow:hidden;
+  }
+  .slide{position:absolute;inset:0;opacity:0;transition:opacity .22s ease;pointer-events:none}
+  .slide.active{opacity:1;pointer-events:auto;z-index:2}
+  .slide img{display:block;width:100%;height:100%;object-fit:contain;background:#0B162B}
+
+  /* ── clickable hotspots ───────────────────────────── */
+  .hotspot{position:absolute;
+    left:calc(var(--l) * 1%);top:calc(var(--t) * 1%);
+    width:calc(var(--w) * 1%);height:calc(var(--h) * 1%);
+    border-radius:8px;cursor:pointer;text-decoration:none;
+    border:1.5px solid transparent;
+    transition:border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+    outline:none;
+  }
+  .hotspot:hover,.hotspot:focus-visible{
+    border-color:#D8B45E;
+    background:rgba(216,180,94,.12);
+    box-shadow:0 0 0 2px rgba(216,180,94,.35), 0 0 22px rgba(216,180,94,.45);
+  }
+  .hotspot::after{
+    content:"↗";position:absolute;right:4px;bottom:2px;
+    font-size:13px;line-height:1;color:#F0D89A;
+    opacity:0;transition:opacity .15s ease;text-shadow:0 1px 4px rgba(0,0,0,.6);
+  }
+  .hotspot.video::after{content:"▶"}
+  .hotspot:hover::after,.hotspot:focus-visible::after{opacity:1}
+
+  /* ── controls ─────────────────────────────────────── */
+  #controls{
+    position:fixed;right:18px;bottom:16px;z-index:50;
+    display:flex;align-items:center;gap:6px;
+    padding:7px 10px;border-radius:999px;
+    background:rgba(9,20,38,.72);
+    border:1px solid rgba(255,255,255,.10);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    opacity:.35;transition:opacity .25s ease;
+  }
+  #controls:hover,#controls:focus-within{opacity:1}
+  #controls button,#controls a{
+    font:inherit;font-size:13px;color:#E8EEF9;background:transparent;border:0;
+    border-radius:999px;padding:5px 9px;cursor:pointer;line-height:1;
+    transition:background-color .15s ease,color .15s ease;
+  }
+  #controls button:hover,#controls a:hover{background:rgba(216,180,94,.18);color:#FFF4D6}
+  #controls .count{font-variant-numeric:tabular-nums;font-size:12.5px;color:#C7D4E8;padding:0 4px;letter-spacing:.03em}
+  #controls .sep{width:1px;height:16px;background:rgba(255,255,255,.14);margin:0 3px}
+
+  #hint{
+    position:fixed;left:18px;bottom:20px;z-index:50;
+    font-size:11.5px;color:#8FA3BE;opacity:.35;transition:opacity .25s ease;
+    pointer-events:none;
+  }
+  body:hover #hint{opacity:.6}
+
+  /* ── video modal ──────────────────────────────────── */
+  #modal{
+    position:fixed;inset:0;z-index:100;display:none;
+    align-items:center;justify-content:center;
+    background:rgba(4,10,20,.92);
+    backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+    padding:24px;
+  }
+  #modal.open{display:flex}
+  #modal .box{position:relative;width:min(96vw,1500px);max-height:92vh}
+  #modal video{display:block;width:100%;max-height:86vh;border-radius:12px;background:#000;
+    box-shadow:0 30px 90px rgba(0,0,0,.6)}
+  #modal .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}
+  #modal .bar a{color:#D8B45E;font-size:13px;text-decoration:none}
+  #modal .bar a:hover{text-decoration:underline}
+  #modal .close{
+    position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-size:19px;line-height:1;
+    background:#12203A;color:#E8EEF9;border:1px solid rgba(255,255,255,.18);
+    cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.5);
+  }
+  #modal .close:hover{background:#1B2C4A}
+
+  @media (max-width:640px){
+    #controls{right:10px;bottom:10px;padding:5px 7px;gap:2px}
+    #controls button,#controls a{font-size:12px;padding:4px 6px}
+    #controls .fs-label{display:none}
+    #hint{display:none}
+  }
+  @media print{ #controls,#hint,#modal{display:none} }
+</style>
+</head>
+<body>
+<main id="stage">
+      <section class="slide active" data-i="1" aria-label="슬라이드 1">
+        <img src="assets/deck/slide-01.webp" alt="굿모닝펫 외부참관 발표자료 1페이지" width="1920" height="1080" loading="eager">
+
+      </section>
+      <section class="slide" data-i="2" aria-label="슬라이드 2">
+        <img src="assets/deck/slide-02.webp" alt="굿모닝펫 외부참관 발표자료 2페이지" width="1920" height="1080" loading="eager">
+
+      </section>
+      <section class="slide" data-i="3" aria-label="슬라이드 3">
+        <img src="assets/deck/slide-03.webp" alt="굿모닝펫 외부참관 발표자료 3페이지" width="1920" height="1080" loading="lazy">
+        <a class="hotspot video" href="https://t01051327575-bit.github.io/goodmorningpet-home/assets/img/hospital-intro.mp4" target="_blank" rel="noopener noreferrer" data-video="1" style="--l:8.125;--t:23.704;--w:18.75;--h:59.259" title="동영상 재생" aria-label="동영상 재생"></a>
+        <a class="hotspot video" href="https://t01051327575-bit.github.io/goodmorningpet-home/assets/img/hospital-intro.mp4" target="_blank" rel="noopener noreferrer" data-video="1" style="--l:31.25;--t:25.556;--w:60.417;--h:4.815" title="동영상 재생" aria-label="동영상 재생"></a>
+      </section>
+      <section class="slide" data-i="4" aria-label="슬라이드 4">
+        <img src="assets/deck/slide-04.webp" alt="굿모닝펫 외부참관 발표자료 4페이지" width="1920" height="1080" loading="lazy">
+
+      </section>
+      <section class="slide" data-i="5" aria-label="슬라이드 5">
+        <img src="assets/deck/slide-05.webp" alt="굿모닝펫 외부참관 발표자료 5페이지" width="1920" height="1080" loading="lazy">
+
+      </section>
+      <section class="slide" data-i="6" aria-label="슬라이드 6">
+        <img src="assets/deck/slide-06.webp" alt="굿모닝펫 외부참관 발표자료 6페이지" width="1920" height="1080" loading="lazy">
+
+      </section>
+      <section class="slide" data-i="7" aria-label="슬라이드 7">
+        <img src="assets/deck/slide-07.webp" alt="굿모닝펫 외부참관 발표자료 7페이지" width="1920" height="1080" loading="lazy">
+
+      </section>
+      <section class="slide" data-i="8" aria-label="슬라이드 8">
+        <img src="assets/deck/slide-08.webp" alt="굿모닝펫 외부참관 발표자료 8페이지" width="1920" height="1080" loading="lazy">
+
+      </section>
+      <section class="slide" data-i="9" aria-label="슬라이드 9">
+        <img src="assets/deck/slide-09.webp" alt="굿모닝펫 외부참관 발표자료 9페이지" width="1920" height="1080" loading="lazy">
+
+      </section>
+      <section class="slide" data-i="10" aria-label="슬라이드 10">
+        <img src="assets/deck/slide-10.webp" alt="굿모닝펫 외부참관 발표자료 10페이지" width="1920" height="1080" loading="lazy">
+
+      </section>
+      <section class="slide" data-i="11" aria-label="슬라이드 11">
+        <img src="assets/deck/slide-11.webp" alt="굿모닝펫 외부참관 발표자료 11페이지" width="1920" height="1080" loading="lazy">
+
+      </section>
+      <section class="slide" data-i="12" aria-label="슬라이드 12">
+        <img src="assets/deck/slide-12.webp" alt="굿모닝펫 외부참관 발표자료 12페이지" width="1920" height="1080" loading="lazy">
+        <a class="hotspot" href="https://pet-previsit-checklist.t01051327575.chatgpt.site/staff" target="_blank" rel="noopener noreferrer" style="--l:5.833;--t:22.963;--w:51.667;--h:12.593" title="새 탭에서 열기: https://pet-previsit-checklist.t01051327575.chatgpt.site/staff" aria-label="새 탭에서 열기: https://pet-previsit-checklist.t01051327575.chatgpt.site/staff"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/goodmorningpet-home/" target="_blank" rel="noopener noreferrer" style="--l:5.833;--t:37.037;--w:51.667;--h:12.593" title="새 탭에서 열기: https://t01051327575-bit.github.io/goodmorningpet-home/" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/goodmorningpet-home/"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/Gcn/" target="_blank" rel="noopener noreferrer" style="--l:5.833;--t:51.111;--w:51.667;--h:12.593" title="새 탭에서 열기: https://t01051327575-bit.github.io/Gcn/" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/Gcn/"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/care30.html" target="_blank" rel="noopener noreferrer" style="--l:5.833;--t:65.185;--w:51.667;--h:12.593" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/care30.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/care30.html"></a>
+      </section>
+      <section class="slide" data-i="13" aria-label="슬라이드 13">
+        <img src="assets/deck/slide-13.webp" alt="굿모닝펫 외부참관 발표자료 13페이지" width="1920" height="1080" loading="lazy">
+
+      </section>
+      <section class="slide" data-i="14" aria-label="슬라이드 14">
+        <img src="assets/deck/slide-14.webp" alt="굿모닝펫 외부참관 발표자료 14페이지" width="1920" height="1080" loading="lazy">
+        <a class="hotspot" href="https://pet-previsit-checklist.t01051327575.chatgpt.site/staff" target="_blank" rel="noopener noreferrer" style="--l:5.833;--t:22.222;--w:27.917;--h:9.63" title="새 탭에서 열기: https://pet-previsit-checklist.t01051327575.chatgpt.site/staff" aria-label="새 탭에서 열기: https://pet-previsit-checklist.t01051327575.chatgpt.site/staff"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:35.417;--t:22.222;--w:27.917;--h:9.63" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/Gcn/" target="_blank" rel="noopener noreferrer" style="--l:65.0;--t:22.222;--w:27.917;--h:9.63" title="새 탭에서 열기: https://t01051327575-bit.github.io/Gcn/" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/Gcn/"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:5.833;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:12.542;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:19.25;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:25.958;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:32.667;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:39.375;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:46.083;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:52.792;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:59.5;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:66.208;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:72.917;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:79.625;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:86.333;--t:34.444;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:5.833;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:12.542;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:19.25;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:25.958;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:32.667;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:39.375;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:46.083;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:52.792;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:59.5;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:66.208;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:72.917;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:79.625;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:86.333;--t:42.593;--w:6.458;--h:7.407" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener noreferrer" style="--l:5.833;--t:52.222;--w:88.333;--h:2.963" title="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/petmate-guide/net.html"></a>
+      </section>
+      <section class="slide" data-i="15" aria-label="슬라이드 15">
+        <img src="assets/deck/slide-15.webp" alt="굿모닝펫 외부참관 발표자료 15페이지" width="1920" height="1080" loading="lazy">
+        <a class="hotspot" href="https://is.gd/gmpvisit" target="_blank" rel="noopener noreferrer" style="--l:5.833;--t:71.111;--w:27.917;--h:10.0" title="새 탭에서 열기: https://is.gd/gmpvisit" aria-label="새 탭에서 열기: https://is.gd/gmpvisit"></a>
+        <a class="hotspot" href="https://is.gd/xp82l7" target="_blank" rel="noopener noreferrer" style="--l:35.417;--t:71.111;--w:27.917;--h:10.0" title="새 탭에서 열기: https://is.gd/xp82l7" aria-label="새 탭에서 열기: https://is.gd/xp82l7"></a>
+        <a class="hotspot" href="https://t01051327575-bit.github.io/goodmorningpet-home/mentor.html" target="_blank" rel="noopener noreferrer" style="--l:65.0;--t:71.111;--w:27.917;--h:10.0" title="새 탭에서 열기: https://t01051327575-bit.github.io/goodmorningpet-home/mentor.html" aria-label="새 탭에서 열기: https://t01051327575-bit.github.io/goodmorningpet-home/mentor.html"></a>
+      </section>
+      <section class="slide" data-i="16" aria-label="슬라이드 16">
+        <img src="assets/deck/slide-16.webp" alt="굿모닝펫 외부참관 발표자료 16페이지" width="1920" height="1080" loading="lazy">
+        <a class="hotspot" href="https://is.gd/gmpvisit" target="_blank" rel="noopener noreferrer" style="--l:5.833;--t:61.291;--w:18.136;--h:2.233" title="새 탭에서 열기: https://is.gd/gmpvisit" aria-label="새 탭에서 열기: https://is.gd/gmpvisit"></a>
+        <a class="hotspot" href="https://is.gd/gmpvisit" target="_blank" rel="noopener noreferrer" style="--l:6.667;--t:67.778;--w:7.917;--h:14.074" title="새 탭에서 열기: https://is.gd/gmpvisit" aria-label="새 탭에서 열기: https://is.gd/gmpvisit"></a>
+        <a class="hotspot" href="https://is.gd/gmpvisit" target="_blank" rel="noopener noreferrer" style="--l:6.667;--t:82.593;--w:7.917;--h:2.593" title="새 탭에서 열기: https://is.gd/gmpvisit" aria-label="새 탭에서 열기: https://is.gd/gmpvisit"></a>
+      </section>
+</main>
+
+<div id="hint">← → · Space 이동 &nbsp;|&nbsp; F 전체화면</div>
+
+<nav id="controls" aria-label="슬라이드 컨트롤">
+  <button id="prev" type="button" aria-label="이전 슬라이드" title="이전 (←)">◀</button>
+  <span class="count" id="count">1 / 16</span>
+  <button id="next" type="button" aria-label="다음 슬라이드" title="다음 (→)">▶</button>
+  <span class="sep"></span>
+  <button id="fs" type="button" aria-label="전체화면 전환" title="전체화면 (F)">⛶ <span class="fs-label">전체화면</span></button>
+</nav>
+
+<div id="modal" role="dialog" aria-modal="true" aria-label="동영상 재생">
+  <div class="box">
+    <button class="close" id="modal-close" type="button" aria-label="닫기">✕</button>
+    <video id="modal-video" controls playsinline preload="none"></video>
+    <div class="bar"><span style="font-size:12.5px;color:#8FA3BE">굿모닝펫동물병원 병원 소개 영상</span>
+      <a id="modal-external" href="#" target="_blank" rel="noopener noreferrer">새 탭에서 열기 ↗</a></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var N=16;
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var count=document.getElementById('count');
+  var cur=1;
+
+  function clamp(n){ return Math.min(N, Math.max(1,n)); }
+
+  function show(n, push){
+    n=clamp(n);
+    slides.forEach(function(s){ s.classList.toggle('active', +s.dataset.i===n); });
+    cur=n;
+    count.textContent=n+' / '+N;
+    if(push!==false){ try{ history.replaceState(null,'','#'+n); }catch(e){} }
+    preload(n+1); preload(n-1);
+  }
+
+  var preloaded={};
+  function preload(n){
+    if(n<1||n>N||preloaded[n]) return;
+    preloaded[n]=true;
+    var img=new Image(); img.src='assets/deck/slide-'+String(n).padStart(2,'0')+'.webp';
+  }
+
+  document.getElementById('prev').addEventListener('click',function(){ show(cur-1); });
+  document.getElementById('next').addEventListener('click',function(){ show(cur+1); });
+  document.getElementById('fs').addEventListener('click',toggleFs);
+
+  function toggleFs(){
+    var el=document.documentElement;
+    if(!document.fullscreenElement && !document.webkitFullscreenElement){
+      (el.requestFullscreen||el.webkitRequestFullscreen||function(){}).call(el);
+    } else {
+      (document.exitFullscreen||document.webkitExitFullscreen||function(){}).call(document);
+    }
+  }
+
+  document.addEventListener('keydown',function(e){
+    if(document.getElementById('modal').classList.contains('open')){
+      if(e.key==='Escape'){ closeModal(); e.preventDefault(); }
+      return;
+    }
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='Spacebar'||k==='Enter'){ e.preventDefault(); show(cur+1); }
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='Backspace'){ e.preventDefault(); show(cur-1); }
+    else if(k==='Home'){ e.preventDefault(); show(1); }
+    else if(k==='End'){ e.preventDefault(); show(N); }
+    else if(k==='f'||k==='F'){ e.preventDefault(); toggleFs(); }
+    else if(k==='Escape'){ if(document.fullscreenElement) document.exitFullscreen(); }
+  });
+
+  /* touch swipe (links still clickable) */
+  var tx=0,ty=0,tmoved=false;
+  document.getElementById('stage').addEventListener('touchstart',function(e){
+    if(e.touches.length!==1) return; tx=e.touches[0].clientX; ty=e.touches[0].clientY; tmoved=false;
+  },{passive:true});
+  document.getElementById('stage').addEventListener('touchmove',function(){ tmoved=true; },{passive:true});
+  document.getElementById('stage').addEventListener('touchend',function(e){
+    if(!tmoved||!e.changedTouches.length) return;
+    var dx=e.changedTouches[0].clientX-tx, dy=e.changedTouches[0].clientY-ty;
+    if(Math.abs(dx)>60 && Math.abs(dx)>Math.abs(dy)*1.4) show(dx<0?cur+1:cur-1);
+  },{passive:true});
+
+  /* video modal */
+  var modal=document.getElementById('modal');
+  var vid=document.getElementById('modal-video');
+  var ext=document.getElementById('modal-external');
+  var VIDEO_URL='https://t01051327575-bit.github.io/goodmorningpet-home/assets/img/hospital-intro.mp4';
+
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('.hotspot.video'):null;
+    if(!a) return;
+    e.preventDefault();
+    openModal(a.getAttribute('href'));
+  });
+
+  function openModal(src){
+    ext.href=src||VIDEO_URL;
+    vid.src=src||VIDEO_URL;
+    modal.classList.add('open');
+    var p=vid.play(); if(p&&p.catch) p.catch(function(){});
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    try{ vid.pause(); }catch(e){}
+    vid.removeAttribute('src'); vid.load();
+  }
+  document.getElementById('modal-close').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){ if(e.target===modal) closeModal(); });
+
+  /* start */
+  var start=parseInt((location.hash||'').replace('#',''),10);
+  show(isNaN(start)?1:start, false);
+  preload(1);
+})();
+</script>
+</body>
+</html>
