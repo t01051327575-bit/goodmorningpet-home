@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>수의사·병원 참관 신청 | 분당 굿모닝펫동물병원</title>
-<meta name="description" content="주 2.5일 진료로 23년을 이어 온 1인 동물병원의 운영과 시스템을 직접 보는 참관 프로그램. 수의사·병원 참관 신청서 — 참관은 화요일 10:00~16:00, 신청 후 일정을 확정해 안내드립니다.">
+<meta name="description" content="주 2.5일 진료로 23년을 이어 온 1인 동물병원의 운영과 시스템을 직접 보는 참관 프로그램. 참관 전 숙제 4가지(매뉴얼·강점·SWOT·직원 점검)와 AI 질문 복사, 수의사·병원 참관 신청서 — 참관은 화요일 10:00~16:00.">
 <meta name="theme-color" content="#F7F5F0">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="분당 굿모닝펫동물병원">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="수의사·병원 참관 신청 | 분당 굿모닝펫동물병원">
-<meta property="og:description" content="10분 진료·100분 준비, 주 2.5일 진료, G-시리즈 그물망 — 23년의 운영을 그대로 보여 드리는 참관 프로그램 신청서입니다.">
+<meta property="og:description" content="10분 진료·100분 준비, 주 2.5일 진료, G-시리즈 그물망 — 23년의 운영을 그대로 보여 드리는 참관 신청서. 원장님, 병원에 매뉴얼이 있나요? 참관 전 숙제 4가지와 AI 질문 복사를 함께 담았습니다.">
 <meta property="og:url" content="https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -106,6 +106,32 @@ input::placeholder,textarea::placeholder{color:#9AA1AA}
 .way .btns{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .way .btns a{display:inline-flex;align-items:center;gap:6px;padding:10px 14px;font-size:13px;font-weight:700;color:var(--navy);background:var(--ivory);border:1px solid var(--line);border-radius:99px;text-decoration:none}
 .way .btns a:hover{border-color:var(--mint);color:var(--mint)}
+/* 참관 전 숙제 */
+.hw{margin:26px 0 0;padding:22px 18px;background:var(--white);border:1px solid var(--line);border-top:3px solid var(--mint);border-radius:var(--r)}
+.hw .eyebrow{margin-bottom:8px}
+.hw h2{margin:0 0 8px;font-family:var(--serif);font-weight:800;font-size:23px;line-height:1.35;letter-spacing:-.03em;color:var(--navy);word-break:keep-all}
+.hw-lede{margin:0 0 6px;font-size:14px;line-height:1.8;color:#3B4652;word-break:keep-all}
+.hw-lede b{color:var(--navy)}
+.hw-note{margin:0 0 14px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.hw-list{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.hw-item{display:grid;grid-template-columns:28px 1fr;gap:11px;align-items:start;padding:13px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--ivory)}
+.hw-item .n{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--mint);color:#fff;font-size:12.5px;font-weight:800;line-height:1}
+.hw-item h3{margin:0 0 3px;font-size:14px;font-weight:700;line-height:1.5;color:var(--navy);word-break:keep-all}
+.hw-item p{margin:0;font-size:12.5px;line-height:1.7;color:#3B4652}
+.hw-item p b{color:var(--navy)}
+.hw-item .ex{display:block;margin-top:3px;color:var(--muted)}
+.aibox{margin:16px 0 0;padding:15px 14px;border:1px solid var(--line);border-radius:var(--r);background:#F1EFE9}
+.aibox h3{margin:0 0 4px;font-size:13.5px;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+.aibox .ai-where{margin:0;font-size:12px;line-height:1.6;color:var(--muted)}
+.aibox pre{max-height:290px;overflow:auto;margin:10px 0 0;padding:13px;background:var(--white);border:1px solid var(--line);border-radius:var(--r);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"D2Coding",monospace;font-size:12px;line-height:1.75;white-space:pre-wrap;word-break:break-word;color:#2A3540;-webkit-overflow-scrolling:touch}
+.aibox .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}
+.btn-copy{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 16px;font-family:inherit;font-size:13.5px;font-weight:700;color:#fff;background:var(--mint);border:1px solid var(--mint);border-radius:99px;cursor:pointer;transition:.15s}
+.btn-copy:hover{background:#25685D;border-color:#25685D}
+.btn-copy.alt{color:var(--navy);background:var(--white);border-color:var(--line)}
+.btn-copy.alt:hover{color:var(--mint);border-color:var(--mint);background:var(--white)}
+.btn-copy svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);z-index:60;max-width:86vw;padding:12px 18px;border-radius:99px;background:var(--navy);color:#fff;font-size:13.5px;font-weight:600;line-height:1.5;text-align:center;box-shadow:0 8px 24px rgba(22,41,63,.25);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
 footer.site{max-width:760px;margin:0 auto;padding:26px 20px 40px;border-top:1px solid var(--line);font-size:12px;line-height:1.8;color:var(--muted)}
 footer.site b{display:block;color:var(--navy);font-size:13px}
 @media (min-width:720px){
@@ -113,6 +139,9 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
   fieldset{padding:26px 26px}
   .three{grid-template-columns:1fr 1fr 1fr}
   .btn{width:auto;min-width:280px}
+  .hw{padding:30px 28px}
+  .hw-list{grid-template-columns:1fr 1fr}
+  .aibox{padding:18px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -135,11 +164,97 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
       <dl>
         <dt>참관 일시</dt><dd>화요일 10:00 ~ 16:00 / 오전 외래 진료 + 오후 수술 및 원내 시스템 투어</dd>
         <dt>오시는 길</dt><dd>경기도 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동) · 지하철 <b>신분당선·수인분당선 미금역 7·8번 출구, 걸어서 약 10분(약 0.9km)</b></dd>
-        <dt>준비물</dt><dd>원내 근무복(스크럽·실습복)과 실내화, 기록용 필기도구, 나에게 도움이 될 질문 1~2가지</dd>
+        <dt>준비물</dt><dd>원내 근무복(스크럽·실습복)과 실내화, 기록용 필기도구, 나에게 도움이 될 질문 1~2가지, <b>참관 전 숙제 4가지</b>(아래 참고)</dd>
         <dt>문의</dt><dd>카카오톡 <b>goodpet</b> · 010-5132-7575 (진료 중에는 연결이 어려울 수 있습니다)</dd>
       </dl>
     </div>
   </header>
+
+  <section class="hw" id="hw" aria-labelledby="hwTitle">
+    <p class="eyebrow">참관 전 사전 숙제</p>
+    <h2 id="hwTitle">원장님, 병원에 매뉴얼이 있나요?</h2>
+    <p class="hw-lede">거창한 취업규칙이 아니어도 괜찮습니다. <b>참관 오시기 전, 우리 병원을 한 번 돌아보는 네 가지 숙제</b>로 시작해 보세요. 챙겨 오시면 참관 당일 이야기가 훨씬 깊어집니다.</p>
+    <p class="hw-note">숙제는 신청 조건이 아닙니다. 아직 못 하셨어도 신청서는 그대로 보내 주시고, 오시는 날까지 하셔도 됩니다. 아래 신청서에 이미 칸이 있는 것은 그 칸에 적으시면 되니, 같은 내용을 두 번 쓰지 않으셔도 됩니다.</p>
+
+    <ol class="hw-list">
+      <li class="hw-item">
+        <span class="n">1</span>
+        <div>
+          <h3>내가 좋아하는 것 · 싫어하는 것 (그리고 내가 잘하는 것)</h3>
+          <p>병원 기본 매뉴얼의 출발점입니다. 직원에게 바라는 것보다 <b>내가 무엇을 좋아하고 무엇을 싫어하는지</b>를 먼저 적어 보세요. <b>내가 잘하는 것</b>은 아래 신청서 <b>03 ‘잘하는 것 3가지’</b> 칸에 적으시면 됩니다.
+          <span class="ex">예: 좋아하는 것 — 밝은 미소, 바로 대답 / 싫어하는 것 — 잡담, 지각 / 잘하는 것 — 보호자 설명, 수술 전 준비</span></p>
+        </div>
+      </li>
+      <li class="hw-item">
+        <span class="n">2</span>
+        <div>
+          <h3>우리 병원 강점(자랑거리) 정리</h3>
+          <p>당연하게 해 온 일 중에 <b>보호자가 고마워하는 점</b>을 찾아 적어 보세요. 개원 준비 중이면 지금까지의 경험과 <b>꼭 지키고 싶은 약속</b>이 강점입니다.
+          <span class="ex">예: 진료 후 꼭 코멘트 남기기, 예약 시간 안 밀리기, 검사 결과를 그림으로 설명하기</span></p>
+        </div>
+      </li>
+      <li class="hw-item">
+        <span class="n">3</span>
+        <div>
+          <h3>우리 병원 SWOT 분석 + 10년 뒤 모습과 가장 걱정되는 것</h3>
+          <p><b>강점 S · 약점 W · 기회 O · 위기 T</b>를 한 장에 하나씩 적어 오세요. <b>10년 뒤 우리 병원은 어떤 모습이면 좋겠는지</b>와 그때 <b>가장 걱정되는 것</b>은 아래 신청서 <b>04 ‘10년 뒤의 나’·‘걱정되는 것’</b> 칸에 이어서 적으시면 됩니다.
+          <span class="ex">예: 10년 뒤 — 후배를 가르치는 병원 / 가장 걱정 — 원장 혼자 진료하는 구조가 못 바뀌는 것</span></p>
+        </div>
+      </li>
+      <li class="hw-item">
+        <span class="n">4</span>
+        <div>
+          <h3>직원에게 물어보기 — “무엇을 잘하고, 무엇을 좋아하나요?”</h3>
+          <p>직원 한 사람 한 사람에게 <b>무엇을 잘하는지, 무엇을 좋아하는지</b> 물어보고, <b>지금 맡은 업무와 맞는지</b> 점검해 오세요. 맞지 않으면 바꿀 일을 한 가지씩 정해 보시면 됩니다. 직원이 없는 1인 병원이라면, 앞으로 함께할 사람에게 물을 질문으로 적어 두세요. 신청서에는 준비 여부만 체크하는 칸이 따로 있습니다.
+          <span class="ex">예: 주사·채혈은 잘하고 좋아함 → 진료 보조 / 전화 응대는 싫어함 → 데스크 업무에서 빼기</span></p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="aibox">
+      <h3>스스로 정리하기 막막할 때 — AI에게 인터뷰시키기</h3>
+      <p class="ai-where">평소 쓰시는 <b>ChatGPT 또는 Claude의 새 대화창</b>에 아래를 그대로 붙여넣고, 물어보는 대로 답만 하시면 됩니다. 위 4가지가 한 번에 정리됩니다. 개원 준비 중이면 병원란에 “개원 준비 중”이라고만 적으셔도 됩니다.</p>
+      <pre id="aiPrompt">너는 1인 동물병원 원장의 경영을 돕는 코치야. 지금부터 나를 인터뷰해서 우리 병원 기본 매뉴얼 초안을 같이 만들어 줘.
+
+[내 상황]
+- 병원: (예: ○○동물병원 / 개원 준비 중)
+- 진료 형태: (예: 주 5일 진료 / 주 2.5일 진료)
+- 직원: (예: 없음 / 간호사 1명, 데스크 1명)
+
+[진행 방식]
+1. 한 번에 질문 하나씩만 물어봐. 내가 답하면 다음 질문으로 넘어가.
+2. 질문은 아래 네 가지를 채울 수 있게 만들어 줘.
+   ① 내가 좋아하는 것 / 싫어하는 것 / 내가 잘하는 것
+   ② 우리 병원의 강점(보호자가 고마워하는 점)
+   ③ 우리 병원 SWOT(강점·약점·기회·위기)과 10년 뒤 우리 병원 모습·가장 걱정되는 것
+   ④ 직원이 무엇을 잘하고 무엇을 좋아하는지 → 지금 맡은 업무와 맞는지, 바꿀 일은 무엇인지
+3. 질문은 15개를 넘기지 마. 내가 “모르겠다”고 하면 후보를 2~3개 제안해 줘.
+4. 내가 “그만”이라고 하면 인터뷰를 끝내고 정리해 줘.
+
+[정리해서 보여 줄 것] — 한국어로, 복사해서 바로 쓸 수 있게 표로
+1) 기본 매뉴얼 초안: 좋아하는 것·싫어하는 것·잘하는 것 → 우리 병원 ‘기본 규칙 10줄’
+2) 강점 5가지: 보호자가 고마워하는 점 중심으로, 한 줄 설명 붙여서
+3) SWOT 표(S·W·O·T 각 3개) + 10년 뒤 모습 한 문장 + 가장 걱정되는 것 3가지와 미리 할 일
+4) 직원 점검표: 직원별 [잘하는 것 / 좋아하는 것 / 지금 맡은 업무 / 맞음·바꿈 / 바꿀 일 1가지]
+5) 참관 오기 전에 물어볼 질문 3가지
+
+[주의]
+- 없는 실적이나 숫자를 지어내지 마. 내가 말한 것만 쓰고, 추정이면 ‘추정’이라고 표시해 줘.
+- 우리 병원 이름과 직원 이름은 내가 말한 것만 써.
+
+먼저 첫 질문 하나만 해 줘.</pre>
+      <div class="row">
+        <button class="btn-copy" type="button" data-copy-target="aiPrompt" data-done="AI 질문을 복사했습니다. ChatGPT·Claude 새 대화창에 붙여넣으세요.">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+          AI 질문 복사
+        </button>
+        <button class="btn-copy alt" type="button" data-copy="참관 전 숙제 4가지 — 분당 굿모닝펫동물병원 참관&#10;&#10;1. 내가 좋아하는 것·싫어하는 것, 그리고 내가 잘하는 것 정리 (병원 기본 매뉴얼의 출발점)&#10;2. 우리 병원 강점(자랑거리) 정리 — 보호자가 고마워하는 점, 개원 전이면 지키고 싶은 약속&#10;3. 우리 병원 SWOT(강점·약점·기회·위기) 한 장씩 + 10년 뒤 우리 병원 모습과 가장 걱정되는 것&#10;4. 직원에게 &quot;무엇을 잘하고, 무엇을 좋아하나요?&quot; 물어 지금 맡은 업무와 맞는지 점검하기&#10;&#10;참관 신청: https://is.gd/Ee1oZJ" data-done="숙제 4가지를 복사했습니다. 메모나 카톡에 붙여넣으세요.">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          숙제 목록 복사
+        </button>
+      </div>
+    </div>
+  </section>
 
   <form id="apply" novalidate>
     <fieldset>
@@ -225,7 +340,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
     <fieldset>
       <legend><span class="legend-num">03</span>지금의 나 <span class="opt">선택</span></legend>
-      <p class="hint">참관 자료를 미리 준비하는 데 씁니다. 비워 두셔도 신청은 됩니다.</p>
+      <p class="hint">참관 자료를 미리 준비하는 데 씁니다. 비워 두셔도 신청은 됩니다. 위 숙제 1(내가 잘하는 것)을 이 칸에 적으시면 됩니다.</p>
 
       <div class="field">
         <span class="lab">잘하는 것 3가지</span>
@@ -258,7 +373,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
     <fieldset>
       <legend><span class="legend-num">04</span>참관 앞에서 <span class="opt">선택</span></legend>
-      <p class="hint">참관 뒤 코칭 리포트의 재료가 됩니다.</p>
+      <p class="hint">참관 뒤 코칭 리포트의 재료가 됩니다. 위 숙제 3의 ‘10년 뒤 모습’과 ‘가장 걱정되는 것’을 여기에 이어 적으셔도 됩니다.</p>
 
       <div class="field">
         <label for="y1">1년 뒤의 나</label>
@@ -292,7 +407,24 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
     </fieldset>
 
     <fieldset>
-      <legend><span class="legend-num">05</span>동의하고 신청</legend>
+      <legend><span class="legend-num">05</span>참관 전 숙제 <span class="opt">선택</span></legend>
+      <p class="hint">위 <a href="#hw">참관 전 사전 숙제</a> 중 준비한 것을 체크해 주세요. 오시는 날 무엇을 더 이야기할지 미리 맞춰 둡니다. 하나도 체크하지 않으셔도 신청은 됩니다.</p>
+
+      <div class="checks" id="hwbox">
+        <label class="check"><input type="checkbox" name="hw" value="1. 좋아하는 것·싫어하는 것"><span><b>숙제 1</b> — 내가 좋아하는 것·싫어하는 것 (잘하는 것은 03번 칸)</span></label>
+        <label class="check"><input type="checkbox" name="hw" value="2. 우리 병원 강점"><span><b>숙제 2</b> — 우리 병원 강점(자랑거리) 정리</span></label>
+        <label class="check"><input type="checkbox" name="hw" value="3. SWOT·10년 뒤"><span><b>숙제 3</b> — SWOT 분석 + 10년 뒤 모습·가장 걱정되는 것</span></label>
+        <label class="check"><input type="checkbox" name="hw" value="4. 직원 업무 적합 점검"><span><b>숙제 4</b> — 직원에게 “무엇을 잘하고, 무엇을 좋아하나요?” 물어 업무와 맞는지 점검</span></label>
+      </div>
+
+      <div class="field" style="margin-top:14px">
+        <label for="hwMemo">숙제 메모·공유 링크 <span class="opt">선택</span></label>
+        <textarea id="hwMemo" name="hwMemo" placeholder="예: SWOT는 오시는 날 종이로 가져갑니다 / 정리한 문서 링크를 붙여넣어 주세요"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="legend-num">06</span>동의하고 신청</legend>
       <div class="consent">
         <label><input type="checkbox" id="agreeInfo" required>
           <span class="txt"><b>[필수]</b> 이름·연락처·병원·신청 내용을 참관 접수와 일정 안내 목적으로 수집·이용하는 데 동의합니다.
@@ -347,6 +479,8 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
   경기 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동 192)
 </footer>
 
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
 (function () {
   var API = "https://script.google.com/macros/s/AKfycbyH07bAIOhfGeQ2RZeGJRN1ZTsz2xh6k2XHGZZ2eF8VV9TBeSRXrQ__GUUvzItZ1v1h/exec";
@@ -384,11 +518,59 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
     if (e.target.checked && !top1.value.trim()) top1.value = e.target.value;
   });
 
+  // 숙제 안내 복사(토스트로 결과 안내)
+  var toast = document.getElementById("toast");
+  var tTimer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("on");
+    clearTimeout(tTimer);
+    tTimer = setTimeout(function () { toast.classList.remove("on"); }, 2600);
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    ta.style.left = "-1000px";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text, doneMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showToast(doneMsg);
+      }).catch(function () {
+        showToast(legacyCopy(text) ? doneMsg : "복사가 되지 않았습니다. 길게 눌러 직접 복사해 주세요.");
+      });
+    } else {
+      showToast(legacyCopy(text) ? doneMsg : "복사가 되지 않았습니다. 길게 눌러 직접 복사해 주세요.");
+    }
+  }
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-copy], [data-copy-target]") : null;
+    if (!btn) return;
+    var text = btn.getAttribute("data-copy");
+    if (!text) {
+      var src = document.getElementById(btn.getAttribute("data-copy-target"));
+      text = src ? src.textContent : "";
+    }
+    if (!text) return;
+    copyText(text.replace(/^\s+|\s+$/g, ""), btn.getAttribute("data-done") || "복사했습니다");
+  });
+
   function summary(d) {
     return [
       "이름: " + d.name, "연락처: " + d.phone, "병원(학교): " + d.clinic, "자리: " + d.role,
       "연차: " + d.years, "희망일: " + d.date, "함께 오는 분: " + d.people, "차량번호: " + (d.car || "-"),
       "배우고 싶은 것: " + d.learn, "가장 보고 싶은 것: " + d.top1, "그 밖에 궁금한 것: " + d.learnEtc,
+      "참관 전 숙제: " + (d.hw || "체크 없음"), "숙제 메모·공유: " + (d.hwMemo || "-"),
       "잘하는 것: " + [d.good1, d.good2, d.good3].filter(Boolean).join(" / "),
       "어려운 것: " + [d.hard1, d.hard2, d.hard3].filter(Boolean).join(" / "),
       "나를 표현하는 단어: " + d.keyword, "나를 한 문장으로: " + d.me,
@@ -403,15 +585,24 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
     err.textContent = "";
 
     var picked = checks("learn");
+    var hwPicked = checks("hw");
+    var hwMemo = v("hwMemo");
+    // 숙제 체크는 접수하는 쪽이 바로 보도록 ‘그 밖에 궁금한 것’ 아래에 한 줄로 붙입니다.
+    var hwLine = (hwPicked.length || hwMemo)
+      ? "[참관 전 숙제] " + (hwPicked.length ? hwPicked.join(" / ") : "체크 없음")
+        + (hwMemo ? " / 메모·공유: " + hwMemo : "")
+      : "";
+    var etcAll = [v("etc"), hwLine].filter(Boolean).join("\n\n");
     var d = {
       name: v("name"), phone: v("phone"), clinic: v("clinic"), role: radio("role"),
       years: v("years"), date: v("date"), people: v("people"), car: v("car"),
-      learn: picked.join(", "), top1: v("top1"), learnEtc: v("etc"),
+      learn: picked.join(", "), top1: v("top1"), learnEtc: etcAll,
       worry: v("worry") ? "직접" : "", worryText: v("worry"),
       good1: v("good1"), good2: v("good2"), good3: v("good3"),
       hard1: v("hard1"), hard2: v("hard2"), hard3: v("hard3"),
       keyword: v("keyword"), me: v("me"), y1: v("y1"), y10: v("y10"),
       takeaway: v("takeaway"), have: "", day: v("day"), heart: v("heart"),
+      hw: hwPicked.join(", "), hwMemo: hwMemo,
       agreeInfo: document.getElementById("agreeInfo").checked,
       agreePhoto: document.getElementById("agreePhoto").checked,
       learnKeys: picked.join(","), bingo: "", ix: ""
