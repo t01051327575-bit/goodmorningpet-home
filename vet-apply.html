@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>수의사·병원 참관 신청 | 분당 굿모닝펫동물병원</title>
-<meta name="description" content="주 2.5일 진료로 23년을 이어 온 1인 동물병원의 운영과 시스템을 직접 보는 참관 프로그램. 참관 전 숙제 4가지(매뉴얼·강점·SWOT·직원 점검)와 AI 질문 복사, 수의사·병원 참관 신청서 — 참관은 화요일 10:00~16:00.">
+<meta name="description" content="주 2.5일 진료로 23년을 이어 온 1인 동물병원의 운영과 시스템을 직접 보는 참관 프로그램. 원장님·직원 각자 하는 참관 전 숙제 4가지(매뉴얼·강점·SWOT·업무 적성), 눌러서 고르는 SWOT 분석기, AI 질문 복사, 수의사·병원 참관 신청서 — 참관은 화요일 10:00~16:00.">
 <meta name="theme-color" content="#F7F5F0">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="분당 굿모닝펫동물병원">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="수의사·병원 참관 신청 | 분당 굿모닝펫동물병원">
-<meta property="og:description" content="10분 진료·100분 준비, 주 2.5일 진료, G-시리즈 그물망 — 23년의 운영을 그대로 보여 드리는 참관 신청서. 원장님, 병원에 매뉴얼이 있나요? 참관 전 숙제 4가지와 AI 질문 복사를 함께 담았습니다.">
+<meta property="og:description" content="10분 진료·100분 준비, 주 2.5일 진료, G-시리즈 그물망 — 23년의 운영을 그대로 보여 드리는 참관 신청서. 원장님, 병원에 매뉴얼이 있나요? 원장님·직원이 각자 하는 숙제 4가지, 눌러서 고르는 SWOT 분석기, AI 질문 복사를 함께 담았습니다.">
 <meta property="og:url" content="https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -107,7 +107,7 @@ input::placeholder,textarea::placeholder{color:#9AA1AA}
 .way .btns a{display:inline-flex;align-items:center;gap:6px;padding:10px 14px;font-size:13px;font-weight:700;color:var(--navy);background:var(--ivory);border:1px solid var(--line);border-radius:99px;text-decoration:none}
 .way .btns a:hover{border-color:var(--mint);color:var(--mint)}
 /* 참관 전 숙제 */
-.hw{margin:26px 0 0;padding:22px 18px;background:var(--white);border:1px solid var(--line);border-top:3px solid var(--mint);border-radius:var(--r)}
+.hw{margin:26px 0 0;padding:22px 18px;background:var(--white);border:1px solid var(--line);border-top:3px solid var(--mint);border-radius:var(--r);scroll-margin-top:76px}
 .hw .eyebrow{margin-bottom:8px}
 .hw h2{margin:0 0 8px;font-family:var(--serif);font-weight:800;font-size:23px;line-height:1.35;letter-spacing:-.03em;color:var(--navy);word-break:keep-all}
 .hw-lede{margin:0 0 6px;font-size:14px;line-height:1.8;color:#3B4652;word-break:keep-all}
@@ -119,7 +119,56 @@ input::placeholder,textarea::placeholder{color:#9AA1AA}
 .hw-item h3{margin:0 0 3px;font-size:14px;font-weight:700;line-height:1.5;color:var(--navy);word-break:keep-all}
 .hw-item p{margin:0;font-size:12.5px;line-height:1.7;color:#3B4652}
 .hw-item p b{color:var(--navy)}
-.hw-item .ex{display:block;margin-top:3px;color:var(--muted)}
+.hw-item .ex{display:block;margin-top:4px;color:var(--muted)}
+.hw-who{margin:11px 0 2px;display:flex;flex-wrap:wrap;gap:6px}
+.hw-who span{padding:5px 10px;border-radius:99px;background:var(--mint-soft);color:#25685D;font-size:11.5px;font-weight:800;letter-spacing:-.01em}
+.hw-who span.lead{background:var(--navy);color:#fff}
+.hw-branch{display:block;margin-top:7px;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--white)}
+.hw-branch .who{display:block;margin-bottom:3px;font-size:11.5px;font-weight:800;letter-spacing:.01em;color:var(--mint)}
+.hw-branch p{margin:0}
+/* SWOT 눌러서 고르기 */
+.swot{margin:16px 0 0;padding:16px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--white);scroll-margin-top:76px}
+.swot h3{margin:0 0 6px;font-family:var(--serif);font-size:18px;font-weight:800;letter-spacing:-.03em;color:var(--navy);word-break:keep-all}
+.swot-lede{margin:0 0 8px;font-size:12.5px;line-height:1.7;color:#3B4652;word-break:keep-all}
+.swot-lede b{color:var(--navy)}
+.sw-who{margin:0 0 12px;font-size:11.5px;line-height:1.6;color:var(--muted)}
+.sw-who b{color:var(--mint);font-weight:800}
+.sw-grid{display:grid;gap:9px;grid-template-columns:1fr}
+.sw-group{padding:10px 9px 9px;border:1px solid var(--line);border-left-width:3px;border-radius:var(--r);background:var(--ivory)}
+.sw-group.g-s{border-left-color:#2D7A6E}
+.sw-group.g-w{border-left-color:#B07B24}
+.sw-group.g-o{border-left-color:#1E3A5F}
+.sw-group.g-t{border-left-color:#B4553F}
+.sw-group h4{margin:0 0 8px;font-size:13px;font-weight:800;line-height:1.4;color:var(--navy);word-break:keep-all}
+.sw-group h4 .k{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;margin-right:5px;border-radius:50%;color:#fff;font-size:11.5px;font-weight:800;vertical-align:-2px}
+.g-s h4 .k{background:#2D7A6E}.g-w h4 .k{background:#B07B24}.g-o h4 .k{background:#1E3A5F}.g-t h4 .k{background:#B4553F}
+.sw-group h4 small{margin-left:4px;font-size:11px;font-weight:600;color:var(--muted)}
+.sw-chips{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.sw-chip{width:100%;min-height:35px;padding:5px 7px;font-family:inherit;font-size:11.5px;line-height:1.35;text-align:center;color:#3B4652;background:var(--white);border:1px solid var(--line);border-radius:10px;cursor:pointer;transition:.15s;word-break:keep-all}
+.sw-chip:hover{border-color:var(--mint)}
+.sw-chip[aria-pressed="true"]{color:#fff;font-weight:800;border-color:transparent}
+.g-s .sw-chip[aria-pressed="true"]{background:#2D7A6E}
+.g-w .sw-chip[aria-pressed="true"]{background:#B07B24}
+.g-o .sw-chip[aria-pressed="true"]{background:#1E3A5F}
+.g-t .sw-chip[aria-pressed="true"]{background:#B4553F}
+.sw-add{width:100%;margin-top:7px;padding:8px 9px;font-family:inherit;font-size:12.5px;line-height:1.4;color:var(--ink);background:var(--white);border:1px dashed var(--line);border-radius:8px}
+.sw-add:focus{outline:none;border-color:var(--mint);border-style:solid;box-shadow:0 0 0 3px rgba(45,122,110,.12)}
+.sw-out{margin:12px 0 0;padding:13px 12px;border:1px solid var(--line);border-radius:var(--r);background:#F1EFE9}
+.sw-out h4{margin:0 0 8px;font-size:13px;font-weight:800;color:var(--navy)}
+.sw-table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.6}
+.sw-table th{width:24px;padding:5px 0;text-align:left;vertical-align:top;font-weight:800}
+.sw-table td{padding:5px 0 5px 6px;color:#3B4652;word-break:keep-all}
+.sw-table tr + tr th,.sw-table tr + tr td{border-top:1px solid var(--line)}
+.sw-table .none{color:var(--muted)}
+.sw-table .k-s{color:#2D7A6E}.sw-table .k-w{color:#B07B24}.sw-table .k-o{color:#1E3A5F}.sw-table .k-t{color:#B4553F}
+.sw-cross{margin:9px 0 0;padding:10px 11px;background:var(--white);border:1px solid var(--line);border-radius:8px;font-size:12px;line-height:1.65;color:#3B4652;word-break:keep-all}
+.sw-cross p{margin:0}
+.sw-cross p + p{margin-top:5px}
+.sw-cross b{color:var(--navy)}
+.sw-cross .empty{color:var(--muted)}
+.sw-out .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}
+.sw-out .sw-note{margin:8px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted)}
+@media (min-width:720px){.sw-grid{grid-template-columns:1fr 1fr}.swot{padding:22px 20px}.sw-chip{font-size:12px;padding:6px 9px}}
 .aibox{margin:16px 0 0;padding:15px 14px;border:1px solid var(--line);border-radius:var(--r);background:#F1EFE9}
 .aibox h3{margin:0 0 4px;font-size:13.5px;font-weight:800;color:var(--navy);letter-spacing:-.01em}
 .aibox .ai-where{margin:0;font-size:12px;line-height:1.6;color:var(--muted)}
@@ -167,7 +216,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
       <dl>
         <dt>참관 일시</dt><dd>화요일 10:00 ~ 16:00 / 오전 외래 진료 + 오후 수술 및 원내 시스템 투어</dd>
         <dt>오시는 길</dt><dd>경기도 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동) · 지하철 <b>신분당선·수인분당선 미금역 7·8번 출구, 걸어서 약 10분(약 0.9km)</b></dd>
-        <dt>준비물</dt><dd>원내 근무복(스크럽·실습복)과 실내화, 기록용 필기도구, 나에게 도움이 될 질문 1~2가지, <b>참관 전 숙제 4가지</b>(아래 참고)</dd>
+        <dt>준비물</dt><dd>원내 근무복(스크럽·실습복)과 실내화, 기록용 필기도구, 나에게 도움이 될 질문 1~2가지, <b>참관 전 숙제 4가지</b>(원장님·직원 각자 한 장, 아래 참고)</dd>
         <dt>문의</dt><dd>카카오톡 <b>goodpet</b> · 010-5132-7575 (진료 중에는 연결이 어려울 수 있습니다)</dd>
       </dl>
     </div>
@@ -176,82 +225,168 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
   <section class="hw" id="hw" aria-labelledby="hwTitle">
     <p class="eyebrow">참관 전 사전 숙제</p>
     <h2 id="hwTitle">원장님, 병원에 매뉴얼이 있나요?</h2>
-    <p class="hw-lede">거창한 취업규칙이 아니어도 괜찮습니다. <b>참관 오시기 전, 우리 병원을 한 번 돌아보는 네 가지 숙제</b>로 시작해 보세요. 챙겨 오시면 참관 당일 이야기가 훨씬 깊어집니다.</p>
-    <p class="hw-note">숙제는 신청 조건이 아닙니다. 아직 못 하셨어도 신청서는 그대로 보내 주시고, 오시는 날까지 하셔도 됩니다. 아래 신청서에 이미 칸이 있는 것은 그 칸에 적으시면 되니, 같은 내용을 두 번 쓰지 않으셔도 됩니다.</p>
+    <p class="hw-lede">거창한 취업규칙이 아니어도 괜찮습니다. <b>참관 오시기 전, 우리 병원을 한 번 돌아보는 네 가지 숙제</b>로 시작해 보세요. 이 숙제는 원장님만 하는 것이 아닙니다. <b>함께 오시는 원장님과 직원(수의사·실장·테크니션)이 각자 자기 종이에 따로</b> 적어 오시면 됩니다.</p>
+    <div class="hw-who"><span class="lead">각자 한 장씩</span><span>원장님</span><span>수의사</span><span>실장·원무</span><span>테크니션·보건사</span></div>
+    <p class="hw-note">같은 병원이라도 서 있는 자리가 다르면 답이 다릅니다. 그 차이가 참관 당일 가장 좋은 이야깃거리가 됩니다. 숙제는 신청 조건이 아닙니다 — 아직 못 하셨어도 신청서는 그대로 보내 주시고, 오시는 날까지 하셔도 됩니다. 아래 신청서에 이미 칸이 있는 것은 그 칸에 적으시면 되니, 같은 내용을 두 번 쓰지 않으셔도 됩니다.</p>
 
     <ol class="hw-list">
       <li class="hw-item">
         <span class="n">1</span>
         <div>
           <h3>내가 좋아하는 것 · 싫어하는 것 (그리고 내가 잘하는 것)</h3>
-          <p>병원 기본 매뉴얼의 출발점입니다. 직원에게 바라는 것보다 <b>내가 무엇을 좋아하고 무엇을 싫어하는지</b>를 먼저 적어 보세요. <b>내가 잘하는 것</b>은 아래 신청서 <b>03 ‘잘하는 것 3가지’</b> 칸에 적으시면 됩니다.
-          <span class="ex">예: 좋아하는 것 — 밝은 미소, 바로 대답 / 싫어하는 것 — 잡담, 지각 / 잘하는 것 — 보호자 설명, 수술 전 준비</span></p>
+          <p><b>원장님이면</b> 우리 병원 기본 매뉴얼의 출발점입니다. 직원에게 바라는 것보다 내가 무엇을 좋아하고 무엇을 싫어하는지를 먼저 적어 보세요. <b>직원이면</b> 내가 일할 때 편한 방식과 힘든 방식이 기준입니다. <b>내가 잘하는 것</b>은 어느 쪽이든 아래 신청서 <b>03 ‘잘하는 것 3가지’</b> 칸에 적으시면 됩니다.
+          <span class="ex">원장님 예: 좋아하는 것 — 밝은 미소, 바로 대답 / 싫어하는 것 — 잡담, 지각<br>직원 예: 편한 것 — 순서를 미리 정해 두기 / 힘든 것 — 진료 중 전화 응대</span></p>
         </div>
       </li>
       <li class="hw-item">
         <span class="n">2</span>
         <div>
-          <h3>우리 병원 강점(자랑거리) 정리</h3>
-          <p>당연하게 해 온 일 중에 <b>보호자가 고마워하는 점</b>을 찾아 적어 보세요. 개원 준비 중이면 지금까지의 경험과 <b>꼭 지키고 싶은 약속</b>이 강점입니다.
-          <span class="ex">예: 진료 후 꼭 코멘트 남기기, 예약 시간 안 밀리기, 검사 결과를 그림으로 설명하기</span></p>
+          <h3>우리 병원 강점(자랑거리) — 내가 느끼는 강점</h3>
+          <p>당연하게 해 온 일 중에 <b>보호자가 고마워하는 점</b>을 찾아 적어 보세요. <b>원장님이면</b> 병원 전체를, <b>직원이면</b> 내 자리에서 직접 겪은 것을 적으시면 됩니다. 개원 준비 중이면 지금까지의 경험과 <b>꼭 지키고 싶은 약속</b>이 강점입니다.
+          <span class="ex">원장님 예: 진료 후 꼭 코멘트, 예약 시간 안 밀리기 / 직원 예: 데스크에서 늘 같은 말로 안내하기, 아이 이름 먼저 부르기</span></p>
         </div>
       </li>
       <li class="hw-item">
         <span class="n">3</span>
         <div>
           <h3>우리 병원 SWOT 분석 + 10년 뒤 모습과 가장 걱정되는 것</h3>
-          <p><b>강점 S · 약점 W · 기회 O · 위기 T</b>를 한 장에 하나씩 적어 오세요. <b>10년 뒤 우리 병원은 어떤 모습이면 좋겠는지</b>와 그때 <b>가장 걱정되는 것</b>은 아래 신청서 <b>04 ‘10년 뒤의 나’·‘걱정되는 것’</b> 칸에 이어서 적으시면 됩니다.
-          <span class="ex">예: 10년 뒤 — 후배를 가르치는 병원 / 가장 걱정 — 원장 혼자 진료하는 구조가 못 바뀌는 것</span></p>
+          <p><b>강점 S · 약점 W · 기회 O · 위기 T</b>를 한 장에 하나씩 적어 오세요. <b>원장님이면 병원 기준</b>, <b>직원이면 내 자리 기준</b>으로 적으시면 됩니다. 직원이 보는 약점·위기는 원장님이 아직 못 본 것일 때가 많습니다. <b>10년 뒤</b>는 원장님은 우리 병원이, 직원은 내가 어떤 모습이면 좋겠는지 적고, <b>가장 걱정되는 것</b>은 아래 신청서 <b>04 ‘10년 뒤의 나’·‘걱정되는 것’</b> 칸에 이어서 적으시면 됩니다.
+          <span class="ex">원장님 예: 10년 뒤 — 후배를 가르치는 병원 / 걱정 — 원장 혼자 진료하는 구조가 못 바뀌는 것<br>직원 예: 강점 — 보호자 얼굴을 다 기억함 / 약점 — 바쁠 때 인수인계가 끊김 / 10년 뒤 — 신입을 가르치는 자리 / 걱정 — 내가 아플 때 나를 대신할 사람이 없는 것</span>
+          <span class="ex"><a href="#swot">적는 게 부담되면 — 바로 아래 SWOT 분석기에서 눌러서 고르셔도 됩니다 ↓</a></span></p>
         </div>
       </li>
       <li class="hw-item">
         <span class="n">4</span>
         <div>
-          <h3>직원에게 물어보기 — “무엇을 잘하고, 무엇을 좋아하나요?”</h3>
-          <p>직원 한 사람 한 사람에게 <b>무엇을 잘하는지, 무엇을 좋아하는지</b> 물어보고, <b>지금 맡은 업무와 맞는지</b> 점검해 오세요. 맞지 않으면 바꿀 일을 한 가지씩 정해 보시면 됩니다. 직원이 없는 1인 병원이라면, 앞으로 함께할 사람에게 물을 질문으로 적어 두세요. 신청서에는 준비 여부만 체크하는 칸이 따로 있습니다.
-          <span class="ex">예: 주사·채혈은 잘하고 좋아함 → 진료 보조 / 전화 응대는 싫어함 → 데스크 업무에서 빼기</span></p>
+          <h3>업무와 나, 맞는지 점검하기</h3>
+          <p>지금 맡은 업무가 나와 맞는지 확인하는 숙제입니다. <b>원장님과 직원이 서로 다른 쪽을 봅니다</b> — 둘 다 적어 오시면 참관 당일 바로 맞춰 볼 수 있습니다.</p>
+          <div class="hw-branch"><span class="who">원장님이면 · 직원 점검</span><p>직원 한 사람 한 사람에게 <b>“무엇을 잘하고, 무엇을 좋아하나요?”</b> 물어보고, <b>지금 맡은 업무와 맞는지</b> 점검해 오세요. 맞지 않으면 바꿀 일을 한 가지씩 정해 보시면 됩니다. 직원이 없는 1인 병원이라면, 앞으로 함께할 사람에게 물을 질문으로 적어 두세요.</p></div>
+          <div class="hw-branch"><span class="who">직원이면 · 내 업무·적성 점검</span><p><b>나는 무엇을 잘하고, 무엇을 좋아하는지</b> 직접 적어 보고, <b>지금 맡은 업무가 나와 맞는지</b>, <b>바꾸거나 배우고 싶은 일 1가지</b>를 정리해 오세요. 원장님께 말씀드릴 수 있는 말로 적어 두시면 참관 당일 함께 정리해 드립니다.</p></div>
+          <span class="ex">원장님 예: 주사·채혈은 잘하고 좋아함 → 진료 보조 / 전화 응대는 싫어함 → 데스크 업무에서 빼기<br>직원 예: 나는 설명·안내를 잘함 → 보호자 상담을 더 배우고 싶음 / 수술 준비는 아직 어려움 → 한 번 더 배우고 싶음</span></p>
         </div>
       </li>
     </ol>
 
+    <section class="swot" id="swot" aria-labelledby="swotTitle">
+      <p class="eyebrow">숙제 3 · SWOT</p>
+      <h3 id="swotTitle">적는 게 부담되면, 눌러서 고르세요</h3>
+      <p class="swot-lede">우리 병원(직원은 내 자리)에 해당하는 것을 <b>누르기만</b> 하면 아래에 SWOT 표와 교차 전략이 바로 나옵니다. 몇 개만 골라도 됩니다. 해당 없으면 넘어가시고, 꼭 적고 싶은 것만 <b>직접 적기</b> 칸에 한 줄 더하세요.</p>
+      <p class="sw-who">지금 자리 — <b id="swotWho">신청서 01번 ‘지금 자리’를 고르면 함께 반영됩니다</b></p>
+
+      <div class="sw-grid">
+        <div class="sw-group g-s" data-k="S">
+          <h4><span class="k">S</span>강점<small>우리가 잘하는 것</small></h4>
+          <div class="sw-chips">
+            <button type="button" class="sw-chip" aria-pressed="false">진료 후 꼭 코멘트</button>
+            <button type="button" class="sw-chip" aria-pressed="false">예약 시간 잘 지킴</button>
+            <button type="button" class="sw-chip" aria-pressed="false">보호자 설명이 자세함</button>
+            <button type="button" class="sw-chip" aria-pressed="false">아이 이름 다 기억</button>
+            <button type="button" class="sw-chip" aria-pressed="false">검사 결과 그림 설명</button>
+            <button type="button" class="sw-chip" aria-pressed="false">진료·수술 경력</button>
+          </div>
+          <input class="sw-add" type="text" data-k="S" placeholder="직접 적기 (선택)" aria-label="강점 직접 적기">
+        </div>
+
+        <div class="sw-group g-w" data-k="W">
+          <h4><span class="k">W</span>약점<small>아쉬운 것</small></h4>
+          <div class="sw-chips">
+            <button type="button" class="sw-chip" aria-pressed="false">바쁘면 진료가 밀림</button>
+            <button type="button" class="sw-chip" aria-pressed="false">인수인계가 말로만</button>
+            <button type="button" class="sw-chip" aria-pressed="false">기록이 사람마다 다름</button>
+            <button type="button" class="sw-chip" aria-pressed="false">신입 교육 체계 없음</button>
+            <button type="button" class="sw-chip" aria-pressed="false">발주·재고 한 사람 몫</button>
+            <button type="button" class="sw-chip" aria-pressed="false">홍보·소식 알리기 약함</button>
+          </div>
+          <input class="sw-add" type="text" data-k="W" placeholder="직접 적기 (선택)" aria-label="약점 직접 적기">
+        </div>
+
+        <div class="sw-group g-o" data-k="O">
+          <h4><span class="k">O</span>기회<small>밖에서 오는 것</small></h4>
+          <div class="sw-chips">
+            <button type="button" class="sw-chip" aria-pressed="false">단골 보호자 소개</button>
+            <button type="button" class="sw-chip" aria-pressed="false">항체가·검진 재방문</button>
+            <button type="button" class="sw-chip" aria-pressed="false">카톡 안내가 쉬워짐</button>
+            <button type="button" class="sw-chip" aria-pressed="false">동네 반려가구 증가</button>
+            <button type="button" class="sw-chip" aria-pressed="false">지역 병원과 협진</button>
+            <button type="button" class="sw-chip" aria-pressed="false">AI로 2명이 할 일</button>
+          </div>
+          <input class="sw-add" type="text" data-k="O" placeholder="직접 적기 (선택)" aria-label="기회 직접 적기">
+        </div>
+
+        <div class="sw-group g-t" data-k="T">
+          <h4><span class="k">T</span>위기<small>걱정되는 것</small></h4>
+          <div class="sw-chips">
+            <button type="button" class="sw-chip" aria-pressed="false">원장 혼자 진료 구조</button>
+            <button type="button" class="sw-chip" aria-pressed="false">직원 이직·구인난</button>
+            <button type="button" class="sw-chip" aria-pressed="false">대형·특화병원 경쟁</button>
+            <button type="button" class="sw-chip" aria-pressed="false">물가·진료비 부담</button>
+            <button type="button" class="sw-chip" aria-pressed="false">후기·컴플레인 확산</button>
+            <button type="button" class="sw-chip" aria-pressed="false">내가 아플 때 대신할 사람 없음</button>
+          </div>
+          <input class="sw-add" type="text" data-k="T" placeholder="직접 적기 (선택)" aria-label="위기 직접 적기">
+        </div>
+      </div>
+
+      <div class="sw-out" id="swOut">
+        <h4>지금 고른 SWOT</h4>
+        <table class="sw-table">
+          <tbody id="swTable"></tbody>
+        </table>
+        <div class="sw-cross" id="swCross"></div>
+        <div class="row">
+          <button class="btn-copy" type="button" id="swCopy">SWOT 결과 복사</button>
+          <button class="btn-copy alt" type="button" id="swMemo">숙제 메모에 넣기</button>
+        </div>
+        <p class="sw-note" id="swNote">위에서 하나만 눌러도 바로 저장됩니다. ‘숙제 메모에 넣기’를 누르면 신청서 05번 숙제 메모에 들어가고 숙제 3번도 체크됩니다.</p>
+      </div>
+    </section>
+
     <div class="aibox">
       <h3>스스로 정리하기 막막할 때 — AI에게 인터뷰시키기</h3>
       <p class="ai-where">평소 쓰시는 <b>ChatGPT 또는 Claude의 새 대화창</b>에 아래를 그대로 붙여넣고, 물어보는 대로 답만 하시면 됩니다. 위 4가지가 한 번에 정리됩니다. 개원 준비 중이면 병원란에 “개원 준비 중”이라고만 적으셔도 됩니다.</p>
-      <pre id="aiPrompt">너는 1인 동물병원 원장의 경영을 돕는 코치야. 지금부터 나를 인터뷰해서 우리 병원 기본 매뉴얼 초안을 같이 만들어 줘.
+      <pre id="aiPrompt">너는 동물병원에서 일하는 사람을 돕는 코치야. 지금부터 나를 인터뷰해서 '참관 전 숙제' 네 가지를 같이 정리해 줘.
 
 [내 상황]
+- 지금 자리: (원장님 / 수의사 / 실장·원무 / 테크니션·보건사 — 내 것 하나만 남겨 줘)
 - 병원: (예: ○○동물병원 / 개원 준비 중)
 - 진료 형태: (예: 주 5일 진료 / 주 2.5일 진료)
-- 직원: (예: 없음 / 간호사 1명, 데스크 1명)
+- 직원: (예: 나 혼자 / 원장님 포함 3명 / 실장 1·테크니션 1)
+- 함께 참관 가는 사람: (예: 혼자 / 원장님과 / 실장과)
 
 [진행 방식]
-1. 한 번에 질문 하나씩만 물어봐. 내가 답하면 다음 질문으로 넘어가.
-2. 질문은 아래 네 가지를 채울 수 있게 만들어 줘.
-   ① 내가 좋아하는 것 / 싫어하는 것 / 내가 잘하는 것
-   ② 우리 병원의 강점(보호자가 고마워하는 점)
-   ③ 우리 병원 SWOT(강점·약점·기회·위기)과 10년 뒤 우리 병원 모습·가장 걱정되는 것
-   ④ 직원이 무엇을 잘하고 무엇을 좋아하는지 → 지금 맡은 업무와 맞는지, 바꿀 일은 무엇인지
+1. 먼저 내 자리가 원장님인지 직원인지 한 가지만 물어봐. 그다음부터는 한 번에 질문 하나씩만 물어봐. 내가 답하면 다음 질문으로 넘어가.
+2. 내 자리에 따라 아래 [원장님이면] 또는 [직원이면]에 맞춰 질문해 줘.
 3. 질문은 15개를 넘기지 마. 내가 “모르겠다”고 하면 후보를 2~3개 제안해 줘.
 4. 내가 “그만”이라고 하면 인터뷰를 끝내고 정리해 줘.
 
+[원장님이면 — 채울 것]
+① 내가 좋아하는 것 / 싫어하는 것 / 잘하는 것 → 우리 병원 기본 규칙 10줄
+② 우리 병원 강점(보호자가 고마워하는 점)
+③ 우리 병원 SWOT(강점·약점·기회·위기)과 10년 뒤 우리 병원 모습·가장 걱정되는 것
+④ 직원별 점검표: [이름 / 잘하는 것 / 좋아하는 것 / 지금 맡은 업무 / 맞음·바꿈 / 바꿀 일 1가지]
+
+[직원이면 — 채울 것]
+① 내가 좋아하는 것 / 싫어하는 것 / 잘하는 것 → 내가 일하기 편한 방식 5줄 + 지금 업무와 맞는 점·안 맞는 점
+② 내 자리에서 느끼는 우리 병원 강점(내가 직접 겪은 것)
+③ 내 자리 기준 SWOT과 10년 뒤 내 모습·가장 걱정되는 것
+④ 내 업무 적합도 점검표: [잘하는 것 / 좋아하는 것 / 지금 맡은 업무 / 맞음·바꿈 / 바꾸거나 배우고 싶은 일 1가지]
+
 [정리해서 보여 줄 것] — 한국어로, 복사해서 바로 쓸 수 있게 표로
-1) 기본 매뉴얼 초안: 좋아하는 것·싫어하는 것·잘하는 것 → 우리 병원 ‘기본 규칙 10줄’
-2) 강점 5가지: 보호자가 고마워하는 점 중심으로, 한 줄 설명 붙여서
-3) SWOT 표(S·W·O·T 각 3개) + 10년 뒤 모습 한 문장 + 가장 걱정되는 것 3가지와 미리 할 일
-4) 직원 점검표: 직원별 [잘하는 것 / 좋아하는 것 / 지금 맡은 업무 / 맞음·바꿈 / 바꿀 일 1가지]
-5) 참관 오기 전에 물어볼 질문 3가지
+- 원장님: 1) 기본 매뉴얼 초안 '기본 규칙 10줄' 2) 강점 5가지 3) SWOT 표(S·W·O·T 각 3개) + 10년 뒤 모습 한 문장 + 걱정 3가지와 미리 할 일 4) 직원 점검표 5) 참관 오기 전에 물어볼 질문 3가지
+- 직원: 1) 내 일하는 기준 5줄 + 지금 업무와 맞는 점·안 맞는 점 2) 내 자리에서 본 강점 5가지 3) SWOT 표 + 10년 뒤 내 모습 한 문장 + 걱정 3가지 4) 내 업무 적합도 점검표 5) 원장님께 말씀드릴 질문·요청 3가지와 참관 때 물어볼 질문 3가지
 
 [주의]
 - 없는 실적이나 숫자를 지어내지 마. 내가 말한 것만 쓰고, 추정이면 ‘추정’이라고 표시해 줘.
 - 우리 병원 이름과 직원 이름은 내가 말한 것만 써.
+- 직원과 인터뷰할 때는 ‘병원을 평가하는 말’보다 ‘내 자리에서 겪은 일’로 말하게 이끌어 줘. 불만을 늘어놓는 인터뷰가 아니라, 바꾸고 싶은 일 1가지를 찾는 인터뷰야.
 
-먼저 첫 질문 하나만 해 줘.</pre>
+먼저 내 자리가 원장님인지 직원인지, 한 가지만 물어봐.</pre>
       <div class="row">
         <button class="btn-copy" type="button" data-copy-target="aiPrompt" data-done="AI 질문을 복사했습니다. ChatGPT·Claude 새 대화창에 붙여넣으세요.">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
           AI 질문 복사
         </button>
-        <button class="btn-copy alt" type="button" data-copy="참관 전 숙제 4가지 — 분당 굿모닝펫동물병원 참관&#10;&#10;1. 내가 좋아하는 것·싫어하는 것, 그리고 내가 잘하는 것 정리 (병원 기본 매뉴얼의 출발점)&#10;2. 우리 병원 강점(자랑거리) 정리 — 보호자가 고마워하는 점, 개원 전이면 지키고 싶은 약속&#10;3. 우리 병원 SWOT(강점·약점·기회·위기) 한 장씩 + 10년 뒤 우리 병원 모습과 가장 걱정되는 것&#10;4. 직원에게 &quot;무엇을 잘하고, 무엇을 좋아하나요?&quot; 물어 지금 맡은 업무와 맞는지 점검하기&#10;&#10;참관 신청: https://is.gd/Ee1oZJ" data-done="숙제 4가지를 복사했습니다. 메모나 카톡에 붙여넣으세요.">
+        <button class="btn-copy alt" type="button" data-copy="참관 전 숙제 4가지 — 분당 굿모닝펫동물병원 참관 (원장님·직원 각자 한 장씩)&#10;&#10;같은 병원이라도 자리가 다르면 답이 다릅니다. 함께 오시는 분은 각자 따로 적어 오세요.&#10;&#10;1. 내가 좋아하는 것·싫어하는 것, 그리고 내가 잘하는 것 — 원장님: 병원 기본 매뉴얼의 출발점 / 직원: 내가 일할 때 편하고 힘든 기준&#10;2. 우리 병원 강점(자랑거리) — 내가 느끼는 강점. 원장님: 병원 전체 / 직원: 내 자리에서 직접 겪은 것&#10;3. 우리 병원 SWOT + 10년 뒤 모습과 가장 걱정되는 것 — 원장님: 병원 기준 / 직원: 내 자리 기준&#10;4. 업무와 나 맞는지 점검하기 — 원장님: 직원에게 &quot;무엇을 잘하고, 무엇을 좋아하나요?&quot; 물어 지금 맡은 업무와 맞는지 점검 / 직원: &quot;나는 무엇을 잘하고 좋아하는지&quot; 적고 지금 업무가 맞는지, 바꾸거나 배우고 싶은 일 1가지&#10;&#10;참관 신청: https://is.gd/Ee1oZJ" data-done="숙제 4가지를 복사했습니다. 메모나 카톡에 붙여넣으세요.">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
           숙제 목록 복사
         </button>
@@ -292,6 +427,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
           <label class="pill"><input type="radio" name="role" value="학생"><span>학생</span></label>
           <label class="pill"><input type="radio" name="role" value="기타"><span>기타</span></label>
         </div>
+        <p class="hint" style="margin:6px 0 0">함께 오시는 원장님·직원도 각자 이 신청서로 숙제를 적어 오시면 됩니다.</p>
       </div>
 
       <div class="field">
@@ -379,7 +515,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
     <fieldset>
       <legend><span class="legend-num">04</span>참관 앞에서 <span class="opt">선택</span></legend>
-      <p class="hint">참관 뒤 코칭 리포트의 재료가 됩니다. 위 숙제 3의 ‘10년 뒤 모습’과 ‘가장 걱정되는 것’을 여기에 이어 적으셔도 됩니다.</p>
+      <p class="hint">참관 뒤 코칭 리포트의 재료가 됩니다. 위 숙제 3의 ‘10년 뒤’(직원은 ‘10년 뒤 내 모습’)와 ‘가장 걱정되는 것’을 여기에 이어 적으셔도 됩니다.</p>
 
       <div class="field">
         <label for="y1">1년 뒤의 나</label>
@@ -414,18 +550,18 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
     <fieldset>
       <legend><span class="legend-num">05</span>참관 전 숙제 <span class="opt">선택</span></legend>
-      <p class="hint">위 <a href="#hw">참관 전 사전 숙제</a> 중 준비한 것을 체크해 주세요. 오시는 날 무엇을 더 이야기할지 미리 맞춰 둡니다. 하나도 체크하지 않으셔도 신청은 됩니다.</p>
+      <p class="hint">위 <a href="#hw">참관 전 사전 숙제</a> 중 준비한 것을 체크해 주세요. 함께 오시는 원장님·직원도 각자 이 신청서를 한 번씩 보내 주시면 사람마다 숙제를 따로 볼 수 있습니다. 하나도 체크하지 않으셔도 신청은 됩니다.</p>
 
       <div class="checks" id="hwbox">
         <label class="check"><input type="checkbox" name="hw" value="1. 좋아하는 것·싫어하는 것"><span><b>숙제 1</b> — 내가 좋아하는 것·싫어하는 것 (잘하는 것은 03번 칸)</span></label>
-        <label class="check"><input type="checkbox" name="hw" value="2. 우리 병원 강점"><span><b>숙제 2</b> — 우리 병원 강점(자랑거리) 정리</span></label>
-        <label class="check"><input type="checkbox" name="hw" value="3. SWOT·10년 뒤"><span><b>숙제 3</b> — SWOT 분석 + 10년 뒤 모습·가장 걱정되는 것</span></label>
-        <label class="check"><input type="checkbox" name="hw" value="4. 직원 업무 적합 점검"><span><b>숙제 4</b> — 직원에게 “무엇을 잘하고, 무엇을 좋아하나요?” 물어 업무와 맞는지 점검</span></label>
+        <label class="check"><input type="checkbox" name="hw" value="2. 우리 병원 강점"><span><b>숙제 2</b> — 우리 병원 강점(자랑거리) — 내가 느끼는 강점</span></label>
+        <label class="check"><input type="checkbox" name="hw" value="3. SWOT·10년 뒤"><span><b>숙제 3</b> — SWOT + 10년 뒤(직원은 내 모습)·가장 걱정되는 것</span></label>
+        <label class="check"><input type="checkbox" name="hw" value="4. 업무와 나 맞는지 점검"><span><b>숙제 4</b> — 업무와 나 맞는지 점검 (원장님: 직원 점검 / 직원: 내 업무·적성)</span></label>
       </div>
 
       <div class="field" style="margin-top:14px">
         <label for="hwMemo">숙제 메모·공유 링크 <span class="opt">선택</span></label>
-        <textarea id="hwMemo" name="hwMemo" placeholder="예: SWOT는 오시는 날 종이로 가져갑니다 / 정리한 문서 링크를 붙여넣어 주세요"></textarea>
+        <textarea id="hwMemo" name="hwMemo" placeholder="예: SWOT는 위 분석기에서 ‘숙제 메모에 넣기’를 눌렀습니다 / 문서 링크"></textarea>
       </div>
     </fieldset>
 
@@ -570,6 +706,141 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
     if (!text) return;
     copyText(text.replace(/^\s+|\s+$/g, ""), btn.getAttribute("data-done") || "복사했습니다");
   });
+
+  // ────── SWOT 눌러서 고르기 ──────
+  (function swotWidget() {
+    var box = document.getElementById("swot");
+    if (!box) return;
+    var table = document.getElementById("swTable");
+    var crossEl = document.getElementById("swCross");
+    var noteEl = document.getElementById("swNote");
+    var whoEl = document.getElementById("swotWho");
+    var memoBtn = document.getElementById("swMemo");
+    var copyBtn = document.getElementById("swCopy");
+    var KEYS = ["S", "W", "O", "T"];
+    var NAME = { S: "강점", W: "약점", O: "기회", T: "위기" };
+    var CLS = { S: "k-s", W: "k-w", O: "k-o", T: "k-t" };
+    var EMPTY_NOTE = "위에서 하나만 눌러도 바로 저장됩니다. ‘숙제 메모에 넣기’를 누르면 신청서 05번 숙제 메모에 들어가고 숙제 3번도 체크됩니다.";
+
+    function roleNow() {
+      var el = document.querySelector('[name="role"]:checked');
+      return el ? el.value : "";
+    }
+    function picked(k) {
+      var group = box.querySelector('.sw-group[data-k="' + k + '"]');
+      if (!group) return [];
+      var list = Array.prototype.slice.call(group.querySelectorAll(".sw-chip"))
+        .filter(function (b) { return b.getAttribute("aria-pressed") === "true"; })
+        .map(function (b) { return b.textContent.replace(/^\s+|\s+$/g, ""); });
+      var add = group.querySelector(".sw-add");
+      var extra = add ? String(add.value || "").trim() : "";
+      if (extra) {
+        extra.split(/[,，、]/).forEach(function (t) {
+          var s = t.trim();
+          if (s && list.indexOf(s) === -1) list.push(s);
+        });
+      }
+      return list;
+    }
+    function crossLines() {
+      var out = [];
+      var S = picked("S"), W = picked("W"), O = picked("O"), T = picked("T");
+      function q(s) { return "「" + s + "」"; }
+      // 받침에 맞춰 조사를 골라 ‘밀림는’ 같은 어색한 문장을 막습니다.
+      function lastCode(w) {
+        var s = String(w).replace(/[\s”’"')\]]+$/, "");
+        return s.charCodeAt(s.length - 1);
+      }
+      function j(w, withB, withoutB) {
+        var c = lastCode(w);
+        if (c < 0xAC00 || c > 0xD7A3) return withoutB;
+        return ((c - 0xAC00) % 28) === 0 ? withoutB : withB;
+      }
+      function ro(w) {
+        var c = lastCode(w);
+        if (c < 0xAC00 || c > 0xD7A3) return "로";
+        var jt = (c - 0xAC00) % 28;
+        return (jt === 0 || jt === 8) ? "로" : "으로";
+      }
+      if (S.length && O.length) out.push(["강점×기회 · 밀어붙일 것", "강점 " + q(S[0]) + j(S[0], "을", "를") + " 기회 " + q(O[0]) + ro(O[0]) + " 붙여 보세요."]);
+      if (W.length && O.length) out.push(["약점×기회 · 메울 것", "약점 " + q(W[0]) + j(W[0], "은", "는") + " 기회 " + q(O[0]) + ro(O[0]) + " 덮을 수 있습니다."]);
+      if (S.length && T.length) out.push(["강점×위기 · 지킬 것", "강점 " + q(S[0]) + ro(S[0]) + " 위기 " + q(T[0]) + j(T[0], "을", "를") + " 버팉니다."]);
+      if (W.length && T.length) out.push(["약점×위기 · 참관 때 꼭 물어볼 것", "약점 " + q(W[0]) + j(W[0], "과", "와") + " 위기 " + q(T[0]) + j(T[0], "이", "가") + " 겹칩니다. 굿모닝펫은 이 둘을 어떻게 막는지 물어보세요."]);
+      return out;
+    }
+    function render() {
+      var role = roleNow();
+      whoEl.textContent = role
+        ? role + " — " + (role === "원장님" ? "병원 전체" : "내 자리") + " 기준으로 고르는 중"
+        : "신청서 01번 ‘지금 자리’를 고르면 함께 반영됩니다";
+      var rows = "";
+      var total = 0;
+      KEYS.forEach(function (k) {
+        var it = picked(k);
+        total += it.length;
+        rows += '<tr><th class="' + CLS[k] + '">' + k + '</th><td' + (it.length ? "" : ' class="none"') + '>'
+          + (it.length ? it.join(" · ") : "—") + "</td></tr>";
+      });
+      table.innerHTML = rows;
+      var cross = crossLines();
+      crossEl.innerHTML = cross.length
+        ? cross.map(function (c) { return "<p><b>" + c[0] + "</b><br>" + c[1] + "</p>"; }).join("")
+        : '<p class="empty">S·W·O·T 중 두 가지 이상을 고르면 교차 전략이 나옵니다. 예: 강점×기회 = 밀어붙일 포인트 / 약점×위기 = 참관 때 물어볼 포인트.</p>';
+      noteEl.textContent = total ? total + "개를 골랐습니다. 고칠 것은 다시 누르면 빠집니다." : EMPTY_NOTE;
+    }
+    function buildText() {
+      var role = roleNow();
+      var lines = ["[참관 전 숙제 3 — SWOT] 분당 굿모닝펫동물병원 참관", "자리: " + (role || "적지 않음")];
+      KEYS.forEach(function (k) {
+        var it = picked(k);
+        lines.push(k + " " + NAME[k] + ": " + (it.length ? it.join(" / ") : "—"));
+      });
+      var cross = crossLines();
+      if (cross.length) {
+        lines.push("");
+        cross.forEach(function (c) { lines.push("- " + c[0] + ": " + c[1]); });
+      }
+      lines.push("");
+      lines.push("10년 뒤 모습과 가장 걱정되는 것: 신청서 04번 칸에 이어 적기");
+      return lines.join("\n");
+    }
+
+    box.addEventListener("click", function (e) {
+      var chip = e.target.closest ? e.target.closest(".sw-chip") : null;
+      if (!chip) return;
+      chip.setAttribute("aria-pressed", chip.getAttribute("aria-pressed") === "true" ? "false" : "true");
+      render();
+    });
+    Array.prototype.slice.call(box.querySelectorAll(".sw-add")).forEach(function (inp) {
+      inp.addEventListener("input", render);
+    });
+    Array.prototype.slice.call(document.querySelectorAll('input[name="role"]')).forEach(function (r) {
+      r.addEventListener("change", render);
+    });
+
+    copyBtn.addEventListener("click", function () {
+      copyText(buildText() + "\n참관 신청: https://is.gd/Ee1oZJ", "SWOT 결과를 복사했습니다. 메모나 카톡에 붙여넣으세요.");
+    });
+
+    memoBtn.addEventListener("click", function () {
+      var any = KEYS.some(function (k) { return picked(k).length > 0; });
+      if (!any) { showToast("먼저 위에서 하나 골라 주세요."); return; }
+      var memo = document.getElementById("hwMemo");
+      if (!memo) return;
+      var text = buildText();
+      var cur = String(memo.value || "");
+      var marker = "[참관 전 숙제 3 — SWOT]";
+      var at = cur.indexOf(marker);
+      var head = (at >= 0 ? cur.slice(0, at) : cur).trim();
+      memo.value = head ? head + "\n\n" + text : text;
+      var c3 = document.querySelector('#hwbox input[name="hw"][value^="3."]');
+      if (c3 && !c3.checked) c3.checked = true;
+      memo.scrollIntoView({ behavior: "smooth", block: "center" });
+      showToast("숙제 메모와 숙제 3번 체크에 넣었습니다. 보내기만 하면 됩니다.");
+    });
+
+    render();
+  })();
 
   function summary(d) {
     return [
