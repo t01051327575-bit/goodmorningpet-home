@@ -897,6 +897,9 @@ input[type=text]:focus,input[type=tel]:focus,input[type=date]:focus,textarea:foc
 .wt .ck{background:var(--paper)!important;border-color:var(--line)!important;color:var(--ink)!important}
 .tapnote .t1{background:var(--paper)!important;border-color:var(--teal2)!important}
 .tapnote .t2{background:var(--paper)!important;border-color:var(--line)!important}
+.chips.qf{margin:8px 0 4px}
+.chips.qf .chip{padding:7px 14px;font-size:15px}
+.chips.qf .chip.on{background:var(--teal)!important;border-color:var(--teal)!important;color:#F7F1E8!important}
 .btn.ghost{background:var(--paper)!important;color:var(--ink)!important;border-color:var(--line)!important}
 .pst{background:var(--bg)!important;border-color:var(--line)!important}
 .pst summary{color:var(--teal)!important}
@@ -1010,7 +1013,7 @@ var WGROUP = ['✨ 굿모닝펫 시그니처 특화 케어','검진 · 예방','
 var SINCE = ['오늘 · 어제','일주일 안','한 달 안','한 달 넘게','오래됐어요'];
 var VACC = ['종합백신','광견병','심장사상충 예방약','진드기 · 벼룩 예방약','잘 모르겠어요'];
 var TEMPER = [{k:'t1',t:'처음 보는 사람에게',s:'낯가림'},{k:'t2',t:'병원 · 진료대 위에서',s:'병원 긴장'},{k:'t3',t:'몸을 만질 때',s:'만지기'}];
-var CARE = ['입마개가 필요할 수 있어요','다른 동물을 무서워해요','차멀미를 해요','발톱 · 귀 만지는 걸 싫어해요','간식을 좋아해요','안아 주면 편해해요'];
+var CARE = ['입마개가 필요할 수 있어요','다른 동물을 무서워해요','차멀미를 해요','간식을 좋아해요','안아 주면 편해해요'];
 var DAYS = ['월요일 오전','화요일 오전','수요일 오전','어느 요일이든 좋아요'];
 
 var TOWNS=["성남시 분당구 분당동", "성남시 분당구 수내동", "성남시 분당구 정자동", "성남시 분당구 율동", "성남시 분당구 서현동", "성남시 분당구 이매동", "성남시 분당구 야탑동", "성남시 분당구 판교동", "성남시 분당구 삼평동", "성남시 분당구 백현동", "성남시 분당구 금곡동", "성남시 분당구 궁내동", "성남시 분당구 동원동", "성남시 분당구 구미동", "성남시 분당구 운중동", "성남시 분당구 대장동", "성남시 분당구 석운동", "성남시 분당구 하산운동", "성남시 수정구 신흥동", "성남시 수정구 태평동", "성남시 수정구 수진동", "성남시 수정구 단대동", "성남시 수정구 산성동", "성남시 수정구 양지동", "성남시 수정구 복정동", "성남시 수정구 창곡동", "성남시 수정구 신촌동", "성남시 수정구 오야동", "성남시 수정구 심곡동", "성남시 수정구 고등동", "성남시 수정구 상적동", "성남시 수정구 금토동", "성남시 수정구 시흥동", "성남시 수정구 사송동", "성남시 수정구 둔전동", "성남시 중원구 성남동", "성남시 중원구 중앙동", "성남시 중원구 금광동", "성남시 중원구 은행동", "성남시 중원구 상대원동", "성남시 중원구 하대원동", "성남시 중원구 도촌동", "성남시 중원구 여수동", "성남시 중원구 갈현동", "용인시 수지구 풍덕천동", "용인시 수지구 죽전동", "용인시 수지구 동천동", "용인시 수지구 고기동", "용인시 수지구 신봉동", "용인시 수지구 성복동", "용인시 수지구 상현동", "용인시 기흥구 신갈동", "용인시 기흥구 구갈동", "용인시 기흥구 상갈동", "용인시 기흥구 하갈동", "용인시 기흥구 보라동", "용인시 기흥구 지곡동", "용인시 기흥구 공세동", "용인시 기흥구 고매동", "용인시 기흥구 농서동", "용인시 기흥구 서천동", "용인시 기흥구 영덕동", "용인시 기흥구 언남동", "용인시 기흥구 마북동", "용인시 기흥구 청덕동", "용인시 기흥구 동백동", "용인시 기흥구 중동", "용인시 기흥구 상하동", "용인시 기흥구 보정동", "광주시 오포읍", "광주시 신현동", "서울 송파구 위례", "서울 강남구", "하남시 위례"];
@@ -1063,8 +1066,12 @@ var YEAR = ['예방접종','항체검사','건강검진 (뚜아)','치과 정밀
 function q(l,f,type,ph,req){return '<label class="q" for="f_'+f+'">'+l+(req?' <span class="req">*</span>':'')+'</label><input id="f_'+f+'" type="'+type+'" data-f="'+f+'" placeholder="'+ph+'" value="'+esc(A[f])+'" enterkeyhint="next"'+(type==='tel'?' inputmode="numeric" autocomplete="tel"':'')+(f==='owner'?' autocomplete="name"':'')+'>'}
 function ta(l,f,ph,req){return '<label class="q" for="f_'+f+'">'+l+(req?' <span class="req">*</span>':'')+'</label><textarea id="f_'+f+'" data-f="'+f+'" placeholder="'+ph+'">'+esc(A[f])+'</textarea>'}
 function chips(id,list,cur,multi,req){return '<div class="chips" id="'+id+'">'+list.map(function(w){var on=multi?cur.indexOf(w)>-1:cur===w;return '<button type="button" class="chip'+(on?' on':'')+'" data-c="'+id+'" data-v="'+esc(w)+'">'+w+'</button>'}).join('')+'</div>'}
+function qfBtns(f,list){var v=String(A[f]||'').trim();return list.map(function(w){return '<button type="button" class="chip'+(v===w?' on':'')+'" data-qf="'+f+'" data-qv="'+esc(w)+'">'+w+'</button>'}).join('')}
+function qfRow(f,list){return '<div class="chips qf">'+qfBtns(f,list)+'</div>'}
+function syncQF(f){var ip=document.getElementById('f_'+f);var v=ip?String(ip.value).trim():'';document.querySelectorAll('[data-qf="'+f+'"]').forEach(function(c){c.classList.toggle('on',c.dataset.qv===v)})}
 function petName(i){var p=A.pets[i];return p&&p.name?p.name:'아이 '+(i+1)}
 function petNames(){return A.pets.map(function(p,i){return petName(i)}).join(' · ')}
+function sumWantList(){var l=(A.tops.length?A.tops:A.want).slice();A.want.forEach(function(k){if(l.indexOf(k)<0)l.push(k)});return l.map(function(k){return (SIGK.indexOf(k)>-1?'✨ ':'')+wname(k)}).join(', ')}
 function wname(k){var x=WANT.filter(function(y){return y.k===k})[0];return x?x.t:k}
 
 /* 아이 카드 */
@@ -1082,7 +1089,7 @@ function petCard(p,i){
 function wtile(x){var on=A.want.indexOf(x.k)>-1,t1=isTop(x.k);return '<button type="button" class="wt'+(SIGK.indexOf(x.k)>-1?' sig':'')+(on?' on':'')+(t1?' top1':'')+'" data-w="'+x.k+'"><span class="ck">'+(t1?'★':(on?'✓':''))+'</span><b>'+x.t+'</b><span>'+x.s+'</span></button>'}
 function drawPick(){var p=$('#pick');if(!p)return;if(!A.want.length){p.innerHTML='고른 것 중 <b>급한 것</b>이 있으면 여기서 눌러 주세요 (여러 개 가능)';return}
  p.innerHTML='급한 것을 눌러 주세요 <small style="display:block;font-weight:700;color:var(--sub)">여러 개 가능 · 없으면 넘어가도 돼요</small><div class="lst">'+A.want.map(function(k){return '<button type="button" data-t="'+k+'" class="'+(isTop(k)?'on':'')+'">'+wname(k)+'</button>'}).join('')+'</div>'}
-function scaleRow(it){var v=A.tm[it.k]||0;return '<div class="ixr"><div class="ixt">'+it.t+'</div><div class="ixlr"><span>편안해요</span><span>많이 예민해요</span></div><div class="scs">'+[1,2,3,4,5].map(function(n){return '<button type="button" class="sc'+(v===n?' on':'')+'" data-sc="'+it.k+'" data-n="'+n+'" aria-label="'+n+'점">'+n+'</button>'}).join('')+'</div></div>'}
+function scaleRow(it){var v=A.tm[it.k]||0;return '<div class="ixr"><div class="ixt">'+it.t+' <span class="req">*</span></div><div class="ixlr"><span>편안해요</span><span>많이 예민해요</span></div><div class="scs">'+[1,2,3,4,5].map(function(n){return '<button type="button" class="sc'+(v===n?' on':'')+'" data-sc="'+it.k+'" data-n="'+n+'" aria-label="'+n+'점">'+n+'</button>'}).join('')+'</div></div>'}
 
 /* ───────── 신청서 단계 ───────── */
 var STEPS=[
@@ -1114,7 +1121,7 @@ var STEPS=[
  {t:'검진 · 먹는 것 · 매일 케어',lead:'기억나는 만큼만 눌러 주세요',
   html:function(){return '<label class="q">올해 아직 못 한 것 <small>1년에 한 번 꼭 하기 · 여러 개 가능</small></label>'+chips('yearLeft',YEAR,A.yearLeft,1)+
    '<p class="hint">고르신 것은 진료 때 함께 챙겨 드릴게요</p>'+
-   '<div style="margin:10px 0;padding:10px 12px;border:2px solid #D84A7A;border-radius:14px;background:#FDF2F6"><b style="color:#D84A7A;font-size:16px">⭐ 꼭 적어 주세요 · 1년 건강 약속</b><p class="hint" style="margin:4px 0 0">기억나는 대로 · 모르면 ‘모름’이라고 적어 주세요</p>'+q('① 마지막 건강검진(뚜아) 날짜','lastCheck','text','예: 2025년 9월 / 안 했어요 / 모름',1)+q('② 마지막 항체검사 날짜','lastAb','text','예: 2026년 3월 / 안 했어요 / 모름',1)+q('③ 외부·내부 기생충 · 심장사상충 예방약 <small>이름 · 마지막 날짜</small>','heartworm','text','예: 넥스가드 스펙트라 / 10월 초 / 안 해요',1)+q('④ 마지막 예방접종일','lastVax','text','예: 2026년 3월 / 모름 / 미접종',1)+'<div class="chips" style="margin-top:6px;align-items:center"><label class="chip" style="position:relative;cursor:pointer">📅 날짜 고르기<input type="date" aria-label="마지막 예방접종일 날짜 고르기" style="position:absolute;inset:0;opacity:0;cursor:pointer" onchange="var v=this.value;if(v){var a=v.split(\'-\');var t=document.getElementById(\'f_lastVax\');t.value=a[0]+\'년 \'+(+a[1])+\'월 \'+(+a[2])+\'일\';t.dispatchEvent(new Event(\'input\',{bubbles:true}))}"></label><button type="button" class="chip" onclick="var t=document.getElementById(\'f_lastVax\');t.value=\'모름\';t.dispatchEvent(new Event(\'input\',{bubbles:true}))">모름</button><button type="button" class="chip" onclick="var t=document.getElementById(\'f_lastVax\');t.value=\'미접종\';t.dispatchEvent(new Event(\'input\',{bubbles:true}))">미접종</button></div>'+'</div>'+
+   '<div style="margin:10px 0;padding:10px 12px;border:2px solid #D84A7A;border-radius:14px;background:#FDF2F6"><b style="color:#D84A7A;font-size:16px">⭐ 꼭 적어 주세요 · 1년 건강 약속</b><p class="hint" style="margin:4px 0 0">기억나는 대로 · 모르면 ‘모름’이라고 적어 주세요</p>'+q('① 마지막 건강검진(뚜아) 날짜','lastCheck','text','예: 2025년 9월 / 안 했어요 / 모름',1)+qfRow('lastCheck',['안 했어요','모름'])+q('② 마지막 항체검사 날짜','lastAb','text','예: 2026년 3월 / 안 했어요 / 모름',1)+qfRow('lastAb',['안 했어요','모름'])+q('③ 외부·내부 기생충 · 심장사상충 예방약 <small>이름 · 마지막 날짜</small>','heartworm','text','예: 넥스가드 스펙트라 / 10월 초 / 안 해요',1)+qfRow('heartworm',['안 해요','모름'])+q('④ 마지막 예방접종일','lastVax','text','예: 2026년 3월 / 모름 / 미접종',1)+'<div class="chips qf" style="align-items:center"><label class="chip" style="position:relative;cursor:pointer">📅 날짜 고르기<input type="date" aria-label="마지막 예방접종일 날짜 고르기" style="position:absolute;inset:0;opacity:0;cursor:pointer" onchange="var v=this.value;if(v){var a=v.split(\'-\');var t=document.getElementById(\'f_lastVax\');t.value=a[0]+\'년 \'+(+a[1])+\'월 \'+(+a[2])+\'일\';t.dispatchEvent(new Event(\'input\',{bubbles:true}))}"></label>'+qfBtns('lastVax',['모름','미접종'])+'</div>'+'</div>'+
    '<label class="q">주식</label>'+chips('foodType',FOOD,A.foodType)+
    q('사료 · 간식 이름','food','text','예: 로얄캐닌 미니 어덜트')+
    q('먹고 있는 영양제 · 보조제','supp','text','예: 관절 영양제 하루 1번 / 없음')+'<p class="hint">🍖 이름이 길면 안 적어도 돼요 · 마지막에 ‘병원에 바로 보내기’를 누른 뒤 사료 · 간식 · 보조제 사진을 찍어 올릴 수 있어요</p>'+
@@ -1130,7 +1137,7 @@ var STEPS=[
  {t:'원하는 날 · 꼭 듣고 싶은 것',lead:'마지막이에요',
   html:function(){return MUSTREAD()+'<details class="bdmini"><summary>📌 올해 예약 마감 · <b>비대기 접수</b>로 받아요 <span>안내 보기</span></summary>'+BIDAE(true).replace(MUSTREAD(),'')+'</details>'+
    '<label class="q">오기 편한 요일 <span class="req">*</span> <small>월 · 화 · 수 · 선착순 원내 비대기 08:30~10:30 (진료 09:00~12:00)</small></label>'+chips('days',DAYS,A.days,1)+
-   q('원하는 날짜','date','text','예: 11월 16일 월요일 / 이번 주 안')+
+   q('원하는 날짜','date','text','예: 다음 주 월요일 / 이번 주 안')+
    '<label class="q">평생 건강 일정 세팅 <small>무지개 일정</small></label><p class="hint">한 달 · 1년 일정을 미리 잡아 드려요</p>'+chips('lifePlan',LIFEP,A.lifePlan)+
    '<label class="q">보호자 교육 <small>병원 이용 가이드 · 무료</small></label><p class="hint">수술 없는 수요일 오후에 안내해 드려요</p>'+chips('edu',EDU,A.edu)+
    ta('진료에서 꼭 듣고 싶은 것','hope','예: 노령견이라 어떤 검사를 해야 할지 알고 싶어요',1)+
@@ -1380,7 +1387,7 @@ function YEARCARD(){return '<div class="yr"><div class="yr-h">평생 주치의 �
  '<div class="yr-t yr-t2"><b>1년에 한 번</b> 꼭 받아요<br>아프기 전에 먼저 찾는 검사</div>'+
  '<div class="mo">'+[['항체검사','예방접종 대신<br>면역 확인'],['건강검진','뚜아 종합검진'],['치과','정밀검진']].map(function(m){return '<div class="mp"><div class="mp-n">'+m[0]+'</div><div class="mp-h">'+m[1]+'</div></div>'}).join('')+'</div>'+
  '<div class="yr-t yr-t2"><b>✨ 굿모닝펫 시그니처 케어</b><br>더 깊이 지켜 드리는 특화 케어</div>'+
- '<div class="mo"><div class="mp mp-sig"><div class="mp-n">튼튼 줄기세포</div><div class="mp-h">아픈 곳을 찾아가는<br><b>내 몸의 119</b></div></div><div class="mp mp-sig"><div class="mp-n">FMT</div><div class="mp-h">장내미생물이식<br><b>장 건강부터 면역까지</b></div></div></div>'+
+ '<div class="mo">'+[['튼튼 줄기세포','아픈 곳을 찾아가는<br><b>내 몸의 119</b>'],['FMT','장내미생물이식<br><b>장 건강부터 면역까지</b>'],['피부센터','가렵지 않게<br><b>피부 레이저 · 줄기세포</b>'],['관절센터','신나게 놀게<br><b>주사 · 레이저 · 줄기세포</b>'],['소화기센터','속 편하게<br><b>캡슐내시경 · 정밀 장 케어</b>'],['치과센터','잘 씹게<br><b>스케일링 · 치주치료</b>']].map(function(z){return '<div class="mp mp-sig"><div class="mp-n">'+z[0]+'</div><div class="mp-h">'+z[1]+'</div></div>'}).join('')+'</div>'+
  '<div class="yr-lp">평생 주치의가<br><b>스무 살까지 건강하게</b> 관리합니다</div></div>'}
 var PROMISE='<div class="promise"><div class="pr-h">♡ 아이들이 힘들어지기 전에<br>어디가 안 좋아질지 먼저 찾겠습니다</div><div class="pr-l">● 아이들이 덜 아플 수 있도록</div><div class="pr-l">● 보호자님들이 덜 힘들도록</div><div class="pr-s">노력하겠습니다</div></div>';
 
@@ -1430,7 +1437,7 @@ function render(){
  var app=$('#app');window.scrollTo(0,0);save();
  if(mode==='home'){nav(false);app.innerHTML=HOME();runCount();return}
  if(mode==='apply'){var S=STEPS[step];nav(true,step===0?'← 처음':'← 이전',step===STEPS.length-1?'신청서 완성하기':'다음 →',step===STEPS.length-1);
-  app.innerHTML=header(Math.round((step+1)/(STEPS.length+1)*100),(step+1)+' / '+STEPS.length+' 단계')+'<div class="card step"><h2>'+S.t+'</h2><p class="lead">'+S.lead+'</p><div class="tapnote"><span><i class="t1"></i>파란 칸: 눌러서 고르기</span><span><i class="t2"></i>흰 칸: 글 쓰기</span></div>'+S.html()+'<div class="err" id="err"></div></div>';
+  app.innerHTML=header(Math.round((step+1)/(STEPS.length+1)*100),(step+1)+' / '+STEPS.length+' 단계')+'<div class="card step"><h2>'+S.t+'</h2><p class="lead">'+S.lead+'</p><div class="tapnote"><span><i class="t1"></i>눌러서 고르기</span><span><i class="t2"></i>흰 칸: 글 쓰기</span></div>'+S.html()+'<div class="err" id="err"></div></div>';
   if(S.after)S.after();return}
  if(mode==='hok'){nav(true,'처음으로','진료 신청하기');app.innerHTML=header()+hokView();return}
  if(mode==='prep'){nav(true,'처음으로','진료 신청하기');app.innerHTML=header()+PREP()+PROMISE;return}
@@ -1438,7 +1445,7 @@ function render(){
  if(mode==='first'){nav(true,'처음으로','진료 신청하기');app.innerHTML=header()+BIDAE()+FIRST(true)+BINGOCARD()+infoCard(true)+PROMISE;return}
  if(mode==='applied'){nav(true,'처음으로','고쳐 쓰기');
   app.innerHTML=header(100,'거의 다 됐어요')+'<div class="card done"><img src="'+NUA+'" alt="" style="width:100px;height:100px;border-radius:50%;object-fit:cover;border:4px solid var(--yel)"><h1>'+esc(A.owner)+' 보호자님,<br>마지막 한 번만 눌러 주세요</h1><p class="lead">아래 <b style="color:var(--pink)">‘🏥 병원에 바로 보내기’</b>를 눌러야 접수가 끝나요</p>'+
-  '<div class="sum"><div>🩺 진료 받고 싶은 것: <b>'+esc((A.tops.length?A.tops:A.want).map(wname).join(', '))+'</b></div>'+(sigNames()?'<div>✨ <b>[시그니처 케어 상담 희망]</b> <b>'+esc(sigNames())+'</b></div>':'')+'<div>📅 비대기 · 오기 편한 요일: <b>'+esc(A.days.join(', '))+'</b></div>'+(A.yearLeft.length?'<div>💉 올해 챙길 것: <b>'+esc(A.yearLeft.join(', '))+'</b></div>':'')+'<div>💬 꼭 듣고 싶은 것: <b>'+esc(A.hope)+'</b></div></div></div>'+
+  '<div class="sum"><div>🩺 진료 받고 싶은 것: <b>'+esc(sumWantList())+'</b></div><div>📅 비대기 · 오기 편한 요일: <b>'+esc(A.days.join(', '))+'</b></div>'+(A.yearLeft.length?'<div>💉 올해 챙길 것: <b>'+esc(A.yearLeft.join(', '))+'</b></div>':'')+'<div>💬 꼭 듣고 싶은 것: <b>'+esc(A.hope)+'</b></div></div></div>'+
   '<div class="card">'+sendBox(applyText())+'</div>'+FIRST();bindCopy();return}
 }
 
@@ -1460,6 +1467,7 @@ document.addEventListener('click',function(e){
  if(t.dataset.bg){if(!A.bingo)A.bingo=[];var bi=+t.dataset.bg;A.bingo[bi]=!A.bingo[bi];t.classList.toggle('on',!!A.bingo[bi]);$('#bgs').innerHTML=bingoStatus();save();return}
  if(t.dataset.lk!=null&&t.dataset.kv!=null){keepLumps();var lm=A.lumps[+t.dataset.lk];var kv=+t.dataset.kv;lm.k=lm.k===kv?null:kv;lumpRedraw();return}
  if(t.dataset.lx){keepLumps();A.lumps.splice(+t.dataset.lx,1);lumpRedraw();return}
+ if(t.dataset.qf){var fq=t.dataset.qf,vq=t.dataset.qv,ip=document.getElementById('f_'+fq);if(ip){var nv=String(ip.value).trim()===vq?'':vq;ip.value=nv;A[fq]=nv;try{ip.dispatchEvent(new Event('input',{bubbles:true}))}catch(x){}}syncQF(fq);save();return}
  if(t.dataset.sc){A.tm[t.dataset.sc]=+t.dataset.n;t.parentNode.querySelectorAll('.sc').forEach(function(c){c.classList.toggle('on',c===t)});save();return}
 });
 $('#prev').addEventListener('click',function(){if(mode==='applied'||mode==='first'||mode==='bingo'||mode==='hok'){mode='home';render();return}if(mode!=='apply')return;keep();if(step===0){mode='home'}else step--;render()});
@@ -1471,7 +1479,7 @@ $('#next').addEventListener('click',function(){if(mode==='applied'||mode==='firs
  document.addEventListener('focusin',function(e){if(!isField(e.target))return;clearTimeout(tmr);document.body.classList.add('typing');
   var el=e.target;setTimeout(function(){try{el.scrollIntoView({block:'center',behavior:'smooth'})}catch(x){}},350)});
  document.addEventListener('focusout',function(e){if(!isField(e.target))return;tmr=setTimeout(function(){if(!isField(document.activeElement))document.body.classList.remove('typing')},150)});
- document.addEventListener('input',function(e){var el=e.target;if(el.id!=='f_phone')return;var d=el.value.replace(/\D/g,'').slice(0,11);
+ document.addEventListener('input',function(e){var el=e.target;if(el.dataset&&el.dataset.f)syncQF(el.dataset.f);if(el.id!=='f_phone')return;var d=el.value.replace(/\D/g,'').slice(0,11);
   el.value=d.length<4?d:d.length<8?d.slice(0,3)+'-'+d.slice(3):d.slice(0,3)+'-'+d.slice(3,d.length-4)+'-'+d.slice(-4)});
  document.addEventListener('keydown',function(e){var el=e.target;if(e.key!=='Enter'||el.tagName!=='INPUT'||!isField(el))return;e.preventDefault();
   var all=[].slice.call(document.querySelectorAll('.card.step input[type=text],.card.step input[type=tel],.card.step textarea'));var i=all.indexOf(el);
