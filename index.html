@@ -292,10 +292,10 @@ ul,ol{list-style:none}
 .brand-text{line-height:1.15}
 .brand-text strong{display:block;font-family:var(--serif);font-size:16px;letter-spacing:.01em}
 .brand-text em{display:block;font-style:normal;font-size:10.5px;color:var(--muted);letter-spacing:.22em}
-.nav{display:flex;gap:clamp(13px,1.55vw,24px)}
+.nav{display:flex;gap:clamp(10px,1.2vw,18px)}
 .nav a.nav-center{color:var(--brown-2);font-weight:700}
 .nav a{
-  font-size:clamp(13.5px,1.02vw,14.5px);font-weight:600;color:var(--ink);
+  font-size:clamp(13.2px,1.02vw,14.2px);font-weight:600;color:var(--ink);
   padding:6px 0;position:relative;white-space:nowrap;
 }
 .nav a::after{
@@ -1141,7 +1141,7 @@ ul,ol{list-style:none}
 }
 
 /* ───────── 반응형 ───────── */
-@media (max-width:1080px){
+@media (max-width:1179px){
   .nav{display:none}
   .menu-btn{
     display:flex;flex-direction:column;justify-content:center;gap:6px;
@@ -1156,6 +1156,7 @@ ul,ol{list-style:none}
     position:fixed;top:var(--head-h);left:0;right:0;
     background:rgba(247,244,239,.98);backdrop-filter:blur(14px);
     border-bottom:1px solid var(--line);padding:10px 5% 18px;
+    max-height:calc(100vh - var(--head-h));overflow-y:auto;
   }
   .nav.is-open a{padding:13px 4px;border-bottom:1px solid var(--line);font-size:15.5px}
   .nav.is-open a:last-child{border-bottom:none}
@@ -1185,10 +1186,9 @@ ul,ol{list-style:none}
   .hero-split{gap:clamp(24px,3.6vw,48px)}
   .hero-portrait{height:clamp(300px,calc(100svh - var(--sbh,0px) - var(--bar-h,214px) - 196px),460px)}
 }
-/* v13 — 작은 PC(1024~1080)에서도 상단 메뉴 8개를 한 줄로 보여 준다(그 미만은 햄버거) */
-@media (min-width:1024px) and (max-width:1080px){
-  .nav{display:flex}
-  .head-cta .menu-btn{display:none}
+/* v14 — 상단 메뉴 10개(관절센터·피부센터 추가)는 1180px 한 줄 기준으로 촘촘한 간격을 쓴다 */
+@media (min-width:1180px) and (max-width:1319px){
+  .head-cta .btn-sm{padding:9px 12px}
 }
 /* 태블릿·모바일 — 2단을 상/하로 쌓고 사진을 먼저 보여 준다 */
 @media (max-width:900px){
@@ -1432,6 +1432,8 @@ ul,ol{list-style:none}
       <a class="nav-center" href="#dental">치과정밀</a>
       <a class="nav-center" href="#care3">뚜아검진</a>
       <a class="nav-center" href="#surgery">오픈수술센터</a>
+      <a class="nav-center" href="#care">관절센터</a>
+      <a class="nav-center" href="#stem">피부센터</a>
       <a class="nav-center" href="#fmt">FMT·장 케어</a>
       <a href="#care">진료 안내</a>
       <a href="#community">커뮤니티</a>
@@ -1439,7 +1441,7 @@ ul,ol{list-style:none}
 
     <div class="head-cta">
       <a class="btn btn-sm btn-ghost" href="#contact">카카오톡 문의</a>
-      <a class="btn btn-sm btn-dark" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener">진료 신청</a>
+      <a class="btn btn-sm btn-dark" href="apply.html">진료 신청</a>
       <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">
         <span></span><span></span>
       </button>
@@ -1475,7 +1477,7 @@ ul,ol{list-style:none}
           <small>수술 뒤 경과 확인까지 장봉환 대표원장이 직접 봅니다.</small>
         </p>
         <div class="hero-actions">
-          <a class="btn btn-lg btn-light" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener">
+          <a class="btn btn-lg btn-light" href="apply.html">
             <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>
             진료 신청
           </a>
@@ -2257,10 +2259,10 @@ ul,ol{list-style:none}
     <div class="aud-group reveal">
       <p class="aud-head"><span class="aud-badge is-owner">보호자용</span>아이와 함께 병원을 이용하시는 분</p>
       <div class="commu-grid">
-        <a class="commu-card" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener">
+        <a class="commu-card" href="apply.html">
           <span class="tag">보호자용 · 진료 신청</span>
           <h3>진료 신청서</h3>
-          <p>증상과 희망일을 적어 제출하시면 접수 확인 문구까지 받으실 수 있습니다. 진료 신청서(구글 폼)가 새 창에서 열립니다.</p>
+          <p>증상과 희망일을 적어 제출하시면 접수 확인 문구까지 받으실 수 있습니다. 진료 신청 페이지로 이동합니다.</p>
           <span class="go">진료 신청서 작성하기 →</span>
         </a>
         <a class="commu-card" href="class-apply.html">
@@ -2381,7 +2383,7 @@ ul,ol{list-style:none}
       <div class="phone-card">
         <p class="kc-label">운영 · 참관 · 협업 문의</p>
         <p class="phone-link">010-5132-7575</p>
-        <a class="btn btn-sm btn-dark" href="https://docs.google.com/forms/d/e/1FAIpQLSeNPZIt6aPBGthw7cKAaVHEenQu8TTjJ2moXBPiYzPc4xH17w/viewform" target="_blank" rel="noopener">진료 신청서 작성 →</a>
+        <a class="btn btn-sm btn-dark" href="apply.html">진료 신청서 작성 →</a>
         <p class="kc-hint">진료·예약 문의는 카카오톡 <strong>goodpet</strong> 또는 네이버 톡톡(<a href="https://talk.naver.com/WA91S63" target="_blank" rel="noopener">talk.naver.com/WA91S63</a>)으로 주세요. 운영 안내·참관·협업 문의는 010-5132-7575 (유희진 경영부원장)로 연락 주셔도 됩니다.</p>
       </div>
     </div>
