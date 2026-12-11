@@ -1,5 +1,16 @@
 # 배포 기록 — goodmorningpet-home
 
+## apply.html 상단에 '1부터 올라가는' 카운트업 흐름 카드 — 2026-12-11 추가
+
+- 계기: 사용자가 `apply-full.html`(하늘→핑크 카운트업 카드)과 `apply.html`(정적 한 줄) 화면을 나란히 보내며 **"흐름이 나와야지 1부터 시작해서 올라가는 것으로"** 지시. 이어 **"보호자님의 소개로 이어진 23년의 믿음도 나와야 하고"** 추가 지시.
+- 참고 구현: 카운트업 카드는 `petmate-guide/gvn.html`이 아니라 **`apply-full.html` 히어로**(`HSTATS()` + `runCount()`, 연도 2003→2026 · 수술 1→21,425 · 건강검진 1→19,617, `p0~p4` 단계 색 → `done` 흰 상자)에 있었다. `gvn.html`은 정적 4칸 통계 카드뿐.
+- 반영: `HOME()` 히어로(`.gmhero`) 바로 아래·누아 영상 카드 위에 `<section class="flw" id="flwCard">` 삽입. 배지 **"보호자님의 소개로 이어져 온 23년의 믿음"** → 연도 → 수술·건강검진 두 칸 → "2003년부터 오늘까지 · 원장님이 직접". 그라데이션은 `apply-full`과 같은 `#CBE8FA→#E3F0FB→#FBE3EC→#F9D3E0`.
+- 정적 한 줄(`.gmstats` "2003년 개원 · 23년 같은 자리 · 수술 21,425건 · 건강검진 19,617건")은 카드와 같은 숫자를 두 번 보여주므로 제거.
+- 애니메이션: `requestAnimationFrame`, 6초, 이징 `k²(1.6-0.6k)`, 페이지 진입 즉시 `1`·`2003`에서 시작. 홈 재진입·새로고침 때도 다시 1부터. `prefers-reduced-motion: reduce`면 애니메이션 없이 최종값(2026년·21,425·19,617)만.
+- 클래스 충돌 정리: 기존 앱 CSS의 `.flow`(2열 그리드)와 `.done`(가운데 정렬 카드)과 겹쳐 처음엔 카드가 2열로 찌그러지고 숫자가 가운데 정렬됐다 → `.flw`·`.flw-s`·`.flw-done`으로 개명, `#flwCard` 사용.
+- 실측(라이브 `3b632c8`, `https://t01051327575-bit.github.io/goodmorningpet-home/apply.html`): 390·430·1280px 모두 진입 직후 연도 `2003`·`1`·`1` → 2.5초 `2013`·`5,898`·`5,401`(박스 p2) → 7초 `2026년 · 23년차`·`21,425`·`19,617`(`flw-done`). 가로 스크롤 0(390/430/1280), 콘솔 오류 0, 카드 높이 261/267/312px, 새로고침 시 다시 1부터. 320px에서도 넘침 0(배지만 2줄).
+- 스크린샷: `work_1211_flow/live-390-mid.png`·`live-390-final.png`·`live-390-full.png`·`live-1280-final.png`.
+
 - **정식 주소(라이브):** <https://t01051327575-bit.github.io/goodmorningpet-home/> (HTTP 200)
 - **저장소:** <https://github.com/t01051327575-bit/goodmorningpet-home> (Public)
 - **Pages 게시 소스:** `gh-pages` 브랜치 / `(root)` · build_type `legacy` · `https_enforced: true`
