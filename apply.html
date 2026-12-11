@@ -913,6 +913,49 @@ input[type=text]:focus,input[type=tel]:focus,input[type=date]:focus,textarea:foc
 .fh{color:var(--sub)}
 .note{color:var(--sub)}
 
+/* ── 1부터 올라가는 카운트업 흐름 카드 (12/11) — 아침 하늘 → 베이비 핑크 ── */
+.flw{position:relative;overflow:hidden;margin:20px 0 0;padding:22px 20px 20px;border-radius:24px;
+  background:linear-gradient(140deg,#CBE8FA 0%,#E3F0FB 42%,#FBE3EC 78%,#F9D3E0 100%);
+  box-shadow:0 14px 34px rgba(110,140,190,.18)}
+.flw:before{content:"";position:absolute;right:-70px;top:-70px;width:200px;height:200px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.7) 0%,rgba(255,255,255,0) 70%);pointer-events:none}
+.flw>*{position:relative}
+.flw-badge{display:inline-block;max-width:100%;background:rgba(255,255,255,.78);border:1px solid #F3BED0;color:#5B3A4A;
+  border-radius:999px;padding:9px 16px;font-size:14.5px;line-height:1.5;font-weight:600;letter-spacing:-.01em}
+.flw-badge b{color:#E2708F;font-weight:800;white-space:nowrap}
+.flw-year{display:flex;align-items:baseline;gap:5px;margin:16px 0 0;color:#E2708F}
+.flw-year b{font-family:"Noto Serif KR",serif;font-size:clamp(30px,8.4vw,40px);font-weight:800;line-height:1.1;
+  font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.flw-year span{font-size:15px;font-weight:700;color:#5E6A80}
+.flw-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.flw-s{min-width:0;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);border-radius:16px;padding:12px 14px;
+  transition:background-color .7s ease,border-color .7s ease,box-shadow .7s ease}
+.flw-s span{display:block;font-size:13px;font-weight:800;color:#5E6A80;letter-spacing:.04em;white-space:nowrap}
+.flw-s b{display:inline-block;font-family:"Noto Serif KR",serif;font-weight:800;font-size:clamp(24px,7.2vw,34px);color:#3C76A8;
+  line-height:1.2;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap;transition:color .7s ease}
+.flw-s i{font-style:normal;font-weight:800;font-size:14px;color:#3C76A8;margin-left:3px;transition:color .7s ease}
+.flw-note{margin:10px 0 0;font-size:13px;font-weight:600;color:#6B7489}
+.flw-s.p1{background:#D9EEFB;border-color:#A9D6F1}
+.flw-s.p2{background:#E6E8F8;border-color:#C3C8EE}
+.flw-s.p3{background:#F3E2F0;border-color:#E2BFDC}
+.flw-s.p4{background:#FBDDE7;border-color:#F2B3C6}
+.flw-s.p3 b,.flw-s.p4 b,.flw-s.p3 i,.flw-s.p4 i{color:#E2708F}
+.flw-s.flw-done{background:#fff;border-color:#fff;box-shadow:0 6px 18px rgba(110,140,190,.18)}
+.flw-s.flw-done b,.flw-s.flw-done i{color:#24324A}
+@media(min-width:760px){
+ .flw{padding:26px 28px 24px}
+ .flw-badge{font-size:17px;padding:11px 22px}
+ .flw-year b{font-size:44px}
+ .flw-year span{font-size:17px}
+ .flw-s{padding:16px 20px}
+ .flw-s b{font-size:38px}
+ .flw-s i{font-size:17px}
+ .flw-note{font-size:15px}
+}
+@media(max-width:340px){.flw-s{padding:10px}.flw-s b{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.flw-s,.flw-s b,.flw-s i{transition:none}}
+
+
 </style>
 </head>
 <body>
@@ -973,17 +1016,30 @@ var VIDEOS='<div class="vids"><div class="vids-h">🎬 누아야, 우리 병원 
 /* 누적 건수 (11/9 실장님 확정 고정값) */
 function CNT(){return {op:21425,ck:19617}}
 function MAN(n){var m=Math.floor(n/10000),c=Math.floor(n%10000/1000);return m+'만'+(c?' '+c+'천':'')+' 건'}
-function HSTATS(){var c=CNT();return '<div class="hs-year"><b id="hsY">2026</b><span id="hsYs">년 · 23년차</span></div><div class="hstats"><div class="hs"><span>수술</span><b class="cnt" data-to="'+c.op+'">'+c.op.toLocaleString()+'</b><i>건</i></div><div class="hs"><span>건강검진</span><b class="cnt" data-to="'+c.ck+'">'+c.ck.toLocaleString()+'</b><i>건</i></div></div><div class="hs-note">2003년부터 오늘까지 · 원장님이 직접</div>'}
-function runCount(){var els=document.querySelectorAll('.cnt'),Y=document.getElementById('hsY'),Ys=document.getElementById('hsYs');if(!els.length||!Y)return;
- var rm=false;try{rm=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}function fin(){document.querySelectorAll('.hero .hs').forEach(function(x){x.classList.remove('p0','p1','p2','p3','p4');x.classList.add('done')})}
+/* 23년 기록 — 1부터 올라가는 카운트업 흐름 카드 (12/11) */
+function FLOW(){var c=CNT();return '<section class="flw" id="flwCard" aria-label="23년의 기록">'+
+ '<span class="flw-badge">보호자님의 소개로 이어져 온 <b>23년의 믿음</b></span>'+
+ '<div class="flw-year"><b id="flwY">2026</b><span id="flwYs">년 · 23년차</span></div>'+
+ '<div class="flw-stats">'+
+  '<div class="flw-s"><span>수술</span><b class="cnt" data-to="'+c.op+'">'+c.op.toLocaleString()+'</b><i>건</i></div>'+
+  '<div class="flw-s"><span>건강검진</span><b class="cnt" data-to="'+c.ck+'">'+c.ck.toLocaleString()+'</b><i>건</i></div>'+
+ '</div>'+
+ '<p class="flw-note">2003년부터 오늘까지 · 원장님이 직접</p></section>'}
+function runCount(){var box=document.getElementById('flwCard');if(!box)return;
+ var els=box.querySelectorAll('.cnt'),Y=document.getElementById('flwY'),Ys=document.getElementById('flwYs'),bs=box.querySelectorAll('.flw-s');
+ if(!els.length||!Y)return;
+ var rm=false;try{rm=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+ function fin(){bs.forEach(function(x){x.classList.remove('p1','p2','p3','p4','flw-done');x.classList.add('flw-done')})}
  if(rm){fin();return}
- var T=8000,t0=null;
+ var T=6000,t0=null;
  function step(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/T),yr=Math.min(2026,2003+Math.floor(k*23.999));if(yr>=2026)k=1;
-  Y.textContent=yr;Ys.textContent=k>=1?'년 · 23년차':'년';if(k<1){var pp=Math.min(4,Math.floor((yr-2003)/5));document.querySelectorAll('.hero .hs').forEach(function(x){x.classList.remove('p0','p1','p2','p3','p4');x.classList.add('p'+pp)})}
+  Y.textContent=yr;Ys.textContent=k>=1?'년 · 23년차':'년';
+  if(k<1){var pp=Math.min(4,Math.floor((yr-2003)/5));bs.forEach(function(x){x.classList.remove('p1','p2','p3','p4','flw-done');if(pp)x.classList.add('p'+pp)})}
   var e=k*k*(1.6-0.6*k);
   els.forEach(function(el){var to=+el.dataset.to;el.textContent=Math.max(1,Math.round(to*e)).toLocaleString()});
   if(k<1)requestAnimationFrame(step);else fin()}
  Y.textContent='2003';Ys.textContent='년';els.forEach(function(el){el.textContent='1'});requestAnimationFrame(step)}
+/* 홈을 다시 열 때도 1부터 (뒤로가기·재진입 포함) */
 /* ───────── 상태 ───────── */
 function newPet(){return {name:'',kind:'',breed:'',color:'',reg:'',sex:'',neut:'',age:'',weight:''}}
 var A = {route:'',pets:[newPet()],want:[],tops:[],since:'',vacc:[],care:[],days:[],tm:{},touch:[]};
@@ -1345,8 +1401,8 @@ function HOME(){
    '<div><span class="k">오시는 길</span><span class="v">미금역 도보 약 5분</span></div>'+
    '<div><span class="k">주차</span><span class="v">상가 주차장 3시간 무료</span></div>'+
   '</div>'+
-  '<p class="gmstats">2003년 개원 · <b>23년</b> 같은 자리 · 수술 <b>21,425건</b> · 건강검진 <b>19,617건</b> — 모두 원장님이 직접</p>'+
  '</section>'+
+ FLOW()+
  VIDEOS+
  '<h2 class="gmh2">무엇을 도와드릴까요?</h2>'+
  '<p class="gmhm">네 가지만 눌러 보세요. 신청서는 3분이면 끝납니다.</p>'+
@@ -1364,7 +1420,7 @@ function HOME(){
 
 function render(){
  var app=$('#app');window.scrollTo(0,0);save();
- if(mode==='home'){nav(false);app.innerHTML=HOME();return}
+ if(mode==='home'){nav(false);app.innerHTML=HOME();runCount();return}
  if(mode==='apply'){var S=STEPS[step];nav(true,step===0?'← 처음':'← 이전',step===STEPS.length-1?'신청서 완성하기':'다음 →',step===STEPS.length-1);
   app.innerHTML=header(Math.round((step+1)/(STEPS.length+1)*100),(step+1)+' / '+STEPS.length+' 단계')+'<div class="card step"><h2>'+S.t+'</h2><p class="lead">'+S.lead+'</p><div class="tapnote"><span><i class="t1"></i>파란 칸: 눌러서 고르기</span><span><i class="t2"></i>흰 칸: 글 쓰기</span></div>'+S.html()+'<div class="err" id="err"></div></div>';
   if(S.after)S.after();return}
