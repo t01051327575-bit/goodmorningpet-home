@@ -19,6 +19,20 @@ Pickle의 GitHub 앱 설치 토큰에는 Pages/Workflows 쓰기 권한이 없습
 `https://github.com/apps/pickle/installations/new`에서 저장소를 추가하는 것으로는 해결되지 않습니다(앱 자체의 권한 문제).
 Pages 소스를 `main / (root)`로 바꾸려면 저장소 **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save** 한 번이면 됩니다.
 
+## 상단 메뉴 관절센터·피부센터 + '진료 신청' → apply.html — 2026-12-11 추가
+
+- 계기: 사용자가 `preview-v2.html?v=8` 화면을 보고 ① 우측 상단 ‘진료 신청’이 `apply.html`이 아니라 예전 구글 폼으로 가는 점, ② 상단 메뉴에 `관절센터`·`피부센터`가 빠진 점을 지적 → 두 파일(`preview-v2.html`·`index.html`) 일괄 반영 승인.
+- **진료 신청 링크 통일**: 구글 폼(`docs.google…1FAIpQLSeNPZIt6…`) 링크 10곳(미리보기 6 · 정식 4) → `apply.html`. `target="_blank"`·`rel="noopener"` 제거(같은 사이트 페이지라 새 창 불필요), `aria-label` ‘진료 신청서(구글 폼)를 새 창에서 열기’ → ‘진료 신청 페이지로 이동’, 카드 문구 ‘진료 신청서(구글 폼)가 새 창에서 열립니다’ → ‘진료 신청 페이지로 이동합니다’, 26칸 안내문 ‘진료 신청서(구글 폼)가 새 창에서 열리고’ → ‘진료 신청 페이지가 열리고’. 두 파일 모두 구글 폼 링크 0건.
+- **상단 메뉴 8 → 10개**: `병원 소개 · 튼튼줄기 · 치과정밀 · 뚜아검진 · 오픈수술센터 · `**`관절센터`**(#care)` · `**`피부센터`**(#stem)` · FMT·장 케어 · 진료 안내 · 커뮤니티`. 두 앵커는 본문 증상 카드(`관절센터`→#care, `피부 레이저 · 줄기세포`→#stem)와 동일. 두 센터의 독립 섹션은 원래 없어(관절은 진료 안내 #care, 피부·레이저는 줄기세포 #stem 안에서 설명) 기존 앵커로 붙였다.
+- **한 줄 유지 CSS**: `.nav` gap `clamp(13px,1.55vw,24px)` → `clamp(10px,1.2vw,18px)`, `.nav a` font `clamp(13.5px,1.02vw,14.5px)` → `clamp(13.2px,1.02vw,14.2px)`. 햄버거 전환 기준 `max-width:1080px` → `1179px`(10개는 1024~1080 한 줄에 안 들어감) — 옛 `v13`(1024~1080 한 줄 표시) 규칙 제거, 1180~1319px 구간은 `.head-cta .btn-sm` 좌우 패딩 16→12px. 모바일 펼침 메뉴에 `max-height:calc(100vh - var(--head-h))` + `overflow-y:auto`(항목 10개 대비).
+- **실측(라이브, 2026-12-11 22:1x)**: 커밋 `2be3fbf` → main = gh-pages, Pages `built`. 라이브 `index.html` md5 = 로컬 `800f4f2710c53f568574b49493a59daf`, `preview-v2.html` md5 = 로컬 `62f9b9b469d311bac0404880ed43e22e`.
+  - 1536px: 내비 744px · 10항목 top 동일(한 줄) · 우측 `.head-cta`까지 여유 133px · 가로 스크롤 0.
+  - 1280px: 내비 678px · 한 줄 · 여유 116px(index·preview-v2 동일) · 가로 스크롤 0.
+  - 1440px: 컨테이너가 1320px로 고정(1536과 같은 폭)이고 gap만 더 좁아지므로 1536 실측보다 여유가 큼.
+  - 1097px·1024px: 내비 숨김 + 햄버거, 펼치면 10항목 세로 목록(스크롤 동작). 384px(휴대폰 폭): 햄버거 → 10항목, 가로 스크롤 0, 세로 스크롤로 모두 접근.
+  - `관절센터` 클릭 → `#care`(섹션 top 105px, 고정 헤더 64px 아래), `피부센터` 클릭 → `#stem`(동일). 상단 `진료 신청` 클릭 → `https://t01051327575-bit.github.io/goodmorningpet-home/apply.html`(제목 ‘진료 신청 | 분당 굿모닝펫동물병원’) 착지.
+- 스크린샷: `downloads/gmp_home_index_pc_1920_nav10.png`(정식 홈 1920px 뷰포트) · `downloads/gmp_home_index_pc_1280_nav10.png`(정식 홈 1280) · `downloads/gmp_home_preview_v2_pc_1280_nav10.png`(미리보기 1280).
+
 ## 숙제를 원장님·직원 각자 + 누르는 SWOT 분석기 — 2026-12-10 추가
 
 - 대상: `vet-apply.html`(단축 <https://is.gd/Ee1oZJ>, 숙제 섹션 `#hw`). 사용자 지시 “원장님도 쓰고 직원도 각자 써야 해” + “SWOT를 누르면서 분석이 나올 수 있게”.
