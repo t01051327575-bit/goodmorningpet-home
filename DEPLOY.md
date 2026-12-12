@@ -6,7 +6,7 @@
 - **이미지 배치**: `assets/img/`에 웹용으로 두 벌 생성(PIL, LANCZOS·progressive JPEG) — `mentor-helping-hand.jpg` 1400×788 **73KB**(원본 PNG 1.6MB → 4.6% ), `mentor-helping-hand-700.jpg` 700×394 **25KB**. `<img srcset/sizes>`: `(min-width:760px) 720px, calc(100vw - 40px)` — 390px 폰에서는 700w(25KB), 데스크톱(720 콘텐츠 폭)에서는 1400w를 받는다(실측 `currentSrc` 확인).
 - **마크업·스타일**: `<figure class="hero-shot">` + `<figcaption>` — `width:100%·aspect-ratio:1672/941·max-height:360px·object-fit:cover·object-position:50% 42%·border-radius:6px(var(--r))·border:1px solid var(--line)`, `width/height` 속성으로 레이아웃 예약, `fetchpriority="high" decoding="async"`, alt="노을 지는 산 정상에서 먼저 올라선 사람이 손을 내밀어 뒤따라오는 사람을 끌어올리는 실루엣". 캡션 `먼저 걸어간 사람이 손을 내밀어 함께 오르는 길 — **굿모닝펫 진심 참관**`(12.5px·muted·`text-wrap:balance`).
 - **검증(로컬 playwright, 실제 HTML)**: 가로 넘침 0 — 360/390/760/1280 모두 `scrollWidth == clientWidth`. 이미지 높이 390px=197 · 760·1280px=360(상한 crop은 위아래 각 약 6%), `complete:true`, 4개 폭 모두 200 로드. `object-fit/cover·max-height:360px·radius:6px` 적용 확인.
-- **라이브**: 커밋 → `main`(= `gh-pages`). `https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html` 에서 이미지가 실제로 로드되는지 · 화면 확인 스크린샷 `downloads/vet_apply_hero_image_live.png`.
+- **라이브**: 커밋 `f8a91eb` → `main` = `gh-pages`(원격 `gh-pages`가 `main`과 같은 커밋). `vet-apply.html` md5 로컬 일치 `8f99bd8f7eac9922358fe26d4d12bde8`, HTTP 200 **84,089 bytes**. 이미지 `assets/img/mentor-helping-hand.jpg` 200(73,494) · `mentor-helping-hand-700.jpg` 200(25,378). 라이브 실측(390·1280, networkidle): 요청 실패 0, `complete:true`, 390px에서는 700w(25KB)·1280px에서는 1400w를 받고, 가로 넘침 390=390·1280=1280. 스크린샷 `downloads/vet_apply_hero_image_live.png`(데스크톱 1920×945 뷰포트)·`downloads/vet_apply_hero_image_live_390.png`(390px 폰).
 
 ## vet-apply 강의·연수 평가 반영 — 2026-12-12 16:2x
 
