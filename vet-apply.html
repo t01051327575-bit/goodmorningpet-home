@@ -40,6 +40,11 @@ header.head{padding:34px 0 6px}
 h1{margin:0 0 12px;font-family:var(--serif);font-weight:800;font-size:30px;line-height:1.3;letter-spacing:-.035em;color:var(--navy);word-break:keep-all}
 .lede{margin:0;font-size:15px;line-height:1.85;color:#3B4652;word-break:keep-all}
 .lede strong{color:var(--navy)}
+/* 상단 동행 이미지 */
+.hero-shot{margin:20px 0 0}
+.hero-shot img{display:block;width:100%;height:auto;aspect-ratio:1672/941;max-height:360px;object-fit:cover;object-position:50% 42%;border:1px solid var(--line);border-radius:var(--r);background:var(--ivory-2)}
+.hero-shot figcaption{margin:9px 2px 0;font-size:12.5px;line-height:1.7;color:var(--muted);word-break:keep-all;text-wrap:balance}
+.hero-shot figcaption b{color:var(--navy);font-weight:700}
 .facts{margin:22px 0 0;padding:16px 18px;background:var(--white);border:1px solid var(--line);border-radius:var(--r)}
 .facts dl{margin:0;display:grid;grid-template-columns:74px 1fr;gap:8px 12px;font-size:13.5px;line-height:1.65}
 .facts dt{margin:0;font-weight:700;color:var(--mint);font-size:12.5px;letter-spacing:.02em}
@@ -223,6 +228,14 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
     <h1>수의사·병원 참관 신청</h1>
     <p class="lede">1인 동물병원이 <strong>주 2.5일 진료</strong>로 23년을 이어 오는 방법을 그대로 보여 드립니다. 진료실·기록·사람·보호자 관리·운영까지, 오시는 날 하루를 함께 보시는 참관 프로그램입니다. <strong>원장님·직원</strong>은 우리 병원을 점검하는 기준으로, <strong>수의대생·동물보건과 학생</strong>은 앞으로 어떤 병원에서 일하고 싶은지 정하는 기준으로 보시면 됩니다. 아래 신청서를 남겨 주시면 일정을 확정해 안내드립니다.</p>
     <div class="hw-who" style="margin-top:14px"><span class="lead">참관 대상</span><span>원장님</span><span>수의사</span><span>실장·원무</span><span>테크니션·보건사</span><span class="student">수의대생 · 동물보건과 학생</span></div>
+    <figure class="hero-shot">
+      <img src="assets/img/mentor-helping-hand.jpg"
+           srcset="assets/img/mentor-helping-hand-700.jpg 700w, assets/img/mentor-helping-hand.jpg 1400w"
+           sizes="(min-width:760px) 720px, calc(100vw - 40px)"
+           width="1400" height="788" fetchpriority="high" decoding="async"
+           alt="노을 지는 산 정상에서 먼저 올라선 사람이 손을 내밀어 뒤따라오는 사람을 끌어올리는 실루엣">
+      <figcaption>먼저 걸어간 사람이 손을 내밀어 함께 오르는 길 — <b>굿모닝펫 진심 참관</b></figcaption>
+    </figure>
     <div class="facts">
       <dl>
         <dt>참관 일시</dt><dd>화요일 10:00 ~ 16:00 / 오전 외래 진료 + 오후 수술 및 원내 시스템 투어</dd>

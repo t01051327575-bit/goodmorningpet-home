@@ -1,5 +1,13 @@
 # 배포 기록 — goodmorningpet-home
 
+## vet-apply 상단 동행 이미지(손 내미는 등반) 반영 — 2026-12-12 17:1x
+
+- 계기: 사용자 지시(핸드오프 `🖼️ vet-apply 상단 동행 이미지 반영`) — `downloads/mentor_helping_hand.png`(1672×941, 1.6MB)를 `vet-apply.html` 상단 **소개 문구·참관 대상 칩 아래, 참관 정보표 위**에 넣기.
+- **이미지 배치**: `assets/img/`에 웹용으로 두 벌 생성(PIL, LANCZOS·progressive JPEG) — `mentor-helping-hand.jpg` 1400×788 **73KB**(원본 PNG 1.6MB → 4.6% ), `mentor-helping-hand-700.jpg` 700×394 **25KB**. `<img srcset/sizes>`: `(min-width:760px) 720px, calc(100vw - 40px)` — 390px 폰에서는 700w(25KB), 데스크톱(720 콘텐츠 폭)에서는 1400w를 받는다(실측 `currentSrc` 확인).
+- **마크업·스타일**: `<figure class="hero-shot">` + `<figcaption>` — `width:100%·aspect-ratio:1672/941·max-height:360px·object-fit:cover·object-position:50% 42%·border-radius:6px(var(--r))·border:1px solid var(--line)`, `width/height` 속성으로 레이아웃 예약, `fetchpriority="high" decoding="async"`, alt="노을 지는 산 정상에서 먼저 올라선 사람이 손을 내밀어 뒤따라오는 사람을 끌어올리는 실루엣". 캡션 `먼저 걸어간 사람이 손을 내밀어 함께 오르는 길 — **굿모닝펫 진심 참관**`(12.5px·muted·`text-wrap:balance`).
+- **검증(로컬 playwright, 실제 HTML)**: 가로 넘침 0 — 360/390/760/1280 모두 `scrollWidth == clientWidth`. 이미지 높이 390px=197 · 760·1280px=360(상한 crop은 위아래 각 약 6%), `complete:true`, 4개 폭 모두 200 로드. `object-fit/cover·max-height:360px·radius:6px` 적용 확인.
+- **라이브**: 커밋 → `main`(= `gh-pages`). `https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html` 에서 이미지가 실제로 로드되는지 · 화면 확인 스크린샷 `downloads/vet_apply_hero_image_live.png`.
+
 ## vet-apply 강의·연수 평가 반영 — 2026-12-12 16:2x
 
 - 계기: 사용자 지시(핸드오프 `📊 강의평가지 분석 및 vet-apply 반영`) — 드라이브·로컬에서 희진·봉환 님의 **강의평가지(설문·후기·피드백)**를 찾아 분석하고, 참석자가 **가장 인상 깊어한 점 / 궁금해한 점 / 걱정·고민**을 `vet-apply.html`의 `배우고 싶은 것` 체크·숙제 예시·SWOT 칩에 반영(개인정보·실명·병원명 노출 금지).
