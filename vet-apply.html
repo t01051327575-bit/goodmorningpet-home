@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>수의사·병원 참관 신청 | 분당 굿모닝펫동물병원</title>
-<meta name="description" content="주 2.5일 진료로 23년을 이어 온 1인 동물병원의 운영과 시스템을 직접 보는 참관 프로그램. 원장님·직원 각자 하는 참관 전 숙제 4가지(매뉴얼·강점·SWOT·업무 적성), 눌러서 고르는 SWOT 분석기, AI 질문 복사, 수의사·병원 참관 신청서 — 참관은 화요일 10:00~16:00.">
+<title>수의사·동물보건사·학생 참관 신청 | 분당 굿모닝펫동물병원</title>
+<meta name="description" content="주 2.5일 진료로 23년을 이어 온 1인 동물병원의 운영과 시스템을 직접 보는 참관 프로그램. 원장님·직원·수의대생·동물보건과 학생이 각자 하는 참관 전 숙제 4가지(매뉴얼·강점·SWOT·업무 적성·진로), 눌러서 고르는 SWOT 분석기, AI 질문 복사, 참관 신청서 — 참관은 화요일 10:00~16:00.">
 <meta name="theme-color" content="#F7F5F0">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="분당 굿모닝펫동물병원">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="수의사·병원 참관 신청 | 분당 굿모닝펫동물병원">
-<meta property="og:description" content="10분 진료·100분 준비, 주 2.5일 진료, G-시리즈 그물망 — 23년의 운영을 그대로 보여 드리는 참관 신청서. 원장님, 병원에 매뉴얼이 있나요? 원장님·직원이 각자 하는 숙제 4가지, 눌러서 고르는 SWOT 분석기, AI 질문 복사를 함께 담았습니다.">
+<meta property="og:title" content="수의사·동물보건사·학생 참관 신청 | 분당 굿모닝펫동물병원">
+<meta property="og:description" content="10분 진료·100분 준비, 주 2.5일 진료, G-시리즈 그물망 — 23년의 운영을 그대로 보여 드리는 참관 신청서. 원장님, 병원에 매뉴얼이 있나요? 원장님·직원·수의대생·동물보건과 학생이 각자 하는 숙제 4가지, 눌러서 고르는 SWOT 분석기, AI 질문 복사를 함께 담았습니다.">
 <meta property="og:url" content="https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -123,9 +123,12 @@ input::placeholder,textarea::placeholder{color:#9AA1AA}
 .hw-who{margin:11px 0 2px;display:flex;flex-wrap:wrap;gap:6px}
 .hw-who span{padding:5px 10px;border-radius:99px;background:var(--mint-soft);color:#25685D;font-size:11.5px;font-weight:800;letter-spacing:-.01em}
 .hw-who span.lead{background:var(--navy);color:#fff}
+.hw-who span.student{background:#F6EAD3;color:#7A5A17}
 .hw-branch{display:block;margin-top:7px;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--white)}
 .hw-branch .who{display:block;margin-bottom:3px;font-size:11.5px;font-weight:800;letter-spacing:.01em;color:var(--mint)}
 .hw-branch p{margin:0}
+.hw-branch.stu{background:#FDF8EE;border-color:#E6D6B4}
+.hw-branch.stu .who{color:#8A6220}
 /* SWOT 눌러서 고르기 */
 .swot{margin:16px 0 0;padding:16px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--white);scroll-margin-top:76px}
 .swot h3{margin:0 0 6px;font-family:var(--serif);font-size:18px;font-weight:800;letter-spacing:-.03em;color:var(--navy);word-break:keep-all}
@@ -203,7 +206,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 <div class="topbar">
   <div class="topbar-in">
     <a class="back" href="./">← 병원 홈페이지</a>
-    <span class="who">FOR VETERINARIANS</span>
+    <span class="who">VET · STAFF · STUDENTS</span>
   </div>
 </div>
 
@@ -211,12 +214,14 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
   <header class="head">
     <p class="eyebrow">굿모닝펫 동물병원 · 진심 참관</p>
     <h1>수의사·병원 참관 신청</h1>
-    <p class="lede">1인 동물병원이 <strong>주 2.5일 진료</strong>로 23년을 이어 오는 방법을 그대로 보여 드립니다. 진료실·기록·사람·보호자 관리·운영까지, 오시는 날 하루를 함께 보시는 참관 프로그램입니다. 아래 신청서를 남겨 주시면 일정을 확정해 안내드립니다.</p>
+    <p class="lede">1인 동물병원이 <strong>주 2.5일 진료</strong>로 23년을 이어 오는 방법을 그대로 보여 드립니다. 진료실·기록·사람·보호자 관리·운영까지, 오시는 날 하루를 함께 보시는 참관 프로그램입니다. <strong>원장님·직원</strong>은 우리 병원을 점검하는 기준으로, <strong>수의대생·동물보건과 학생</strong>은 앞으로 어떤 병원에서 일하고 싶은지 정하는 기준으로 보시면 됩니다. 아래 신청서를 남겨 주시면 일정을 확정해 안내드립니다.</p>
+    <div class="hw-who" style="margin-top:14px"><span class="lead">참관 대상</span><span>원장님</span><span>수의사</span><span>실장·원무</span><span>테크니션·보건사</span><span class="student">수의대생 · 동물보건과 학생</span></div>
     <div class="facts">
       <dl>
         <dt>참관 일시</dt><dd>화요일 10:00 ~ 16:00 / 오전 외래 진료 + 오후 수술 및 원내 시스템 투어</dd>
         <dt>오시는 길</dt><dd>경기도 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동) · 지하철 <b>신분당선·수인분당선 미금역 7·8번 출구, 걸어서 약 10분(약 0.9km)</b></dd>
-        <dt>준비물</dt><dd>원내 근무복(스크럽·실습복)과 실내화, 기록용 필기도구, 나에게 도움이 될 질문 1~2가지, <b>참관 전 숙제 4가지</b>(원장님·직원 각자 한 장, 아래 참고)</dd>
+        <dt>참관 대상</dt><dd>원장님·직원(수의사·실장·원무·테크니션·보건사)과 <b>수의대생·동물보건과 학생</b> — 참관은 무료입니다</dd>
+        <dt>준비물</dt><dd>원내 근무복(스크럽·실습복)과 실내화, 기록용 필기도구, 나에게 도움이 될 질문 1~2가지, <b>참관 전 숙제 4가지</b>(원장님·직원·학생 각자 한 장, 아래 참고)</dd>
         <dt>문의</dt><dd>카카오톡 <b>goodpet</b> · 010-5132-7575 (진료 중에는 연결이 어려울 수 있습니다)</dd>
       </dl>
     </div>
@@ -225,8 +230,8 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
   <section class="hw" id="hw" aria-labelledby="hwTitle">
     <p class="eyebrow">참관 전 사전 숙제</p>
     <h2 id="hwTitle">원장님, 병원에 매뉴얼이 있나요?</h2>
-    <p class="hw-lede">거창한 취업규칙이 아니어도 괜찮습니다. <b>참관 오시기 전, 우리 병원을 한 번 돌아보는 네 가지 숙제</b>로 시작해 보세요. 이 숙제는 원장님만 하는 것이 아닙니다. <b>함께 오시는 원장님과 직원(수의사·실장·테크니션)이 각자 자기 종이에 따로</b> 적어 오시면 됩니다.</p>
-    <div class="hw-who"><span class="lead">각자 한 장씩</span><span>원장님</span><span>수의사</span><span>실장·원무</span><span>테크니션·보건사</span></div>
+    <p class="hw-lede">거창한 취업규칙이 아니어도 괜찮습니다. <b>참관 오시기 전, 우리 병원을 한 번 돌아보는 네 가지 숙제</b>로 시작해 보세요. 이 숙제는 원장님만 하는 것이 아닙니다. <b>함께 오시는 원장님과 직원(수의사·실장·테크니션), 그리고 수의대생·동물보건과 학생이 각자 자기 종이에 따로</b> 적어 오시면 됩니다. 학생은 ‘우리 병원’ 대신 <b>‘내가 앞으로 일하고 싶은 병원’과 ‘나의 진로’</b>를 기준으로 적으시면 됩니다.</p>
+    <div class="hw-who"><span class="lead">각자 한 장씩</span><span>원장님</span><span>수의사</span><span>실장·원무</span><span>테크니션·보건사</span><span class="student">수의대생·학생</span></div>
     <p class="hw-note">같은 병원이라도 서 있는 자리가 다르면 답이 다릅니다. 그 차이가 참관 당일 가장 좋은 이야깃거리가 됩니다. 숙제는 신청 조건이 아닙니다 — 아직 못 하셨어도 신청서는 그대로 보내 주시고, 오시는 날까지 하셔도 됩니다. 아래 신청서에 이미 칸이 있는 것은 그 칸에 적으시면 되니, 같은 내용을 두 번 쓰지 않으셔도 됩니다.</p>
 
     <ol class="hw-list">
@@ -234,24 +239,24 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
         <span class="n">1</span>
         <div>
           <h3>내가 좋아하는 것 · 싫어하는 것 (그리고 내가 잘하는 것)</h3>
-          <p><b>원장님이면</b> 우리 병원 기본 매뉴얼의 출발점입니다. 직원에게 바라는 것보다 내가 무엇을 좋아하고 무엇을 싫어하는지를 먼저 적어 보세요. <b>직원이면</b> 내가 일할 때 편한 방식과 힘든 방식이 기준입니다. <b>내가 잘하는 것</b>은 어느 쪽이든 아래 신청서 <b>03 ‘잘하는 것 3가지’</b> 칸에 적으시면 됩니다.
-          <span class="ex">원장님 예: 좋아하는 것 — 밝은 미소, 바로 대답 / 싫어하는 것 — 잡담, 지각<br>직원 예: 편한 것 — 순서를 미리 정해 두기 / 힘든 것 — 진료 중 전화 응대</span></p>
+          <p><b>원장님이면</b> 우리 병원 기본 매뉴얼의 출발점입니다. 직원에게 바라는 것보다 내가 무엇을 좋아하고 무엇을 싫어하는지를 먼저 적어 보세요. <b>직원이면</b> 내가 일할 때 편한 방식과 힘든 방식이 기준입니다. <b>학생이면</b> 내가 앞으로 어떤 동물병원에서 일할 때 편하고 힘든가가 기준입니다 — 팀워크, 체계적인 매뉴얼, 보호자 소통, 배우는 분위기처럼요. <b>내가 잘하는 것</b>은 어느 쪽이든 아래 신청서 <b>03 ‘잘하는 것 3가지’</b> 칸에 적으시면 됩니다.
+          <span class="ex">원장님 예: 좋아하는 것 — 밝은 미소, 바로 대답 / 싫어하는 것 — 잡담, 지각<br>직원 예: 편한 것 — 순서를 미리 정해 두기 / 힘든 것 — 진료 중 전화 응대<br>학생 예: 편한 것 — 물어보면 바로 알려주는 선배, 순서가 적힌 매뉴얼 / 힘든 것 — 혼자 다 떠안는 병원, 말없이 바뀌는 지시</span></p>
         </div>
       </li>
       <li class="hw-item">
         <span class="n">2</span>
         <div>
           <h3>우리 병원 강점(자랑거리) — 내가 느끼는 강점</h3>
-          <p>당연하게 해 온 일 중에 <b>보호자가 고마워하는 점</b>을 찾아 적어 보세요. <b>원장님이면</b> 병원 전체를, <b>직원이면</b> 내 자리에서 직접 겪은 것을 적으시면 됩니다. 개원 준비 중이면 지금까지의 경험과 <b>꼭 지키고 싶은 약속</b>이 강점입니다.
-          <span class="ex">원장님 예: 진료 후 꼭 코멘트, 예약 시간 안 밀리기 / 직원 예: 데스크에서 늘 같은 말로 안내하기, 아이 이름 먼저 부르기</span></p>
+          <p>당연하게 해 온 일 중에 <b>보호자가 고마워하는 점</b>을 찾아 적어 보세요. <b>원장님이면</b> 병원 전체를, <b>직원이면</b> 내 자리에서 직접 겪은 것을 적으시면 됩니다. 개원 준비 중이면 지금까지의 경험과 <b>꼭 지키고 싶은 약속</b>이 강점입니다. <b>학생이면</b> 내가 가고 싶은 병원, 보호자가 고마워할 것 같은 병원의 모습이 기준입니다 — 내가 수의사·보건사가 되어 꼭 지키고 싶은 기준을 적어 보세요.
+          <span class="ex">원장님 예: 진료 후 꼭 코멘트, 예약 시간 안 밀리기 / 직원 예: 데스크에서 늘 같은 말로 안내하기, 아이 이름 먼저 부르기<br>학생 예: 가고 싶은 병원 — 진료 후 설명을 꼭 남기는 곳, 초보에게도 친절한 곳 / 꼭 지키고 싶은 기준 — 안 되는 건 안 된다고 정확히 말하기</span></p>
         </div>
       </li>
       <li class="hw-item">
         <span class="n">3</span>
         <div>
           <h3>우리 병원 SWOT 분석 + 10년 뒤 모습과 가장 걱정되는 것</h3>
-          <p><b>강점 S · 약점 W · 기회 O · 위기 T</b>를 한 장에 하나씩 적어 오세요. <b>원장님이면 병원 기준</b>, <b>직원이면 내 자리 기준</b>으로 적으시면 됩니다. 직원이 보는 약점·위기는 원장님이 아직 못 본 것일 때가 많습니다. <b>10년 뒤</b>는 원장님은 우리 병원이, 직원은 내가 어떤 모습이면 좋겠는지 적고, <b>가장 걱정되는 것</b>은 아래 신청서 <b>04 ‘10년 뒤의 나’·‘걱정되는 것’</b> 칸에 이어서 적으시면 됩니다.
-          <span class="ex">원장님 예: 10년 뒤 — 후배를 가르치는 병원 / 걱정 — 원장 혼자 진료하는 구조가 못 바뀌는 것<br>직원 예: 강점 — 보호자 얼굴을 다 기억함 / 약점 — 바쁠 때 인수인계가 끊김 / 10년 뒤 — 신입을 가르치는 자리 / 걱정 — 내가 아플 때 나를 대신할 사람이 없는 것</span>
+          <p><b>강점 S · 약점 W · 기회 O · 위기 T</b>를 한 장에 하나씩 적어 오세요. <b>원장님이면 병원 기준</b>, <b>직원이면 내 자리 기준</b>, <b>학생이면 나 자신</b>을 기준으로 적으시면 됩니다. 직원이 보는 약점·위기는 원장님이 아직 못 본 것일 때가 많습니다. <b>10년 뒤</b>는 원장님은 우리 병원이, 직원은 내가 어떤 모습이면 좋겠는지, <b>학생은 수의사·동물보건사로서의 내 모습</b>(보호자에게 신뢰받는 주치의, 개원, 전문 분야 등)을 적고, <b>가장 걱정되는 것</b>은 아래 신청서 <b>04 ‘10년 뒤의 나’·‘걱정되는 것’</b> 칸에 이어서 적으시면 됩니다.
+          <span class="ex">원장님 예: 10년 뒤 — 후배를 가르치는 병원 / 걱정 — 원장 혼자 진료하는 구조가 못 바뀌는 것<br>직원 예: 강점 — 보호자 얼굴을 다 기억함 / 약점 — 바쁠 때 인수인계가 끊김 / 10년 뒤 — 신입을 가르치는 자리 / 걱정 — 내가 아플 때 나를 대신할 사람이 없는 것<br>학생 예: 강점 — 해부·생리 과목이 재미있음 / 약점 — 낯선 보호자 앞에서 말이 줄어듦 / 기회 — 실습·인턴 기회가 늘어남 / 위기 — 성적·스펙 경쟁 / 10년 뒤 — 보호자가 믿고 다시 찾는 주치의 / 걱정 — 첫 임상 적응, 진로 선택, 1인 병원과 대형병원 사이 고르기</span>
           <span class="ex"><a href="#swot">적는 게 부담되면 — 바로 아래 SWOT 분석기에서 눌러서 고르셔도 됩니다 ↓</a></span></p>
         </div>
       </li>
@@ -259,10 +264,11 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
         <span class="n">4</span>
         <div>
           <h3>업무와 나, 맞는지 점검하기</h3>
-          <p>지금 맡은 업무가 나와 맞는지 확인하는 숙제입니다. <b>원장님과 직원이 서로 다른 쪽을 봅니다</b> — 둘 다 적어 오시면 참관 당일 바로 맞춰 볼 수 있습니다.</p>
+          <p>지금 맡은 업무가 나와 맞는지 확인하는 숙제입니다. <b>원장님과 직원이 서로 다른 쪽을 보고, 학생은 내 적성</b>을 봅니다 — 각자 적어 오시면 참관 당일 바로 맞춰 볼 수 있습니다.</p>
           <div class="hw-branch"><span class="who">원장님이면 · 직원 점검</span><p>직원 한 사람 한 사람에게 <b>“무엇을 잘하고, 무엇을 좋아하나요?”</b> 물어보고, <b>지금 맡은 업무와 맞는지</b> 점검해 오세요. 맞지 않으면 바꿀 일을 한 가지씩 정해 보시면 됩니다. 직원이 없는 1인 병원이라면, 앞으로 함께할 사람에게 물을 질문으로 적어 두세요.</p></div>
           <div class="hw-branch"><span class="who">직원이면 · 내 업무·적성 점검</span><p><b>나는 무엇을 잘하고, 무엇을 좋아하는지</b> 직접 적어 보고, <b>지금 맡은 업무가 나와 맞는지</b>, <b>바꾸거나 배우고 싶은 일 1가지</b>를 정리해 오세요. 원장님께 말씀드릴 수 있는 말로 적어 두시면 참관 당일 함께 정리해 드립니다.</p></div>
-          <p class="ex">원장님 예: 주사·채혈은 잘하고 좋아함 → 진료 보조 / 전화 응대는 싫어함 → 데스크 업무에서 빼기<br>직원 예: 나는 설명·안내를 잘함 → 보호자 상담을 더 배우고 싶음 / 수술 준비는 아직 어려움 → 한 번 더 배우고 싶음</p>
+          <div class="hw-branch stu"><span class="who">학생이면 · 진로·적성 점검</span><p><b>진료·수술·보호자 상담·입원·간호 케어</b> 중 내가 잘하고 좋아하는 분야가 어디인지 적어 보세요. 그리고 <b>참관 당일 꼭 확인하고 싶은 질문 1가지</b>를 정해 오세요 — 그 질문으로 하루를 채워 드립니다.</p></div>
+          <p class="ex">원장님 예: 주사·채혈은 잘하고 좋아함 → 진료 보조 / 전화 응대는 싫어함 → 데스크 업무에서 빼기<br>직원 예: 나는 설명·안내를 잘함 → 보호자 상담을 더 배우고 싶음 / 수술 준비는 아직 어려움 → 한 번 더 배우고 싶음<br>학생 예: 보호자 상담이 재미있음 → 1차 진료·상담 쪽을 더 보고 싶음 / 수술은 아직 무섭지만 직접 서보고 싶음 → 질문 “수술 준비는 누가, 어떤 순서로 하나요?”</p>
         </div>
       </li>
     </ol>
@@ -270,7 +276,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
     <section class="swot" id="swot" aria-labelledby="swotTitle">
       <p class="eyebrow">숙제 3 · SWOT</p>
       <h3 id="swotTitle">적는 게 부담되면, 눌러서 고르세요</h3>
-      <p class="swot-lede">우리 병원(직원은 내 자리)에 해당하는 것을 <b>누르기만</b> 하면 아래에 SWOT 표와 교차 전략이 바로 나옵니다. 몇 개만 골라도 됩니다. 해당 없으면 넘어가시고, 꼭 적고 싶은 것만 <b>직접 적기</b> 칸에 한 줄 더하세요.</p>
+      <p class="swot-lede">우리 병원(직원은 내 자리, <b>학생은 내가 일하고 싶은 병원과 나</b>)에 해당하는 것을 <b>누르기만</b> 하면 아래에 SWOT 표와 교차 전략이 바로 나옵니다. 몇 개만 골라도 됩니다. 해당 없으면 넘어가시고, 꼭 적고 싶은 것만 <b>직접 적기</b> 칸에 한 줄 더하세요.</p>
       <p class="sw-who">지금 자리 — <b id="swotWho">신청서 01번 ‘지금 자리’를 고르면 함께 반영됩니다</b></p>
 
       <div class="sw-grid">
@@ -343,19 +349,19 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
     <div class="aibox">
       <h3>스스로 정리하기 막막할 때 — AI에게 인터뷰시키기</h3>
-      <p class="ai-where">평소 쓰시는 <b>ChatGPT 또는 Claude의 새 대화창</b>에 아래를 그대로 붙여넣고, 물어보는 대로 답만 하시면 됩니다. 위 4가지가 한 번에 정리됩니다. 개원 준비 중이면 병원란에 “개원 준비 중”이라고만 적으셔도 됩니다.</p>
+      <p class="ai-where">평소 쓰시는 <b>ChatGPT 또는 Claude의 새 대화창</b>에 아래를 그대로 붙여넣고, 물어보는 대로 답만 하시면 됩니다. 위 4가지가 한 번에 정리됩니다. 개원 준비 중이면 병원란에 “개원 준비 중”, 학생이면 학교·학년을 적으셔도 됩니다.</p>
       <pre id="aiPrompt">너는 동물병원에서 일하는 사람을 돕는 코치야. 지금부터 나를 인터뷰해서 '참관 전 숙제' 네 가지를 같이 정리해 줘.
 
 [내 상황]
-- 지금 자리: (원장님 / 수의사 / 실장·원무 / 테크니션·보건사 — 내 것 하나만 남겨 줘)
+- 지금 자리: (원장님 / 수의사 / 실장·원무 / 테크니션·보건사 / 수의대생·동물보건과 학생 — 내 것 하나만 남겨 줘)
 - 병원: (예: ○○동물병원 / 개원 준비 중)
 - 진료 형태: (예: 주 5일 진료 / 주 2.5일 진료)
 - 직원: (예: 나 혼자 / 원장님 포함 3명 / 실장 1·테크니션 1)
 - 함께 참관 가는 사람: (예: 혼자 / 원장님과 / 실장과)
 
 [진행 방식]
-1. 먼저 내 자리가 원장님인지 직원인지 한 가지만 물어봐. 그다음부터는 한 번에 질문 하나씩만 물어봐. 내가 답하면 다음 질문으로 넘어가.
-2. 내 자리에 따라 아래 [원장님이면] 또는 [직원이면]에 맞춰 질문해 줘.
+1. 먼저 내 자리가 원장님인지, 직원인지, 학생인지 한 가지만 물어봐. 그다음부터는 한 번에 질문 하나씩만 물어봐. 내가 답하면 다음 질문으로 넘어가.
+2. 내 자리에 따라 아래 [원장님이면] · [직원이면] · [학생이면] 중 맞는 것에 맞춰 질문해 줘.
 3. 질문은 15개를 넘기지 마. 내가 “모르겠다”고 하면 후보를 2~3개 제안해 줘.
 4. 내가 “그만”이라고 하면 인터뷰를 끝내고 정리해 줘.
 
@@ -371,22 +377,30 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 ③ 내 자리 기준 SWOT과 10년 뒤 내 모습·가장 걱정되는 것
 ④ 내 업무 적합도 점검표: [잘하는 것 / 좋아하는 것 / 지금 맡은 업무 / 맞음·바꿈 / 바꾸거나 배우고 싶은 일 1가지]
 
+[학생이면 — 채울 것]
+① 내가 앞으로 동물병원에서 일할 때 편한 것 / 힘든 것 / 잘하는 것 → 내가 일하고 싶은 병원의 기준 5줄
+② 내가 가고 싶은 병원, 보호자가 고마워할 것 같은 병원의 모습 — 내가 수의사·동물보건사가 되어 꼭 지키고 싶은 기준
+③ 나의 SWOT(강점·약점·기회·위기)과 10년 뒤 수의사·동물보건사로서의 모습·가장 걱정되는 것(임상 적응·진로 선택·1인 병원과 대형병원 사이 등)
+④ 진로·적성 점검표: [진료 / 수술 / 보호자 상담 / 입원·간호 케어 — 잘함·좋아함 표시 / 더 배우고 싶은 분야 / 참관 당일 꼭 확인하고 싶은 질문 1가지]
+
 [정리해서 보여 줄 것] — 한국어로, 복사해서 바로 쓸 수 있게 표로
 - 원장님: 1) 기본 매뉴얼 초안 '기본 규칙 10줄' 2) 강점 5가지 3) SWOT 표(S·W·O·T 각 3개) + 10년 뒤 모습 한 문장 + 걱정 3가지와 미리 할 일 4) 직원 점검표 5) 참관 오기 전에 물어볼 질문 3가지
 - 직원: 1) 내 일하는 기준 5줄 + 지금 업무와 맞는 점·안 맞는 점 2) 내 자리에서 본 강점 5가지 3) SWOT 표 + 10년 뒤 내 모습 한 문장 + 걱정 3가지 4) 내 업무 적합도 점검표 5) 원장님께 말씀드릴 질문·요청 3가지와 참관 때 물어볼 질문 3가지
+- 학생: 1) 내가 일하고 싶은 병원의 기준 5줄 2) 내가 꼭 지키고 싶은 기준 5가지 3) SWOT 표 + 10년 뒤 수의사·동물보건사로서의 내 모습 한 문장 + 걱정 3가지 4) 진로·적성 점검표 5) 참관 당일 물어볼 질문 3가지와 그중 꼭 물어볼 1가지
 
 [주의]
 - 없는 실적이나 숫자를 지어내지 마. 내가 말한 것만 쓰고, 추정이면 ‘추정’이라고 표시해 줘.
 - 우리 병원 이름과 직원 이름은 내가 말한 것만 써.
 - 직원과 인터뷰할 때는 ‘병원을 평가하는 말’보다 ‘내 자리에서 겪은 일’로 말하게 이끌어 줘. 불만을 늘어놓는 인터뷰가 아니라, 바꾸고 싶은 일 1가지를 찾는 인터뷰야.
+- 학생과 인터뷰할 때는 성적·스펙을 캐묻지 말고, 어떤 일을 해볼 때 재미있었는지·어려웠는지로 물어봐. 정답을 정해 주지 말고, 내가 고를 수 있게 선택지를 보여 줘.
 
-먼저 내 자리가 원장님인지 직원인지, 한 가지만 물어봐.</pre>
+먼저 내 자리가 원장님인지, 직원인지, 학생인지 한 가지만 물어봐.</pre>
       <div class="row">
         <button class="btn-copy" type="button" data-copy-target="aiPrompt" data-done="AI 질문을 복사했습니다. ChatGPT·Claude 새 대화창에 붙여넣으세요.">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
           AI 질문 복사
         </button>
-        <button class="btn-copy alt" type="button" data-copy="참관 전 숙제 4가지 — 분당 굿모닝펫동물병원 참관 (원장님·직원 각자 한 장씩)&#10;&#10;같은 병원이라도 자리가 다르면 답이 다릅니다. 함께 오시는 분은 각자 따로 적어 오세요.&#10;&#10;1. 내가 좋아하는 것·싫어하는 것, 그리고 내가 잘하는 것 — 원장님: 병원 기본 매뉴얼의 출발점 / 직원: 내가 일할 때 편하고 힘든 기준&#10;2. 우리 병원 강점(자랑거리) — 내가 느끼는 강점. 원장님: 병원 전체 / 직원: 내 자리에서 직접 겪은 것&#10;3. 우리 병원 SWOT + 10년 뒤 모습과 가장 걱정되는 것 — 원장님: 병원 기준 / 직원: 내 자리 기준&#10;4. 업무와 나 맞는지 점검하기 — 원장님: 직원에게 &quot;무엇을 잘하고, 무엇을 좋아하나요?&quot; 물어 지금 맡은 업무와 맞는지 점검 / 직원: &quot;나는 무엇을 잘하고 좋아하는지&quot; 적고 지금 업무가 맞는지, 바꾸거나 배우고 싶은 일 1가지&#10;&#10;참관 신청: https://is.gd/Ee1oZJ" data-done="숙제 4가지를 복사했습니다. 메모나 카톡에 붙여넣으세요.">
+        <button class="btn-copy alt" type="button" data-copy="참관 전 숙제 4가지 — 분당 굿모닝펫동물병원 참관 (원장님·직원·학생 각자 한 장씩)&#10;&#10;같은 병원이라도 자리가 다르면 답이 다릅니다. 함께 오시는 분은 각자 따로 적어 오세요. 학생은 ‘우리 병원’ 대신 ‘내가 일하고 싶은 병원과 나’를 기준으로 적습니다.&#10;&#10;1. 내가 좋아하는 것·싫어하는 것, 그리고 내가 잘하는 것 — 원장님: 병원 기본 매뉴얼의 출발점 / 직원: 내가 일할 때 편하고 힘든 기준 / 학생: 앞으로 일할 병원에서 편하고 힘든 것(팀워크·매뉴얼·보호자 소통)&#10;2. 우리 병원 강점(자랑거리) — 내가 느끼는 강점. 원장님: 병원 전체 / 직원: 내 자리에서 직접 겪은 것 / 학생: 가고 싶은 병원의 모습, 내가 꼭 지키고 싶은 기준&#10;3. 우리 병원 SWOT + 10년 뒤 모습과 가장 걱정되는 것 — 원장님: 병원 기준 / 직원: 내 자리 기준 / 학생: 나의 SWOT + 10년 뒤 수의사·동물보건사로서의 모습&#10;4. 업무와 나 맞는지 점검하기 — 원장님: 직원에게 &quot;무엇을 잘하고, 무엇을 좋아하나요?&quot; 물어 지금 맡은 업무와 맞는지 점검 / 직원: &quot;나는 무엇을 잘하고 좋아하는지&quot; 적고 지금 업무가 맞는지, 바꾸거나 배우고 싶은 일 1가지 / 학생: 진료·수술·보호자 상담·입원·간호 케어 중 내가 잘하고 좋아하는 분야 + 참관 당일 꼭 확인하고 싶은 질문 1가지&#10;&#10;참관 신청: https://is.gd/Ee1oZJ" data-done="숙제 4가지를 복사했습니다. 메모나 카톡에 붙여넣으세요.">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
           숙제 목록 복사
         </button>
@@ -427,7 +441,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
           <label class="pill"><input type="radio" name="role" value="학생"><span>학생</span></label>
           <label class="pill"><input type="radio" name="role" value="기타"><span>기타</span></label>
         </div>
-        <p class="hint" style="margin:6px 0 0">함께 오시는 원장님·직원도 각자 이 신청서로 숙제를 적어 오시면 됩니다.</p>
+        <p class="hint" style="margin:6px 0 0">함께 오시는 원장님·직원도 각자 이 신청서로 숙제를 적어 오시면 됩니다. 수의대생·동물보건과 학생은 <b>‘학생’</b>을 고르고 학교·학년을 적어 주세요.</p>
       </div>
 
       <div class="field">
@@ -444,7 +458,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
       <div class="field">
         <label for="people">함께 오시는 분</label>
-        <input id="people" name="people" type="text" placeholder="예: 원장님 1 · 실장 1">
+        <input id="people" name="people" type="text" placeholder="예: 원장님 1 · 실장 1 (학생은 혼자 오셔도 됩니다)">
       </div>
 
       <div class="field">
@@ -455,7 +469,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
     <fieldset>
       <legend><span class="legend-num">02</span>배우고 싶은 것</legend>
-      <p class="hint">굿모닝펫이 실제로 하고 있는 것들입니다. 보고 싶은 것을 모두 골라 주세요.</p>
+      <p class="hint">굿모닝펫이 실제로 하고 있는 것들입니다. 보고 싶은 것을 모두 골라 주세요. <b>학생이면 진로·학생 항목</b>부터 보셔도 됩니다.</p>
 
       <div class="checks" id="topics">
         <label class="check"><input type="checkbox" name="learn" value="진료실 10분 진료·100분 준비"><span><b>진료실</b> — 10분 진료·100분 준비, 원장님은 진료와 판단만</span></label>
@@ -466,7 +480,8 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
         <label class="check"><input type="checkbox" name="learn" value="카톡 그물망 안내"><span><b>보호자</b> — 진료 전 3번·진료 후 코멘트·매달 안내의 카톡 그물망</span></label>
         <label class="check"><input type="checkbox" name="learn" value="주 2.5일 운영 구조"><span><b>운영</b> — 주 2.5일 진료로 기존 보호자 예약이 마감되는 구조</span></label>
         <label class="check"><input type="checkbox" name="learn" value="AI 업무 도구"><span><b>운영</b> — 2명이 해내는 AI 업무 도구와 근무자 퀴즈</span></label>
-        <label class="check"><input type="checkbox" name="learn" value="개원 3·3·3"><span><b>개원</b> — 병원·원장님·직원이 각자 세 가지를 갖추는 오픈 3·3·3</span></label>
+        <label class="check"><input type="checkbox" name="learn" value="개원 3·3·3"><span><b>개원·진로</b> — 병원·원장님·직원이 각자 세 가지를 갖추는 오픈 3·3·3, 1인 동물병원 운영과 앞으로의 진로·임상 기준</span></label>
+        <label class="check"><input type="checkbox" name="learn" value="진로·적성(학생)"><span><b>진로 · 학생</b> — 수의대생·동물보건과 학생이 진료·수술·상담·입원 케어 중 내 적성을 찾는 기준</span></label>
       </div>
 
       <div class="field" style="margin-top:16px">
@@ -482,7 +497,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
     <fieldset>
       <legend><span class="legend-num">03</span>지금의 나 <span class="opt">선택</span></legend>
-      <p class="hint">참관 자료를 미리 준비하는 데 씁니다. 비워 두셔도 신청은 됩니다. 위 숙제 1(내가 잘하는 것)을 이 칸에 적으시면 됩니다.</p>
+      <p class="hint">참관 자료를 미리 준비하는 데 씁니다. 비워 두셔도 신청은 됩니다. 위 숙제 1(내가 잘하는 것)을 이 칸에 적으시면 됩니다. 학생은 배우고 있는 과목이나 실습 경험을 함께 적어 주시면 참관 자료를 그에 맞춰 준비합니다.</p>
 
       <div class="field">
         <span class="lab">잘하는 것 3가지</span>
@@ -515,7 +530,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
     <fieldset>
       <legend><span class="legend-num">04</span>참관 앞에서 <span class="opt">선택</span></legend>
-      <p class="hint">참관 뒤 코칭 리포트의 재료가 됩니다. 위 숙제 3의 ‘10년 뒤’(직원은 ‘10년 뒤 내 모습’)와 ‘가장 걱정되는 것’을 여기에 이어 적으셔도 됩니다.</p>
+      <p class="hint">참관 뒤 코칭 리포트의 재료가 됩니다. 위 숙제 3의 ‘10년 뒤’(직원은 ‘10년 뒤 내 모습’, 학생은 ‘10년 뒤 수의사·동물보건사로서의 모습’)와 ‘가장 걱정되는 것’을 여기에 이어 적으셔도 됩니다.</p>
 
       <div class="field">
         <label for="y1">1년 뒤의 나</label>
@@ -544,19 +559,19 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
 
       <div class="field">
         <label for="worry">걱정되는 것 <span class="opt">선택</span></label>
-        <textarea id="worry" name="worry" placeholder="예: 보호자가 늘지 않는 것, 직원과의 거리"></textarea>
+        <textarea id="worry" name="worry" placeholder="예: 보호자가 늘지 않는 것, 직원과의 거리 (학생은 임상 적응·진로 선택·개원 비용)"></textarea>
       </div>
     </fieldset>
 
     <fieldset>
       <legend><span class="legend-num">05</span>참관 전 숙제 <span class="opt">선택</span></legend>
-      <p class="hint">위 <a href="#hw">참관 전 사전 숙제</a> 중 준비한 것을 체크해 주세요. 함께 오시는 원장님·직원도 각자 이 신청서를 한 번씩 보내 주시면 사람마다 숙제를 따로 볼 수 있습니다. 하나도 체크하지 않으셔도 신청은 됩니다.</p>
+      <p class="hint">위 <a href="#hw">참관 전 사전 숙제</a> 중 준비한 것을 체크해 주세요. 함께 오시는 원장님·직원·학생도 각자 이 신청서를 한 번씩 보내 주시면 사람마다 숙제를 따로 볼 수 있습니다. 하나도 체크하지 않으셔도 신청은 됩니다.</p>
 
       <div class="checks" id="hwbox">
         <label class="check"><input type="checkbox" name="hw" value="1. 좋아하는 것·싫어하는 것"><span><b>숙제 1</b> — 내가 좋아하는 것·싫어하는 것 (잘하는 것은 03번 칸)</span></label>
         <label class="check"><input type="checkbox" name="hw" value="2. 우리 병원 강점"><span><b>숙제 2</b> — 우리 병원 강점(자랑거리) — 내가 느끼는 강점</span></label>
         <label class="check"><input type="checkbox" name="hw" value="3. SWOT·10년 뒤"><span><b>숙제 3</b> — SWOT + 10년 뒤(직원은 내 모습)·가장 걱정되는 것</span></label>
-        <label class="check"><input type="checkbox" name="hw" value="4. 업무와 나 맞는지 점검"><span><b>숙제 4</b> — 업무와 나 맞는지 점검 (원장님: 직원 점검 / 직원: 내 업무·적성)</span></label>
+        <label class="check"><input type="checkbox" name="hw" value="4. 업무와 나 맞는지 점검"><span><b>숙제 4</b> — 업무와 나 맞는지 점검 (원장님: 직원 점검 / 직원: 내 업무·적성 / 학생: 진로·적성)</span></label>
       </div>
 
       <div class="field" style="margin-top:14px">
@@ -764,15 +779,16 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
       }
       if (S.length && O.length) out.push(["강점×기회 · 밀어붙일 것", "강점 " + q(S[0]) + j(S[0], "을", "를") + " 기회 " + q(O[0]) + ro(O[0]) + " 붙여 보세요."]);
       if (W.length && O.length) out.push(["약점×기회 · 메울 것", "약점 " + q(W[0]) + j(W[0], "은", "는") + " 기회 " + q(O[0]) + ro(O[0]) + " 덮을 수 있습니다."]);
-      if (S.length && T.length) out.push(["강점×위기 · 지킬 것", "강점 " + q(S[0]) + ro(S[0]) + " 위기 " + q(T[0]) + j(T[0], "을", "를") + " 버팉니다."]);
+      if (S.length && T.length) out.push(["강점×위기 · 지킬 것", "강점 " + q(S[0]) + ro(S[0]) + " 위기 " + q(T[0]) + j(T[0], "을", "를") + " 버팁니다."]);
       if (W.length && T.length) out.push(["약점×위기 · 참관 때 꼭 물어볼 것", "약점 " + q(W[0]) + j(W[0], "과", "와") + " 위기 " + q(T[0]) + j(T[0], "이", "가") + " 겹칩니다. 굿모닝펫은 이 둘을 어떻게 막는지 물어보세요."]);
       return out;
     }
     function render() {
       var role = roleNow();
-      whoEl.textContent = role
-        ? role + " — " + (role === "원장님" ? "병원 전체" : "내 자리") + " 기준으로 고르는 중"
-        : "신청서 01번 ‘지금 자리’를 고르면 함께 반영됩니다";
+      var base = role === "원장님" ? "병원 전체 기준으로 고르는 중"
+        : role === "학생" ? "진로·나의 기준으로 고르는 중"
+        : "내 자리 기준으로 고르는 중";
+      whoEl.textContent = role ? role + " — " + base : "신청서 01번 ‘지금 자리’를 고르면 함께 반영됩니다";
       var rows = "";
       var total = 0;
       KEYS.forEach(function (k) {
@@ -801,7 +817,9 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
         cross.forEach(function (c) { lines.push("- " + c[0] + ": " + c[1]); });
       }
       lines.push("");
-      lines.push("10년 뒤 모습과 가장 걱정되는 것: 신청서 04번 칸에 이어 적기");
+      lines.push((role === "학생"
+        ? "10년 뒤 수의사·동물보건사로서의 모습과 가장 걱정되는 것"
+        : "10년 뒤 모습과 가장 걱정되는 것") + ": 신청서 04번 칸에 이어 적기");
       return lines.join("\n");
     }
 
