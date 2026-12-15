@@ -62,4 +62,40 @@
     function upd(){ var n = 0; ins.forEach(function(i){ if(i.checked) n++; }); if(out) out.textContent = n===ins.length ? '모두 준비했어요. 편하게 오세요!' : (n + ' / ' + ins.length + ' 준비했어요'); }
     ins.forEach(function(i){ i.addEventListener('change',upd); }); upd();
   });
+  /* 내원 전 자가 체크 */
+  document.querySelectorAll('[data-triage]').forEach(function(box){
+    var cb = box.querySelectorAll('input[data-grp]'), f = box.querySelectorAll('[data-f]'), pre = box.querySelector('[data-sum]'), msg = box.querySelector('[data-msg]');
+    function val(k){ var e = box.querySelector('[data-f="'+k+'"]'); return e ? e.value.trim() : ''; }
+    function picked(g){ var a = []; cb.forEach(function(c){ if(c.dataset.grp===g && c.checked) a.push(c.value); }); return a; }
+    function upd(){
+      var r = picked('red'), o = picked('org');
+      box.querySelectorAll('[data-out]').forEach(function(x){ x.classList.toggle('on', (x.dataset.out==='red'? r : o).length>0); });
+      var L = ['[굿모닝펫 사전 문의]'];
+      L.push('아이: ' + (val('name')||'(이름)') + (val('kind') ? ' / ' + val('kind') : ''));
+      if(val('sym')) L.push('증상: ' + val('sym'));
+      if(val('since')) L.push('시작: ' + val('since'));
+      if(val('eat')) L.push('밥·배변: ' + val('eat'));
+      if(val('med')) L.push('먹는 약: ' + val('med'));
+      if(r.length) L.push('응급 체크: ' + r.join(', '));
+      if(o.length) L.push('체크한 증상: ' + o.join(', '));
+      L.push('문의: ' + (val('want')||'비예약 대기로 가도 되는지 궁금해요'));
+      if(pre) pre.textContent = L.join('\n');
+    }
+    cb.forEach(function(c){ c.addEventListener('change',upd); });
+    f.forEach(function(x){ x.addEventListener('input',upd); x.addEventListener('change',upd); });
+    upd();
+    var btn = box.querySelector('[data-copy]');
+    if(btn) btn.addEventListener('click',function(){
+      var t = pre ? pre.textContent : '';
+      function ok(){ if(msg) msg.textContent = '복사했어요. 카카오톡 goodpet 대화창에 붙여 넣어 보내 주세요.'; }
+      function fb(){ var ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); ok(); }catch(e){ if(msg) msg.textContent = '복사가 안 되면 위 글을 길게 눌러 복사해 주세요.'; } document.body.removeChild(ta); }
+      if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(ok, fb); } else fb();
+    });
+  });
+  /* 휴대폰 상단 한 줄 안내 돌리기 */
+  (function(){
+    var tb = document.querySelector('.topbar .tb-l'); if(!tb) return;
+    var it = tb.children, k = 0; if(!it.length) return; it[0].classList.add('on');
+    setInterval(function(){ if(window.innerWidth > 900) return; it[k].classList.remove('on'); k = (k+1) % it.length; it[k].classList.add('on'); }, reduce ? 6000 : 3500);
+  })();
 })();
