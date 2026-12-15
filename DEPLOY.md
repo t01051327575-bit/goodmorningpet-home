@@ -651,3 +651,10 @@ git push origin main:gh-pages   # 현재 Pages 소스
 - `visit.html` 429행 `참관 신청 · 사전 숙제 4가지(원장님·직원 각자)`는 이번 지시 범위(vet-apply.html) 밖이라 그대로.
 - `index.html`은 이미 `수의사 · 동물보건사 · 학생용`·`관련학과 학생`으로 안내 중이라 손대지 않음.
 - 02 '배울 점'이 10개로 늘어 신청 시트 `learn` 값에 `진로·적성(학생)`이 새로 들어옴(기존 항목 value 문자열은 유지).
+
+## 2026-12-15 — 새 미리보기 preview-v3 (여러 쪽 홈페이지)
+- 요청: 참고 사이트(bd24amc.com)처럼 메뉴·하위 페이지가 있는 구조로 굿모닝펫 홈페이지 만들기. 구조만 참고(문구·사진·로고·이름 복사 없음).
+- 새 폴더 `preview-v3/` 7쪽: index(홈)·about(병원 소개)·care(진료 안내)·surgery(수술·치과)·health(뚜아검진·케어)·stories(보호자 이야기)·contact(오시는 길·문의) + 공통 `v3.css`·`v3.js` + Pretendard 서브셋 `fonts/pretendard-gmp.woff2`.
+- 이미지는 기존 `assets/` 재사용(새 사진 없음). `noindex`. 병원 일반 유선번호 미표시(12/07 지시 유지).
+- 손대지 않음: `index.html`, `preview-v2.html`, 다른 페이지. 공개 교체(index 바꾸기)는 희진 확인 후.
+- 로컬 점검: 390·1280 폭 7쪽 모두 가로 넘침 0.
