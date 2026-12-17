@@ -1,5 +1,20 @@
 # 배포 기록 — goodmorningpet-home
 
+## 12/22(화)~27(일) 세미나·정기휴진 공지 반영 — 2026-12-18 07:0x
+
+- 계기: 사용자 Explore 오퍼("12/22 제주 세미나 휴진, 홈페이지·안내에 반영할게요") 실행 — 12/22(화)·23(수) 원장님 예약 0건으로 휴진 확인. 주간 정기휴진(목~일)을 합치면 **12/22~27 진료 휴진, 12/28(월) 정상 진료**.
+- 커밋 `941295b`(main = gh-pages). 기존 12/08 공지(`12월 22일(화)·23일(수) 세미나 일정으로 휴진합니다`)를 기간·재진료일 포함으로 교체.
+- **index.html · preview-v2.html**: ① 상단 공지 바 full `12월 22일(화)~27일(일) 휴진 · 12월 28일(월) 정상 진료` / short `12/22~27 세미나 휴진 · 12/28 정상 진료` ② 진료 안내 `휴진 안내` 카드에 강조 줄 `12월 22일(화)~27일(일)은 세미나 일정과 정기휴진으로 진료를 쉽니다. 12월 28일(월)부터 정상 진료합니다.` ③ 실시간 운영 상태 JS — `seoulNow()`에 ymd 추가, 2026-12-22·23은 `세미나 휴진`(closed)으로 표시 ④ 641~720px 공지 바 overflow 해소(nt-short 사용).
+- **apply.html · apply-full.html**: `MUSTREAD()` 첫 줄에 `📅 휴진 안내 12월 22일(화)~27일(일)은 세미나 일정과 정기휴진으로 진료를 쉽니다 · 12월 28일(월)부터 정상 진료`, `infoCard()` 진료 칸에 같은 기간 pink 한 줄.
+- **visit.html**: 상단 `방문 가능` quick에 `12월 22일(화)~27일(일) 휴진`, 04 방문·미팅 notes 첫 줄에 같은 기간 방문·미팅 중단·28일부터 정상 운영.
+- **vet-apply.html**: 참관 일시·희망일 hint에 `12월 22일(화)은 세미나 휴진으로 참관이 없습니다`, 날짜 change 시 2026-12-22면 별도 문구로 경고.
+- **llms.txt**: 기준일 2026-12-18, 진료 시간표 아래 `연말 휴진 안내(2026-12-18 기준)` 줄.
+- **preview-v3(8쪽)**: 상단 바 `12/22~27 휴진 · 12/28 정상 진료 · 12월 감사 떡 안내`, preview-v3/index.html 휴진 카드 기간·문구 갱신.
+- **로컬 검증(playwright)**: 공지 바 1280·1024·900·768·720·700·641·640·390 모두 `scrollWidth == clientWidth`. 가짜 날짜로 운영 상태 확인 — 12/22 오전 10시·오후 2:30·12/23 `세미나 휴진`, 12/24 `진료 휴진 · 물품 구매만`, 12/28 `진료·검진 중`. apply·apply-full·visit·vet-apply·preview-v3 콘솔 에러 0. vet-apply 12/22 선택 시 경고 문구 노출·12/29 숨김 확인.
+- **라이브 검증(07:06 KST)**: HTTP 200, 전 수정 파일 로컬 md5 = 라이브 md5 — index `0e115836cfe73c3cf4e7113f57a831d6`(154,995 bytes) · apply `02a65fffa041c988239825a47dd58e01` · apply-full `927e4c1f890abb1731c018df5cc854eb` · visit `619d40751e80f859b0e8cd1ba5506cc7` · vet-apply `c68a4393ba750453103d6125a5b9d999` · preview-v2 `f49ff5c744cd4ee4e9e2133f6f8870ad` · llms.txt `e6d358217033780b9e21a222b42b2daf` · preview-v3/index `7c74e0e437f2fbd6834fec69cecbdc65`. 콘솔 에러·4xx/5xx 0, 390px 가로 넘침 0.
+- 스크린샷: `downloads/home_1218_desktop_top.png` · `home_1218_desktop_closure.png` · `home_1218_mobile_top_notice.png` · `home_1218_mobile_closure.png` · `home_1218_apply_mustread.png` · `home_1218_visit_top.png` · `home_1218_vetapply_facts.png` · `home_1218_v3_notice.png`.
+- 남긴 것: 날짜가 박힌 공지는 12/28 지나면 내릴 것(상단 공지 바·휴진 카드 강조 줄·apply MUSTREAD·visit·vet-apply·llms.txt·preview-v3). 12/24(목) 물품 구매 가능 여부는 확인되지 않아 문구에 넣지 않음.
+
 ## vet-apply 상단 동행 이미지(손 내미는 등반) 반영 — 2026-12-12 17:1x
 
 - 계기: 사용자 지시(핸드오프 `🖼️ vet-apply 상단 동행 이미지 반영`) — `downloads/mentor_helping_hand.png`(1672×941, 1.6MB)를 `vet-apply.html` 상단 **소개 문구·참관 대상 칩 아래, 참관 정보표 위**에 넣기.
