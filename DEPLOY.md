@@ -1,5 +1,20 @@
 # 배포 기록 — goodmorningpet-home
 
+## AI 검색(GEO) 보강 — llms.txt 4대 진료·FAQPage 21문항 + 문의 카카오톡 채널 통일 + 구글 서치콘솔 소유확인 — 2026-12-18 08:4x
+
+- 계기: 사용자 지시 "방금 만든 llms.txt랑 FAQ 21문항 홈페이지에 바로 반영" + 정정 "우리 병원은 전화 안 되네, 카톡 문의로 넣어야 해. 누르면 카톡 연결되는 걸로" + 구글 서치콘솔 소유권 확인 파일·메타 추가.
+- 커밋 `7e8af08`(본문). `main` = `gh-pages`.
+- **llms.txt**: `reports/geo-4키워드-진단-2026-12-18/01_llms.txt_추가문안.md`의 「4대 진료」 6절(줄기세포·엑소좀 / FMT / 치과·치과검진 / 뚜아검진 / 안전한 마취 / 오픈 수술실)을 `## 진료·검사 안내` 아래에 추가하고, 「자주 묻는 질문 — 진료 편」 8문항을 기존 FAQ 섹션 뒤에 추가. `FMT` 0→5회, `줄기세포` 0→6회, `엑소좀` 0→2회, `마취` 0→21회. 하단 기준일 `2026-12-07` → `2026-12-18` 정정(헤더와 통일).
+- **문의처 카카오톡 채널 통일**: `대표 전화: 031-715-7119`·`경영부원장 직통: 010-5132-7575` 줄 삭제 → `문의·예약: 카카오톡 채널 '굿모닝펫동물병원' — https://pf.kakao.com/_kLQSn (클릭하면 카카오톡 채널로 연결, 전화 문의는 받지 않습니다)`. 공식 채널은 공개 웹 검색으로 확인(페이지 제목 "카카오톡채널 - 굿모닝펫동물병원", 주소 정자일로 55 두산위브 108동 110호·goodmpet@naver.com 일치, HTTP 200). 기존 FAQ 답변 중 카카오 확인을 안내하는 4곳, 주요 페이지·인용 시 주의에도 같은 링크.
+- **index.html · preview-v2.html JSON-LD**(두 쪽 블록 동일):
+  - `FAQPage` 7문항 → `02_faq-jsonld_초안.json` 21문항으로 교체(`inLanguage: ko-KR` 추가). 카카오 확인을 안내하는 답변 5곳에 `https://pf.kakao.com/_kLQSn` 링크, Q17 "예약 없이 그냥 가도 되나요?"에 "전화 문의는 받지 않습니다." 추가.
+  - `VeterinaryCare`: `"telephone": "+82-10-5132-7575"` 삭제, `contactPoint` → `{contactType: "문의·예약 (카카오톡 채널)", url: "https://pf.kakao.com/_kLQSn", description: "전화 문의는 받지 않습니다…"}`(telephone 제거), `sameAs`에 채널 링크 추가, `description` 끝에 전화 문의 불가·카카오톡 채널 문의 문장 추가.
+- **구글 서치콘솔 소유확인**: `downloads/google08b8818170f4beda.html` → 저장소 루트 `google08b8818170f4beda.html` 복사(53B, 내용 일치), `index.html` `<head>`에 `<meta name="google-site-verification" content="pIQBX-y7-do7_berGMtxeOwG7EhJr6iINQCM2KGdmZE" />` 추가(robots 메타 바로 아래).
+- **로컬 검증**: index·preview-v2 JSON-LD JSON 파싱 정상(@graph: VeterinaryCare·FAQPage), FAQ 21문항·카카오 링크 답변 5개, JSON-LD 안 전화번호 0건.
+- **라이브 검증(08:4x KST)**: HTTP 200, 로컬 md5 = 라이브 md5 — index `9c6dd6af7967b5d630c90f13491714e0`(165,236 bytes) · preview-v2 `2926de9d40094f8067ce6ba1182c2afb`(169,031) · llms.txt `d02dc95bec5c34ec11e84255afff2750`(22,644) · google08b8818170f4beda.html `fc0dbeb37296077dafc73ebc17ce53fc`(53). Playwright(1440·390): index·preview-v2 콘솔 에러 0·pageerror 0·4xx/5xx 0·가로 넘침 0, 라이브 DOM JSON-LD 파싱 정상(21문항), `google-site-verification` 메타 확인.
+- **남긴 것**: `index.html`·`preview-v2.html` 화면 본문의 phone-card `운영 · 참관 · 협업 문의 010-5132-7575`(2곳)와 `#contact` 앵커 '카카오톡 문의' 버튼(헤더·퀵바·증상 카드)은 이번 지시 범위 밖이라 그대로 — 카톡 채널 direct 링크로 바꿀지 확인 필요. 화면 FAQ `<details>`는 기존 7문항 그대로(JSON-LD 21문항에는 건강관리표·미용 2문항 없음). `mentor.html` FAQ는 멘토·G-시리즈용이라 그대로, `index-legacy.html`은 미링크 레거시(구 010-5132-7575·031-715-7119 유지)라 손대지 않음.
+- 스크린샷: `downloads/geo_llms_faq_live_index_pc.png` · `downloads/geo_llms_faq_live_index_m.png` · `downloads/geo_llms_faq_live_index_m.png`.
+
 ## 12/22~24 물품 구매 가능 반영 — 2026-12-18 07:2x
 
 - 계기: 사용자가 운영 정보를 추가로 확인해 줌 — **"12월 22일(화)·23일(수)은 진료 휴진이지만, 12월 22일(화)~24일(목) 동안 병원은 오픈하니 사료·약·영양제 등 물품 구매·수령은 가능"**. 25(금)~27(일) 정기휴진(건물 외부 무인 키오스크 24시간) · 28(월) 정상 진료. 직전 커밋 `941295b`는 "12/24 물품 구매 가능 여부 확인 안 됨"으로 남겼던 부분을 이번에 확정.
