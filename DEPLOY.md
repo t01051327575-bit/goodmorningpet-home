@@ -13,7 +13,7 @@
 - **로컬 검증**: index·preview-v2 JSON-LD JSON 파싱 정상(@graph: VeterinaryCare·FAQPage), FAQ 21문항·카카오 링크 답변 5개, JSON-LD 안 전화번호 0건.
 - **라이브 검증(08:4x KST)**: HTTP 200, 로컬 md5 = 라이브 md5 — index `9c6dd6af7967b5d630c90f13491714e0`(165,236 bytes) · preview-v2 `2926de9d40094f8067ce6ba1182c2afb`(169,031) · llms.txt `d02dc95bec5c34ec11e84255afff2750`(22,644) · google08b8818170f4beda.html `fc0dbeb37296077dafc73ebc17ce53fc`(53). Playwright(1440·390): index·preview-v2 콘솔 에러 0·pageerror 0·4xx/5xx 0·가로 넘침 0, 라이브 DOM JSON-LD 파싱 정상(21문항), `google-site-verification` 메타 확인.
 - **남긴 것**: `index.html`·`preview-v2.html` 화면 본문의 phone-card `운영 · 참관 · 협업 문의 010-5132-7575`(2곳)와 `#contact` 앵커 '카카오톡 문의' 버튼(헤더·퀵바·증상 카드)은 이번 지시 범위 밖이라 그대로 — 카톡 채널 direct 링크로 바꿀지 확인 필요. 화면 FAQ `<details>`는 기존 7문항 그대로(JSON-LD 21문항에는 건강관리표·미용 2문항 없음). `mentor.html` FAQ는 멘토·G-시리즈용이라 그대로, `index-legacy.html`은 미링크 레거시(구 010-5132-7575·031-715-7119 유지)라 손대지 않음.
-- 스크린샷: `downloads/geo_llms_faq_live_index_pc.png` · `downloads/geo_llms_faq_live_index_m.png` · `downloads/geo_llms_faq_live_index_m.png`.
+- 스크린샷: `downloads/geo_llms_faq_live_index_pc.png`(1440) · `downloads/geo_llms_faq_live_index_m.png`(390).
 
 ## 12/22~24 물품 구매 가능 반영 — 2026-12-18 07:2x
 
