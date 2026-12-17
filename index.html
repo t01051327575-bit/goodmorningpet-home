@@ -269,6 +269,10 @@ ul,ol{list-style:none}
 .nt-ico{font-size:13px;line-height:1}
 .nt-sep{width:1px;height:12px;background:rgba(247,241,232,.34);flex-shrink:0}
 .nt-short{display:none}
+@media (min-width:641px) and (max-width:720px){
+  .nt-full{display:none}
+  .nt-short{display:inline}
+}
 
 /* ───────── 헤더 ───────── */
 .site-head{
@@ -1410,7 +1414,7 @@ ul,ol{list-style:none}
   <div class="notice-inner">
     <a class="nt-item is-on" href="#letter"><span class="nt-ico" aria-hidden="true">🏆</span><span class="nt-full">원장님 대상 수상 기념, 12월 내원하시는 분들께 감사 떡 증정</span><span class="nt-short">대상 수상 기념, 12월 내원 시 감사 떡 증정</span></a>
     <span class="nt-sep" aria-hidden="true"></span>
-    <a class="nt-item" href="#care"><span class="nt-ico" aria-hidden="true">📢</span><span class="nt-full">12월 22일(화)·23일(수) 세미나 일정으로 휴진합니다</span><span class="nt-short">12월 22(화)·23(수) 세미나로 휴진</span></a>
+    <a class="nt-item" href="#care"><span class="nt-ico" aria-hidden="true">📢</span><span class="nt-full">12월 22일(화)~27일(일) 휴진 · 12월 28일(월) 정상 진료</span><span class="nt-short">12/22~27 세미나 휴진 · 12/28 정상 진료</span></a>
   </div>
 </div>
 
@@ -2171,6 +2175,7 @@ ul,ol{list-style:none}
       <div class="note-cards reveal">
         <div class="note-card">
           <p class="nc-tag">휴진 안내</p>
+          <p style="margin-bottom:6px"><strong>12월 22일(화)~27일(일)은 세미나 일정과 정기휴진으로 진료를 쉽니다. 12월 28일(월)부터 정상 진료합니다.</strong></p>
           <p>수요일 오후와 목·금·토·일·공휴일은 진료를 하지 않습니다. 금요일은 분야별 전문병원 탐방, 토요일은 국제 소동물 외과 인증 과정 이수로 자리를 비웁니다.</p>
         </div>
         <div class="note-card">
@@ -2707,16 +2712,19 @@ ul,ol{list-style:none}
   function seoulNow() {
     try {
       var parts = new Intl.DateTimeFormat("en-US", {
-        timeZone: "Asia/Seoul", hour: "numeric", minute: "numeric",
-        hour12: false, weekday: "short"
+        timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit",
+        hour: "numeric", minute: "numeric", hour12: false, weekday: "short"
       }).formatToParts(new Date());
       var map = {};
       parts.forEach(function (p) { map[p.type] = p.value; });
       var wd = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(map.weekday);
-      return { day: wd, hour: Number(map.hour) % 24, minute: Number(map.minute) };
+      return { day: wd, hour: Number(map.hour) % 24, minute: Number(map.minute),
+        ymd: map.year + "-" + map.month + "-" + map.day };
     } catch (err) {
       var d = new Date();
-      return { day: d.getDay(), hour: d.getHours(), minute: d.getMinutes() };
+      var mm = String(d.getMonth() + 1).padStart(2, "0"), dd = String(d.getDate()).padStart(2, "0");
+      return { day: d.getDay(), hour: d.getHours(), minute: d.getMinutes(),
+        ymd: d.getFullYear() + "-" + mm + "-" + dd };
     }
   }
   function hangle(n) { return (n < 12 ? "오전 " : "오후 ") + (n % 12 === 0 ? 12 : n % 12); }
@@ -2728,7 +2736,11 @@ ul,ol{list-style:none}
     var clock = "현재 " + hangle(now.hour) + ":" + min;
     var d = now.day, h = now.hour + now.minute / 60;
     var state = "closed", label = "휴진";
-    if (d >= 1 && d <= 3) {
+    /* 세미나 휴진 (2026-12-22 화 ~ 12-23 수) */
+    var seminarClosed = (now.ymd === "2026-12-22" || now.ymd === "2026-12-23");
+    if (seminarClosed) {
+      state = "closed"; label = "세미나 휴진";
+    } else if (d >= 1 && d <= 3) {
       if (h >= 9 && h < 12) { state = "open"; label = "진료·검진 중"; }
       else if (h >= 12 && h < 14) {
         state = "lunch";
