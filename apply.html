@@ -1305,7 +1305,7 @@ function bindCopy(){$('#copy').onclick=function(){var t=$('#sendtext');var sel=f
 
 /* ───────── 진료 안내 ───────── */
 function infoCard(open){return '<details class="info"'+(open?' open':'')+'><summary>📍 진료 안내 (시간 · 오시는 길)</summary><div class="infob"><img class="tt" src="'+TT+'" alt="굿모닝펫 진료 시간표: 월·화·수 오전 9~12시 진료, 월·화 오후 수술, 목 진료 없음(근무일), 금~일 더 나은 진료를 위한 시간(외과수업·타원교육·강의)">'+
- '<div class="ir"><b>진료</b><span>월 · 화 · 수 오전 9:00 ~ 12:00<br>예약제 · 오후는 수술 시간이에요<br><b style="color:var(--pink)">12월 22일(화)~27일(일) 휴진 · 12월 28일(월) 정상 진료</b></span></div>'+
+ '<div class="ir"><b>진료</b><span>월 · 화 · 수 오전 9:00 ~ 12:00<br>예약제 · 오후는 수술 시간이에요<br><b style="color:var(--pink)">12월 22일(화)~27일(일) 진료 휴진<br>22~24일은 물품 구매 가능 · 28일(월) 정상 진료</b></span></div>'+
  '<div class="ir"><b>운영 시간</b><span>🍱 점심시간 <b>오후 1:00 ~ 2:00</b><br>🕕 원무과 마감 <b>오후 6:00</b> <span style="white-space:nowrap">(월~목)</span></span></div>'+
  '<div class="ir"><b>연락</b><span>카카오톡 <b>GoodPet</b> · 전화 연결이 되지 않아요<br>통화가 필요하면 카톡에 <b style="color:var(--pink)">‘통화요청’</b>이라고 적어 주세요</span></div>'+
  '<div class="ir"><b>위치</b><span>경기도 성남시 분당구 정자일로 55, 분당두산위브 108동 110호 (금곡동)</span></div>'+
@@ -1345,7 +1345,7 @@ function MUSTREAD(){return '<div class="must"><div class="must-h"><span>필독</
  '<div class="must-r"><em>⏰</em><div><b>접수 시간</b> 오전 8:30 ~ 10:30 <small>(오전만 · 선착순)</small></div></div>'+
  '<div class="must-r"><em>⏳</em><div><b>대기 시간</b> 최소 1시간 이상 기다리실 수 있어요</div></div>'+
  '<div class="must-r"><em>🚨</em><div><b>조기 마감</b> 당일 선착순 접수예요 · 수술 · 진료 상황에 따라 일찍 마감될 수 있어요</div></div>'+
- '<div class="must-r"><em>📅</em><div><b>휴진 안내</b> 12월 22일(화)~27일(일)은 세미나 일정과 정기휴진으로 진료를 쉽니다 · 12월 28일(월)부터 정상 진료</div></div>'+
+ '<div class="must-r"><em>📅</em><div><b>휴진 안내</b> 12월 22일(화)~27일(일)은 진료를 쉽니다 · 22일(화)~24일(목)은 진료 없이 <b>사료·약·영양제 등 물품 구매·수령 가능</b>(오전 9시~오후 5시) · 12월 28일(월)부터 정상 진료</div></div>'+
  '<div class="must-r"><em>💡</em><div><b>먼저 문의</b> 헛걸음하지 않도록 오시기 전 카카오톡 <b>GoodPet</b>으로 당일 접수 가능한지 물어봐 주세요</div></div></div>'}
 function ORDER(){return '<div class="ord"><div class="ord-h">진료 순서</div>'+
  '<div class="ord-r o1"><em>🚨</em><b>1순위</b><span><strong>응급</strong> · 골든타임이 급한 위급 환자 최우선</span></div>'+

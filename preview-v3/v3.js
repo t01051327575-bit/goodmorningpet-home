@@ -25,8 +25,17 @@
   if(td){
     var now = new Date(Date.now() + (9*60 + new Date().getTimezoneOffset())*60000);
     var d = now.getDay(), h = now.getHours() + now.getMinutes()/60;
+    var ymd = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0');
     var nm = ['일','월','화','수','목','금','토'][d], msg;
-    if(d>=1 && d<=3){
+    /* 연말 — 12/22~24는 진료 없이 물품 구매·수령(목요일과 같음), 12/25~27은 정기휴진 */
+    var SHOP = { '2026-12-22':1, '2026-12-23':1, '2026-12-24':1 };
+    var OFF = { '2026-12-25':1, '2026-12-26':1, '2026-12-27':1 };
+    if(SHOP[ymd]){
+      msg = (h>=9 && h<17) ? '오늘 진료 없음 · 사료·약·영양제 등 물품 구매·수령 가능'
+                           : '오늘 진료 없음 · 물품 구매·수령은 오전 9시~오후 5시';
+    } else if(OFF[ymd]){
+      msg = '오늘 연말 정기휴진 · 외부 무인 키오스크 24시간';
+    } else if(d>=1 && d<=3){
       if(h<9) msg = '오늘('+nm+') 진료일 · 오전 9시 진료 시작';
       else if(h<12) msg = '지금 진료 중 · 오전 12시까지';
       else if(h<13) msg = '오전 진료 마감 · 오후 1~2시 점심';

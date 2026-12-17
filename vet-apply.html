@@ -238,7 +238,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
     </figure>
     <div class="facts">
       <dl>
-        <dt>참관 일시</dt><dd>화요일 10:00 ~ 16:00 / 오전 외래 진료 + 오후 수술 및 원내 시스템 투어<br><b>12월 22일(화)</b>은 세미나 휴진으로 참관이 없습니다</dd>
+        <dt>참관 일시</dt><dd>화요일 10:00 ~ 16:00 / 오전 외래 진료 + 오후 수술 및 원내 시스템 투어<br><b>12월 22일(화)~27일(일)</b>은 진료 휴진으로 참관이 없고, 12월 29일(화)부터 다시 진행합니다</dd>
         <dt>오시는 길</dt><dd>경기도 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동) · 지하철 <b>신분당선·수인분당선 미금역 7·8번 출구, 걸어서 약 10분(약 0.9km)</b></dd>
         <dt>참관 대상</dt><dd>원장님·직원(수의사·실장·원무·테크니션·보건사)과 <b>수의대생·동물보건과 학생</b> — 참관은 무료입니다</dd>
         <dt>준비물</dt><dd>원내 근무복(스크럽·실습복)과 실내화, 기록용 필기도구, 나에게 도움이 될 질문 1~2가지, <b>참관 전 숙제 4가지</b>(원장님·직원·학생 각자 한 장, 아래 참고)</dd>
@@ -489,7 +489,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
       <div class="field">
         <label for="date">참관 희망일 <span class="req">*</span></label>
         <input id="date" name="date" type="date" required min="2026-12-01">
-        <p class="hint" style="margin:6px 0 0">참관은 <b>화요일에만</b> 진행합니다. 12월 22일(화)은 세미나 휴진으로 참관이 없습니다. 다른 요일이 필요하시면 아래 ‘그 밖에 궁금한 것’에 적어 주세요.</p>
+        <p class="hint" style="margin:6px 0 0">참관은 <b>화요일에만</b> 진행합니다. 12월 22일(화)~27일(일)은 진료 휴진이라 참관이 없습니다(12월 29일(화)부터). 다른 요일이 필요하시면 아래 ‘그 밖에 궁금한 것’에 적어 주세요.</p>
         <p class="warn" id="dateWarn" hidden>선택하신 날은 화요일이 아닙니다. 화요일로 맞춰 주시면 확정이 빠릅니다.</p>
       </div>
 
@@ -710,7 +710,7 @@ footer.site b{display:block;color:var(--navy);font-size:13px}
     var d = new Date(dateInput.value + "T00:00:00");
     var closedDay = dateInput.value === "2026-12-22";
     warn.textContent = closedDay
-      ? "12월 22일(화)은 세미나 휴진으로 참관이 없습니다. 다른 화요일로 맞춰 주세요."
+      ? "12월 22일(화)은 진료 휴진으로 참관이 없습니다. 12월 29일(화)로 맞춰 주세요."
       : "선택하신 날은 화요일이 아닙니다. 화요일로 맞춰 주시면 확정이 빠릅니다.";
     warn.hidden = !closedDay && d.getDay() === 2;
   });
