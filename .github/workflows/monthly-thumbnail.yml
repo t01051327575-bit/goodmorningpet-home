@@ -1,0 +1,31 @@
+name: 매달 홈페이지 썸네일 색 바꾸기
+on:
+  schedule:
+    - cron: "7 15 * * *"   # 매일 00:07 (한국 시간) 확인, 달이 바뀐 날만 교체
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: 이번 달 썸네일로 교체
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          M=$(TZ=Asia/Seoul date +%m)
+          SRC="assets/img/og/og-$M.jpg"
+          if cmp -s "$SRC" assets/img/og.jpg; then echo "이미 $M월 색"; exit 0; fi
+          cp "$SRC" assets/img/og.jpg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/img/og.jpg
+          git commit -m "썸네일 $M월 색으로 자동 교체"
+          git push origin HEAD:main
+          git push origin HEAD:gh-pages
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
