@@ -1,5 +1,10 @@
 # 배포 기록 — goodmorningpet-home
 
+## 업체 발송용 링크 /thanks/ — 2026-12-21
+
+- 계기: 사용자 지시 "업체에 보내는 건 원장님 상 받은 것으로 썸네일 이미지 넣자".
+- `thanks/index.html`: 수상 사진 썸네일(`assets/img/og-thanks.jpg`, 생성 `tools/make_og_thanks.py`)을 보여 주고 JS로 홈페이지 첫 화면으로 이동. 매달 색 교체 대상 아님. 메인 `og.jpg`는 그대로.
+
 ## 썸네일(og.jpg) 매달 색 자동 교체 — 2026-12-21
 
 - 계기: 사용자 지시 "홈피 섬네일 색상도 매달 바꿔".
