@@ -425,6 +425,12 @@
   .visit-stats .vs-n{margin:0;font-family:var(--serif);font-weight:800;font-size:34px;line-height:1;color:var(--green);}
   .visit-stats .vs-n small{font-size:.42em;font-weight:700;margin-left:2px;color:#4A5850;}
   .visit-stats .vs-l{margin:9px 0 0;font-size:12.5px;line-height:1.55;color:var(--muted);}
+  .visit-stats .vs-l b{color:var(--green);}
+  .visit-stats.visit-stats-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .visit-stats.visit-stats-2>div{padding:20px 18px;}
+  .visit-stats.visit-stats-2 .vs-n{font-size:38px;}
+  .visit-stats.visit-stats-2 .vs-l{font-size:13px;margin-top:10px;}
+  .visit-stats.visit-stats-2 .vs-sub{display:block;font-size:12px;color:var(--muted);margin-top:2px;}
   .visit-note{margin:14px 0 0;font-size:12.5px;color:var(--muted);line-height:1.65;}
 
   .pledge{
@@ -476,6 +482,13 @@
   .sfact b{display:block;margin:0;font-family:var(--serif);font-size:24px;line-height:1.15;color:var(--green);letter-spacing:-.01em;}
   .sfact b small{font-size:.5em;font-weight:700;margin-left:1px;color:#4A5850;}
   .sfact > span{display:block;margin-top:6px;font-size:12px;line-height:1.5;color:var(--muted);}
+  .sfacts.sfacts-2{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+  .sfacts-2 .sfact{padding:24px 22px 20px;}
+  .sfacts-2 .sfact b{font-size:36px;}
+  .sfacts-2 .sfact.is-lead{border-color:var(--gold-soft);}
+  .sfacts-2 .sfact.is-lead b{font-size:40px;}
+  .sfacts-2 .sfact > span{font-size:13px;margin-top:8px;}
+  .sfacts-2 .sfact em{display:block;font-style:normal;font-size:11.5px;line-height:1.55;color:var(--muted);margin-top:2px;}
   .observe{margin-top:22px;background:var(--white);border:1px solid var(--cream-3);border-radius:var(--r);padding:22px 24px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;}
   .observe .ok{margin:0 0 6px;font-size:11.5px;letter-spacing:.12em;color:var(--gold);}
   .observe .ot{margin:0 0 5px;font-family:var(--serif);font-size:18px;line-height:1.5;font-weight:700;color:var(--green);}
@@ -576,6 +589,16 @@
     .vcard.is-feature{padding:22px 20px 18px;}
     .observe{padding:20px 18px;}
     .observe .oa{width:100%;}
+    .sfacts.sfacts-2{gap:10px;}
+    .sfacts-2 .sfact{padding:18px 16px 15px;}
+    .sfacts-2 .sfact b{font-size:28px;}
+    .sfacts-2 .sfact.is-lead b{font-size:30px;}
+    .sfacts-2 .sfact > span{font-size:12.5px;margin-top:6px;}
+    .sfacts-2 .sfact em{font-size:11px;}
+    .visit-stats.visit-stats-2{gap:10px;}
+    .visit-stats.visit-stats-2>div{padding:16px 14px;}
+    .visit-stats.visit-stats-2 .vs-n{font-size:30px;}
+    .visit-stats.visit-stats-2 .vs-l{font-size:12px;}
     .observe .oa .btn{flex:1 1 auto;}
   }
   @media (max-width:520px){
@@ -633,7 +656,7 @@
         </p>
         <ul class="hero-stats" aria-label="주요 숫자">
           <li class="hstat"><b><span data-count="23">23</span>년</b><span class="hl">2003년 개원 · 광고 없이 보호자 소개로</span></li>
-          <li class="hstat"><b>4.6~4.99<small>점</small></b><span class="hl">아이해듀 원내 실무과정 1~6기 만족도</span></li>
+          <li class="hstat"><b>4.6~4.99<small>점</small></b><span class="hl">아이해듀 원내 실무과정 만족도</span></li>
           <li class="hstat"><b><span data-count="300">300</span>명</b><span class="hl">킨텍스 동물보건사 연수교육 강연</span></li>
           <li class="hstat"><b><span data-count="26">26</span>종</b><span class="hl">동물병원 AI G-시리즈 무료</span></li>
         </ul>
@@ -936,11 +959,9 @@
         <p>강의로, 무료 자료로, 현장 참관으로 — 1인 병원이 덜 지치도록 해 온 나눔입니다.</p>
       </div>
 
-      <div class="sfacts reveal" aria-label="나눔의 숫자">
+      <div class="sfacts sfacts-2 reveal" aria-label="나눔의 숫자">
+        <div class="sfact is-lead"><b><span data-count="3000">3,000</span>명+</b><span>누적 수강·강연 참여 인원<em>아이해듀·컨퍼런스·연수교육·웨비나·특강 누적</em></span></div>
         <div class="sfact"><b>1~6기</b><span>아이해듀 「동물병원 원내 실무과정」 연자</span></div>
-        <div class="sfact"><b>4.6~4.99<small>점</small></b><span>기수별 수강 만족도 (5점 만점)</span></div>
-        <div class="sfact"><b><span data-count="300">300</span>명</b><span>킨텍스 동물보건사 연수교육 강연</span></div>
-        <div class="sfact"><b><span data-count="26">26</span>종</b><span>동물병원 AI G-시리즈 무료 공개</span></div>
       </div>
 
       <div class="grid g-2 reveal">
@@ -952,7 +973,7 @@
         <article class="card">
           <span class="tag">강의 · 발표</span>
           <h3>아이해듀부터 킨텍스까지, 해 온 방식을 그대로</h3>
-          <p>아이해듀 「동물병원 원내 실무과정」 1~6기 연자로 건강검진 설계와 보호자 응대, 인적관리를 강의했습니다. 경기북부수의컨퍼런스(킨텍스) 동물보건사 연수교육에서는 300명을 대상으로 강연했습니다.</p>
+          <p>아이해듀 「동물병원 원내 실무과정」 1~6기 연자로 건강검진 설계와 보호자 응대, 인적관리를 강의했습니다. 경기북부수의컨퍼런스(킨텍스) 동물보건사 연수교육에서는 300명을 대상으로 강연했습니다. 이렇게 해 온 강의·발표를 모두 합치면 누적 참여 인원은 3,000명이 넘습니다.</p>
         </article>
       </div>
 
@@ -966,13 +987,11 @@
           <h3>참관 다녀간 곳</h3>
           <span>나눔의 보조 지표 · 2022년 ~ 2026년 12월</span>
         </div>
-        <div class="visit-stats">
-          <div><p class="vs-n"><span data-count="87">87</span><small>명</small></p><p class="vs-l">참관·실습·방문 — 국내 51명 · 중국 방문단 35명 · 해외 방문객 1명</p></div>
-          <div><p class="vs-n"><span data-count="17">17</span><small>곳</small></p><p class="vs-l">동물병원 — 경기 고양·안산·성남, 강원 원주, 전남 순천·보성, 서울 위례, 중국 등</p></div>
-          <div><p class="vs-n"><span data-count="4">4</span><small>곳</small></p><p class="vs-l">수의대 — 건국대·경북대·충남대·전남대, 학생 9명</p></div>
-          <div><p class="vs-n"><span data-count="13">13</span><small>명</small></p><p class="vs-l">원장님 — 그 밖에 수의사·실장·테크니션 등 27명</p></div>
+        <div class="visit-stats visit-stats-2">
+          <div><p class="vs-n"><span data-count="500">500</span><small>여 명</small></p><p class="vs-l"><b>참관 · 실습 · 방문</b> — 국내외 동물병원·수의사·관계자 등<span class="vs-sub">경기 고양·안산·성남, 강원 원주, 전남 순천·보성, 서울 위례, 중국 등</span></p></div>
+          <div><p class="vs-n"><span data-count="100">100</span><small>여 명</small></p><p class="vs-l"><b>학생</b> — 수의대·관련 학과 실습·방문<span class="vs-sub">건국대·경북대·충남대·전남대 등</span></p></div>
         </div>
-        <p class="visit-note">이름이 확인된 참관·실습·방문 기록을 기준으로 셉니다 (2026년 12월 25일 기준). 성함 없이 오신 동행 2명을 포함한 수입니다.</p>
+        <p class="visit-note">2026년 12월 기준 누적(참관·실습·방문 합산)</p>
       </div>
 
       <div class="observe reveal">
@@ -1112,15 +1131,16 @@
     var to = parseFloat(el.getAttribute('data-count'));
     if (isNaN(to)) return;
     var dec = parseInt(el.getAttribute('data-dec') || '0', 10);
-    if (reduce) { el.textContent = to.toFixed(dec); return; }
+    function fmt(v) { return dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-US'); }
+    if (reduce) { el.textContent = fmt(to); return; }
     var t0 = null, dur = 1000;
     function step(ts) {
       if (!t0) t0 = ts;
       var p = Math.min(1, (ts - t0) / dur);
       var e = 1 - Math.pow(1 - p, 3);
-      el.textContent = (to * e).toFixed(dec);
+      el.textContent = fmt(to * e);
       if (p < 1) window.requestAnimationFrame(step);
-      else el.textContent = to.toFixed(dec);
+      else el.textContent = fmt(to);
     }
     window.requestAnimationFrame(step);
   }
