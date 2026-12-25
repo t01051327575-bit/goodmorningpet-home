@@ -1,0 +1,2658 @@
+{
+ "meta": {
+  "title": "굿모닝펫동물병원 나눔·기부 기록",
+  "updatedAt": "2026-12-25",
+  "status": "published",
+  "note": "mentor.html 04 나눔의 사료 기부 자동 누적(2003-05 개원 이후 매월 300kg)과 한 달 한 칸 기록(monthlyLedger)을 렌더링하는 데이터. 확인된 사실만 수록하고, 추정·역산은 status(estimated/pending)로 구분.",
+  "calcRule": "months = (이번 연·월 - 2003-05) + 1 (Asia/Seoul), baseKg = months × 300, totalKg = baseKg + extraKg 합산. 매달 1일 자동 +300kg. mentor.html이 매달 자동 계산."
+ },
+ "startYear": 2003,
+ "since": "2003-05",
+ "openingNote": "2003년 5월 개원 (병원 이용가이드 '2003.05 OPEN', 인크루트 기업정보 설립일 2003-05-08)",
+ "monthly": {
+  "kg": 300,
+  "basis": "'매달 300kg씩, 22년간 보냈으니 현재까지 대략 총 8만kg' (굿모닝펫 블로그 2025-08-12)",
+  "sourceUrl": "https://blog.naver.com/goodpet7119/223958175323"
+ },
+ "totals": {
+  "approxKg": 80000,
+  "approxTons": 80,
+  "truck10t": 8,
+  "asOf": "2025-08",
+  "calcKg": 79200,
+  "calcBasis": "300kg × 12개월 × 22년",
+  "inKindReceiptWon": 14639400,
+  "inKindReceiptDate": "2022-12-30",
+  "inKindReceiptRecipient": "남양주유기견보호소"
+ },
+ "highlights": [
+  {
+   "id": "h-feed-2003",
+   "icon": "🍚",
+   "big": "2003 ~",
+   "label": "개원 이래 매달 사료 기부",
+   "text": "2003년 개원 이래 매달 300kg씩 22년간 — 누적 약 8만kg(80톤, 10톤 트럭 8대 분량).",
+   "source": "https://blog.naver.com/goodpet7119/223958175323"
+  },
+  {
+   "id": "h-feed-month",
+   "icon": "📦",
+   "big": "300kg",
+   "label": "매달 보내는 사료",
+   "text": "한 달에 300kg (2025년 8월 굿모닝펫 블로그 자체 발표).",
+   "source": "https://blog.naver.com/goodpet7119/223958175323"
+  },
+  {
+   "id": "h-doljanchi",
+   "icon": "🎂",
+   "big": "축의금 전액",
+   "label": "막내 돌잔치 축의금 → 보호소",
+   "text": "'우리집 막내 돌잔치 때도 축의금 전액을 보호소에 기부했답니다.' (2022-05-09 굿모닝펫 블로그)",
+   "source": "https://blog.naver.com/goodpet7119/222718181793"
+  },
+  {
+   "id": "h-1pct",
+   "icon": "💝",
+   "big": "수익금 1%",
+   "label": "매달 수익금 1% + 1년 2~4회 사료 발송",
+   "text": "'매달 수익금 1%를 보호소에 기부, 1년에 2~4번 보호소에 사료 발송' (2022-05-09 블로그)",
+   "source": "https://blog.naver.com/goodpet7119/222718181793"
+  },
+  {
+   "id": "h-2022-receipt",
+   "icon": "🧾",
+   "big": "14,639,400원",
+   "label": "남양주유기견보호소 현물 기부 (2022-12-30)",
+   "text": "의약품(치료) 및 사료 현물 기부금영수증 — 굿모닝펫동물병원(장봉환) → 남양주유기견보호소",
+   "source": "https://drive.google.com/file/d/1iJZMfPxDnEwvwruBHndAklH6Hgc4xboD/view"
+  },
+  {
+   "id": "h-volunteer",
+   "icon": "🐾",
+   "big": "20년+",
+   "label": "사료·의료·현장 봉사",
+   "text": "2015 화성 희망이네 · 2016 천안 · 2017 밀양 · 2024~2025 너와함개냥(포천) 의료봉사와 사료 지원.",
+   "source": "https://www.dailyvet.co.kr/news/animalwelfare/268279"
+  }
+ ],
+ "entries": [
+  {
+   "id": "e-2003-2025-monthly",
+   "date": "2003-05",
+   "dateEnd": "2025-04",
+   "type": "feed_monthly",
+   "status": "stated",
+   "title": "매달 사료 300kg 정기 기부 (22년간)",
+   "kg": 300,
+   "totalKg": 79200,
+   "amountWon": null,
+   "recipient": "유기동물 보호소 (개별 보호소 다수)",
+   "detail": "굿모닝펫은 2003년에 문을 연 이래 꾸준하게 보호소에 사료를 기부. '매달 300kg씩, 22년간 보냈으니 현재까지 대략 총 8만kg을 기부했습니다. 톤으로 치면 80톤, 적재량 10톤짜리 대형트럭 8대 분량'",
+   "source": "https://blog.naver.com/goodpet7119/223958175323",
+   "sourceLabel": "굿모닝펫 네이버 블로그 〈굿모닝펫이 전하는 나눔에 대한 소고〉(2025-08-12) 이미지 카드"
+  },
+  {
+   "id": "e-2022-annual",
+   "date": "2022-05-09",
+   "dateEnd": null,
+   "type": "feed_periodic",
+   "status": "stated",
+   "title": "매달 수익금 1% 보호소 기부 · 1년에 2~4번 보호소 사료 발송",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": null,
+   "recipient": "유기동물 보호소",
+   "detail": "'굿모닝펫은 문을 연 이래 꾸준히 정기적으로 유기동물을 후원해요. 매달 수익금 1%를 보호소에 기부. 1년에 2~4번 보호소에 사료 발송. 보호자님이 내는 진료비 중 1%는 유기동물을 위해 쓰이니?'",
+   "source": "https://blog.naver.com/goodpet7119/222718181793",
+   "sourceLabel": "굿모닝펫 네이버 블로그 〈굿모닝펫은 유기동물의 키다리아저씨〉(2022-05-09) 이미지 카드"
+  },
+  {
+   "id": "e-2022-doljanchi",
+   "date": "",
+   "dateEnd": null,
+   "type": "cash_doljanchi",
+   "status": "stated_undated",
+   "title": "막내 돌잔치 축의금 전액 보호소 기부",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": null,
+   "recipient": "유기동물 보호소",
+   "detail": "'우리집 막내 돌잔치 사진이에요. 그 때도 축의금 전액을 보호소에 기부했답니다.' — 가족 4인 돌잔치 사진. 정확한 날짜·장소·금액·수령 보호소는 카드에 적혀 있지 않음(연도 미상).",
+   "source": "https://blog.naver.com/goodpet7119/222718181793",
+   "sourceLabel": "굿모닝펫 네이버 블로그 〈굿모닝펫은 유기동물의 키다리아저씨〉(2022-05-09) 이미지 카드"
+  },
+  {
+   "id": "e-2022-1230-namyangju",
+   "date": "2022-12-30",
+   "dateEnd": null,
+   "type": "in_kind",
+   "status": "receipt",
+   "title": "남양주유기견보호소 현물 기부 — 의약품(치료) 및 사료",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": 14639400,
+   "recipient": "남양주유기견보호소 (사업자번호 507-82-65820)",
+   "detail": "기부금영수증(법인세법 시행규칙 별지 제63호의3서식): 기부자 굿모닝펫동물병원(장봉환), 2022.12.30, 현물 '의약품(치료) 및 사료', 금액 14,639,400원. 영수증 발급일 2023-01-31.",
+   "source": "https://drive.google.com/file/d/1iJZMfPxDnEwvwruBHndAklH6Hgc4xboD/view",
+   "sourceLabel": "구글 드라이브 '굿모닝펫동물병원(장봉환)기부금영수증.pdf' (2023-06-20 업로드)"
+  },
+  {
+   "id": "e-2015-0517-kara",
+   "date": "2015-05-17",
+   "dateEnd": null,
+   "type": "volunteer",
+   "status": "reported",
+   "title": "KARA 봉사대와 화성동물보호소 '희망이네' 의료봉사 (사료·구호물품 전달, 중성화 수술)",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": null,
+   "recipient": "화성시 동물보호소 '희망이네'",
+   "detail": "2015-05-17(일) 장봉환 원장·유희진 실장과 카라봉사대가 방문해 중성화 수술, 보호소 청소·수리, 구호물품·의료도구·사료 전달.",
+   "source": "https://blog.naver.com/goodpet7119/220365186107",
+   "sourceLabel": "굿모닝펫 네이버 블로그 〈카라봉사대와 함께 한 화성동물보호소 의료봉사활동 모습〉(2015-05-20), 〈두번째 이야기〉(2015-05-21), 〈카라에 희망이네 봉사활동 이야기〉(2015-07-10)"
+  },
+  {
+   "id": "e-2016-1023-cheonan",
+   "date": "2016-10-23",
+   "dateEnd": null,
+   "type": "volunteer",
+   "status": "reported",
+   "title": "버동수 천안시 동물보호소 정기 의료봉사 — 장봉환 수의사 의료소모품 지원 (85마리 중성화)",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": null,
+   "recipient": "천안시 동물보호소",
+   "detail": "버려진동물을위한수의사회 10월 정기봉사(3번째 천안 방문). 개·고양이 중성화 수술 총 85마리. 의료소모품 지원처 명단에 '장봉환수의사'.",
+   "source": "https://www.dailyvet.co.kr/news/association/66931",
+   "sourceLabel": "데일리벳 〈버동수 10월 정기 동물의료봉사 진행, 3번째 천안시 동물보호소 방문〉(2016-10-24)"
+  },
+  {
+   "id": "e-2017-1015-miryang",
+   "date": "2017-10-15",
+   "dateEnd": null,
+   "type": "volunteer",
+   "status": "reported",
+   "title": "버동수 밀양 개인보호소 의료봉사 — 나상기·장봉환 수의사 의료소모품 지원 (30마리 중성화)",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": null,
+   "recipient": "경남 밀양 개인보호소",
+   "detail": "15일(일) 봉사. 버동수 18명·경북대 '프시케' 5명·동물자유연대 부산지부 참여. 나상기·장봉환 수의사가 의료소모품을 지원. 수컷 30마리 중성화 수술.",
+   "source": "https://www.dailyvet.co.kr/news/college/84984",
+   "sourceLabel": "데일리벳 〈버동수, 경남 밀양 개인보호소에서 동물의료 봉사 진행〉(2017-10-17)"
+  },
+  {
+   "id": "e-2024-0823-neowaham",
+   "date": "2024-08-23",
+   "dateEnd": null,
+   "type": "volunteer",
+   "status": "reported",
+   "title": "너와함개냥(포천) 의료봉사 — 장봉환·유희진 외 5명, 혈액검사·진료",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": null,
+   "recipient": "자립형 유기견입양카페 '너와함개냥' (포천, 대표 김영희)",
+   "detail": "병원 복귀 전 첫 진료로 선택한 의료봉사. '3년 전부터 사료 등을 지원하며 관계를 맺어왔다'. 장봉환 원장·유희진 실장·보정·검사·미용 담당 직원 5명 참여, 혈액검사 장비 동원.",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/221602",
+   "sourceLabel": "데일리벳 〈투병 생활 후 복귀한 동물병원 원장이 봉사활동부터 한 이유는?〉(2024-08-28)"
+  },
+  {
+   "id": "e-2025-0218-feed",
+   "date": "2025-02-18",
+   "dateEnd": null,
+   "type": "feed_shipment",
+   "status": "photo",
+   "title": "사료·물품 기부 발송 (트럭 상차 사진)",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": null,
+   "recipient": "보호소 (수령처 글자 판독 불가)",
+   "detail": "'굿모닝펫이 전하는 나눔에 대한 소고' 카드의 사료·물품기부 사진(2025년 2월 18일) — 사료 박스 상차 트럭. 라벨의 수령처·수량은 이미지에서 읽히지 않음.",
+   "source": "https://blog.naver.com/goodpet7119/223958175323",
+   "sourceLabel": "굿모닝펫 네이버 블로그 (2025-08-12) 이미지 카드 2"
+  },
+  {
+   "id": "e-2025-0430-supplies",
+   "date": "2025-04-30",
+   "dateEnd": null,
+   "type": "supplies",
+   "status": "photo",
+   "title": "보호소 물품 지원 (사료·용품 박스, 라벨 2025.4.30)",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": null,
+   "recipient": "보호소 (라벨에 '보호소 물품지원' 표기)",
+   "detail": "'2025년 4월 30일' 라벨이 붙은 박스 사진. 핸드메이드 라벨이라 수령처 상세는 판독 불가.",
+   "source": "https://blog.naver.com/goodpet7119/223958175323",
+   "sourceLabel": "굿모닝펫 네이버 블로그 (2025-08-12) 이미지 카드 2"
+  },
+  {
+   "id": "e-2025-1221-neowaham",
+   "date": "2025-12-21",
+   "dateEnd": null,
+   "type": "volunteer",
+   "status": "reported",
+   "title": "너와함개냥 의료봉사 — 유기동물 43마리 혈액·항체·심장사상충 검사 + 사료·용품 기부",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": null,
+   "recipient": "자립형 유기견입양카페 '너와함개냥' (포천)",
+   "detail": "2025-12-21(일). '굿모닝펫 어벤져스' 스태프·수의대 실습생·가수 김상혁, 배우 한정수·이지훈·차세훈·이호석·나우진 등 참여. 43마리(뉴스1 제목은 46마리) 진료, 미용·돌봄 봉사, 사료·반려용품 기부. '6년 전부터 사료 지원, 작년부터 정기 의료지원'(2025-12 데일리벳 기준).",
+   "source": "https://www.dailyvet.co.kr/news/animalwelfare/268279",
+   "sourceLabel": "데일리벳 (2025-12-27) · 뉴스1 (2026-01-06) · 굿모닝펫 블로그 (2026-01-09)"
+  },
+  {
+   "id": "e-2026-0106-news",
+   "date": "2026-01-06",
+   "dateEnd": null,
+   "type": "press",
+   "status": "reported",
+   "title": "뉴스1 — 김상혁·한정수 등 연예인 동참…굿모닝펫동물병원 수의료 봉사",
+   "kg": null,
+   "totalKg": null,
+   "amountWon": null,
+   "recipient": "—",
+   "detail": "'개원 이래 20년 넘게 사료 지원과 의료 지원 등 다양한 유기동물 봉사활동' — 너와함개냥과 약 6년 전부터 인연, 사료 지원 지속. 이번 활동이 세 번째 공식 의료봉사.",
+   "source": "https://www.news1.kr/industry/general-industry/6029916",
+   "sourceLabel": "뉴스1 (2026-01-06)"
+  }
+ ],
+ "monthlyLedger": [
+  {
+   "month": "2003-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2003-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2003-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2003-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2003-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2003-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2003-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2003-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2004-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2005-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2006-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2007-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2008-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2009-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2010-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2011-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2012-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2013-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2014-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2015-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2016-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2017-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2018-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2019-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2020-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2021-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2022-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2023-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-05",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-06",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-07",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-08",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-09",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-10",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-11",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2024-12",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2025-01",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2025-02",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2025-03",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2025-04",
+   "kg": 300,
+   "status": "estimated",
+   "basis": "블로그 '매달 300kg씩 22년간' 발표에서 역산 — 개별 증빙 없음"
+  },
+  {
+   "month": "2025-05",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2025-06",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2025-07",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2025-08",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2025-09",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2025-10",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2025-11",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2025-12",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-01",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-02",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-03",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-04",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-05",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-06",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-07",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-08",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-09",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-10",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-11",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  },
+  {
+   "month": "2026-12",
+   "kg": null,
+   "status": "pending",
+   "basis": "매월 실제 발송 확인 후 입력 (사진·영수증·기부금영수증)"
+  }
+ ],
+ "monthlyLedgerSummary": {
+  "estimatedMonths": 264,
+  "estimatedKg": 79200,
+  "pendingMonths": 20,
+  "note": "2003-05~2025-04는 블로그의 '매달 300kg·22년' 발표 역산(개별 증빙 없음). 2025-05 이후는 매월 실제 발송 확인 시 채우는 칸."
+ },
+ "volunteer": [
+  {
+   "date": "2015-05-17",
+   "place": "화성시 동물보호소 '희망이네'",
+   "who": "장봉환 원장·유희진 실장 + 카라봉사대",
+   "what": "중성화 수술, 청소·수리, 구호물품·사료·의료도구 전달",
+   "source": "https://blog.naver.com/goodpet7119/220365186107"
+  },
+  {
+   "date": "2016-10-23",
+   "place": "천안시 동물보호소",
+   "who": "버동수 + 장봉환 수의사(의료소모품 지원)",
+   "what": "개·고양이 중성화 85마리",
+   "source": "https://www.dailyvet.co.kr/news/association/66931"
+  },
+  {
+   "date": "2017-10-15",
+   "place": "경남 밀양 개인보호소",
+   "who": "버동수 + 나상기·장봉환 수의사(의료소모품 지원)",
+   "what": "수컷 30마리 중성화",
+   "source": "https://www.dailyvet.co.kr/news/college/84984"
+  },
+  {
+   "date": "2024-08-23",
+   "place": "포천 자립형 유기견입양카페 '너와함개냥'",
+   "who": "장봉환 원장·유희진 실장·직원 등 5명",
+   "what": "혈액검사·심장사상충·관절·안과·피부 진료",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/221602"
+  },
+  {
+   "date": "2025-12-21",
+   "place": "포천 '너와함개냥'",
+   "who": "굿모닝펫 어벤져스 + 수의대 실습생 + 연예인 지원군",
+   "what": "43마리 진료, 미용·돌봄 봉사, 사료·용품 기부",
+   "source": "https://www.dailyvet.co.kr/news/animalwelfare/268279"
+  }
+ ],
+ "reviews": [
+  {
+   "id": "r-1gi-1",
+   "round": "아이해듀 동물병원 원내 실무과정 1기 (2023-10-11·18)",
+   "date": "2023-10-26",
+   "who": "수강생 설문 (비식별)",
+   "quote": "아무나 쉽게 공유하지 않는 꿀팁을 주셔서 좋았고, 특히 숙제를 내주고 피드백과 공통 질문에 대한 답을 강의 때 주셔서 감사해요.",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/195308"
+  },
+  {
+   "id": "r-1gi-2",
+   "round": "아이해듀 동물병원 원내 실무과정 1기",
+   "date": "2023-10-26",
+   "who": "수강생 설문 (비식별)",
+   "quote": "재고 관리, 노하우를 알려주시려는 실장님의 열정 최고!",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/195308"
+  },
+  {
+   "id": "r-1gi-3",
+   "round": "아이해듀 동물병원 원내 실무과정 1기",
+   "date": "2023-10-26",
+   "who": "수강생 설문 (비식별)",
+   "quote": "바로 실전 적용이 가능해서 좋았습니다.",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/195308"
+  },
+  {
+   "id": "r-1gi-4",
+   "round": "아이해듀 동물병원 원내 실무과정 1기",
+   "date": "2023-10-26",
+   "who": "수강생 설문 (비식별)",
+   "quote": "2번의 과정으로는 시간이 부족했어요. 횟수를 늘려 더 자세히 수업해주셔도 너무 좋을 것 같습니다.",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/195308"
+  },
+  {
+   "id": "r-2gi-1",
+   "round": "아이해듀 동물병원 원내 실무과정 2기 (2024-11-24)",
+   "date": "2024-12-18",
+   "who": "수강생 (비식별)",
+   "quote": "디테일한 수업 내용과 예시 영상 등으로 이해도가 높아질 수 있던 강의였다",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/231908"
+  },
+  {
+   "id": "r-2gi-2",
+   "round": "아이해듀 동물병원 원내 실무과정 2기",
+   "date": "2024-12-18",
+   "who": "수강생 (비식별)",
+   "quote": "처음부터 끝까지 고밀도의 강의였다",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/231908"
+  },
+  {
+   "id": "r-2gi-3",
+   "round": "아이해듀 동물병원 원내 실무과정 2기",
+   "date": "2024-12-18",
+   "who": "수강생 (비식별)",
+   "quote": "핵심만 짚고 넘어가는 강의가 좋았다",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/231908"
+  },
+  {
+   "id": "r-2gi-kim",
+   "round": "2기 수강 + 굿모닝펫 투어 참관 (2024-12-11)",
+   "date": "2024-12-18",
+   "who": "김원홍 원장 (원주 문막동물병원)",
+   "quote": "강의를 들었을 때는 어떻게 하면 우리 병원에 접목할 수 있을까 하는 고민이 있었는데, 실제로 방문해서 교육을 받아보니 고민이 말끔히 해결됐다 … 진심으로 설명해 주는 장봉환 원장과 유희진 실장, 그리고 굿모닝펫 스태프를 통해 한 단계 더 성장할 수 있는 토대를 쌓은 것 같아 너무 고마웠다",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/231908"
+  },
+  {
+   "id": "r-score-1",
+   "round": "1기 만족도",
+   "date": "2023-10-26",
+   "who": "설문 점수",
+   "quote": "전체 평가·강의·강사·운영 척도 5점 만점 중 4.77점",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/195308"
+  },
+  {
+   "id": "r-score-2",
+   "round": "2기 만족도",
+   "date": "2025-03-20",
+   "who": "설문 점수",
+   "quote": "제2기 종합 만족도 4.99점(5점 만점)",
+   "source": "https://www.dailyvet.co.kr/news/practice/companion-animal/240413"
+  },
+  {
+   "id": "r-score-3",
+   "round": "3기 만족도",
+   "date": "2025-07-11",
+   "who": "설문 점수",
+   "quote": "제3기 종합 만족도 4.6점(5점 만점)",
+   "source": "https://www.dailyvet.co.kr/news/academy/251519"
+  },
+  {
+   "id": "r-china",
+   "round": "중국 루이첸 그룹 35명 참관 (2026-09)",
+   "date": "2026-09-03",
+   "who": "참관단",
+   "quote": "“배울 점이 정말 많다” — 참관단, 투명 진료와 보호자 배려 서비스 호평",
+   "source": "https://www.news1.kr/industry/general-industry/6277423"
+  }
+ ],
+ "articles": [
+  {
+   "date": "2026-11-26",
+   "outlet": "뉴스1",
+   "kind": "award",
+   "title": "동물과의 공존 실천…교육·미디어·봉사 주역 '뉴스1 대표이사상' — [2026반려동물대상] 굿모닝펫동물병원·소프트크림·이규원 수상",
+   "url": "https://www.news1.kr/bio/welfare-medical/6367453",
+   "summary": "2026 대한민국 반려동물 문화대상 교육 부문 대상(뉴스1 대표이사상). '2003년 개원 이후 20년 넘게 수익금 일부를 유기동물 보호에 기부', '유기동물 보호시설에 사료를 지원하고 보호동물의 건강검진과 진료를 돕는 등 의료봉사' 언급.",
+   "verified": "web_fetch 본문 확인"
+  },
+  {
+   "date": "2026-11-26",
+   "outlet": "뉴스1",
+   "kind": "photo",
+   "title": "[포토] 2026 대한민국 반려동물 문화대상 시상식",
+   "url": "https://www.news1.kr/photos/8235269",
+   "summary": "2026 대한민국 반려동물 문화대상 시상식 포토.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2026-11-26",
+   "outlet": "스포탈코리아",
+   "kind": "award",
+   "title": "동물과의 공존 실천…교육·미디어·봉사 주역 '뉴스1 대표이사상'",
+   "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553735136",
+   "summary": "뉴스1 기사 재게재 (동일 내용).",
+   "verified": "web_search"
+  },
+  {
+   "date": "2026-10-10",
+   "outlet": "뉴스1",
+   "kind": "media",
+   "title": "비둘기 구조한 딸, 돌봐준 수의사 아빠…대를 이은 동물 사랑",
+   "url": "https://n.news.naver.com/article/421/0009219558?sid=102",
+   "summary": "다친 새끼 비둘기를 구조한 대학생 딸과 이를 함께 돌본 수의사 아버지 장봉환 원장의 이야기.",
+   "verified": "curl 200 제목·요약 확인"
+  },
+  {
+   "date": "2026-09-03",
+   "outlet": "뉴스1",
+   "kind": "visit",
+   "title": "\"배울 점이 정말 많다\"…中 수의사들이 놀란 한국 동물병원",
+   "url": "https://www.news1.kr/industry/general-industry/6277423",
+   "summary": "중국 루이첸 동물병원 그룹 소속 수의사·관계자 35명이 굿모닝펫동물병원 방문. 투명 진료와 보호자 배려 서비스 호평.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2026-09-01",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "부산에서 공유된 동물병원 경영 노하우 '병원은 원장의 그릇만큼 커진다'",
+   "url": "https://www.dailyvet.co.kr/news/academy/295156",
+   "summary": "2026 부산수의컨퍼런스 '동물병원 경영1' 세션 — 굿모닝펫 사례 공유.",
+   "verified": "web_fetch 제목 확인"
+  },
+  {
+   "date": "2026-08-19",
+   "outlet": "KBS",
+   "kind": "media",
+   "title": "“댕냥이 아프면 어쩌나”…반려동물 치료비, 2년 새 2배 ‘껑충’ [이슈픽]",
+   "url": "https://n.news.naver.com/article/056/0012240416?sid=101",
+   "summary": "반려동물 치료비 상승 보도. 장봉환 원장 인터뷰(‘해 볼만한 아침 M&W’ 2023년 1월) 인용.",
+   "verified": "curl 200 제목 확인"
+  },
+  {
+   "date": "2026-08-05",
+   "outlet": "MBN",
+   "kind": "media",
+   "title": "사람보다 더위에 취약한 반려견…폭염에 산책도 '뚝'",
+   "url": "https://n.news.naver.com/article/057/0001962067?sid=102",
+   "summary": "폭염·반려견 산책 보도 — 장봉환 수의사 인터뷰.",
+   "verified": "curl 200 제목 확인"
+  },
+  {
+   "date": "2026-06-29",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "대형 병원과 소형 병원의 경영 차이는? 제2회 수의학도를 위한 경영학 세미나 성료",
+   "url": "https://www.dailyvet.co.kr/news/academy/288344",
+   "summary": "건국대 수의대 학생회 대상 경영학 세미나(약 250명). 굿모닝펫 장봉환·유희진 연자.",
+   "verified": "web_fetch 제목 확인"
+  },
+  {
+   "date": "2026-01-06",
+   "outlet": "뉴스1",
+   "kind": "volunteer",
+   "title": "김상혁·한정수 등 연예인 동참…굿모닝펫동물병원 수의료 봉사",
+   "url": "https://www.news1.kr/industry/general-industry/6029916",
+   "summary": "입양카페 '너와함개냥'에서 유기견 43마리(제목 46마리) 진료, 미용·돌봄 봉사, 사료·반려용품 기부.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2025-12-27",
+   "outlet": "데일리벳",
+   "kind": "volunteer",
+   "title": "굿모닝펫동물병원, 유기견입양카페 '너와함개냥'에서 의료봉사 펼쳐",
+   "url": "https://www.dailyvet.co.kr/news/animalwelfare/268279",
+   "summary": "2025-12-21 포천 너와함개냥 방문. 43마리 혈액·항체·심장사상충 검사, 사료 및 용품 기부. '개원 이래 20년 넘게 사료지원·의료지원'.",
+   "verified": "web_fetch 본문 확인"
+  },
+  {
+   "date": "2025-11-28",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "아이해듀 '동물병원 CS교육' 및 '심장초음파 실습과정' 12월 개최",
+   "url": "https://www.dailyvet.co.kr/news/academy/265194",
+   "summary": "굿모닝펫 태그에 등장하는 아이해듀 과정 기사(제11기 CS교육·심장초음파).",
+   "verified": "web_fetch 제목 확인"
+  },
+  {
+   "date": "2025-10-27",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "아이해듀, '동물병원 원내 실무과정' 및 '복부초음파 실습과정' 모집",
+   "url": "https://www.dailyvet.co.kr/news/academy/261069",
+   "summary": "제5기 동물병원 원내 실무과정(2025-11-09) 모집 — 유희진 연자.",
+   "verified": "web_fetch 제목 확인"
+  },
+  {
+   "date": "2025-08-28",
+   "outlet": "뉴스1",
+   "kind": "interview",
+   "title": "\"예방이 곧 치료\"…굿모닝펫동물병원, 1년치 검진 예약 꽉 찬 비결",
+   "url": "https://www.news1.kr/bio/general/5892253",
+   "summary": "장봉환 원장·유희진 실장 인터뷰 — 뚜아검진, 예방 중심 진료, 무지개 클래스, 강의·멘토링.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2025-07-11",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "매출 절반을 건강검진으로 올리는 동물병원 경영 노하우, 27일에 공개된다",
+   "url": "https://www.dailyvet.co.kr/news/academy/251519",
+   "summary": "제4기 동물병원 원내 실무과정(2025-07-27) 안내. 3기 종합 만족도 4.6점 언급.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2025-03-20",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "매출 절반을 건강검진으로..굿모닝펫동물병원 노하우, 아이해듀에서 공개",
+   "url": "https://www.dailyvet.co.kr/news/practice/companion-animal/240413",
+   "summary": "제3기 동물병원 원내 실무과정(2025-03-30) 안내. 2기 종합 만족도 4.99점 언급.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2024-12-18",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "1인 동물병원 성공모델 '굿모닝펫' 무료 1:1 맞춤 투어프로그램 모집",
+   "url": "https://www.dailyvet.co.kr/news/practice/companion-animal/231908",
+   "summary": "제2기 원내 실무과정 성료(2024-11-24)와 2025 무료 투어 프로그램 모집. 수강생 후기·김원홍 원장 소감 수록.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2024-12-16",
+   "outlet": "데일리벳",
+   "kind": "donation",
+   "title": "5년 만에 다시 열린 재경 경북대 수의대 임상동문회 송년의 밤",
+   "url": "https://www.dailyvet.co.kr/news/college/231738",
+   "summary": "경북대 수의대 동문발전기금 200만원 전달(굿모닝펫).",
+   "verified": "web_fetch 제목 확인"
+  },
+  {
+   "date": "2024-08-28",
+   "outlet": "데일리벳",
+   "kind": "volunteer",
+   "title": "투병 생활 후 복귀한 동물병원 원장이 봉사활동부터 한 이유는?",
+   "url": "https://www.dailyvet.co.kr/news/practice/companion-animal/221602",
+   "summary": "장봉환 원장 복귀 전 2024-08-23 너와함개냥 의료봉사. '3년 전부터 사료 등을 지원'.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2024-01-08",
+   "outlet": "DEN(덴)",
+   "kind": "interview",
+   "title": "진정성과 섬세함으로 환자와 무한 신뢰를 쌓다, 장봉환 수의사 & 유희진 실장 부부",
+   "url": "https://www.theden.co.kr/news/articleView.html?idxno=2089",
+   "summary": "부부 인터뷰 — '유기 동물을 위해 사료를 지원하는 등 다양한 나눔을 실천'. 주차·예약제·무지개 클래스.",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2023-10-26",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "1인 동물병원 성공모델 '굿모닝펫', 12월 무료 투어 프로그램 개설",
+   "url": "https://www.dailyvet.co.kr/news/practice/companion-animal/195308",
+   "summary": "제1기 원내 실무과정 성료(설문 4.77점)와 12월 무료 투어 정식 운영 발표. 수강생 설문 후기 4건 수록.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2023-09-25",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "“중성화 수술은 다 하는데 건강검진은 왜 안하죠?”",
+   "url": "https://www.dailyvet.co.kr/news/practice/companion-animal/193456",
+   "summary": "2023 서울수의컨퍼런스 그린벳 초청 런치세미나 — 장봉환 원장·유희진 경영부원장 연자.",
+   "verified": "web_fetch 태그 목록 제목 확인"
+  },
+  {
+   "date": "2023-09-18",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "굿모닝펫동물병원의 경영 노하우, 서울수의컨퍼런스에서 공개",
+   "url": "https://www.dailyvet.co.kr/news/academy/192838",
+   "summary": "제20회 서울수의임상컨퍼런스 런치세미나 예고.",
+   "verified": "web_fetch 태그 목록 제목 확인"
+  },
+  {
+   "date": "2023-09-11",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "보호자 응대 어떻게 할까? 제1기 동물병원 원내 실무과정, 10월 개최",
+   "url": "https://www.dailyvet.co.kr/news/academy/192500",
+   "summary": "아이해듀 제1기 동물병원 원내 실무과정(10/11, 10/18) 안내.",
+   "verified": "web_fetch 태그 목록 제목 확인"
+  },
+  {
+   "date": "2023-08-11",
+   "outlet": "데일리벳",
+   "kind": "interview",
+   "title": "[인터뷰] 월 매출 1.2억 1인 동물병원 굿모닝펫 “노하우 알리는 이유는요”",
+   "url": "https://www.dailyvet.co.kr/interview/190569",
+   "summary": "장봉환 원장·유희진 실장 부부 인터뷰. '번 것에서 장비나 기구에 투자도 많이 하고 보호소에 기부도 많이 하고 있습니다'. 2003년 개원.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2023-06-01",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "스트레스받지 않고 내가 꿈꾸는 1인 동물병원 만드는 방법은?",
+   "url": "https://www.dailyvet.co.kr/news/college/186810",
+   "summary": "충북대 수의대 vv:ave 학생회 초청 세미나(2023-05-26).",
+   "verified": "web_fetch 태그 목록 제목 확인"
+  },
+  {
+   "date": "2023-05-24",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "굿모닝펫동물병원 경영 노하우, 이번 주 금요일에 만나보세요",
+   "url": "https://www.dailyvet.co.kr/news/college/186315",
+   "summary": "1인 동물병원 경영 노하우 오프라인 강의 안내.",
+   "verified": "web_fetch 태그 목록 제목 확인"
+  },
+  {
+   "date": "2023-05-31",
+   "outlet": "YouTube (AI수의영상 진단보조 X Caliber)",
+   "kind": "video",
+   "title": "굿모닝펫 동물병원 장봉환 원장님의 X Caliber 사용 인터뷰 (1분 49초)",
+   "url": "https://youtu.be/XoQ8SceOVuM",
+   "summary": "AI 영상진단 보조(엑스칼리버) 8개월 사용 후기 — 심장 크기 수치화로 보호자 소통, 대퇴골두 괴사증 조기 진단 사례.",
+   "verified": "curl 303→youtube 200"
+  },
+  {
+   "date": "2022-12-01",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "주 4.5일 근무로도 매출을 상승시킨 1인 동물병원 노하우는?",
+   "url": "https://www.dailyvet.co.kr/news/practice/companion-animal/176385",
+   "summary": "베터빌 라이브 — 굿모닝펫 근무일 단축 실전 노하우 공개.",
+   "verified": "web_fetch 제목 확인"
+  },
+  {
+   "date": "2022-06-01",
+   "outlet": "데일리벳",
+   "kind": "lecture",
+   "title": "“1인 원장 동물병원, 확실한 색깔 갖춰야”",
+   "url": "https://www.dailyvet.co.kr/news/college/166853",
+   "summary": "임상수의학회 춘계대회 진로세미나 — 장봉환 원장 특강.",
+   "verified": "web_fetch 제목 확인"
+  },
+  {
+   "date": "2021-08-05",
+   "outlet": "비마이펫",
+   "kind": "media",
+   "title": "‘위들아카데미’ 역대 최고 시청자 수 기록",
+   "url": "https://bemypet.kr/content/post/611370",
+   "summary": "한국동물병원협회 위들아카데미 제7회(2021-07-28) 장봉환 원장 라이브 — 시청 979명(역대 최고), 도움 98.9%, 추천 97.9%.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2021-07-20",
+   "outlet": "비마이펫",
+   "kind": "media",
+   "title": "제7회 '한국동물병원협회와 함께하는 위들아카데미', 7월 28일 '반려견과 반려묘 기초상식' 유튜브 라이브 방송",
+   "url": "https://bemypet.kr/content/post/606988",
+   "summary": "위들아카데미 제7회 예고 — 장봉환 원장 강의.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2021-07-20",
+   "outlet": "비마이펫",
+   "kind": "media",
+   "title": "반려동물 건강 지켜줄 표준 가이드라인 알아보려면?",
+   "url": "https://bemypet.kr/content/post/607125",
+   "summary": "위들아카데미 제7회 관련 소개 — 장봉환 원장.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2017-10-17",
+   "outlet": "데일리벳",
+   "kind": "volunteer",
+   "title": "버동수, 경남 밀양 개인보호소에서 동물의료 봉사 진행",
+   "url": "https://www.dailyvet.co.kr/news/college/84984",
+   "summary": "나상기·장봉환 수의사 의료소모품 지원, 밀양 개인보호소 수컷 30마리 중성화.",
+   "verified": "web_fetch 본문 확인"
+  },
+  {
+   "date": "2016-10-24",
+   "outlet": "데일리벳",
+   "kind": "volunteer",
+   "title": "버동수 10월 정기 동물의료봉사 진행, 3번째 천안시 동물보호소 방문",
+   "url": "https://www.dailyvet.co.kr/news/association/66931",
+   "summary": "천안시 동물보호소 85마리 중성화 수술. 의료소모품 지원처에 '장봉환수의사'.",
+   "verified": "web_fetch 본문 확인"
+  },
+  {
+   "date": "2010-07-08",
+   "outlet": "동물사랑실천협회(catcare)",
+   "kind": "community",
+   "title": "둘리님께서 운영위원으로 활동하게 되었습니다",
+   "url": "https://www.catcare.or.kr/townnot/57423",
+   "summary": "지역 동물보호·TNR 소모임 운영위원으로 수원 효원동물병원·분당 굿모닝펫동물병원 등 3곳 담당자 언급.",
+   "verified": "web_search"
+  },
+  {
+   "date": "2026-12-22",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 하얀 각질·가려움증...겨울철 강아지 피부건조증 주의보",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=102999",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-12-15",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 소변 나가는 길이 막혔다! 고양이 요관폐색과 SUB 수술",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=102855",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-12-08",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 평소답지 않은 고양이의 배뇨실수…단순한 문제행동일까?",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=102681",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-12-01",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 발 핥고 깨무는 강아지…지간염 유발하는 원인들",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=102518",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-11-24",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 강아지의 계속되는 기침...감기인 줄 알았는데 만성기관지염?",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=102384",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-11-17",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 반려동물 비만, 단순히 살 찐 문제가 아닙니다",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=102248",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-11-10",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 강아지 먹이 급여...무심코 하는 실수는 없을까?",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=102069",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-11-03",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 고양이 턱에 생긴 검은 점, 단순한 때 아닐 수 있습니다",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=101973",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-10-27",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 잘 먹는데도 살 빠지는 반려동물, 이유가 뭘까?",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=101861",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-10-20",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 강아지 지방종, 말랑한 혹이라고 안심해선 안 돼요!",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=101761",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-10-13",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 놓치기 쉬운 작은 변화, 노령동물 건강 이상신호",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=101599",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-10-06",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 고양이 담관염, 췌장과 장까지 함께 살펴야 하는 이유는",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=101443",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-09-29",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 평소에 좋았던 간식도 외면한다? 고양이 식욕부진",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=101351",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-09-22",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 강아지가 갑자기 ‘꺽꺽’거린다면? 역재채기 알아보기",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=101319",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-09-15",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 실 하나도 가볍게 보면 안 돼요! 고양이 선형이물 섭취",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=101149",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-09-08",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 〈반려동물 관절질환 특집〉⑩ 나이를 가리지 않는다! 강아지 면역매개성다발성관절염",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=101045",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-09-01",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 〈반려동물 관절질환 특집〉⑨ 노령견 관절염, 어떻게 관리하느냐에 따라 삶의 질이 달라집니다",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=100917",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-08-25",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 〈반려동물 관절질환 특집〉⑧ 노령견에 흔한 관절염, 완치 아닌 관리가 목적",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=100800",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-08-18",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 〈반려동물 관절질환 특집〉⑦ 강아지 골절 수술 여부, 환자 상태 따라 결정됩니다",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=100650",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  },
+  {
+   "date": "2026-08-11",
+   "outlet": "헬스경향",
+   "kind": "column",
+   "title": "[반려동물 건강이야기] 〈반려동물 관절질환 특집〉⑥ 강아지가 토끼처럼 뛴다면? 대형견 파행 유발하는 고관절이형성증",
+   "url": "https://www.k-health.com/news/articleView.html?idxno=100574",
+   "summary": "장봉환 원장 [반려동물 건강이야기] 연재 칼럼",
+   "verified": "curl 200"
+  }
+ ],
+ "sources": [
+  {
+   "type": "blog",
+   "label": "굿모닝펫 네이버 블로그 〈굿모닝펫이 전하는 나눔에 대한 소고〉(2025-08-12)",
+   "url": "https://blog.naver.com/goodpet7119/223958175323"
+  },
+  {
+   "type": "blog",
+   "label": "굿모닝펫 네이버 블로그 〈굿모닝펫은 유기동물의 키다리아저씨〉(2022-05-09)",
+   "url": "https://blog.naver.com/goodpet7119/222718181793"
+  },
+  {
+   "type": "blog",
+   "label": "굿모닝펫 네이버 블로그 〈'너와함개냥'에 굿모닝펫 어벤져스 출동!〉(2026-01-09)",
+   "url": "https://blog.naver.com/goodpet7119/224136317007"
+  },
+  {
+   "type": "blog",
+   "label": "굿모닝펫 네이버 블로그 〈카라봉사대와 함께 한 화성동물보호소 의료봉사활동 모습〉(2015-05-20)",
+   "url": "https://blog.naver.com/goodpet7119/220365186107"
+  },
+  {
+   "type": "drive",
+   "label": "굿모닝펫동물병원(장봉환)기부금영수증.pdf (2023-06-20)",
+   "url": "https://drive.google.com/file/d/1iJZMfPxDnEwvwruBHndAklH6Hgc4xboD/view"
+  },
+  {
+   "type": "drive",
+   "label": "드라이브 폴더 '의료봉사' (사진 47장, 2011-01-04 ~ 2015-05-20)",
+   "url": "https://drive.google.com/drive/folders/1YkNa4MeYCTlt_TkwZR3k5BUftzaMXjAe"
+  },
+  {
+   "type": "web",
+   "label": "굿모닝펫동물병원 이용가이드 (Petmate)",
+   "url": "http://good.pet-mate.net/1st/"
+  },
+  {
+   "type": "web",
+   "label": "펫메이트 블로그 (petmate-mini) — 굿모닝펫 카테고리 글 다수, 기부·돌잔치 글은 없음",
+   "url": "https://blog.naver.com/petmate-mini"
+  }
+ ],
+ "extraKg": [],
+ "extraKgNote": "실제 월별 추가 기부(현물·특별 기부 등)는 여기에 {\"month\":\"YYYY-MM\",\"kg\":숫자,\"label\":\"...\",\"source\":\"...\"} 형태로 넣으면 mentor.html의 누적 kg·톤·트럭 환산에 자동 합산됩니다. month가 이번 달(Asia/Seoul) 이후면 아직 세지 않습니다.",
+ "entriesCountRule": "entries[] 중 type이 feed_monthly/feed_periodic이 아니고 kg이 숫자이며 status가 estimated/stated_undated가 아니면 누적에 합산 (같은 건이면 extraKg 대신 entries 한 곳에만 넣기)"
+}

@@ -539,6 +539,77 @@
     font-size:12px;color:#948D7C;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
   }
 
+  .hero-lead .lead-first{color:var(--green);font-weight:700;}
+
+  /* ---------- giving (donations) ---------- */
+  .gstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 14px;}
+  .gstat{background:var(--white);border:1px solid var(--cream-3);border-radius:12px;padding:18px 16px 15px;}
+  .gstat.is-lead{border-color:var(--gold-soft);}
+  .live{display:inline-flex;align-items:center;gap:6px;margin:0 0 9px;padding:3px 10px;border-radius:999px;background:#E6EFE8;color:var(--green-3);font-size:11.2px;font-weight:700;letter-spacing:.01em;line-height:1.45;}
+  .live i{flex:0 0 auto;width:7px;height:7px;border-radius:50%;background:#2C9A62;box-shadow:0 0 0 0 rgba(44,154,98,.55);animation:livepulse 2s ease-out infinite;}
+  @keyframes livepulse{0%{box-shadow:0 0 0 0 rgba(44,154,98,.5);}70%{box-shadow:0 0 0 7px rgba(44,154,98,0);}100%{box-shadow:0 0 0 0 rgba(44,154,98,0);}}
+  .gstat b{display:block;margin:0;font-family:var(--serif);font-size:clamp(20px,4.4vw,25px);line-height:1.15;color:var(--green);letter-spacing:-.01em;white-space:nowrap;}
+  .gstat b small{font-size:.5em;font-weight:700;margin-left:1px;color:#4A5850;}
+  .gstat .gl{margin:6px 0 0;font-size:12px;line-height:1.5;color:var(--muted);}
+  .gstat .gl strong{color:var(--green);font-weight:700;}
+  .gstat .gz{margin:2px 0 0;font-size:11.5px;line-height:1.55;color:var(--muted);}
+  .ledger{background:var(--white);border:1px solid var(--cream-3);border-radius:var(--r);padding:18px 20px 16px;margin:0 0 18px;}
+  .ledger-top{display:flex;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;align-items:center;margin:0 0 12px;}
+  .ledger-top > b{font-family:var(--serif);font-size:15px;color:var(--green);}
+  .ledger-top .lgd{display:flex;flex-wrap:wrap;gap:5px 12px;align-items:center;font-size:11.5px;line-height:1.4;color:var(--muted);}
+  .ledger-top .lgd b{color:var(--green);}
+  .ledger-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(8px,1fr));gap:3px;}
+  .lcell{display:block;width:100%;aspect-ratio:1/1;border-radius:2px;background:#B9CBBE;}
+  .ledger-top .lgd .lcell{width:10px;height:10px;aspect-ratio:auto;flex:0 0 auto;}
+  .lcell.is-est{background:#B9CBBE;}
+  .lcell.is-pend{background:transparent;border:1px solid #CDBFA6;}
+  .lcell.is-confirmed{background:#2C6049;}
+  .lcell.is-now{background:var(--gold);border:0;}
+  .give-cards{margin:0 0 26px;}
+  .flink{color:var(--green);font-weight:700;border-bottom:1px solid rgba(22,56,44,.35);}
+  .vtl-wrap{margin:0 0 18px;}
+  .vtl{list-style:none;margin:0 0 0 6px;padding:0 0 0 18px;border-left:2px solid var(--gold-soft);}
+  .vtl li{position:relative;padding:0 0 14px;}
+  .vtl li:last-child{padding-bottom:0;}
+  .vtl li::before{content:"";position:absolute;left:-25px;top:.42em;width:12px;height:12px;border-radius:50%;background:var(--cream);border:2px solid var(--gold);}
+  .vtl time{display:block;font-family:var(--serif);font-size:12.5px;letter-spacing:.04em;color:var(--gold);margin:0 0 2px;}
+  .vtl p{margin:0;font-size:13.8px;line-height:1.68;color:#3A4841;}
+  .vtl b{color:var(--green);font-weight:600;}
+  .vtl a{color:var(--green);font-weight:600;border-bottom:1px solid rgba(22,56,44,.3);white-space:nowrap;}
+  .gnote{margin:14px 0 0;padding:14px 18px;background:var(--white);border:1px solid var(--cream-3);border-radius:10px;font-size:12.3px;line-height:1.72;color:var(--muted);}
+  .gnote b{color:var(--green);}
+  /* ---------- class voices (reviews) ---------- */
+  .class-voices{margin-top:46px;}
+  .scores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 16px;}
+  .score{background:var(--white);border:1px solid var(--cream-3);border-radius:12px;padding:16px 14px 13px;text-align:center;}
+  .score b{display:block;font-family:var(--serif);font-size:30px;line-height:1.1;color:var(--green);}
+  .score span{display:block;font-size:12.5px;color:var(--green);font-weight:600;margin-top:4px;}
+  .score em{display:block;font-style:normal;font-size:11.5px;line-height:1.4;color:var(--muted);}
+  /* ---------- press / records ---------- */
+  .picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 24px;}
+  .pick{display:flex;flex-direction:column;gap:3px;background:var(--white);border:1px solid var(--cream-3);border-radius:12px;padding:13px 16px;transition:border-color .15s ease, transform .15s ease;}
+  .pick:hover{border-color:var(--gold-soft);transform:translateY(-1px);}
+  .pick .pk{font-size:11.5px;color:var(--gold);letter-spacing:.03em;}
+  .pick .pt{font-family:var(--serif);font-size:14.8px;line-height:1.5;color:var(--green);font-weight:700;}
+  .ptabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding:0 0 2px;}
+  .ptabs::-webkit-scrollbar{display:none;}
+  .ptab{flex:0 0 auto;border:1px solid var(--cream-3);background:var(--white);color:#3B4A42;border-radius:999px;padding:8px 14px;font-family:var(--sans);font-size:13px;line-height:1.3;cursor:pointer;white-space:nowrap;}
+  .ptab span{margin-left:2px;font-size:11.5px;color:var(--muted);}
+  .ptab.is-on{background:var(--green);border-color:var(--green);color:#FBF7EE;}
+  .ptab.is-on span{color:#D8D0BE;}
+  .ptab:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
+  .ppanel[hidden]{display:none;}
+  .plist{list-style:none;margin:0;padding:0;background:var(--white);border:1px solid var(--cream-3);border-radius:var(--r);overflow:hidden;}
+  .pitem{padding:13px 18px;border-bottom:1px dashed var(--cream-2);}
+  .pitem:last-child{border-bottom:0;}
+  .pmeta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;margin:0 0 2px;font-size:12px;color:var(--muted);}
+  .pmeta time{font-family:var(--serif);color:var(--gold);letter-spacing:.03em;white-space:nowrap;}
+  .pmeta .pout{color:var(--green);font-weight:600;}
+  .pmeta .pkind{font-size:11px;color:var(--green-3);background:#EDF2EC;border-radius:5px;padding:1px 6px;}
+  .pitem a{display:block;font-size:14.5px;line-height:1.55;color:#22332B;font-weight:600;}
+  .pitem a:hover{color:var(--green);text-decoration:underline;text-underline-offset:3px;}
+  .pdesc{margin:3px 0 0;font-size:12.5px;line-height:1.62;color:var(--muted);}
+
   /* reveal / motion (JS adds .js on <html>) */
   .js .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease, transform .7s ease;}
   .js .reveal.in{opacity:1;transform:none;}
@@ -609,6 +680,49 @@
   @media (max-width:400px){
     .hero h1 .accent{font-size:17px;}
   }
+  /* ---------- 그물망 지구 (g-series-guide honeycomb globe 이식) ---------- */
+  .globe-block{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:26px;align-items:center;margin:30px 0 0;background:var(--green);color:#F4EFE3;border-radius:18px;padding:18px 26px 18px 18px;overflow:hidden;box-shadow:0 22px 46px -32px rgba(22,56,44,.7);}
+  .globe-stage{position:relative;width:100%;aspect-ratio:1/1;border-radius:14px;background:radial-gradient(circle at 50% 45%, #1F4A39 0%, #16382C 62%, #102B21 100%);border:1px solid rgba(232,214,180,.22);overflow:hidden;}
+  .globe-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;}
+  .globe-k{margin:0 0 6px;font-size:11px;letter-spacing:.16em;color:var(--gold-soft);}
+  .globe-block figcaption b{display:block;font-family:var(--serif);font-size:clamp(19px,2.4vw,24px);line-height:1.45;color:#FBF7EE;margin:0 0 8px;font-weight:700;}
+  .globe-block figcaption p{margin:0 0 8px;font-size:13.8px;line-height:1.72;color:#D8D0BE;}
+  .globe-block figcaption p:last-child{margin-bottom:0;}
+  .globe-block .globe-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+  .globe-block .globe-tags span{font-size:11.5px;color:#FBF7EE;background:rgba(232,214,180,.14);border:1px solid rgba(232,214,180,.28);border-radius:999px;padding:3px 10px;}
+  .live-sm{font-size:10.8px;padding:3px 9px;margin:0 0 8px;}
+  .visit-live{margin:-4px 0 12px;}
+  .card{transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;}
+  .card:hover{transform:translateY(-2px);box-shadow:0 16px 32px -24px rgba(22,56,44,.45);border-color:var(--gold-soft);}
+  .sfact,.gstat{transition:transform .18s ease, border-color .18s ease;}
+  .sfact:hover,.gstat:hover{transform:translateY(-2px);border-color:var(--gold-soft);}
+
+  @media (max-width:960px){
+    .gstats{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .globe-block{grid-template-columns:minmax(0,1fr);padding:18px;gap:18px;}
+    .globe-stage{max-width:320px;margin:0 auto;}
+    .picks{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+  @media (max-width:720px){
+    .gstats{gap:10px;}
+    .gstat{padding:15px 13px 13px;}
+    .ledger{padding:15px 14px 14px;}
+    .ledger-grid{grid-template-columns:repeat(auto-fill,minmax(7px,1fr));gap:2.5px;}
+    .picks{grid-template-columns:minmax(0,1fr);gap:8px;}
+    .pick{padding:12px 14px;}
+    .ptab{padding:8px 12px;font-size:12.5px;}
+    .globe-block{padding:14px 14px 18px;}
+    .globe-stage{max-width:270px;}
+    .globe-block figcaption b{font-size:19px;}
+    .globe-block figcaption p{font-size:13.2px;}
+    .visit-live{margin:-2px 0 10px;}
+    .live-sm{font-size:10.2px;padding:2px 8px;}
+    .pitem{padding:12px 14px;}
+    .pitem a{font-size:14px;}
+    .gnote{padding:13px 14px;font-size:12px;}
+    .score b{font-size:26px;}
+    .vtl li::before{left:-25px;}
+  }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto;}
     *,*::before,*::after{transition:none!important;animation:none!important;}
@@ -631,6 +745,7 @@
       <a href="#gseries">G-시리즈</a>
       <a href="#sharing">나눔</a>
       <a href="#faq"><span class="long">자주 묻는 질문</span><span class="short">FAQ</span></a>
+      <a href="#press"><span class="long">언론·기록</span><span class="short">언론</span></a>
     </nav>
   </div>
 </header>
@@ -648,6 +763,7 @@
         </h1>
         <p class="hero-role">분당 굿모닝펫동물병원 경영부원장 · 진심경영멘토</p>
         <p class="hero-lead">
+          <strong class="lead-first">좋은 아침을 맞이하길 바라는 마음으로 문을 연 굿모닝펫.</strong>
           2003년, 남편 장봉환 대표원장과 함께 분당에 병원을 열었습니다.
           진료와 수술은 대표원장이, 보호자 응대·근무 체계·예방의학 운영·교육과 시스템은 제가 맡아 왔습니다.
           광고 없이, 다녀가신 보호자님이 가족과 이웃에게 소개해 주신 덕분으로 23년을 이어 왔습니다.
@@ -723,8 +839,9 @@
       <div class="about-grid">
         <div class="prose reveal">
           <p>
-            유희진은 분당 굿모닝펫동물병원의 <strong>경영부원장</strong>입니다. 2003년 개원 이래
-            남편인 장봉환 대표원장과 함께 한 병원을 이끌어 왔습니다. 진료와 수술은 대표원장이,
+            유희진은 분당 굿모닝펫동물병원의 <strong>경영부원장</strong>입니다.
+            <strong>좋은 아침을 맞이하길 바라는 마음으로 문을 연 굿모닝펫</strong>을 2003년 개원 이래
+            남편인 장봉환 대표원장과 함께 이끌어 왔습니다. 진료와 수술은 대표원장이,
             보호자 응대·근무 체계·예방의학 운영·교육과 시스템은 경영부원장이 맡는 구조입니다.
           </p>
           <p>
@@ -774,7 +891,7 @@
       <div class="sec-head reveal">
         <span class="sec-no">02 — 병원</span>
         <h2 id="hospital-title">분당 굿모닝펫동물병원 — 광고 없이 23년, 기존 보호자의 소개로 이어온 병원</h2>
-        <p>2003년 개원. 검진으로 미리 보고, 치료가 필요할 때만 찾는 병원이 아니라 평생 주치의로 곁에 있는 병원을 지향합니다.</p>
+        <p>2003년, 좋은 아침을 맞이하길 바라는 마음으로 문을 연 병원입니다. 검진으로 미리 보고, 치료가 필요할 때만 찾는 병원이 아니라 평생 주치의로 곁에 있는 병원을 지향합니다.</p>
       </div>
 
       <div class="grid g-3 reveal">
@@ -843,6 +960,57 @@
         </div>
         <p class="vsrc">출처: <a href="https://blog.naver.com/petmate-mini/223818578696" target="_blank" rel="noopener">펫메이트mini &lang;보호자님X굿모닝펫 마음모음집&rang;</a>에 실린 보호자님 댓글 발췌 · 개인정보 보호를 위해 이름·아이 이름·지역을 지우고 띄어쓰기만 다듬었습니다. 보호자 개개인이 직접 경험한 이야기이며, 특정 치료의 결과를 보장하지 않습니다.</p>
       </div>
+
+        <div class="voices class-voices reveal" id="class-voices">
+          <div class="subhead">
+            <h3>강의·참관에 다녀간 분들의 말</h3>
+            <span>기사에 인용된 설문·소감 원문 · 비식별 · 5점 만점</span>
+          </div>
+          <div class="scores" aria-label="아이해듀 동물병원 원내 실무과정 기수별 만족도">
+            <div class="score"><b>4.77</b><span>1기 · 2023.10</span><em>설문 4.77점 / 5</em></div>
+            <div class="score"><b>4.99</b><span>2기 · 2024.11</span><em>종합 만족도 4.99점 / 5</em></div>
+            <div class="score"><b>4.6</b><span>3기 · 2025.03</span><em>종합 만족도 4.6점 / 5</em></div>
+          </div>
+          <div class="voice-grid">
+            <figure class="vcard is-feature">
+              <blockquote class="vq">“배울 점이 정말 많다” — 중국 루이첸 동물병원 방문단 35명이 투명 진료와 보호자 배려 서비스를 호평했습니다.</blockquote>
+              <figcaption class="vmeta"><span class="vwho">중국 루이첸 그룹 참관단 35명</span><span>2026.09 뉴스1</span></figcaption>
+            </figure>
+            <figure class="vcard">
+              <blockquote class="vq">아무나 쉽게 공유하지 않는 꿀팁을 주셔서 좋았고, 특히 숙제를 내주고 피드백과 공통 질문에 대한 답을 강의 때 주셔서 감사해요.</blockquote>
+              <figcaption class="vmeta"><span class="vwho">1기 수강생</span><span>2023.10 설문</span></figcaption>
+            </figure>
+            <figure class="vcard">
+              <blockquote class="vq">재고 관리, 노하우를 알려주시려는 실장님의 열정 최고!</blockquote>
+              <figcaption class="vmeta"><span class="vwho">1기 수강생</span><span>2023.10 설문</span></figcaption>
+            </figure>
+            <figure class="vcard">
+              <blockquote class="vq">바로 실전 적용이 가능해서 좋았습니다.</blockquote>
+              <figcaption class="vmeta"><span class="vwho">1기 수강생</span><span>2023.10 설문</span></figcaption>
+            </figure>
+            <figure class="vcard">
+              <blockquote class="vq">2번의 과정으로는 시간이 부족했어요. 횟수를 늘려 더 자세히 수업해주셔도 너무 좋을 것 같습니다.</blockquote>
+              <figcaption class="vmeta"><span class="vwho">1기 수강생</span><span>2023.10 설문</span></figcaption>
+            </figure>
+            <figure class="vcard">
+              <blockquote class="vq">디테일한 수업 내용과 예시 영상 등으로 이해도가 높아질 수 있던 강의였다</blockquote>
+              <figcaption class="vmeta"><span class="vwho">2기 수강생</span><span>2024.11 설문</span></figcaption>
+            </figure>
+            <figure class="vcard">
+              <blockquote class="vq">처음부터 끝까지 고밀도의 강의였다</blockquote>
+              <figcaption class="vmeta"><span class="vwho">2기 수강생</span><span>2024.11 설문</span></figcaption>
+            </figure>
+            <figure class="vcard">
+              <blockquote class="vq">핵심만 짚고 넘어가는 강의가 좋았다</blockquote>
+              <figcaption class="vmeta"><span class="vwho">2기 수강생</span><span>2024.11 설문</span></figcaption>
+            </figure>
+            <figure class="vcard is-feature">
+              <blockquote class="vq">강의를 들었을 때는 어떻게 하면 우리 병원에 접목할 수 있을까 하는 고민이 있었는데, 실제로 방문해서 교육을 받아보니 고민이 말끔히 해결됐다 … 진심으로 설명해 주는 장봉환 원장과 유희진 실장, 그리고 굿모닝펫 스태프를 통해 한 단계 더 성장할 수 있는 토대를 쌓은 것 같아 너무 고마웠다</blockquote>
+              <figcaption class="vmeta"><span class="vwho">2기 수강 · 참관 원장님 (원주)</span><span>2024.12 데일리벳</span></figcaption>
+            </figure>
+          </div>
+          <p class="vsrc">출처: 데일리벳 기사에 인용된 수강생 설문·소감 원문 발췌 — <a href="https://www.dailyvet.co.kr/news/practice/companion-animal/195308" target="_blank" rel="noopener">1기</a>(2023.10) · <a href="https://www.dailyvet.co.kr/news/practice/companion-animal/231908" target="_blank" rel="noopener">2기</a>(2024.11) · <a href="https://www.dailyvet.co.kr/news/academy/251519" target="_blank" rel="noopener">3기</a>(2025.03) · <a href="https://www.news1.kr/industry/general-industry/6277423" target="_blank" rel="noopener">중국 루이첸 방문단</a>(2026.09). 이름·소속은 비식별 처리했고 개인이 느낀 점으로, 결과를 보장하지 않습니다.</p>
+        </div>
     </div>
   </section>
 
@@ -939,6 +1107,19 @@
         <p class="gs-more">26칸 전체는 <a href="https://t01051327575-bit.github.io/petmate-guide/net.html" target="_blank" rel="noopener">G-시리즈 포털</a>에서 화면과 함께 볼 수 있습니다.</p>
       </div>
 
+      <figure class="globe-block reveal" id="globe-block">
+        <div class="globe-stage">
+          <canvas id="globeCanvas" class="globe-canvas" aria-hidden="true"></canvas>
+        </div>
+        <figcaption>
+          <p class="globe-k">G-SERIES · A TO Z NETWORK</p>
+          <b>26개의 도구가 하나의 그물망으로 이어집니다</b>
+          <p>천천히 돌아가는 그물망 지구처럼, G-A-N부터 G-Z-N까지 26개의 도구는 서로 데이터를 주고받으며 한 병원의 하루를 이어 줍니다. 사입·정산에서 진료·마감까지, 한 곳이 채워지면 다음 칸이 저절로 채워집니다.</p>
+          <p>지금도 매일 쓰면서 계속 다듬고 있습니다. <strong style="color:#FBF7EE">진행 중 · ing</strong></p>
+          <div class="globe-tags"><span>G-A-N ~ G-Z-N 26칸</span><span>설치·서버·코딩 없음</span><span>무료 나눔</span></div>
+        </figcaption>
+      </figure>
+
       <figure class="gsfig reveal">
         <img src="assets/img/mentor/gs-mobile-nims.jpg" width="640" height="996" loading="lazy" alt="G-시리즈 모바일 화면 — NIMS 마약류 기록·보고 화면">
         <figcaption>
@@ -956,12 +1137,20 @@
       <div class="sec-head reveal">
         <span class="sec-no">04 — 나눔</span>
         <h2 id="sharing-title">혼자 쓰던 것을, 동료 병원과 나눕니다</h2>
-        <p>강의로, 무료 자료로, 현장 참관으로 — 1인 병원이 덜 지치도록 해 온 나눔입니다.</p>
+        <p>강의로, 무료 자료로, 현장 참관으로 — 1인 병원이 덜 지치도록 해 온 나눔입니다. 지금도 이어지는 중(ing).</p>
       </div>
 
       <div class="sfacts sfacts-2 reveal" aria-label="나눔의 숫자">
-        <div class="sfact is-lead"><b><span data-count="3000">3,000</span>명+</b><span>누적 수강·강연 참여 인원<em>아이해듀·컨퍼런스·연수교육·웨비나·특강 누적</em></span></div>
-        <div class="sfact"><b>1~6기</b><span>아이해듀 「동물병원 원내 실무과정」 연자</span></div>
+        <div class="sfact is-lead">
+          <p class="live live-sm"><i aria-hidden="true"></i><span>지금도 이어지는 중 · ing</span></p>
+          <b><span data-count="3000" data-num="lectureTotal">3,000</span>명+</b>
+          <span>누적 수강·강연 참여 인원 — 지금도 강의가 이어지고 있습니다<em>아이해듀·컨퍼런스·연수교육·웨비나·특강 누적</em></span>
+        </div>
+        <div class="sfact">
+          <p class="live live-sm"><i aria-hidden="true"></i><span>1~6기 진행 · ing</span></p>
+          <b data-num="lectureRounds">1~6기</b>
+          <span>아이해듀 「동물병원 원내 실무과정」 연자 — 지금도 이어지는 중</span>
+        </div>
       </div>
 
       <div class="grid g-2 reveal">
@@ -982,16 +1171,110 @@
         <p>같이 쓰는 병원이 늘어날수록 각 병원이 덜 지치고, 그만큼 진료가 오래 이어집니다. 그게 굿모닝펫이 23년 동안 지켜 온 방식과 같은 방향입니다.</p>
       </div>
 
+      <div class="block reveal" id="giving" style="margin-top:44px">
+        <div class="subhead">
+          <h3>2003년부터, 매달 보호소로 가는 사료</h3>
+          <span>유기동물 보호소 나눔 · 2003.05 ~ 현재 진행 중</span>
+        </div>
+
+        <div class="gstats" aria-label="사료 기부 자동 누적 숫자">
+          <div class="gstat is-lead">
+            <p class="live"><i aria-hidden="true"></i><span id="feedLive">2003.05 ~ 현재 진행 중 · ing</span></p>
+            <b><span id="feedKg">85,200</span><small>kg</small></b>
+            <p class="gl">누적 사료 — 지금도 매달 +300kg씩 쌓입니다</p>
+            <p class="gz" id="feedMonths">2003.05 ~ 2026.12 · 284개월 × 월 300kg</p>
+            <p class="gz" id="feedExtra" hidden></p>
+          </div>
+          <div class="gstat">
+            <b><span id="feedTons">85.2</span><small>톤</small></b>
+            <p class="gl">10톤 트럭 <strong id="feedTrucks">8.5</strong>대 분량</p>
+            <p class="gz">병원 발표(2025.08) 기준 약 8만kg · 80톤</p>
+          </div>
+          <div class="gstat">
+            <b>300<small>kg</small></b>
+            <p class="gl">매달 보내는 사료</p>
+            <p class="gz">2025-08-12 굿모닝펫 블로그 자체 발표</p>
+          </div>
+          <div class="gstat">
+            <b>14,639,400<small>원</small></b>
+            <p class="gl">2022.12.30 남양주유기견보호소 현물</p>
+            <p class="gz">의약품(치료) 및 사료 · 기부금영수증</p>
+          </div>
+        </div>
+
+        <div class="ledger">
+          <div class="ledger-top">
+            <b>한 달 = 한 칸 · <span id="lgTotal">284</span>칸</b>
+            <span class="lgd"><i class="lcell is-est"></i>발표 기준 역산 <b id="lgEst">264</b>칸 <i class="lcell is-pend"></i>증빙 대기 <b id="lgPend">20</b>칸 <i class="lcell is-now"></i>이번 달</span>
+          </div>
+          <div class="ledger-grid" id="ledgerGrid" role="img" aria-label="2003년 5월부터 이번 달까지, 한 달에 한 칸씩 쌓이는 사료 기부 기록"></div>
+        </div>
+
+        <div class="grid g-3 give-cards">
+          <article class="card">
+            <span class="tag">🎂 돌잔치</span>
+            <h3>막내 돌잔치 축의금, 전액 보호소로</h3>
+            <p>“우리집 막내 돌잔치 사진이에요. 그 때도 축의금 전액을 보호소에 기부했답니다.” — 2022년 5월 굿모닝펫 블로그.</p>
+            <p class="foot">정확한 날짜·금액·보호소는 남아 있지 않아 단정하지 않습니다.</p>
+          </article>
+          <article class="card">
+            <span class="tag">💝 매달</span>
+            <h3>매달 수익금 1% · 1년에 2~4번 사료 발송</h3>
+            <p>“매달 수익금 1%를 보호소에 기부, 1년에 2~4번 보호소에 사료 발송. 보호자님이 내는 진료비 중 1%는 유기동물을 위해 쓰이니요~” — 2022년 5월 굿모닝펫 블로그.</p>
+          </article>
+          <article class="card">
+            <span class="tag">🧾 기부금영수증</span>
+            <h3>남양주유기견보호소 현물 14,639,400원</h3>
+            <p>2022년 12월 30일, 의약품(치료) 및 사료를 현물로 기부했습니다. 기부금영수증(2023.01.31 발급) — 기부자 굿모닝펫동물병원(장봉환).</p>
+            <p class="foot"><a class="flink" href="https://drive.google.com/file/d/1iJZMfPxDnEwvwruBHndAklH6Hgc4xboD/view" target="_blank" rel="noopener">기부금영수증 보기 ↗</a></p>
+          </article>
+        </div>
+
+        <div class="vtl-wrap">
+          <div class="subhead">
+            <h3>현장에서 함께한 사료·의료 봉사</h3>
+            <span>확인된 기록 5건 · 출처 링크</span>
+          </div>
+          <ol class="vtl">
+            <li>
+              <time datetime="2015-05-17">2015. 05. 17</time>
+              <p><b>화성동물보호소 ‘희망이네’</b> — 카라봉사대와 합동 의료봉사. 장봉환 원장·유희진 실장이 중성화 수술, 청소·수리, 구호물품·사료·의료도구 전달에 함께했습니다. <a href="https://blog.naver.com/goodpet7119/220365186107" target="_blank" rel="noopener">굿모닝펫 블로그</a></p>
+            </li>
+            <li>
+              <time datetime="2016-10-23">2016. 10. 23</time>
+              <p><b>천안시 동물보호소</b> — 버동수 정기봉사 중 세 번째 천안 방문. 장봉환 수의사가 의료소모품을 지원했고, 개·고양이 85마리를 중성화했습니다. <a href="https://www.dailyvet.co.kr/news/association/66931" target="_blank" rel="noopener">데일리벳</a></p>
+            </li>
+            <li>
+              <time datetime="2017-10-15">2017. 10. 15</time>
+              <p><b>경남 밀양 개인보호소</b> — 버동수 정기봉사. 나상기·장봉환 수의사가 의료소모품을 지원했고, 수컷 30마리를 중성화했습니다. <a href="https://www.dailyvet.co.kr/news/college/84984" target="_blank" rel="noopener">데일리벳</a></p>
+            </li>
+            <li>
+              <time datetime="2024-08-23">2024. 08. 23</time>
+              <p><b>포천 ‘너와함개냥’</b> — 원장님 투병 후 복귀 전 첫 진료. 장봉환 원장·유희진 실장과 스태프 5명이 혈액검사·심장사상충·관절·안과·피부 진료를 봤습니다. <a href="https://www.dailyvet.co.kr/news/practice/companion-animal/221602" target="_blank" rel="noopener">데일리벳</a></p>
+            </li>
+            <li>
+              <time datetime="2025-12-21">2025. 12. 21</time>
+              <p><b>포천 ‘너와함개냥’</b> — 유기동물 43마리(뉴스1 제목 46마리)의 혈액·항체·심장사상충 검사, 미용·돌봄 봉사, 사료·반려용품 기부. 굿모닝펫 스태프·수의대 실습생과 연예인 봉사단이 함께했습니다. <a href="https://www.dailyvet.co.kr/news/animalwelfare/268279" target="_blank" rel="noopener">데일리벳</a> · <a href="https://www.news1.kr/industry/general-industry/6029916" target="_blank" rel="noopener">뉴스1</a></p>
+            </li>
+          </ol>
+        </div>
+
+        <p class="gnote">
+          <b>계산은 이렇게 됩니다.</b> 2003년 5월 개원 이래 매달 300kg 정기 기부(굿모닝펫 블로그 2025-08-12 자체 발표)를 기준으로, 이번 달까지의 개월 수에 월 300kg을 곱해 누적 kg·톤을 자동으로 계산합니다. 한국 시간(Asia/Seoul) 매달 1일에 한 칸(＋300kg)이 자동으로 늘어나고, 마지막 금색 칸이 지금 진행 중인 이번 달입니다. 실제 추가 기부(현물·특별 기부 등)는 data/donations.json의 extraKg 또는 entries에 kg을 더하면 함께 합산됩니다. 병원 발표 원문은 2025년 8월 기준 “매달 300kg씩, 22년간 보냈으니 대략 총 8만kg — 80톤, 10톤 트럭 8대 분량”입니다. 2003~2014년의 월별·보호소별 수령 내역은 남아 있지 않아, 진한 칸은 발표 기준 역산이고 빈 칸은 증빙 확인 전입니다. 공식 증빙 1건: 2022-12-30 남양주유기견보호소 현물 14,639,400원(기부금영수증).
+        </p>
+      </div>
+
       <div class="reveal" style="margin-top:40px">
         <div class="subhead">
           <h3>참관 다녀간 곳</h3>
-          <span>나눔의 보조 지표 · 2022년 ~ 2026년 12월</span>
+          <span>나눔의 보조 지표 · 2022년 ~ 현재 진행 중</span>
         </div>
+        <p class="live live-sm visit-live"><i aria-hidden="true"></i><span>계속 진행 중 · 지금도 참관·실습·방문이 이어지고 있습니다 (ing)</span></p>
         <div class="visit-stats visit-stats-2">
-          <div><p class="vs-n"><span data-count="500">500</span><small>여 명</small></p><p class="vs-l"><b>참관 · 실습 · 방문</b> — 국내외 동물병원·수의사·관계자 등<span class="vs-sub">경기 고양·안산·성남, 강원 원주, 전남 순천·보성, 서울 위례, 중국 등</span></p></div>
-          <div><p class="vs-n"><span data-count="100">100</span><small>여 명</small></p><p class="vs-l"><b>학생</b> — 수의대·관련 학과 실습·방문<span class="vs-sub">건국대·경북대·충남대·전남대 등</span></p></div>
+          <div><p class="vs-n"><span data-count="500" data-num="visitTotal">500</span><small>여 명+</small></p><p class="vs-l"><b>참관 · 실습 · 방문</b> — 국내외 동물병원·수의사·관계자 등, 지금도 계속<span class="vs-sub">경기 고양·안산·성남, 강원 원주, 전남 순천·보성, 서울 위례, 중국 등</span></p></div>
+          <div><p class="vs-n"><span data-count="100" data-num="studentTotal">100</span><small>여 명+</small></p><p class="vs-l"><b>학생</b> — 수의대·관련 학과 실습·방문, 지금도 이어지는 중<span class="vs-sub">건국대·경북대·충남대·전남대 등</span></p></div>
         </div>
-        <p class="visit-note">2026년 12월 기준 누적(참관·실습·방문 합산)</p>
+        <p class="visit-note">2026년 12월 기준 누적(참관·실습·방문 합산) · 지금도 진행 중(ing)</p>
       </div>
 
       <div class="observe reveal">
@@ -1042,11 +1325,341 @@
     </div>
   </section>
 
-  <!-- ================= 06 MORE ================= -->
-  <section id="more" class="alt" aria-labelledby="more-title">
+  <!-- ================= 06 PRESS ================= -->
+  <section id="press" class="alt" aria-labelledby="press-title">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-no">06 — 더 보기</span>
+        <span class="sec-no">06 — 언론·기록</span>
+        <h2 id="press-title">기사·방송·칼럼·영상 56건에 담긴 굿모닝펫</h2>
+        <p>공개된 기사·방송·수의 전문지·연재 칼럼·영상 가운데 확인된 주소만 56건으로 모았습니다. 아래 분류를 눌러 펼쳐 볼 수 있습니다.</p>
+      </div>
+
+      <div class="picks reveal" aria-label="핵심 기록">
+        <a class="pick" href="https://www.news1.kr/bio/welfare-medical/6367453" target="_blank" rel="noopener">
+          <span class="pk">뉴스1 · 2026.11</span>
+          <span class="pt">뉴스1 대표이사상 · 2026 대한민국 반려동물 문화대상 교육 부문 대상</span>
+        </a>
+        <a class="pick" href="https://www.news1.kr/industry/general-industry/6277423" target="_blank" rel="noopener">
+          <span class="pk">뉴스1 · 2026.09</span>
+          <span class="pt">“배울 점이 정말 많다” … 중국 루이첸 동물병원 35명 방문</span>
+        </a>
+        <a class="pick" href="https://n.news.naver.com/article/421/0009219558?sid=102" target="_blank" rel="noopener">
+          <span class="pk">뉴스1 · 2026.10</span>
+          <span class="pt">비둘기 구조한 딸, 돌봐준 수의사 아빠 — 대를 이은 동물 사랑</span>
+        </a>
+        <a class="pick" href="https://n.news.naver.com/article/056/0012240416?sid=101" target="_blank" rel="noopener">
+          <span class="pk">KBS · 2026.08</span>
+          <span class="pt">KBS 이슈픽 — 반려동물 치료비 2년 새 2배 (장봉환 원장 인터뷰)</span>
+        </a>
+        <a class="pick" href="https://n.news.naver.com/article/057/0001962067?sid=102" target="_blank" rel="noopener">
+          <span class="pk">MBN · 2026.08</span>
+          <span class="pt">MBN — 폭염에 더 취약한 반려견 (장봉환 원장 인터뷰)</span>
+        </a>
+        <a class="pick" href="https://bemypet.kr/content/post/611370" target="_blank" rel="noopener">
+          <span class="pk">비마이펫 · 2021.08</span>
+          <span class="pt">비마이펫 위들아카데미 — 역대 최고 시청자 979명</span>
+        </a>
+        <a class="pick" href="https://youtu.be/XoQ8SceOVuM" target="_blank" rel="noopener">
+          <span class="pk">YouTube · 2023.05</span>
+          <span class="pt">YouTube — 장봉환 원장 X Caliber 사용 인터뷰</span>
+        </a>
+      </div>
+
+      <div class="ptabs reveal" role="tablist" aria-label="기록 분류">
+          <button class="ptab is-on" type="button" role="tab" data-cat="press" aria-selected="true" aria-controls="pp-press">언론·방송 <span>14</span></button>
+          <button class="ptab" type="button" role="tab" data-cat="vet" aria-selected="false" aria-controls="pp-vet">수의 전문지 <span>21</span></button>
+          <button class="ptab" type="button" role="tab" data-cat="column" aria-selected="false" aria-controls="pp-column">연재 칼럼 <span>20</span></button>
+          <button class="ptab" type="button" role="tab" data-cat="video" aria-selected="false" aria-controls="pp-video">영상 <span>1</span></button>
+      </div>
+
+      <div class="ppanels reveal">
+        <div class="ppanel" id="pp-press" data-cat="press" role="tabpanel">
+          <ul class="plist" aria-label="언론·방송 14건">
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-11-26">2026-11-26</time><span class="pout">뉴스1</span><span class="pkind">수상</span></p>
+          <a href="https://www.news1.kr/bio/welfare-medical/6367453" target="_blank" rel="noopener">동물과의 공존 실천…교육·미디어·봉사 주역 &#x27;뉴스1 대표이사상&#x27; — [2026반려동물대상] 굿모닝펫동물병원·소프트크림·이규원 수상</a>
+          <p class="pdesc">2026 대한민국 반려동물 문화대상 교육 부문 대상(뉴스1 대표이사상). &#x27;2003년 개원 이후 20년 넘게 수익금 일부를 유기동물 보호에 기부&#x27;, &#x27;유기동물 보호시설에 사료를 지원하고 보호동물의 건강검진과 진료를 돕는 등 의료봉사&#x27; 언급.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-11-26">2026-11-26</time><span class="pout">뉴스1</span><span class="pkind">포토</span></p>
+          <a href="https://www.news1.kr/photos/8235269" target="_blank" rel="noopener">[포토] 2026 대한민국 반려동물 문화대상 시상식</a>
+          <p class="pdesc">2026 대한민국 반려동물 문화대상 시상식 포토.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-11-26">2026-11-26</time><span class="pout">스포탈코리아</span><span class="pkind">수상</span></p>
+          <a href="https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553735136" target="_blank" rel="noopener">동물과의 공존 실천…교육·미디어·봉사 주역 &#x27;뉴스1 대표이사상&#x27;</a>
+          <p class="pdesc">뉴스1 기사 재게재 (동일 내용).</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-10-10">2026-10-10</time><span class="pout">뉴스1</span><span class="pkind">방송·언론</span></p>
+          <a href="https://n.news.naver.com/article/421/0009219558?sid=102" target="_blank" rel="noopener">비둘기 구조한 딸, 돌봐준 수의사 아빠…대를 이은 동물 사랑</a>
+          <p class="pdesc">다친 새끼 비둘기를 구조한 대학생 딸과 이를 함께 돌본 수의사 아버지 장봉환 원장의 이야기.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-09-03">2026-09-03</time><span class="pout">뉴스1</span><span class="pkind">방문</span></p>
+          <a href="https://www.news1.kr/industry/general-industry/6277423" target="_blank" rel="noopener">&quot;배울 점이 정말 많다&quot;…中 수의사들이 놀란 한국 동물병원</a>
+          <p class="pdesc">중국 루이첸 동물병원 그룹 소속 수의사·관계자 35명이 굿모닝펫동물병원 방문. 투명 진료와 보호자 배려 서비스 호평.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-08-19">2026-08-19</time><span class="pout">KBS</span><span class="pkind">방송·언론</span></p>
+          <a href="https://n.news.naver.com/article/056/0012240416?sid=101" target="_blank" rel="noopener">“댕냥이 아프면 어쩌나”…반려동물 치료비, 2년 새 2배 ‘껑충’ [이슈픽]</a>
+          <p class="pdesc">반려동물 치료비 상승 보도. 장봉환 원장 인터뷰(‘해 볼만한 아침 M&amp;W’ 2023년 1월) 인용.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-08-05">2026-08-05</time><span class="pout">MBN</span><span class="pkind">방송·언론</span></p>
+          <a href="https://n.news.naver.com/article/057/0001962067?sid=102" target="_blank" rel="noopener">사람보다 더위에 취약한 반려견…폭염에 산책도 &#x27;뚝&#x27;</a>
+          <p class="pdesc">폭염·반려견 산책 보도 — 장봉환 수의사 인터뷰.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-01-06">2026-01-06</time><span class="pout">뉴스1</span><span class="pkind">봉사</span></p>
+          <a href="https://www.news1.kr/industry/general-industry/6029916" target="_blank" rel="noopener">김상혁·한정수 등 연예인 동참…굿모닝펫동물병원 수의료 봉사</a>
+          <p class="pdesc">입양카페 &#x27;너와함개냥&#x27;에서 유기견 43마리(제목 46마리) 진료, 미용·돌봄 봉사, 사료·반려용품 기부.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2025-08-28">2025-08-28</time><span class="pout">뉴스1</span><span class="pkind">인터뷰</span></p>
+          <a href="https://www.news1.kr/bio/general/5892253" target="_blank" rel="noopener">&quot;예방이 곧 치료&quot;…굿모닝펫동물병원, 1년치 검진 예약 꽉 찬 비결</a>
+          <p class="pdesc">장봉환 원장·유희진 실장 인터뷰 — 뚜아검진, 예방 중심 진료, 무지개 클래스, 강의·멘토링.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2024-01-08">2024-01-08</time><span class="pout">DEN(덴)</span><span class="pkind">인터뷰</span></p>
+          <a href="https://www.theden.co.kr/news/articleView.html?idxno=2089" target="_blank" rel="noopener">진정성과 섬세함으로 환자와 무한 신뢰를 쌓다, 장봉환 수의사 &amp; 유희진 실장 부부</a>
+          <p class="pdesc">부부 인터뷰 — &#x27;유기 동물을 위해 사료를 지원하는 등 다양한 나눔을 실천&#x27;. 주차·예약제·무지개 클래스.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2021-08-05">2021-08-05</time><span class="pout">비마이펫</span><span class="pkind">방송·언론</span></p>
+          <a href="https://bemypet.kr/content/post/611370" target="_blank" rel="noopener">‘위들아카데미’ 역대 최고 시청자 수 기록</a>
+          <p class="pdesc">한국동물병원협회 위들아카데미 제7회(2021-07-28) 장봉환 원장 라이브 — 시청 979명(역대 최고), 도움 98.9%, 추천 97.9%.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2021-07-20">2021-07-20</time><span class="pout">비마이펫</span><span class="pkind">방송·언론</span></p>
+          <a href="https://bemypet.kr/content/post/606988" target="_blank" rel="noopener">제7회 &#x27;한국동물병원협회와 함께하는 위들아카데미&#x27;, 7월 28일 &#x27;반려견과 반려묘 기초상식&#x27; 유튜브 라이브 방송</a>
+          <p class="pdesc">위들아카데미 제7회 예고 — 장봉환 원장 강의.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2021-07-20">2021-07-20</time><span class="pout">비마이펫</span><span class="pkind">방송·언론</span></p>
+          <a href="https://bemypet.kr/content/post/607125" target="_blank" rel="noopener">반려동물 건강 지켜줄 표준 가이드라인 알아보려면?</a>
+          <p class="pdesc">위들아카데미 제7회 관련 소개 — 장봉환 원장.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2010-07-08">2010-07-08</time><span class="pout">동물사랑실천협회(catcare)</span><span class="pkind">커뮤니티</span></p>
+          <a href="https://www.catcare.or.kr/townnot/57423" target="_blank" rel="noopener">둘리님께서 운영위원으로 활동하게 되었습니다</a>
+          <p class="pdesc">지역 동물보호·TNR 소모임 운영위원으로 수원 효원동물병원·분당 굿모닝펫동물병원 등 3곳 담당자 언급.</p>
+        </li>
+          </ul>
+        </div>
+        <div class="ppanel" id="pp-vet" data-cat="vet" role="tabpanel" hidden>
+          <ul class="plist" aria-label="수의 전문지 21건">
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-09-01">2026-09-01</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/academy/295156" target="_blank" rel="noopener">부산에서 공유된 동물병원 경영 노하우 &#x27;병원은 원장의 그릇만큼 커진다&#x27;</a>
+          <p class="pdesc">2026 부산수의컨퍼런스 &#x27;동물병원 경영1&#x27; 세션 — 굿모닝펫 사례 공유.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-06-29">2026-06-29</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/academy/288344" target="_blank" rel="noopener">대형 병원과 소형 병원의 경영 차이는? 제2회 수의학도를 위한 경영학 세미나 성료</a>
+          <p class="pdesc">건국대 수의대 학생회 대상 경영학 세미나(약 250명). 굿모닝펫 장봉환·유희진 연자.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2025-12-27">2025-12-27</time><span class="pout">데일리벳</span><span class="pkind">봉사</span></p>
+          <a href="https://www.dailyvet.co.kr/news/animalwelfare/268279" target="_blank" rel="noopener">굿모닝펫동물병원, 유기견입양카페 &#x27;너와함개냥&#x27;에서 의료봉사 펼쳐</a>
+          <p class="pdesc">2025-12-21 포천 너와함개냥 방문. 43마리 혈액·항체·심장사상충 검사, 사료 및 용품 기부. &#x27;개원 이래 20년 넘게 사료지원·의료지원&#x27;.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2025-11-28">2025-11-28</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/academy/265194" target="_blank" rel="noopener">아이해듀 &#x27;동물병원 CS교육&#x27; 및 &#x27;심장초음파 실습과정&#x27; 12월 개최</a>
+          <p class="pdesc">굿모닝펫 태그에 등장하는 아이해듀 과정 기사(제11기 CS교육·심장초음파).</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2025-10-27">2025-10-27</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/academy/261069" target="_blank" rel="noopener">아이해듀, &#x27;동물병원 원내 실무과정&#x27; 및 &#x27;복부초음파 실습과정&#x27; 모집</a>
+          <p class="pdesc">제5기 동물병원 원내 실무과정(2025-11-09) 모집 — 유희진 연자.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2025-07-11">2025-07-11</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/academy/251519" target="_blank" rel="noopener">매출 절반을 건강검진으로 올리는 동물병원 경영 노하우, 27일에 공개된다</a>
+          <p class="pdesc">제4기 동물병원 원내 실무과정(2025-07-27) 안내. 3기 종합 만족도 4.6점 언급.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2025-03-20">2025-03-20</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/practice/companion-animal/240413" target="_blank" rel="noopener">매출 절반을 건강검진으로..굿모닝펫동물병원 노하우, 아이해듀에서 공개</a>
+          <p class="pdesc">제3기 동물병원 원내 실무과정(2025-03-30) 안내. 2기 종합 만족도 4.99점 언급.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2024-12-18">2024-12-18</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/practice/companion-animal/231908" target="_blank" rel="noopener">1인 동물병원 성공모델 &#x27;굿모닝펫&#x27; 무료 1:1 맞춤 투어프로그램 모집</a>
+          <p class="pdesc">제2기 원내 실무과정 성료(2024-11-24)와 2025 무료 투어 프로그램 모집. 수강생 후기·김원홍 원장 소감 수록.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2024-12-16">2024-12-16</time><span class="pout">데일리벳</span><span class="pkind">기부</span></p>
+          <a href="https://www.dailyvet.co.kr/news/college/231738" target="_blank" rel="noopener">5년 만에 다시 열린 재경 경북대 수의대 임상동문회 송년의 밤</a>
+          <p class="pdesc">경북대 수의대 동문발전기금 200만원 전달(굿모닝펫).</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2024-08-28">2024-08-28</time><span class="pout">데일리벳</span><span class="pkind">봉사</span></p>
+          <a href="https://www.dailyvet.co.kr/news/practice/companion-animal/221602" target="_blank" rel="noopener">투병 생활 후 복귀한 동물병원 원장이 봉사활동부터 한 이유는?</a>
+          <p class="pdesc">장봉환 원장 복귀 전 2024-08-23 너와함개냥 의료봉사. &#x27;3년 전부터 사료 등을 지원&#x27;.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2023-10-26">2023-10-26</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/practice/companion-animal/195308" target="_blank" rel="noopener">1인 동물병원 성공모델 &#x27;굿모닝펫&#x27;, 12월 무료 투어 프로그램 개설</a>
+          <p class="pdesc">제1기 원내 실무과정 성료(설문 4.77점)와 12월 무료 투어 정식 운영 발표. 수강생 설문 후기 4건 수록.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2023-09-25">2023-09-25</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/practice/companion-animal/193456" target="_blank" rel="noopener">“중성화 수술은 다 하는데 건강검진은 왜 안하죠?”</a>
+          <p class="pdesc">2023 서울수의컨퍼런스 그린벳 초청 런치세미나 — 장봉환 원장·유희진 경영부원장 연자.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2023-09-18">2023-09-18</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/academy/192838" target="_blank" rel="noopener">굿모닝펫동물병원의 경영 노하우, 서울수의컨퍼런스에서 공개</a>
+          <p class="pdesc">제20회 서울수의임상컨퍼런스 런치세미나 예고.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2023-09-11">2023-09-11</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/academy/192500" target="_blank" rel="noopener">보호자 응대 어떻게 할까? 제1기 동물병원 원내 실무과정, 10월 개최</a>
+          <p class="pdesc">아이해듀 제1기 동물병원 원내 실무과정(10/11, 10/18) 안내.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2023-08-11">2023-08-11</time><span class="pout">데일리벳</span><span class="pkind">인터뷰</span></p>
+          <a href="https://www.dailyvet.co.kr/interview/190569" target="_blank" rel="noopener">[인터뷰] 월 매출 1.2억 1인 동물병원 굿모닝펫 “노하우 알리는 이유는요”</a>
+          <p class="pdesc">장봉환 원장·유희진 실장 부부 인터뷰. &#x27;번 것에서 장비나 기구에 투자도 많이 하고 보호소에 기부도 많이 하고 있습니다&#x27;. 2003년 개원.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2023-06-01">2023-06-01</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/college/186810" target="_blank" rel="noopener">스트레스받지 않고 내가 꿈꾸는 1인 동물병원 만드는 방법은?</a>
+          <p class="pdesc">충북대 수의대 vv:ave 학생회 초청 세미나(2023-05-26).</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2023-05-24">2023-05-24</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/college/186315" target="_blank" rel="noopener">굿모닝펫동물병원 경영 노하우, 이번 주 금요일에 만나보세요</a>
+          <p class="pdesc">1인 동물병원 경영 노하우 오프라인 강의 안내.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2022-12-01">2022-12-01</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/practice/companion-animal/176385" target="_blank" rel="noopener">주 4.5일 근무로도 매출을 상승시킨 1인 동물병원 노하우는?</a>
+          <p class="pdesc">베터빌 라이브 — 굿모닝펫 근무일 단축 실전 노하우 공개.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2022-06-01">2022-06-01</time><span class="pout">데일리벳</span><span class="pkind">강의</span></p>
+          <a href="https://www.dailyvet.co.kr/news/college/166853" target="_blank" rel="noopener">“1인 원장 동물병원, 확실한 색깔 갖춰야”</a>
+          <p class="pdesc">임상수의학회 춘계대회 진로세미나 — 장봉환 원장 특강.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2017-10-17">2017-10-17</time><span class="pout">데일리벳</span><span class="pkind">봉사</span></p>
+          <a href="https://www.dailyvet.co.kr/news/college/84984" target="_blank" rel="noopener">버동수, 경남 밀양 개인보호소에서 동물의료 봉사 진행</a>
+          <p class="pdesc">나상기·장봉환 수의사 의료소모품 지원, 밀양 개인보호소 수컷 30마리 중성화.</p>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2016-10-24">2016-10-24</time><span class="pout">데일리벳</span><span class="pkind">봉사</span></p>
+          <a href="https://www.dailyvet.co.kr/news/association/66931" target="_blank" rel="noopener">버동수 10월 정기 동물의료봉사 진행, 3번째 천안시 동물보호소 방문</a>
+          <p class="pdesc">천안시 동물보호소 85마리 중성화 수술. 의료소모품 지원처에 &#x27;장봉환수의사&#x27;.</p>
+        </li>
+          </ul>
+        </div>
+        <div class="ppanel" id="pp-column" data-cat="column" role="tabpanel" hidden>
+          <ul class="plist" aria-label="연재 칼럼 20건">
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-12-22">2026-12-22</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=102999" target="_blank" rel="noopener">하얀 각질·가려움증...겨울철 강아지 피부건조증 주의보</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-12-15">2026-12-15</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=102855" target="_blank" rel="noopener">소변 나가는 길이 막혔다! 고양이 요관폐색과 SUB 수술</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-12-08">2026-12-08</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=102681" target="_blank" rel="noopener">평소답지 않은 고양이의 배뇨실수…단순한 문제행동일까?</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-12-01">2026-12-01</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=102518" target="_blank" rel="noopener">발 핥고 깨무는 강아지…지간염 유발하는 원인들</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-11-24">2026-11-24</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=102384" target="_blank" rel="noopener">강아지의 계속되는 기침...감기인 줄 알았는데 만성기관지염?</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-11-17">2026-11-17</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=102248" target="_blank" rel="noopener">반려동물 비만, 단순히 살 찐 문제가 아닙니다</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-11-10">2026-11-10</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=102069" target="_blank" rel="noopener">강아지 먹이 급여...무심코 하는 실수는 없을까?</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-11-03">2026-11-03</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=101973" target="_blank" rel="noopener">고양이 턱에 생긴 검은 점, 단순한 때 아닐 수 있습니다</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-10-27">2026-10-27</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=101861" target="_blank" rel="noopener">잘 먹는데도 살 빠지는 반려동물, 이유가 뭘까?</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-10-20">2026-10-20</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=101761" target="_blank" rel="noopener">강아지 지방종, 말랑한 혹이라고 안심해선 안 돼요!</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-10-13">2026-10-13</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=101599" target="_blank" rel="noopener">놓치기 쉬운 작은 변화, 오래 함께한 아이의 건강 이상신호</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-10-06">2026-10-06</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=101443" target="_blank" rel="noopener">고양이 담관염, 췌장과 장까지 함께 살펴야 하는 이유는</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-09-29">2026-09-29</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=101351" target="_blank" rel="noopener">평소에 좋았던 간식도 외면한다? 고양이 식욕부진</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-09-22">2026-09-22</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=101319" target="_blank" rel="noopener">강아지가 갑자기 ‘꺽꺽’거린다면? 역재채기 알아보기</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-09-15">2026-09-15</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=101149" target="_blank" rel="noopener">실 하나도 가볍게 보면 안 돼요! 고양이 선형이물 섭취</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-09-08">2026-09-08</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=101045" target="_blank" rel="noopener">〈반려동물 관절질환 특집〉⑩ 나이를 가리지 않는다! 강아지 면역매개성다발성관절염</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-09-01">2026-09-01</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=100917" target="_blank" rel="noopener">〈반려동물 관절질환 특집〉⑨ 오래 함께한 아이의 관절염, 어떻게 관리하느냐에 따라 삶의 질이 달라집니다</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-08-25">2026-08-25</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=100800" target="_blank" rel="noopener">〈반려동물 관절질환 특집〉⑧ 오래 함께한 아이에게 흔한 관절염, 완치 아닌 관리가 목적</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-08-18">2026-08-18</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=100650" target="_blank" rel="noopener">〈반려동물 관절질환 특집〉⑦ 강아지 골절 수술 여부, 환자 상태 따라 결정됩니다</a>
+        </li>
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2026-08-11">2026-08-11</time><span class="pout">헬스경향</span><span class="pkind">연재</span></p>
+          <a href="https://www.k-health.com/news/articleView.html?idxno=100574" target="_blank" rel="noopener">〈반려동물 관절질환 특집〉⑥ 강아지가 토끼처럼 뛴다면? 대형견 파행 유발하는 고관절이형성증</a>
+        </li>
+          </ul>
+        </div>
+        <div class="ppanel" id="pp-video" data-cat="video" role="tabpanel" hidden>
+          <ul class="plist" aria-label="영상 1건">
+        <li class="pitem">
+          <p class="pmeta"><time datetime="2023-05-31">2023-05-31</time><span class="pout">YouTube (AI수의영상 진단보조 X Caliber)</span><span class="pkind">영상</span></p>
+          <a href="https://youtu.be/XoQ8SceOVuM" target="_blank" rel="noopener">굿모닝펫 동물병원 장봉환 원장님의 X Caliber 사용 인터뷰 (1분 49초)</a>
+          <p class="pdesc">AI 영상진단 보조(엑스칼리버) 8개월 사용 후기 — 심장 크기 수치화로 보호자 소통, 대퇴골두 괴사증 조기 진단 사례.</p>
+        </li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="vsrc">위 목록은 2026년 12월 25일 기준으로 확인된 공개 기록입니다. 헬스경향 〈반려동물 건강이야기〉 연재 칼럼 20편은 장봉환 대표원장의 이름으로 연재 중이며, 확인되지 않은 링크·주소는 넣지 않았습니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= 07 MORE ================= -->
+  <section id="more" aria-labelledby="more-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-no">07 — 더 보기</span>
         <h2 id="more-title">자료와 병원 안내</h2>
         <p>G-시리즈는 26칸 포털에서 한눈에 볼 수 있습니다.</p>
       </div>
@@ -1093,6 +1706,7 @@
         <a href="#voices">보호자님이 남긴 말</a>
         <a href="#gseries">동물병원 AI G-시리즈</a>
         <a href="#sharing">나눔 · 무료 참관 안내</a>
+        <a href="#press">언론·기록 56건</a>
         <a href="#faq">자주 묻는 질문</a>
         <a href="./">공식 홈페이지</a>
         <a href="class-apply.html">보호자 클래스 신청</a>
@@ -1361,6 +1975,458 @@
   apply();
   paintDots();
   setPlaying(!reduce);
+})();
+</script>
+<script>
+(function () {
+  'use strict';
+  /* 숫자 설정 — 이 객체만 바꾸면 강의·참관 숫자가 페이지에 함께 반영됩니다 */
+  var NUMS = { lectureTotal: 3000, lectureRounds: '1~6기', visitTotal: 500, studentTotal: 100 };
+  [].slice.call(document.querySelectorAll('[data-num]')).forEach(function (el) {
+    var k = el.getAttribute('data-num');
+    if (!Object.prototype.hasOwnProperty.call(NUMS, k)) return;
+    var v = NUMS[k];
+    if (typeof v === 'number') { el.setAttribute('data-count', v); el.textContent = v.toLocaleString('en-US'); }
+    else el.textContent = v;
+  });
+  var reduceMotion = false;
+  try { reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) {}
+  /* ---------- 사료 기부: 매달 자동 누적 (Asia/Seoul 기준) ---------- */
+  var SEOUL = 9 * 60 * 60 * 1000;
+  function seoulYm(d) {
+    var t = new Date(d.getTime() + SEOUL);
+    return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1 };
+  }
+  var now = seoulYm(new Date());
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function num(n) { return Math.round(n).toLocaleString('en-US'); }
+  function trimNum(v) { return Math.abs(v - Math.round(v)) < 1e-9 ? String(Math.round(v)) : v.toFixed(1); }
+  function setText(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; }
+
+  /* 추가 기부 확장: donations.json의 extraKg[]와, kg이 있는 entries[]를 합산 (feed_monthly·역산 제외) */
+  function extraKgFrom(j) {
+    var sum = 0;
+    function add(x, label) {
+      var k = x && typeof x.kg === 'number' ? x.kg : parseFloat(x && x.kg);
+      if (isNaN(k) || k <= 0) return;
+      var ym = String(x.month || x.date || '').slice(0, 7);
+      if (/^\d{4}-\d{2}$/.test(ym)) {
+        var y = parseInt(ym.slice(0, 4), 10), m = parseInt(ym.slice(5, 7), 10);
+        if (y > now.y || (y === now.y && m > now.m)) return;   // 이번 달 이후는 아직 세지 않음
+      }
+      sum += k;
+    }
+    if (j && Array.isArray(j.extraKg)) j.extraKg.forEach(function (x) { add(x, 'extraKg'); });
+    if (j && Array.isArray(j.entries)) j.entries.forEach(function (e) {
+      if (!e || e.type === 'feed_monthly' || e.type === 'feed_periodic') return;   // 월 300kg 정기분은 개월 수 계산과 중복 금지
+      if (e.status === 'estimated' || e.status === 'stated_undated') return;
+      add(e, 'entries');
+    });
+    return sum;
+  }
+
+  var feedAnim = {};
+  function animateTo(id, to, digits) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var fmt = digits ? function (v) { return (Math.round(v * 10) % 10 === 0) ? String(Math.round(v)) : v.toFixed(1); } : num;
+    if (reduceMotion || !window.requestAnimationFrame) { el.textContent = fmt(to); return; }
+    var st = feedAnim[id] || { cur: 0, raf: 0 };
+    feedAnim[id] = st;
+    if (st.raf) window.cancelAnimationFrame(st.raf);
+    var from = st.cur || 0, t0 = null, dur = 1200;
+    function step(ts) {
+      if (!t0) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      var v = from + (to - from) * e;
+      el.textContent = fmt(v);
+      feedAnim[id] = { cur: v, raf: 0 };
+      if (p < 1) feedAnim[id].raf = window.requestAnimationFrame(step);
+      else { el.textContent = fmt(to); feedAnim[id] = { cur: to, raf: 0 }; }
+    }
+    st.raf = window.requestAnimationFrame(step);
+  }
+
+  function paint(cfg, ledger, extraKg, animate) {
+    var months = Math.max(0, (now.y - cfg.startYear) * 12 + (now.m - cfg.startMonth) + 1);
+    var baseKg = months * cfg.kgPerMonth;
+    var extra = extraKg || 0;
+    var kg = baseKg + extra;
+    if (animate) {
+      animateTo('feedKg', kg, false);
+      animateTo('feedTons', kg / 1000, true);
+      animateTo('feedTrucks', kg / 10000, true);
+    } else {
+      setText('feedKg', num(kg));
+      setText('feedTons', trimNum(kg / 1000));
+      setText('feedTrucks', trimNum(kg / 10000));
+    }
+    setText('feedMonths', cfg.startYear + '.' + pad2(cfg.startMonth) + ' ~ ' + now.y + '.' + pad2(now.m) + ' · ' + months + '개월 × 월 ' + cfg.kgPerMonth + 'kg');
+    var ex = document.getElementById('feedExtra');
+    if (ex) {
+      if (extra > 0) { ex.hidden = false; ex.textContent = '+ 추가 기부 ' + num(extra) + 'kg 합산'; }
+      else { ex.hidden = true; ex.textContent = ''; }
+    }
+    var root = document.getElementById('giving');
+    if (root) {
+      root.setAttribute('data-months', String(months));
+      root.setAttribute('data-base-kg', String(baseKg));
+      root.setAttribute('data-extra-kg', String(extra));
+      root.setAttribute('data-kg', String(kg));
+      root.setAttribute('data-asof', now.y + '-' + pad2(now.m));
+    }
+  }
+
+  function buildLedger(ledger) {
+    var grid = document.getElementById('ledgerGrid');
+    if (!grid || !ledger || !ledger.length) return;
+    var frag = document.createDocumentFragment();
+    var last = ledger[ledger.length - 1].month;
+    var est = 0, pend = 0;
+    ledger.forEach(function (c) {
+      var s = document.createElement('i');
+      var cls = 'lcell';
+      if (c.status === 'pending') { cls += ' is-pend'; pend++; }
+      else if (c.status === 'confirmed') { cls += ' is-confirmed'; }
+      else { cls += ' is-est'; est++; }
+      if (c.month === last) cls += ' is-now';
+      s.className = cls;
+      s.title = c.month + (c.kg ? ' · ' + c.kg + 'kg' : '') + (c.status === 'pending' ? ' · 증빙 대기' : ' · 발표 기준 역산');
+      frag.appendChild(s);
+    });
+    grid.appendChild(frag);
+    setText('lgEst', String(est));
+    setText('lgPend', String(pend));
+    setText('lgTotal', String(ledger.length));
+  }
+
+  var cfg = { startYear: 2003, startMonth: 5, kgPerMonth: 300 };
+  paint(cfg, null, 0);   // 정적 기본값으로 먼저 계산 (fetch 실패해도 숫자는 유지)
+  if (window.fetch) {
+    fetch('data/donations.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (j) {
+        var since = String(j.since || '2003-05');
+        var m = j.monthly || {};
+        var c = {
+          startYear: parseInt(since.slice(0, 4), 10) || 2003,
+          startMonth: parseInt(since.slice(5, 7), 10) || 5,
+          kgPerMonth: m.kg || 300
+        };
+        paint(c, j.monthlyLedger || [], extraKgFrom(j), true);
+        buildLedger(j.monthlyLedger || []);
+      })
+      .catch(function () { /* 정적 계산값 유지 */ });
+  }
+
+  /* ---------- 언론·기록 탭 ---------- */
+  var tabs = [].slice.call(document.querySelectorAll('.ptab'));
+  var panels = [].slice.call(document.querySelectorAll('.ppanel'));
+  tabs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var cat = b.getAttribute('data-cat');
+      tabs.forEach(function (x) {
+        var on = x === b;
+        x.className = 'ptab' + (on ? ' is-on' : '');
+        x.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      panels.forEach(function (p) {
+        if (p.getAttribute('data-cat') === cat) p.removeAttribute('hidden');
+        else p.setAttribute('hidden', '');
+      });
+    });
+  });
+})();
+</script>
+<script>
+(function () {
+  'use strict';
+  /* 그물망 지구 — g-series-guide 의 2D Canvas 허니컴(골드버그 다면체) 회전 그물망을 이식 */
+  var canvas = document.getElementById('globeCanvas');
+  if (!canvas || !canvas.getContext) return;
+  var ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  var reducedQ = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  var reduced = !!(reducedQ && reducedQ.matches);
+
+  function norm(v) { var l = Math.sqrt(v[0] * v[0] + v[1] * v[1] + v[2] * v[2]) || 1; return [v[0] / l, v[1] / l, v[2] / l]; }
+  function cross(a, b) { return [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]; }
+  function dot(a, b) { return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; }
+
+  function buildGeodesic(freq) {
+    var t = (1 + Math.sqrt(5)) / 2;
+    var base = [[-1, t, 0], [1, t, 0], [-1, -t, 0], [1, -t, 0], [0, -1, t], [0, 1, t], [0, -1, -t], [0, 1, -t], [t, 0, -1], [t, 0, 1], [-t, 0, -1], [-t, 0, 1]].map(norm);
+    var baseFaces = [[0, 11, 5], [0, 5, 1], [0, 1, 7], [0, 7, 10], [0, 10, 11], [1, 5, 9], [5, 11, 4], [11, 10, 2], [10, 7, 6], [7, 1, 8], [3, 9, 4], [3, 4, 2], [3, 2, 6], [3, 6, 8], [3, 8, 9], [4, 9, 5], [2, 4, 11], [6, 2, 10], [8, 6, 7], [9, 8, 1]];
+    var verts = [], vertMap = {};
+    function vid(p) {
+      var q = norm(p);
+      var key = q.map(function (n) { return Math.round(n * 1e5); }).join(',');
+      if (vertMap[key] !== undefined) return vertMap[key];
+      var id = verts.length; verts.push(q); vertMap[key] = id; return id;
+    }
+    var tris = [];
+    baseFaces.forEach(function (f) {
+      var A = base[f[0]], B = base[f[1]], C = base[f[2]], grid = {};
+      function pt(i, j) {
+        var k = freq - i - j, key = i + '_' + j;
+        if (!grid[key]) grid[key] = vid([(A[0] * i + B[0] * j + C[0] * k) / freq, (A[1] * i + B[1] * j + C[1] * k) / freq, (A[2] * i + B[2] * j + C[2] * k) / freq]);
+        return grid[key];
+      }
+      for (var i = 0; i <= freq - 1; i++) for (var j = 0; j <= freq - 1 - i; j++) {
+        tris.push([pt(i, j), pt(i + 1, j), pt(i, j + 1)]);
+        if (i + j <= freq - 2) tris.push([pt(i + 1, j), pt(i + 1, j + 1), pt(i, j + 1)]);
+      }
+    });
+    return { verts: verts, tris: tris };
+  }
+
+  function buildDual(geo) {
+    var centers = geo.tris.map(function (tr) {
+      var a = geo.verts[tr[0]], b = geo.verts[tr[1]], c = geo.verts[tr[2]];
+      return norm([a[0] + b[0] + c[0], a[1] + b[1] + c[1], a[2] + b[2] + c[2]]);
+    });
+    var adj = geo.verts.map(function () { return []; });
+    geo.tris.forEach(function (tr, ti) { tr.forEach(function (v) { adj[v].push(ti); }); });
+    var cells = geo.verts.map(function (v, vi) {
+      var list = adj[vi];
+      var ref = Math.abs(v[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0];
+      var u = norm(cross(v, ref)), w = cross(v, u);
+      return list.slice().sort(function (a, b) {
+        var ca = centers[a], cb = centers[b];
+        return Math.atan2(dot(ca, w), dot(ca, u)) - Math.atan2(dot(cb, w), dot(cb, u));
+      });
+    });
+    var edgeMap = {}, edges = [];
+    geo.tris.forEach(function (tr, ti) {
+      for (var k = 0; k < 3; k++) {
+        var a = tr[k], b = tr[(k + 1) % 3];
+        var key = a < b ? a + '-' + b : b + '-' + a;
+        if (edgeMap[key] === undefined) edgeMap[key] = ti; else edges.push([edgeMap[key], ti]);
+      }
+    });
+    return { centers: centers, cells: cells, edges: edges };
+  }
+
+  function pickMainNodes(verts) {
+    var n = 26, phi = Math.PI * (3 - Math.sqrt(5)), used = {}, nodes = [];
+    for (var i = 0; i < n; i++) {
+      var y = 1 - (2 * (i + 0.5)) / n, r = Math.sqrt(Math.max(0, 1 - y * y)), th = phi * i;
+      var d = [Math.cos(th) * r, y, Math.sin(th) * r];
+      var best = 0, bestDot = -2;
+      for (var vi = 0; vi < verts.length; vi++) {
+        if (used[vi]) continue;
+        var dd = dot(d, verts[vi]);
+        if (dd > bestDot) { bestDot = dd; best = vi; }
+      }
+      used[best] = true;
+      nodes.push({ vi: best, letter: String.fromCharCode(65 + i), tone: i % 3 });
+    }
+    return nodes;
+  }
+
+  var NODE_TONES = [
+    { rgb: '201,162,39', hex: '#C9A227' },
+    { rgb: '95,183,154', hex: '#5FB79A' },
+    { rgb: '251,247,238', hex: '#FBF7EE' }
+  ];
+
+  var geo = buildGeodesic(3);
+  var dual = buildDual(geo);
+  var mainNodes = pickMainNodes(geo.verts);
+  var nodeByVertex = {};
+  mainNodes.forEach(function (nd) { nodeByVertex[nd.vi] = nd; });
+
+  var W = 1, H = 1, DPR = 1, cx = 0, cy = 0, R = 100;
+  var yaw = 0.62, pitch = -0.16, yawVel = 0.13;
+  var tiltX = 0, tiltY = 0, targetTiltX = 0, targetTiltY = 0;
+  var time = 0, lastTs = 0, running = false, rafId = 0, visible = true;
+
+  var pulses = [];
+  function spawnPulse(initial) {
+    var e = dual.edges[(Math.random() * dual.edges.length) | 0];
+    if (!e) return;
+    pulses.push({ e: e, t: initial ? Math.random() : 0, speed: 0.26 + Math.random() * 0.4, gold: Math.random() < 0.4, size: 1.5 + Math.random() * 1.3 });
+  }
+  for (var pi = 0; pi < 8; pi++) spawnPulse(true);
+
+  function resize() {
+    var rect = canvas.getBoundingClientRect();
+    W = Math.max(1, rect.width); H = Math.max(1, rect.height);
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    cx = W * 0.5; cy = H * 0.5; R = Math.max(60, Math.min(W * 0.40, H * 0.42));
+  }
+
+  function project(p) {
+    var dist = 3.35, persp = dist / (dist - p[2]);
+    return { x: cx + p[0] * R * persp, y: cy - p[1] * R * persp, z: p[2], s: persp };
+  }
+  function rotatePoint(p) {
+    var cyw = Math.cos(yaw), syw = Math.sin(yaw);
+    var x1 = p[0] * cyw + p[2] * syw, z1 = -p[0] * syw + p[2] * cyw, y1 = p[1];
+    var pt = pitch + tiltX, cp = Math.cos(pt), sp = Math.sin(pt);
+    var y2 = y1 * cp - z1 * sp, z2 = y1 * sp + z1 * cp;
+    var ct = Math.cos(tiltY), st = Math.sin(tiltY);
+    return [x1 * ct + z2 * st, y2, -x1 * st + z2 * ct];
+  }
+
+  var projCenters = new Array(dual.centers.length), rotVerts = new Array(geo.verts.length);
+
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < dual.centers.length; i++) projCenters[i] = project(rotatePoint(dual.centers[i]));
+    for (var v = 0; v < geo.verts.length; v++) rotVerts[v] = project(rotatePoint(geo.verts[v]));
+
+    // 1) 허니컴 셀 내부 은은한 채움(앞면만)
+    for (var c = 0; c < dual.cells.length; c++) {
+      var cell = dual.cells[c], rv = rotVerts[c];
+      if (rv.z < 0.12) continue;
+      ctx.beginPath();
+      for (var k = 0; k < cell.length; k++) {
+        var pc = projCenters[cell[k]];
+        if (k === 0) ctx.moveTo(pc.x, pc.y); else ctx.lineTo(pc.x, pc.y);
+      }
+      ctx.closePath();
+      var front = (rv.z - 0.12) / 0.88;
+      ctx.fillStyle = nodeByVertex[c]
+        ? 'rgba(232,214,180,' + (0.04 + front * 0.09).toFixed(3) + ')'
+        : 'rgba(95,183,154,' + (0.015 + front * 0.04).toFixed(3) + ')';
+      ctx.fill();
+    }
+
+    // 2) 그물망 간선
+    for (var e = 0; e < dual.edges.length; e++) {
+      var ed = dual.edges[e], pa = projCenters[ed[0]], pb = projCenters[ed[1]];
+      var depth = (pa.z + pb.z) * 0.5, da = Math.max(0, (depth + 1) / 2);
+      var alpha = 0.05 + Math.pow(da, 1.5) * 0.46;
+      ctx.beginPath(); ctx.moveTo(pa.x, pa.y); ctx.lineTo(pb.x, pb.y);
+      if (e % 5 === 2) ctx.strokeStyle = 'rgba(95,183,154,' + (alpha * 0.95).toFixed(3) + ')';
+      else if (e % 11 === 4) ctx.strokeStyle = 'rgba(201,162,39,' + (alpha * 0.9).toFixed(3) + ')';
+      else ctx.strokeStyle = 'rgba(232,214,180,' + (alpha * 0.85).toFixed(3) + ')';
+      ctx.lineWidth = 0.5 + da * 1.0;
+      ctx.stroke();
+    }
+
+    // 3) 꼭짓점 점
+    for (var n = 0; n < projCenters.length; n++) {
+      var pn = projCenters[n];
+      if (pn.z < -0.15) continue;
+      ctx.beginPath();
+      ctx.arc(pn.x, pn.y, 0.6 + pn.s * 0.6, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(251,247,238,' + (0.05 + Math.pow((pn.z + 1) / 2, 2) * 0.32).toFixed(3) + ')';
+      ctx.fill();
+    }
+
+    // 4) 빛줄기(펄스)
+    for (var q = 0; q < pulses.length; q++) {
+      var pl = pulses[q], ca = dual.centers[pl.e[0]], cb = dual.centers[pl.e[1]], t2 = pl.t;
+      var mix = norm([ca[0] + (cb[0] - ca[0]) * t2, ca[1] + (cb[1] - ca[1]) * t2, ca[2] + (cb[2] - ca[2]) * t2]);
+      var pp = project(rotatePoint(mix));
+      if (pp.z > -0.25 && isFinite(pp.x) && isFinite(pp.y) && isFinite(pp.s)) {
+        var fade = Math.sin(Math.min(1, t2) * Math.PI), pa2 = fade * (0.35 + Math.max(0, pp.z) * 0.55);
+        var col = pl.gold ? '201,162,39' : '95,183,154';
+        var grad = ctx.createRadialGradient(pp.x, pp.y, 0, pp.x, pp.y, 9 * pp.s * pl.size);
+        grad.addColorStop(0, 'rgba(' + col + ',' + (pa2 * 0.95).toFixed(3) + ')');
+        grad.addColorStop(0.4, 'rgba(' + col + ',' + (pa2 * 0.35).toFixed(3) + ')');
+        grad.addColorStop(1, 'rgba(' + col + ',0)');
+        ctx.beginPath(); ctx.arc(pp.x, pp.y, 9 * pp.s * pl.size, 0, Math.PI * 2); ctx.fillStyle = grad; ctx.fill();
+        ctx.beginPath(); ctx.arc(pp.x, pp.y, 1.5 * pp.s, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(' + col + ',' + Math.min(1, pa2 * 1.6).toFixed(3) + ')'; ctx.fill();
+      }
+    }
+
+    // 5) A~Z 26개 노드 + 알파벳
+    var phase = time * 0.0013;
+    for (var m = 0; m < mainNodes.length; m++) {
+      var mn = mainNodes[m], pv = rotVerts[mn.vi];
+      if (pv.z < -0.45) continue;
+      var dd = (pv.z + 1) / 2, tone = NODE_TONES[mn.tone];
+      var pulse = 0.82 + 0.18 * Math.sin(phase * 1.9 + m * 1.37);
+      var rad = (1.7 + dd * 1.9) * pv.s * pulse, glowR = rad * 4.2;
+      if (!isFinite(pv.x) || !isFinite(pv.y) || !isFinite(glowR)) continue;
+      var g2 = ctx.createRadialGradient(pv.x, pv.y, 0, pv.x, pv.y, glowR);
+      g2.addColorStop(0, 'rgba(' + tone.rgb + ',' + (0.34 * dd * pulse).toFixed(3) + ')');
+      g2.addColorStop(0.5, 'rgba(' + tone.rgb + ',' + (0.14 * dd).toFixed(3) + ')');
+      g2.addColorStop(1, 'rgba(' + tone.rgb + ',0)');
+      ctx.beginPath(); ctx.arc(pv.x, pv.y, glowR, 0, Math.PI * 2); ctx.fillStyle = g2; ctx.fill();
+      ctx.beginPath(); ctx.arc(pv.x, pv.y, rad, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(' + tone.rgb + ',' + (0.4 + dd * 0.55).toFixed(3) + ')'; ctx.fill();
+      ctx.beginPath(); ctx.arc(pv.x, pv.y, rad * 0.45, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(255,255,255,' + (0.55 * dd).toFixed(3) + ')'; ctx.fill();
+      if (pv.z > 0.08) {
+        var fs = Math.max(9, 10.5 * pv.s);
+        ctx.font = '800 ' + fs.toFixed(1) + 'px Pretendard, -apple-system, sans-serif';
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillStyle = 'rgba(' + tone.rgb + ',' + (0.25 + dd * 0.65).toFixed(3) + ')';
+        ctx.fillText(mn.letter, pv.x, pv.y - rad * 2.6 - fs * 0.6);
+      }
+    }
+  }
+
+  function step(ts) {
+    if (!running) return;
+    var dt = lastTs ? Math.min(0.05, (ts - lastTs) / 1000) : 0.016;
+    lastTs = ts; time = ts;
+    if (!reduced) {
+      yaw += yawVel * dt;
+      tiltX += (targetTiltX - tiltX) * Math.min(1, dt * 4);
+      tiltY += (targetTiltY - tiltY) * Math.min(1, dt * 4);
+      pitch += (-0.16 + Math.sin(ts * 0.00018) * 0.07 - pitch) * Math.min(1, dt * 0.8);
+      for (var i = pulses.length - 1; i >= 0; i--) {
+        pulses[i].t += pulses[i].speed * dt;
+        if (pulses[i].t >= 1) { pulses.splice(i, 1); spawnPulse(false); }
+      }
+    }
+    draw();
+    rafId = window.requestAnimationFrame(step);
+  }
+  function start() { if (running || reduced) return; running = true; lastTs = 0; rafId = window.requestAnimationFrame(step); }
+  function stop() { running = false; if (rafId) window.cancelAnimationFrame(rafId); rafId = 0; }
+
+  var stage = canvas.parentElement;
+  if (stage && !reduced) {
+    stage.addEventListener('pointermove', function (e) {
+      if (e.pointerType && e.pointerType !== 'mouse') return;
+      var r = stage.getBoundingClientRect();
+      var nx = ((e.clientX - r.left) / Math.max(1, r.width)) * 2 - 1;
+      var ny = ((e.clientY - r.top) / Math.max(1, r.height)) * 2 - 1;
+      targetTiltY = Math.max(-1, Math.min(1, nx)) * 0.18;
+      targetTiltX = Math.max(-1, Math.min(1, ny)) * 0.10;
+    }, { passive: true });
+    stage.addEventListener('pointerleave', function () { targetTiltX = 0; targetTiltY = 0; }, { passive: true });
+  }
+
+  if (window.ResizeObserver) {
+    var ro = new ResizeObserver(function () { resize(); draw(); });
+    ro.observe(canvas);
+  }
+  window.addEventListener('resize', function () { resize(); draw(); });
+
+  if (window.IntersectionObserver) {
+    var io = new IntersectionObserver(function (entries) {
+      visible = entries[0] ? entries[0].isIntersecting : true;
+      if (reduced) return;
+      if (visible && !document.hidden) start(); else stop();
+    }, { threshold: 0.01 });
+    io.observe(canvas);
+  }
+  document.addEventListener('visibilitychange', function () {
+    if (reduced) return;
+    if (document.hidden) stop(); else if (visible) start();
+  });
+  if (reducedQ) {
+    var onChange = function () {
+      reduced = !!(reducedQ.matches);
+      if (reduced) { stop(); draw(); } else { start(); }
+    };
+    if (reducedQ.addEventListener) reducedQ.addEventListener('change', onChange);
+    else if (reducedQ.addListener) reducedQ.addListener(onChange);
+  }
+
+  resize();
+  if (reduced) draw(); else start();
+  window.__mentorGlobe = { isRunning: function () { return running; }, yaw: function () { return yaw; }, cells: dual.cells.length, nodes: mainNodes.length };
 })();
 </script>
 <script src="assets/g-counter.js?v=20261208c" data-page="mentor"></script>
