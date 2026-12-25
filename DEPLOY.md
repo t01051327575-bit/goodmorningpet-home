@@ -1,5 +1,22 @@
 # 배포 기록 — goodmorningpet-home
 
+## mentor.html — 2026 제주 AI 부트캠프 강의·수업 사진(캐러셀 3장 · 현장 갤러리 4장) · 아이해듀 제6기 강의 영상 — 2026-12-25 21:5x
+
+- 계기: 사용자 결정 `"제주 강의 사진으로 넣자"` + 추가 전달 사진 5장(12-25) 반영. `downloads/mentor_class_photo_cands/` 후보 중 제주 캠프 컷 사용.
+- 커밋 `ce42fb6`(mentor.html +104줄, 새 이미지 8장) → 이 기록 커밋. main = gh-pages 동기화. Pages build `ce42fb6` **built**. 라이브 `https://t01051327575-bit.github.io/goodmorningpet-home/mentor.html` HTTP 200, md5 `05abc10ad2b4b8de28c1b1075c21110e` (160,475B) = 로컬 일치.
+- **모션 캐러셀(4:5, 800×1000 q82) 3장 추가 → 총 9장**(기존 6장 + data-i 6~8, 복제 9장·점 9개 자동):
+  - `carousel-jeju-lecture.jpg` ← 01 유희진 발표(2048×1536, 좌우 크롭 x584~1812) · 캡션 `2026.12 제주 AI 부트캠프` / `실전 강의`
+  - `carousel-jeju-class.jpg` ← 04 수업 세로(946×2048, 세로 크롭 y590~1772) · 캡션 `제주 AI 부트캠프 수업 현장` / `2026.12.23 · 서귀포`
+  - `carousel-jeju-cup.jpg` ← 추가 사진 `1000098912` 종이컵 문구(946×2048, 세로 크롭 y560~1742) · 캡션 `언제나처럼, 마음먹은 대로` / `잘될 거예요 · 2026 제주 AI 부트캠프`
+- **새 `#classroom` '강의·교육 현장' 가로 갤러리(섹션 04 나눔, 강의·발표 카드 아래, 2열×16:9 960×540)** 4장:
+  - `class-jeju-1.jpg` ← 02 수업을 듣는 선생님들 · `class-jeju-2.jpg` ← 06 노트북 실습 현장
+  - `class-jeju-3.jpg` ← 추가 사진 `1000099570` 캠프 전원 만세 단체 · `class-jeju-4.jpg` ← 추가 사진 `1000099567` 바다 절벽 앞 5인
+  - **미사용**: 03(02와 같은 장면·구도라 중복 제외), `1000098931`(IDINO 라운지 — **Wi-Fi 비밀번호 노출로 제외**), `1000099569`(단체 1 — 만세 컷과 중복)
+- **새 `#class-video` '영상으로 보는 강의'(갤러리 아래)**: 썸네일 `video-ihaedue-6th.jpg`(YouTube maxresdefault 1280×720 → 960×540, hqdefault 대신 화질 높은 공식 썸네일) + 재생 버튼 → 클릭 시 `https://www.youtube-nocookie.com/embed/pV0-r-Ms-fc?autoplay=1&rel=0` iframe 삽입(자동재생 없음, 출처 `아이해듀 공식 유튜브`, '유튜브에서 보기 ↗' 링크).
+- **유지**: OG 썸네일(`og-mentor.png`)·상단 배지(`광고 없이 23년`)·히어로 제목 문구 미변경. `donations.json` 누적 기부(284칸 · 85,200kg), 언론·기록 56건, 수강 후기, 그물망 지구 등 그대로(`g-series-guide` 저장소 손대지 않음).
+- **라이브 검증(390·1440)**: HTTP 200, md5 로컬 일치, 새 이미지 8개 모두 200. 가로 스크롤 0(390 390/390 · 1440 1440/1440), 콘솔 에러 0 · pageerror 0 · 4xx/5xx 0 · 실패 요청 0, 깨진 이미지 0(28장), 슬라이드 9 · 점 9 · 갤러리 4 · ledger 284칸 · 기부 85,200kg · press 56건. 캐러셀 자동 흐름(translate3d −20 → −72 → −125 → −177px) · 점 7번째/9번째 이동 확인, 영상 클릭 → `youtube-nocookie.com/embed/pV0-r-Ms-fc` iframe 전환 · 버튼 제거 확인.
+- 스크린샷: `downloads/mentor_jeju_390_carousel.png`, `downloads/mentor_jeju_390_gallery_video.png`.
+
 ## mentor.html — 문구 수정: '광고 없이 23년, 진심으로 일하는 사람' → '23년, 진심으로 일하는 사람' — 2026-12-25 20:3x
 
 - 계기: 사용자 선택 `23년, 진심으로 일하는 사람 (추천)` 확정.
