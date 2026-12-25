@@ -1,5 +1,13 @@
 # 배포 기록 — goodmorningpet-home
 
+## mentor.html — 문구 수정: '광고 없이 23년, 진심으로 일하는 사람' → '23년, 진심으로 일하는 사람' — 2026-12-25 20:3x
+
+- 계기: 사용자 선택 `23년, 진심으로 일하는 사람 (추천)` 확정.
+- 커밋 `605440f`(mentor.html, 7+, 7−) → 이 기록 커밋. main = gh-pages 동기화. Pages build `605440f` **built**. 라이브 `https://t01051327575-bit.github.io/goodmorningpet-home/mentor.html` HTTP 200, md5 `676021e37306d048ddad8356909360f3` (152,645B) = 로컬 일치. 단축 링크 `https://is.gd/q3Qcue` 301 → 같은 페이지.
+- **변경 7곳(모두 `광고 없이 23년, 진심으로 일하는 사람` → `23년, 진심으로 일하는 사람`)**: 히어로 H1 부제(`#hero-title .accent`), `<title>`, `og:title`, `og:image:alt`, `twitter:title`, `twitter:image:alt`, JSON-LD WebPage `name`.
+- **유지**: 히어로 배지 `광고 없이 23년` · `기존 보호자의 소개로 이어온 병원`, 01 creed·02 병원 제목·푸터의 `광고 없이 23년, 기존 보호자의 소개로 이어온 병원`, `meta description`·`og:description`·`twitter:description`의 `광고 없이 23년…` 문구, `keywords`, `og:image`(og-mentor.png 파일 변경 없음), JSON-LD 나머지.
+- **라이브 검증(390·1440)**: HTTP 200, 구 문구 잔존 0(HTML·화면 텍스트), 신 문구 7곳, 콘솔 에러 0 · pageerror 0 · 4xx/5xx 0 · 실패 요청 0, 깨진 이미지 0(17장), 가로 스크롤 0(390 390/390 · 1440 1440/1440). 스크린샷 `downloads/mentor_23years_390_top.png`.
+
 ## mentor.html — 좋은 아침 · 사료 기부 자동 누적(2003~, ing) · 돌잔치·수익금 1% · 봉사 5건 · 언론·기록 56건 · 수강 후기 · 그물망 지구 — 2026-12-25 19:4x
 
 - 계기: 부원장님 "[전체 반영해 줘]" + 추가 지시 "매달 기부 량을 체크해서 계속 오르게 해줘 ing니까" · "강의나 참관도 ing로하고" · "모션은 g-series… 움직이는 것" → "그물망 지구". 원자료 `work_mentor_donations/donations_found_20261225.md`·`donations.json`·`monthly_ledger.csv`.
