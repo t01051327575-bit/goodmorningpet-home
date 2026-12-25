@@ -247,7 +247,7 @@
   .btn-ghost{background:transparent;border-color:var(--green);color:var(--green);}
   .btn-ghost:hover{background:rgba(22,56,44,.06);}
 
-  /* ---------- carousel (motion) ---------- */
+  /* ---------- carousel (endless horizontal flow) ---------- */
   .carousel{
     position:relative;margin:0;
     border-radius:18px;overflow:hidden;
@@ -255,34 +255,52 @@
     aspect-ratio:4/5;
     box-shadow:0 22px 46px -30px rgba(22,56,44,.7);
     touch-action:pan-y;
+    container-type:inline-size;
+    cursor:grab;
+    -webkit-user-select:none;user-select:none;
   }
-  .car-track{position:absolute;inset:0;}
-  .cslide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease;pointer-events:none;}
-  .cslide.is-on{opacity:1;pointer-events:auto;}
-  .cslide img{width:100%;height:100%;object-fit:cover;transform:scale(1);}
-  .cslide.is-on img{animation:kb 6.8s ease-out forwards;}
-  @keyframes kb{from{transform:scale(1.0);}to{transform:scale(1.075);}}
+  .carousel.is-dragging{cursor:grabbing;}
+  .car-view{position:absolute;inset:0;overflow:hidden;}
+  .car-view::before,.car-view::after{
+    content:"";position:absolute;top:0;bottom:0;width:30px;z-index:2;pointer-events:none;
+  }
+  .car-view::before{left:0;background:linear-gradient(to right, rgba(10,26,20,.5), rgba(10,26,20,0));}
+  .car-view::after{right:0;background:linear-gradient(to left, rgba(10,26,20,.5), rgba(10,26,20,0));}
+  .car-track{
+    display:flex;gap:12px;height:100%;width:max-content;
+    will-change:transform;
+    transform:translate3d(0,0,0);
+  }
+  .cslide{
+    position:relative;flex:0 0 auto;margin:0;
+    width:300px;width:82cqw;
+    height:100%;
+    border-radius:14px;overflow:hidden;
+    background:#0f2a20;
+    box-shadow:0 10px 26px -14px rgba(0,0,0,.5);
+  }
+  .cslide img{width:100%;height:100%;object-fit:cover;pointer-events:none;}
   .cslide::after{
-    content:"";position:absolute;left:0;right:0;bottom:0;height:42%;
-    background:linear-gradient(to top, rgba(12,30,23,.86), rgba(12,30,23,0));
+    content:"";position:absolute;left:0;right:0;bottom:0;height:46%;
+    background:linear-gradient(to top, rgba(12,30,23,.88), rgba(12,30,23,0));
     pointer-events:none;
   }
   .ccap{
     position:absolute;left:0;right:0;bottom:0;z-index:2;
-    margin:0;padding:18px 58px 16px 18px;
-    color:#FBF7EE;font-size:12.5px;line-height:1.5;letter-spacing:-.005em;
+    margin:0;padding:14px 13px 54px;
+    color:#FBF7EE;font-size:11.8px;line-height:1.48;letter-spacing:-.005em;
     text-shadow:0 1px 8px rgba(0,0,0,.45);
   }
-  .ccap b{display:block;font-family:var(--serif);font-size:14px;font-weight:700;margin-bottom:2px;}
-  .cbtns{position:absolute;right:12px;bottom:12px;z-index:3;display:flex;gap:6px;}
+  .ccap b{display:block;font-family:var(--serif);font-size:13.5px;font-weight:700;margin-bottom:2px;}
+  .cbtns{position:absolute;right:12px;bottom:12px;z-index:4;display:flex;gap:6px;}
   .cbtn{
     width:34px;height:34px;border-radius:50%;border:1px solid rgba(251,247,238,.55);
-    background:rgba(22,56,44,.55);color:#FBF7EE;font-size:15px;line-height:1;
+    background:rgba(22,56,44,.6);color:#FBF7EE;font-size:15px;line-height:1;
     display:grid;place-items:center;cursor:pointer;padding:0;
     -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
   }
-  .cbtn:hover{background:rgba(22,56,44,.85);}
-  .cdots{position:absolute;left:16px;top:14px;z-index:3;display:flex;gap:6px;}
+  .cbtn:hover{background:rgba(22,56,44,.9);}
+  .cdots{position:absolute;left:12px;top:12px;z-index:4;display:flex;gap:6px;padding:6px 9px;border-radius:999px;background:rgba(12,30,23,.42);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);}
   .dot{
     width:9px;height:9px;border-radius:50%;border:0;padding:0;cursor:pointer;
     background:rgba(251,247,238,.5);box-shadow:0 1px 5px rgba(0,0,0,.35);
@@ -513,8 +531,9 @@
     .hero-stats .hstat b{font-size:22px;}
     .glist{grid-template-columns:minmax(0,1fr);}
     .carousel{max-width:460px;}
-    .ccap{padding:14px 56px 14px 14px;font-size:11.8px;}
-    .ccap b{font-size:13px;}
+    .car-track{gap:10px;}
+    .ccap{padding:12px 12px 50px;font-size:11.2px;}
+    .ccap b{font-size:12.5px;}
   }
   @media (max-width:520px){
     .nav a{font-size:12.5px;padding:7px 8px;}
@@ -579,32 +598,34 @@
         </div>
       </div>
 
-      <div class="carousel" id="carousel" role="group" aria-roledescription="사진 슬라이드" aria-label="굿모닝펫과 유희진 진심경영멘토의 사진">
-        <div class="car-track">
-          <figure class="cslide is-on" data-i="0">
-            <img src="assets/img/mentor/carousel-award-solo.jpg" width="800" height="1000" alt="2026 대한민국 반려동물 문화대상 교육 부문 대상을 받고 꽃다발을 든 유희진 경영부원장" fetchpriority="high">
-            <figcaption class="ccap"><b>2026 대한민국 반려동물 문화대상</b>교육 부문 대상 · 뉴스1 대표이사상</figcaption>
-          </figure>
-          <figure class="cslide" data-i="1">
-            <img src="assets/img/mentor/carousel-award-trio.jpg" width="800" height="1000" loading="lazy" alt="2026 대한민국 반려동물 문화대상 시상식에서 상패를 들고 선 세 사람">
-            <figcaption class="ccap"><b>뉴스1 반려동물 문화대상 시상식</b>2026.11.26 한국프레스센터</figcaption>
-          </figure>
-          <figure class="cslide" data-i="2">
-            <img src="assets/img/mentor/carousel-lecture.jpg" width="800" height="1000" loading="lazy" alt="강의실에서 병원 운영 시스템을 설명하는 유희진">
-            <figcaption class="ccap"><b>병원 운영 시스템 설명</b>중국 루이첸 동물병원 방문단 · 2026년 9월</figcaption>
-          </figure>
-          <figure class="cslide" data-i="3">
-            <img src="assets/img/mentor/carousel-chungbuk.jpg" width="800" height="1000" loading="lazy" alt="충북대학교 수의과대학 특강 후 학생들과 함께 찍은 단체 사진">
-            <figcaption class="ccap"><b>충북대학교 수의과대학 특강</b>수의대 학생들과 함께</figcaption>
-          </figure>
-          <figure class="cslide" data-i="4">
-            <img src="assets/img/mentor/carousel-hospital.jpg" width="800" height="1000" loading="lazy" alt="분당 굿모닝펫동물병원 앞에서 2026년 9월 중국 루이첸 동물병원 수의사 35명 방문단과 찍은 단체 사진">
-            <figcaption class="ccap"><b>분당 굿모닝펫동물병원</b>2026년 9월, 중국 루이첸 동물병원 수의사 35명 방문</figcaption>
-          </figure>
-          <figure class="cslide" data-i="5">
-            <img src="assets/img/mentor/carousel-surgery.jpg" width="800" height="1000" loading="lazy" alt="유리창 너머로 보이는 굿모닝펫 오픈 수술실에서 집도 중인 모습">
-            <figcaption class="ccap"><b>오픈 수술실</b>보호자가 유리창 너머로 함께 봅니다</figcaption>
-          </figure>
+      <div class="carousel" id="carousel" role="group" aria-roledescription="가로로 흐르는 사진 슬라이드" aria-label="굿모닝펫과 유희진 진심경영멘토의 사진">
+        <div class="car-view">
+          <div class="car-track" id="carTrack">
+            <figure class="cslide" data-i="0">
+              <img src="assets/img/mentor/carousel-award-solo.jpg" width="800" height="1000" alt="2026 대한민국 반려동물 문화대상 교육 부문 대상을 받고 꽃다발을 든 유희진 경영부원장" fetchpriority="high">
+              <figcaption class="ccap"><b>2026 대한민국 반려동물 문화대상</b>교육 부문 대상 · 뉴스1 대표이사상</figcaption>
+            </figure>
+            <figure class="cslide" data-i="1">
+              <img src="assets/img/mentor/carousel-award-trio.jpg" width="800" height="1000" loading="lazy" alt="2026 대한민국 반려동물 문화대상 시상식에서 상패를 들고 선 세 사람">
+              <figcaption class="ccap"><b>뉴스1 반려동물 문화대상 시상식</b>2026.11.26 한국프레스센터</figcaption>
+            </figure>
+            <figure class="cslide" data-i="2">
+              <img src="assets/img/mentor/carousel-lecture.jpg" width="800" height="1000" loading="lazy" alt="강의실에서 병원 운영 시스템을 설명하는 유희진">
+              <figcaption class="ccap"><b>병원 운영 시스템 설명</b>중국 루이첸 동물병원 방문단 · 2026년 9월</figcaption>
+            </figure>
+            <figure class="cslide" data-i="3">
+              <img src="assets/img/mentor/carousel-chungbuk.jpg" width="800" height="1000" loading="lazy" alt="충북대학교 수의과대학 특강 후 학생들과 함께 찍은 단체 사진">
+              <figcaption class="ccap"><b>충북대학교 수의과대학 특강</b>수의대 학생들과 함께</figcaption>
+            </figure>
+            <figure class="cslide" data-i="4">
+              <img src="assets/img/mentor/carousel-hospital.jpg" width="800" height="1000" loading="lazy" alt="분당 굿모닝펫동물병원 앞에서 2026년 9월 중국 루이첸 동물병원 수의사 35명 방문단과 찍은 단체 사진">
+              <figcaption class="ccap"><b>분당 굿모닝펫동물병원</b>2026년 9월, 중국 루이첸 동물병원 수의사 35명 방문</figcaption>
+            </figure>
+            <figure class="cslide" data-i="5">
+              <img src="assets/img/mentor/carousel-surgery.jpg" width="800" height="1000" loading="lazy" alt="유리창 너머로 보이는 굿모닝펫 오픈 수술실에서 집도 중인 모습">
+              <figcaption class="ccap"><b>오픈 수술실</b>보호자가 유리창 너머로 함께 봅니다</figcaption>
+            </figure>
+          </div>
         </div>
         <div class="cdots" id="cdots"></div>
         <div class="cbtns">
@@ -1021,68 +1042,211 @@
     nums.forEach(function (el) { no.observe(el); });
   }
 
-  /* ---------- carousel ---------- */
+  /* ---------- carousel : endless horizontal flow (marquee) ---------- */
   var car = document.getElementById('carousel');
   if (!car) return;
-  var slides = [].slice.call(car.querySelectorAll('.cslide'));
+  var track = document.getElementById('carTrack');
+  var view = car.querySelector('.car-view');
   var dotsBox = document.getElementById('cdots');
   var btnPrev = document.getElementById('cprev');
   var btnNext = document.getElementById('cnext');
   var btnTog = document.getElementById('ctoggle');
-  var idx = 0, timer = null, playing = !reduce, inView = true, hover = false;
+  var baseSlides = track ? [].slice.call(track.querySelectorAll('.cslide')) : [];
+  var N = baseSlides.length;
+  if (!N || !view) return;
 
-  slides.forEach(function (s, i) {
-    var b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'dot' + (i === 0 ? ' is-on' : '');
-    b.setAttribute('aria-label', (i + 1) + '번째 사진');
-    b.addEventListener('click', function () { go(i); restart(); });
-    dotsBox.appendChild(b);
-  });
-  var dots = [].slice.call(dotsBox.children);
+  function cloneSlide(s) {
+    var c = s.cloneNode(true);
+    c.className = 'cslide is-clone';
+    c.setAttribute('aria-hidden', 'true');
+    var img = c.querySelector('img');
+    if (img) { img.setAttribute('alt', ''); img.removeAttribute('fetchpriority'); img.setAttribute('loading', 'eager'); }
+    return c;
+  }
+  // 1) 무한 루프용 복제 세트 (원본 6장은 그대로 두고, 뒤에 같은 세트를 이어 붙인다)
+  baseSlides.forEach(function (s) { track.appendChild(cloneSlide(s)); });
 
-  function go(n) {
-    idx = (n + slides.length) % slides.length;
-    slides.forEach(function (s, i) {
-      if (i === idx) s.className = 'cslide is-on'; else s.className = 'cslide';
-    });
+  var CYCLE_MS = 5200;          // 카드 한 장이 흐르는 시간(ms) — 기존 5.2초와 같게
+  var TOUCH_HOLD = 4000;        // 손을 뗀 뒤 다시 흐르기까지(ms)
+  var positions = [], setW = 0, step = 0, speed = 0;
+  var offset = 0, activeIdx = 0, raf = 0, lastTs = 0;
+  var playing = !reduce, hover = false, inView = true, dragging = false;
+  var tween = null, drag = null, resumeTimer = null;
+
+  function norm(v) { v = v % setW; if (v < 0) v += setW; return v; }
+  function apply() { track.style.transform = 'translate3d(' + (-offset).toFixed(2) + 'px,0,0)'; }
+
+  function measure() {
+    var tr = track.getBoundingClientRect();
+    positions = baseSlides.map(function (s) { return s.getBoundingClientRect().left - tr.left; });
+    var firstClone = track.children[N];
+    setW = firstClone ? (firstClone.getBoundingClientRect().left - tr.left) : (track.scrollWidth / 2);
+    if (!setW) return;
+    step = N > 1 ? positions[1] - positions[0] : setW;
+    var vw = view.clientWidth;
+    // 화면이 아주 넓어 두 세트로 모자라면 복제 세트를 하나 더 붙인다
+    if (setW < vw + step && track.children.length <= N * 2) {
+      baseSlides.forEach(function (s) { track.appendChild(cloneSlide(s)); });
+      return measure();
+    }
+    speed = step / CYCLE_MS * 1000;   // px / 초
+    offset = norm(offset);
+  }
+
+  function nearestIdx(o) {
+    var best = 0, bd = 1e9;
+    for (var i = 0; i < N; i++) {
+      var d = Math.abs(positions[i] - o);
+      if (d > setW / 2) d = setW - d;
+      if (d < bd) { bd = d; best = i; }
+    }
+    return best;
+  }
+
+  var dots = [];
+  for (var di = 0; di < N; di++) {
+    (function (i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'dot' + (i === 0 ? ' is-on' : '');
+      b.setAttribute('aria-label', (i + 1) + '번째 사진으로 이동');
+      b.addEventListener('click', function () { showIdx(i); });
+      dotsBox.appendChild(b);
+      dots.push(b);
+    })(di);
+  }
+
+  function paintDots() {
+    var idx = nearestIdx(offset);
+    if (idx === activeIdx) return;
+    activeIdx = idx;
     dots.forEach(function (d, i) { d.className = 'dot' + (i === idx ? ' is-on' : ''); });
   }
-  function tick() { if (playing && inView && !hover) go(idx + 1); }
-  function start() { if (timer) clearInterval(timer); timer = setInterval(tick, 5200); }
-  function restart() { if (timer) clearInterval(timer); if (playing) start(); }
+
+  function tweenTo(to, dur, done) {
+    if (reduce || dur <= 0) { offset = norm(to); apply(); paintDots(); if (done) done(); return; }
+    tween = { from: offset, to: to, t0: (window.performance && performance.now ? performance.now() : Date.now()), dur: dur, done: done };
+    kick();
+  }
+  function showIdx(i) {
+    // 지금 위치에서 가장 가까운 같은 카드 자리로 부드럽게 이동
+    var to = positions[i] + Math.round((offset - positions[i]) / setW) * setW;
+    tweenTo(to, 520, null);
+  }
+  function stepBy(dir) {
+    var a = nearestIdx(offset);
+    var i = (a + dir + N) % N;
+    var to = positions[i] + Math.round((offset - positions[i]) / setW) * setW;
+    if (dir > 0) { while (to <= offset + 1) to += setW; }
+    else { while (to >= offset - 1) to -= setW; }
+    tweenTo(to, 460, null);
+  }
+
+  function kick() {
+    if (raf) return;
+    lastTs = 0;
+    raf = window.requestAnimationFrame(frame);
+  }
+  function frame(ts) {
+    raf = 0;
+    if (!lastTs) lastTs = ts;
+    var dt = Math.min(ts - lastTs, 80);
+    lastTs = ts;
+    if (tween) {
+      var p = Math.min(1, (ts - tween.t0) / tween.dur);
+      var e = 1 - Math.pow(1 - p, 3);
+      offset = norm(tween.from + (tween.to - tween.from) * e);
+      if (p >= 1) { var cb = tween.done; tween = null; if (cb) cb(); }
+    } else if (playing && inView && !hover && !dragging) {
+      offset = norm(offset + speed * dt / 1000);
+    }
+    apply();
+    paintDots();
+    var moving = !!tween || (playing && inView && !hover && !dragging);
+    if (moving) raf = window.requestAnimationFrame(frame);
+  }
 
   function setPlaying(v) {
     playing = v;
     btnTog.textContent = v ? '❚❚' : '▶';
     btnTog.setAttribute('aria-label', v ? '사진 자동 넘김 멈춤' : '사진 자동 넘김 시작');
     btnTog.setAttribute('aria-pressed', v ? 'false' : 'true');
-    if (v) { hover = false; start(); } else if (timer) { clearInterval(timer); timer = null; }
+    if (v) { hover = false; kick(); }
   }
 
-  btnPrev.addEventListener('click', function () { go(idx - 1); restart(); });
-  btnNext.addEventListener('click', function () { go(idx + 1); restart(); });
   btnTog.addEventListener('click', function () { setPlaying(!playing); });
+  btnPrev.addEventListener('click', function () { stepBy(-1); });
+  btnNext.addEventListener('click', function () { stepBy(1); });
 
+  // 마우스 호버 = 일시정지
   car.addEventListener('mouseenter', function () { hover = true; });
-  car.addEventListener('mouseleave', function () { hover = false; });
-  car.addEventListener('touchstart', function () { hover = true; }, { passive: true });
-  car.addEventListener('touchend', function () {
-    setTimeout(function () { hover = false; }, 4000);
-  }, { passive: true });
+  car.addEventListener('mouseleave', function () { hover = false; kick(); });
+
+  // 터치·마우스 드래그로 카드를 밀 수 있고, 놓으면 가까운 카드에 맞춰 멈춘다
+  car.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    if (e.target && e.target.closest && e.target.closest('.cbtns,.cdots')) return;
+    drag = { id: e.pointerId, x: e.clientX, type: e.pointerType, start: offset, moved: 0 };
+    hover = true;
+    if (resumeTimer) { clearTimeout(resumeTimer); resumeTimer = null; }
+  });
+  car.addEventListener('pointermove', function (e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    var dx = e.clientX - drag.x;
+    if (!dragging && Math.abs(dx) > 5) {
+      dragging = true;
+      car.className += ' is-dragging';
+      try { car.setPointerCapture(e.pointerId); } catch (err) {}
+    }
+    if (dragging) {
+      drag.moved = dx;
+      tween = null;
+      offset = norm(drag.start - dx);
+      apply(); paintDots();
+    }
+  });
+  function endDrag(e) {
+    if (!drag || (e && e.pointerId !== drag.id)) return;
+    var wasDrag = dragging;
+    var ptype = drag.type;
+    drag = null; dragging = false;
+    car.className = car.className.replace(/\s*is-dragging/g, '');
+    if (wasDrag) {
+      var t = positions[nearestIdx(offset)];
+      var to = t + Math.round((offset - t) / setW) * setW;
+      tweenTo(to, 260, null);
+    }
+    if (ptype !== 'mouse') {
+      resumeTimer = setTimeout(function () { hover = false; resumeTimer = null; kick(); }, TOUCH_HOLD);
+    } else {
+      var stillOver = false;
+      try { stillOver = car.matches(':hover'); } catch (err) {}
+      if (!stillOver) { hover = false; kick(); }
+    }
+  }
+  car.addEventListener('pointerup', endDrag);
+  car.addEventListener('pointercancel', endDrag);
+  car.addEventListener('lostpointercapture', function (e) { if (drag) endDrag(e); });
 
   if ('IntersectionObserver' in window) {
     var co = new IntersectionObserver(function (entries) {
       inView = entries[0].isIntersecting;
+      if (inView) kick();
     }, { threshold: 0.15 });
     co.observe(car);
   }
 
-  if (reduce) {
-    setPlaying(false);
-  } else {
-    setPlaying(true);
-  }
+  var rTimer = null;
+  window.addEventListener('resize', function () {
+    if (rTimer) clearTimeout(rTimer);
+    rTimer = setTimeout(function () { measure(); apply(); paintDots(); }, 120);
+  });
+  window.addEventListener('load', function () { measure(); apply(); paintDots(); });
+
+  measure();
+  apply();
+  paintDots();
+  setPlaying(!reduce);
 })();
 </script>
 <script src="assets/g-counter.js?v=20261208c" data-page="mentor"></script>
