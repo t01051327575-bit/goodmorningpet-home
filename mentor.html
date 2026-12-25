@@ -610,14 +610,6 @@
   .pitem a:hover{color:var(--green);text-decoration:underline;text-underline-offset:3px;}
   .pdesc{margin:3px 0 0;font-size:12.5px;line-height:1.62;color:var(--muted);}
 
-  /* ---------- 강의·교육 현장 gallery (2026 제주 AI 부트캠프) ---------- */
-  .lgal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
-  .lshot{margin:0;background:var(--white);border:1px solid var(--cream-3);border-radius:12px;overflow:hidden;transition:transform .18s ease, border-color .18s ease;}
-  .lshot:hover{transform:translateY(-2px);border-color:var(--gold-soft);}
-  .lshot img{width:100%;aspect-ratio:2/1;object-fit:cover;}
-  .lshot figcaption{font-size:12px;line-height:1.5;color:#4A5850;padding:9px 12px 11px;}
-  .lshot figcaption b{display:block;font-family:var(--serif);font-size:13.5px;color:var(--green);font-weight:700;margin-bottom:1px;}
-
   /* ---------- 강의 영상 (click to play) ---------- */
   .vplayer{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px;align-items:center;background:var(--white);border:1px solid var(--cream-3);border-radius:var(--r);padding:16px;}
   .vframe{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#12281f;margin:0;}
@@ -635,7 +627,6 @@
   .vmeta .vs{font-size:12px;color:var(--muted);margin:0;line-height:1.6;}
   .vmeta .vs a{color:var(--green);font-weight:600;border-bottom:1px solid rgba(22,56,44,.3);}
   @media (max-width:720px){
-    .lgal{grid-template-columns:minmax(0,1fr);gap:10px;}
     .vplayer{grid-template-columns:minmax(0,1fr);gap:14px;padding:12px;}
     .vplay .vbtn{width:54px;height:54px;}
     .vmeta .vt{font-size:16.5px;}
@@ -839,18 +830,6 @@
             <figure class="cslide" data-i="5">
               <img src="assets/img/mentor/carousel-surgery.jpg" width="800" height="1000" loading="lazy" alt="유리창 너머로 보이는 굿모닝펫 오픈 수술실에서 집도 중인 모습">
               <figcaption class="ccap"><b>오픈 수술실</b>보호자가 유리창 너머로 함께 봅니다</figcaption>
-            </figure>
-            <figure class="cslide" data-i="6">
-              <img src="assets/img/mentor/carousel-jeju-lecture.jpg" width="800" height="1000" loading="lazy" alt="2026 제주 AI 부트캠프에서 마이크를 들고 발표하는 유희진 경영부원장">
-              <figcaption class="ccap"><b>2026.12 제주 AI 부트캠프</b>실전 강의</figcaption>
-            </figure>
-            <figure class="cslide" data-i="7">
-              <img src="assets/img/mentor/carousel-jeju-class.jpg" width="800" height="1000" loading="lazy" alt="2026 제주 AI 부트캠프 수업 현장 — 발표자와 박수 치는 참가자들">
-              <figcaption class="ccap"><b>제주 AI 부트캠프 수업 현장</b>2026.12.23 · 서귀포</figcaption>
-            </figure>
-            <figure class="cslide" data-i="8">
-              <img src="assets/img/mentor/carousel-jeju-cup.jpg" width="800" height="1000" loading="lazy" alt="제주 AI 부트캠프에서 받은 종이컵에 적힌 문구 — 언제나처럼, 마음먹은 대로, 잘될 거예요">
-              <figcaption class="ccap"><b>언제나처럼, 마음먹은 대로</b>잘될 거예요 · 2026 제주 AI 부트캠프</figcaption>
             </figure>
           </div>
         </div>
@@ -1207,31 +1186,6 @@
           <h3>아이해듀부터 킨텍스까지, 해 온 방식을 그대로</h3>
           <p>아이해듀 「동물병원 원내 실무과정」 1~6기 연자로 건강검진 설계와 보호자 응대, 인적관리를 강의했습니다. 경기북부수의컨퍼런스(킨텍스) 동물보건사 연수교육에서는 300명을 대상으로 강연했습니다. 이렇게 해 온 강의·발표를 모두 합치면 누적 참여 인원은 3,000명이 넘습니다.</p>
         </article>
-      </div>
-
-      <div class="block reveal" id="classroom" style="margin-top:30px">
-        <div class="subhead">
-          <h3>강의·교육 현장</h3>
-          <span>2026 제주 AI 부트캠프 · 2026.12.23 서귀포</span>
-        </div>
-        <div class="lgal">
-          <figure class="lshot">
-            <img src="assets/img/mentor/class-jeju-1.jpg" width="960" height="540" loading="lazy" alt="2026 제주 AI 부트캠프 수업 현장 — 긴 탁자에 앉아 발표를 듣는 참가자들">
-            <figcaption><b>수업을 듣는 선생님들</b>제주 AI 부트캠프 · 2026.12.23</figcaption>
-          </figure>
-          <figure class="lshot">
-            <img src="assets/img/mentor/class-jeju-2.jpg" width="960" height="540" loading="lazy" alt="2026 제주 AI 부트캠프 노트북 실습 현장 — 노트북으로 작업하는 참가자들">
-            <figcaption><b>노트북 실습 현장</b>제주 AI 부트캠프 · 2026.12.23</figcaption>
-          </figure>
-          <figure class="lshot">
-            <img src="assets/img/mentor/class-jeju-3.jpg" width="960" height="540" loading="lazy" alt="2026 제주 AI 부트캠프 캠프 전원 단체 사진 — 모두 손을 들어 만세하는 모습">
-            <figcaption><b>캠프 전원 단체 사진</b>제주 AI 부트캠프 · 2026.12.23</figcaption>
-          </figure>
-          <figure class="lshot">
-            <img src="assets/img/mentor/class-jeju-4.jpg" width="960" height="540" loading="lazy" alt="제주 바다 절벽 앞에서 손을 흔드는 참가자 다섯 명">
-            <figcaption><b>바다 절벽 앞에서</b>제주 AI 부트캠프 · 2026.12.23</figcaption>
-          </figure>
-        </div>
       </div>
 
       <div class="block reveal" id="class-video" style="margin-top:40px">
