@@ -1,5 +1,14 @@
 # 배포 기록 — goodmorningpet-home
 
+## mentor.html — 제주 AI 부트캠프 사진 7장 제거·원복(캐러셀 9→6장, `#classroom` 갤러리 삭제) · 아이해듀 제6기 강의 영상 유지 — 2026-12-25 22:2x
+
+- 계기: 사용자 결정 "제주 캠프 사진 7장 다 빼고 원래대로"(ce42fb6 이전 상태로 사진 부분만 원복, `#class-video`는 유지).
+- 커밋 `bb54108`(mentor.html −46줄, 이미지 7장 삭제) → 이 기록 커밋. main = gh-pages 동기화. Pages build `bb54108` **built**. 라이브 `https://t01051327575-bit.github.io/goodmorningpet-home/mentor.html` HTTP 200, md5 `a5800a273c80c7e170ddcc2803af5d74` (156,797B) = 로컬 일치.
+- **제거**: 캐러셀 `data-i` 6~8(`carousel-jeju-lecture.jpg`·`carousel-jeju-class.jpg`·`carousel-jeju-cup.jpg`) → 기존 6장(`data-i` 0~5)으로 복구, `#classroom` 「강의·교육 현장」 갤러리(`class-jeju-1~4.jpg`) 섹션·전용 CSS(`.lgal`·`.lshot` 규칙 및 720px 미디어쿼리 줄) 제거, 이미지 7장 `git rm`.
+- **유지(ce42fb6 이전 대비 추가분 = 영상 3곳만)**: `#class-video` 「영상으로 보는 강의」(아이해듀 공식 유튜브 `pV0-r-Ms-fc`, 클릭 재생 `youtube-nocookie.com/embed/pV0-r-Ms-fc?autoplay=1&rel=0`)·썸네일 `video-ihaedue-6th.jpg`(200)·`.vplayer`/`.vplay` CSS·재생 스크립트. `data/donations.json` 누적 기부(284칸 · 85,200kg), 언론 56건, 후기, 그물망 지구, OG 썸네일(`og-mentor.png`), 상단 배지 그대로.
+- **라이브 검증(390·1440)**: HTTP 200, md5 로컬 일치. 삭제 이미지 7개 라이브 404, `video-ihaedue-6th.jpg` 200. 가로 스크롤 0(390 390/390 · 1440 1440/1440), 콘솔 에러 0 · pageerror 0 · 4xx/5xx 0 · 실패 요청 0, 깨진 이미지 0(18장), 슬라이드 6 · 점 6 · `#classroom` 없음 · `#class-video` 있음, ledger 284칸 · 기부 85,200kg · press 56건. 캐러셀 자동 흐름(390 `-37.34 → -124.91 → -211.52px`, 1440 `-116.94 → -237.91 → -358.87px`) · 일시정지 정지·재개, 점 4번째 → 4번째 사진(`is-on` idx 3). 영상 클릭 → iframe 전환·버튼 제거 확인.
+- 스크린샷: `downloads/mentor_revert_390_carousel.png`, `downloads/mentor_revert_390_video.png`.
+
 ## mentor.html — 2026 제주 AI 부트캠프 강의·수업 사진(캐러셀 3장 · 현장 갤러리 4장) · 아이해듀 제6기 강의 영상 — 2026-12-25 21:5x
 
 - 계기: 사용자 결정 `"제주 강의 사진으로 넣자"` + 추가 전달 사진 5장(12-25) 반영. `downloads/mentor_class_photo_cands/` 후보 중 제주 캠프 컷 사용.
