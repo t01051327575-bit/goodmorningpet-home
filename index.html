@@ -1527,9 +1527,7 @@ ul,ol{list-style:none}
 
 <div class="notice" id="notice" role="region" aria-label="이달의 주요 소식">
   <div class="notice-inner">
-    <a class="nt-item is-on" href="#letter"><span class="nt-ico" aria-hidden="true">🏆</span><span class="nt-full">원장님 대상 수상 기념, 12월 내원하시는 분들께 감사 떡 증정</span><span class="nt-short">대상 수상 기념, 12월 내원 시 감사 떡 증정</span></a>
-    <span class="nt-sep" aria-hidden="true"></span>
-    <a class="nt-item" href="#care"><span class="nt-ico" aria-hidden="true">📢</span><span class="nt-full">12월 22일(화)~27일(일) 진료 휴진 · 22~24일은 물품 구매 가능 · 28일 정상 진료</span><span class="nt-short">12/22~27 진료 휴진 · 22~24 물품 구매 · 28 정상</span></a>
+    <a class="nt-item is-on" href="#letter" data-until="2026-12-31"><span class="nt-ico" aria-hidden="true">🏆</span><span class="nt-full">원장님 대상 수상 기념, 12월 내원하시는 분들께 감사 떡 증정</span><span class="nt-short">대상 수상 기념, 12월 내원 시 감사 떡 증정</span></a>
   </div>
 </div>
 
@@ -2213,7 +2211,7 @@ ul,ol{list-style:none}
     <header class="sec-head reveal">
       <p class="kicker">03 — 진료 안내</p>
       <h2 class="sec-title">오시기 전에<br>이것만 확인하세요</h2>
-      <p class="sec-lede">진료는 월·화·수. 오전 9시부터 12시까지는 진료와 검진을, 오후 2시부터는 수술을 합니다. 수요일 오후는 휴진입니다. 목요일은 진료 없이 사료·약·영양제 등 물품 구매만 가능합니다. 12월 22일(화)~27일(일)은 진료 휴진이며, 그중 22~24일은 진료 없이 물품 구매·수령만 가능합니다.</p>
+      <p class="sec-lede">진료는 월·화·수. 오전 9시부터 12시까지는 진료와 검진을, 오후 2시부터는 수술을 합니다. 수요일 오후는 휴진입니다. 목요일은 진료 없이 사료·약·영양제 등 물품 구매만 가능합니다.</p>
     </header>
 
     <aside class="nonres reveal" aria-label="비예약 대기 안내">
@@ -2290,13 +2288,11 @@ ul,ol{list-style:none}
       <div class="note-cards reveal">
         <div class="note-card">
           <p class="nc-tag">휴진 안내</p>
-          <p style="margin-bottom:6px"><strong>12월 22일(화)~27일(일)은 진료를 쉽니다.</strong> 22일(화)~24일(목)은 진료 없이 사료·약·영양제 등 <strong>물품 구매·수령은 가능</strong>하고, 25일(금)~27일(일)은 정기휴진(건물 외부 무인 키오스크 <span style="white-space:nowrap">24시간</span>)입니다. <strong>12월 28일(월)부터 정상 진료</strong>합니다.</p>
           <p>수요일 오후와 목·금·토·일·공휴일은 진료를 하지 않습니다. 금요일은 분야별 전문병원 탐방, 토요일은 국제 소동물 외과 인증 과정 이수로 자리를 비웁니다.</p>
         </div>
         <div class="note-card">
           <p class="nc-tag">목요일 · 물품 구매</p>
           <p><strong>목요일은 진료 없이 사료·약·영양제 등 물품 구매만</strong> 가능합니다. 재고와 준비 상황을 확인해 드리니, 오시기 전에 카카오톡으로 먼저 알려 주세요.</p>
-          <p style="margin-top:6px"><strong>12월 22일(화)~24일(목)도 목요일처럼 진료 없이 물품 구매·수령이 가능</strong>합니다. 오시기 전에 카카오톡으로 알려 주세요.</p>
         </div>
         <div class="note-card">
           <p class="nc-tag">응급일 때</p>
@@ -2615,6 +2611,20 @@ ul,ol{list-style:none}
   if ("ResizeObserver" in window && noticeBar) { new ResizeObserver(syncViewportOffsets).observe(noticeBar); }
 
   /* 상단 공지 바 — 모바일은 주요 소식 2건을 5초마다 부드럽게 번갈아 보여 준다 */
+  /* 기간 지난 공지는 자동으로 숨김 — <a class="nt-item" data-until="YYYY-MM-DD"> */
+  (function () {
+    var today = seoulNow().ymd;
+    [].slice.call(document.querySelectorAll(".notice .nt-item[data-until]")).forEach(function (el) {
+      if (today > el.getAttribute("data-until")) {
+        var sep = el.previousElementSibling;
+        if (sep && sep.classList.contains("nt-sep")) { sep.remove(); }
+        el.remove();
+      }
+    });
+    var left = document.querySelectorAll(".notice .nt-item");
+    if (!left.length && noticeBar) { noticeBar.style.display = "none"; }
+    else if (left.length && !document.querySelector(".notice .nt-item.is-on")) { left[0].classList.add("is-on"); }
+  })();
   var noticeItems = [].slice.call(document.querySelectorAll(".notice .nt-item"));
   var reduceMotionMQ = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
   if (noticeItems.length > 1) {
