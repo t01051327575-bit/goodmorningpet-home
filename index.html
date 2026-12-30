@@ -1596,6 +1596,69 @@ ul,ol{list-style:none}
   .guide-box{padding:22px 18px 18px}
   .guide-grid{grid-template-columns:1fr}
 }
+/* ───────── 클래스 · 교육 (2027-01 시안 · #class-edu) ───────── */
+.ce-part{margin-top:64px}
+.ce-part:first-of-type{margin-top:0}
+.ce-part-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:22px}
+.ce-eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.12em;color:var(--brown);margin-bottom:6px}
+.ce-part-title{font-family:var(--serif);font-weight:800;font-size:clamp(22px,2.6vw,30px);line-height:1.3;letter-spacing:-.01em}
+.ce-part-sub{margin-top:8px;font-size:14.5px;color:var(--muted);max-width:640px}
+.ce-badge{display:inline-flex;align-items:center;font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--brown-2);background:var(--ivory-2);border:1px solid var(--line);border-radius:999px;padding:7px 15px;white-space:nowrap}
+.ce-badge.is-dark{background:var(--ink);color:#F6F1E9;border-color:var(--ink)}
+
+.ce-class-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.ce-feature{margin:0;display:flex;flex-direction:column;background:var(--ivory);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 18px 40px -30px rgba(20,16,13,.4)}
+.ce-feature img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:center 0%;background:#EFE4E6}
+.ce-feature-cap{padding:16px 22px 20px;color:var(--ink)}
+.ce-feature-tag{display:inline-flex;align-items:center;font-size:11.5px;font-weight:800;letter-spacing:.03em;color:var(--brown-2);background:var(--ivory-2);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.ce-feature-title{margin-top:9px;font-family:var(--serif);font-weight:800;font-size:clamp(20px,2vw,26px);line-height:1.3;letter-spacing:-.01em}
+.ce-feature-sub{margin-top:4px;font-size:13.5px;color:var(--muted);line-height:1.55}
+
+.ce-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.ce-card{display:flex;flex-direction:row;align-items:center;gap:14px;background:var(--ivory);border:1px solid var(--line);border-radius:18px;padding:16px 20px 17px}
+.ce-ico{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--paper);border:1px solid var(--line);color:var(--brown);flex-shrink:0}
+.ce-card h4{font-size:16.5px;font-weight:800;letter-spacing:-.01em;line-height:1.35}
+.ce-card p{margin-top:4px;font-size:13.5px;color:var(--muted);line-height:1.62}
+.ce-card .ce-card-note{margin-top:6px;font-size:12px;font-weight:700;color:var(--brown)}
+
+.ce-cta{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;background:var(--ivory);border:1px solid var(--line);border-radius:18px;padding:20px 24px}
+.ce-cta-note{font-size:13.5px;color:var(--muted);max-width:560px;line-height:1.62}
+.ce-cta-note strong{color:var(--ink);font-weight:800}
+.ce-cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+
+.ce-edu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ce-edu-card{display:flex;flex-direction:column;background:var(--ivory);border:1px solid var(--line);border-radius:20px;overflow:hidden;color:inherit;transition:transform .2s,box-shadow .2s}
+.ce-edu-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(43,38,35,.1)}
+.ce-edu-thumb{display:block;position:relative;aspect-ratio:16/10;overflow:hidden;background:#E7E0D6}
+.ce-edu-thumb img{width:100%;height:100%;object-fit:cover;object-position:center 42%;transition:transform .5s ease}
+.ce-edu-card:hover .ce-edu-thumb img{transform:scale(1.04)}
+.ce-edu-body{display:flex;flex-direction:column;gap:7px;padding:20px 22px 22px;flex:1 1 auto}
+.ce-edu-tag{font-size:11.5px;font-weight:800;letter-spacing:.08em;color:var(--brown)}
+.ce-edu-title{font-size:18.5px;font-weight:800;letter-spacing:-.01em;line-height:1.35}
+.ce-edu-desc{font-size:13.5px;color:var(--muted);line-height:1.62}
+.ce-edu-go{margin-top:auto;padding-top:12px;font-size:13.5px;font-weight:800;color:var(--brown)}
+.ce-edu-note{margin-top:16px;font-size:13px;line-height:1.65;color:var(--muted)}
+.ce-edu-note strong{color:var(--ink)}
+.ce-edu-note a{color:var(--brown);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+.ce-quote{margin-top:56px;padding:26px 28px;border-radius:18px;background:var(--dark);color:#F3EDE4;font-family:var(--serif);font-size:clamp(16.5px,1.9vw,21px);font-weight:700;line-height:1.65;text-align:center;text-wrap:balance}
+.ce-quote strong{color:#E7C88B;font-weight:800}
+
+@media (max-width:959px){
+  .ce-class-wrap{grid-template-columns:minmax(0,1fr)}
+  .ce-edu-grid{grid-template-columns:minmax(0,1fr)}
+  .ce-edu-thumb{aspect-ratio:16/9}
+}
+@media (max-width:640px){
+  .ce-part{margin-top:48px}
+  .ce-feature-cap{padding:14px 18px 18px}
+  .ce-card{padding:14px 16px 15px;gap:12px}
+  .ce-cta{padding:18px;gap:14px}
+  .ce-cta-btns{width:100%}
+  .ce-cta-btns .btn{flex:1 1 100%;justify-content:center;font-size:14px;padding:13px 18px}
+  .ce-edu-desc{font-size:13.5px}
+  .ce-quote{padding:22px 18px;margin-top:44px}
+}
 </style>
 </head>
 <body>
@@ -1632,6 +1695,7 @@ ul,ol{list-style:none}
       <a class="nav-center" href="#stem">피부센터</a>
       <a class="nav-center" href="#fmt">FMT·장 케어</a>
       <a href="#care">진료 안내</a>
+      <a class="nav-center" href="#class-edu">클래스·교육</a>
       <a href="#community">커뮤니티</a>
     </nav>
 
@@ -2490,13 +2554,139 @@ ul,ol{list-style:none}
   </div>
 </section>
 
+<!-- ───────── 클래스 · 교육 ───────── -->
+<section class="sec sec-alt" id="class-edu">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">04 — 클래스 · 교육</p>
+      <h2 class="sec-title">배우고 나누는 시간,<br>진심을 다해 함께합니다</h2>
+      <p class="sec-lede">좋은 아침(굿모닝)을 바라는 마음으로 23년을 이어 온 굿모닝펫이 보호자 원데이 클래스 6종과 참관교육·강의·학생 실습으로 그 경험을 나눕니다. 아이의 평생을 함께 지키는 일에, 배움도 함께합니다.</p>
+    </header>
+
+    <!-- 1. 보호자 원데이 클래스 6종 -->
+    <div class="ce-part reveal">
+      <div class="ce-part-head">
+        <div>
+          <p class="ce-eyebrow">보호자를 위한 배움</p>
+          <h3 class="ce-part-title">보호자 원데이 클래스</h3>
+          <p class="ce-part-sub">아이와 함께 배우는 하루. 위생미용·반려견 CPR·무지개다리 펫로스·아로마 케어·업사이클링 양말목·홈 마사지 — 집에서도 안전하게 돌볼 수 있도록 직접 해 봅니다.</p>
+        </div>
+        <span class="ce-badge">보호자용 · 원데이 클래스 6종</span>
+      </div>
+
+      <div class="ce-class-wrap">
+        <figure class="ce-feature">
+          <img src="assets/img/class-edu/class-grooming.jpg" width="821" height="828" loading="lazy" decoding="async" alt="굿모닝펫 위생미용 클래스 — 강사와 보호자가 흰 강아지와 함께 배너 앞에서 찍은 기념사진">
+          <figcaption class="ce-feature-cap">
+            <span class="ce-feature-tag">실제 수업 현장 · 보호자 원데이 클래스</span>
+            <p class="ce-feature-title">위생미용 클래스</p>
+            <p class="ce-feature-sub">우리집 강아지, 내 손으로 — 발·항문·눈가·귀를 집에서 안전하게. 1:1 실습으로 직접 해 봅니다.</p>
+          </figcaption>
+        </figure>
+
+        <ul class="ce-cards">
+          <li class="ce-card">
+            <span class="ce-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg></span>
+            <div class="ce-card-body">
+            <h4>반려견 CPR 클래스</h4>
+            <p>응급 상황에 대비하는 심폐소생술·응급처치 실습. 마네킹 1:1 실습으로 직접 해 봅니다.</p>
+            </div>
+          </li>
+          <li class="ce-card">
+            <span class="ce-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a10 10 0 0 0-20 0"/><path d="M6 17a6 6 0 0 1 12 0"/><path d="M10 17a2 2 0 0 1 4 0"/></svg></span>
+            <div class="ce-card-body">
+            <h4>무지개다리 펫로스 클래스</h4>
+            <p>이별을 준비하거나 겪는 보호자를 위한 공감·돌봄 시간.</p>
+            </div>
+          </li>
+          <li class="ce-card">
+            <span class="ce-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span>
+            <div class="ce-card-body">
+            <h4>아로마 케어 클래스</h4>
+            <p>아이와 보호자가 함께하는 안전한 천연 아로마·릴랙스 케어.</p>
+            </div>
+          </li>
+          <li class="ce-card">
+            <span class="ce-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"/><path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12"/><path d="m14 16-3 3 3 3"/><path d="M8.293 13.596 7.196 9.5 3.1 10.598"/><path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843"/><path d="m13.378 9.633 4.096 1.098 1.097-4.096"/></svg></span>
+            <div class="ce-card-body">
+            <h4>업사이클링 양말목 클래스</h4>
+            <p>버려지는 양말목을 재활용해 만드는 반려동물 장난감·소품. 나눔의 가치를 함께 나눕니다.</p>
+            </div>
+          </li>
+          <li class="ce-card">
+            <span class="ce-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span>
+            <div class="ce-card-body">
+            <h4>홈 마사지 클래스</h4>
+            <p>관절·근육 이완과 교감을 돕는 일상 마사지.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="ce-cta">
+        <p class="ce-cta-note">진행 일정은 <strong>카카오톡·신청 페이지로 개별 안내</strong>드립니다. 신청은 참여 확정이 아니며, 추첨으로 선정합니다.</p>
+        <div class="ce-cta-btns">
+          <a class="btn btn-lg btn-dark" href="class-apply.html">보호자 원데이 클래스 신청하기 →</a>
+          <a class="btn btn-lg btn-ghost" href="https://qr.kakao.com/talk/tnuityRjiEmc4cKmYpckF60vx_A-" target="_blank" rel="noopener">카카오톡으로 문의</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. 참관교육 · 강의 · 학생 실습 -->
+    <div class="ce-part reveal">
+      <div class="ce-part-head">
+        <div>
+          <p class="ce-eyebrow">동료 전문가와 학생을 위한 나눔</p>
+          <h3 class="ce-part-title">참관교육 · 강의 · 학생 실습</h3>
+          <p class="ce-part-sub">1인 동물병원의 운영과 진료, 보호자 소통까지 — 현장을 그대로 열어 보여 드립니다.</p>
+        </div>
+        <span class="ce-badge is-dark">참관교육 무료</span>
+      </div>
+
+      <div class="ce-edu-grid">
+        <a class="ce-edu-card" href="vet-apply.html">
+          <span class="ce-edu-thumb"><img src="assets/img/class-edu/class-visit.jpg" width="1400" height="647" loading="lazy" decoding="async" alt="굿모닝펫 접수·안내 데스크에서 보호자를 맞이하는 원내 모습"></span>
+          <span class="ce-edu-body">
+            <span class="ce-edu-tag">전문가용 · 무료 참관</span>
+            <strong class="ce-edu-title">병원 참관교육</strong>
+            <span class="ce-edu-desc">1인 동물병원 비대기(주 2.5일 진료) 운영·AI 활용·보호자 소통을 하루 동안 함께 봅니다. 화요일 10:00–16:00, 오전 외래 진료와 오후 수술·원내 시스템 투어.</span>
+            <span class="ce-edu-go">참관 신청하기 →</span>
+          </span>
+        </a>
+        <a class="ce-edu-card" href="mentor.html">
+          <span class="ce-edu-thumb"><img src="assets/img/class-edu/class-lecture.jpg" width="1400" height="1050" loading="lazy" decoding="async" alt="킨텍스 동물보건사 연수교육에서 굿모닝펫을 소개하는 강연 현장"></span>
+          <span class="ce-edu-body">
+            <span class="ce-edu-tag">수의계 · 보호자 강연 · 멘토링</span>
+            <strong class="ce-edu-title">강의 · 멘토링</strong>
+            <span class="ce-edu-desc">수의계·보호자 대상 강연과 진심경영 멘토링. 킨텍스 동물보건사 연수교육 300명 강연, 충북대 수의과대학 특강, 아이해듀 원내 실무과정 1~6기 연자.</span>
+            <span class="ce-edu-go">강의·멘토링 소개 보기 →</span>
+          </span>
+        </a>
+        <a class="ce-edu-card" href="vet-apply.html">
+          <span class="ce-edu-thumb"><img src="assets/img/class-edu/class-students-group.jpg" width="1400" height="1045" loading="lazy" decoding="async" alt="1인병원 우수사례 앞에서 장봉환 대표원장·유희진 부원장과 학생들이 함께한 기념사진"></span>
+          <span class="ce-edu-body">
+            <span class="ce-edu-tag">수의대 · 동물보건과 학생</span>
+            <strong class="ce-edu-title">수의대생 실습 · 교류</strong>
+            <span class="ce-edu-desc">국내외 수의학과 학생들의 현장 실습과 국제 교류. 2026년 9월 충북대 수의과대학 특강, 중국 루이첸 동물병원 방문단·세계 수의사 학생들과 함께했습니다.</span>
+            <span class="ce-edu-go">학생 참관 신청하기 →</span>
+          </span>
+        </a>
+      </div>
+
+      <p class="ce-edu-note">참관은 수의사·동물보건사·관련 학과 학생을 위한 프로그램이며 <strong>무료</strong>입니다. 보호자님은 <a href="class-apply.html">보호자 원데이 클래스</a>로 신청해 주세요.</p>
+    </div>
+
+    <p class="ce-quote reveal">좋은 아침을 바라는 마음 하나로 시작해, 이제는 <strong>진심</strong>을 다해 나눕니다 — 아이의 <strong>평생</strong>을 함께하는 배움이 되겠습니다.</p>
+  </div>
+</section>
+
 <!-- ───────── 커뮤니티 ───────── -->
 <section class="sec" id="community">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="kicker">04 — 커뮤니티 · 대상별 안내</p>
+      <p class="kicker">05 — 커뮤니티 · 대상별 안내</p>
       <h2 class="sec-title">보호자를 위한 안내와,<br>동료 전문가를 위한 나눔</h2>
-      <p class="sec-lede">보호자용과 수의사·동물보건사·학생용을 나눠 두었습니다. 아이와 함께 오시는 분은 보호자용을, 병원 운영을 배우러 오시는 분은 전문가용을 눌러 주세요. 참관과 교육은 돈을 받지 않습니다.</p>
+      <p class="sec-lede">보호자용과 수의사·동물보건사·학생용을 나눠 두었습니다. 클래스·참관·강의 소개는 위 <strong>클래스·교육</strong> 섹션에 정리했고, 여기서는 신청과 이용 안내로 바로 이어집니다.</p>
     </header>
 
     <div class="aud-group reveal">
@@ -2508,11 +2698,11 @@ ul,ol{list-style:none}
           <p>증상과 희망일을 적어 제출하시면 접수 확인 문구까지 받으실 수 있습니다. 진료 신청 페이지로 이동합니다.</p>
           <span class="go">진료 신청서 작성하기 →</span>
         </a>
-        <a class="commu-card" href="class-apply.html">
-          <span class="tag">보호자용 · 보호자 클래스</span>
+        <a class="commu-card" href="class.html">
+          <span class="tag">보호자용 · 보호자 클래스 6종</span>
           <h3>보호자 원데이 클래스</h3>
-          <p>위생미용·반려견 CPR·무지개다리 펫로스 돌봄·병원 투어. 신청 후 추첨으로 선정합니다.</p>
-          <span class="go">클래스 신청 →</span>
+          <p>위생미용·반려견 CPR·무지개다리 펫로스·아로마 케어·업사이클링 양말목·홈 마사지 6종. 소개와 신청은 클래스·교육 안내에서 한눈에.</p>
+          <span class="go">클래스·교육 안내 보기 →</span>
         </a>
       </div>
 
@@ -2579,17 +2769,17 @@ ul,ol{list-style:none}
         <a class="commu-card" href="vet-apply.html">
           <span class="tag">전문가용 · 무료 참관</span>
           <h3>굿모닝펫 투어·참관</h3>
-          <p>진료·수술·병원 운영을 직접 봅니다. 화요일 10:00–16:00, 비용은 받지 않습니다.</p>
+          <p>화요일 10:00–16:00, 무료. 프로그램 소개는 위 클래스·교육에서, 신청은 참관 신청서로 받습니다.</p>
           <span class="go">전문가 참관 신청 →</span>
         </a>
         <a class="commu-card" href="mentor.html">
           <span class="tag">전문가용 · 멘토링 · G-시리즈</span>
           <h3>유희진 진심경영멘토</h3>
-          <p>26칸의 그물망과 진심경영. 아이해듀 원내 실무과정 1~6기 연자, 킨텍스·서울수의임상컨퍼런스 강연.</p>
+          <p>26칸 그물망·진심경영과 강의·논문·방송 기록을 소개 페이지에 모아 두었습니다.</p>
           <span class="go">소개 보기 →</span>
         </a>
       </div>
-      <p class="aud-note">참관은 <strong>수의사 · 동물보건사 · 관련학과 학생</strong>을 위한 프로그램입니다. 보호자님은 <a href="class-apply.html">보호자용 참관 프로그램(보호자 원데이 클래스) →</a></p>
+      <p class="aud-note">참관은 <strong>수의사 · 동물보건사 · 관련학과 학생</strong>을 위한 무료 프로그램입니다. 보호자님은 <a href="class.html">보호자 원데이 클래스 6종 안내 →</a> · <a href="class-apply.html">클래스 신청 →</a></p>
     </div>
   </div>
 </section>
@@ -2598,7 +2788,7 @@ ul,ol{list-style:none}
 <section class="sec sec-alt" id="visit">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="kicker">05 — 오시는 길</p>
+      <p class="kicker">06 — 오시는 길</p>
       <h2 class="sec-title">분당두산위브<br>108동 1층</h2>
       <p class="sec-lede">경기 성남시 분당구 정자일로 55, 분당두산위브 108동 1층 110호 (금곡동 192). 주차는 3시간 무료입니다.</p>
     </header>
@@ -2754,6 +2944,7 @@ ul,ol{list-style:none}
       <p class="fl-cap">바로가기</p>
       <a href="https://t01051327575-bit.github.io/petmate-guide/ghn.html" target="_blank" rel="noopener">건강관리표(GHN)</a>
       <a href="https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html">참관 신청</a>
+      <a href="class.html">클래스·교육 안내</a>
       <a href="class-apply.html">보호자 클래스 신청</a>
       <a href="mentor.html">진심경영멘토 소개</a>
       <a href="https://map.naver.com/p/entry/place/11570703" target="_blank" rel="noopener">네이버 지도 오시는 길</a>

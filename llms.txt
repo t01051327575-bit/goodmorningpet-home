@@ -118,7 +118,7 @@
 ## 수상·언론 (공개 기록)
 
 - 2026.11.26 「2026 대한민국 반려동물 문화대상」 교육 부문 대상 (뉴스1 대표이사상) — 2025년에 이어 2년 연속 수상.
-- 2025 JVIM 국제학술지 논문 게재(암 조기진단).
+- 2025 JVIM 국제학술지 논문 게재(암 조기진단). 개 악성종양 공저 논문 2편 — Sensors 2020;20(15):4075(DOI 10.3390/s20154075)·J Vet Intern Med 2025;39(1):e17266(DOI 10.1111/jvim.17266).
 - 2024.03 전 세계수의사회(WVA) 회장 병원 방문.
 - 2023 MBN 뉴스7·서울수의컨퍼런스에 소개된 1인 동물병원.
 - 2026.01 포천 유기견 입양카페 의료봉사(46마리) — 뉴스1 보도.
@@ -130,7 +130,8 @@
 - 굿모닝펫 투어·참관: 수의사·수의대생·동물보건 관련 학생이 진료·수술·병원 운영을 직접 봅니다. 참관은 화요일 10:00–16:00, 비용은 받지 않습니다.
   - 참관 신청: https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html
   - 2026년 12월까지 국내외 수의사·학생 참관이 이어지고 있습니다.
-- 보호자 원데이 클래스: 위생미용(정원 3명)·반려견 CPR(정원 10명)·무지개다리 펫로스 돌봄·병원 투어. 신청 후 추첨으로 선정합니다.
+- 보호자 원데이 클래스 6종: 위생미용(정원 3명)·반려견 CPR(정원 10명)·무지개다리 펫로스 돌봄·아로마 케어·업사이클링 양말목·홈 마사지, 그리고 병원 투어 & 건강 퀴즈까지 7개 선택지로 신청받습니다. 신청 후 추첨으로 선정합니다.
+  - 클래스·교육 소개: https://t01051327575-bit.github.io/goodmorningpet-home/class.html
   - 클래스 신청: https://t01051327575-bit.github.io/goodmorningpet-home/class-apply.html
 - 유희진 경영부원장은 아이해듀 '동물병원 원내 실무과정' 1~6기 연자로 병원 운영·보호자 응대·인적관리·건강검진 프로그램을 강의해 왔습니다.
 
@@ -214,6 +215,7 @@ A. 수술실을 유리창으로 열어 두어 보호자가 수술 과정을 직�
 - [병원 소개](https://t01051327575-bit.github.io/goodmorningpet-home/): 진료 안내·오시는 길·자주 묻는 질문
 - [진료 신청](https://t01051327575-bit.github.io/goodmorningpet-home/apply.html): 비대기 접수 안내·진심 빙고·검사·수술 안내·신청서
 - [유희진 진심경영멘토](https://t01051327575-bit.github.io/goodmorningpet-home/mentor.html): 경영 철학·G-시리즈·참관
+- [클래스·교육 안내](https://t01051327575-bit.github.io/goodmorningpet-home/class.html): 보호자 원데이 클래스 6종·무료 참관교육·강의·학생 실습
 - [보호자 원데이 클래스 신청](https://t01051327575-bit.github.io/goodmorningpet-home/class-apply.html)
 - [수의사·병원 참관 신청](https://t01051327575-bit.github.io/goodmorningpet-home/vet-apply.html)
 - [네이버 블로그](https://blog.naver.com/goodpet7119): 보호자 건강 정보·병원 소식
