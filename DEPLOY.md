@@ -1,5 +1,18 @@
 # 배포 기록 — goodmorningpet-home
 
+## 클래스·교육 섹션(#class-edu, 보호자 클래스 6종) · class.html 신설 · class-apply 7종 · mentor 논문 2·방송 6·실습생 158명 — 2026-12-31 08:0x
+
+- 계기: 부원장님 `보완해서 바로 배포` 승인(시안 `work/gmp_home_class_preview/` 기반, 12/29 발굴·검증 이력 반영분 포함).
+- 커밋 `30ec6df`(index.html · class.html 신규 · class-apply.html · mentor.html · sitemap.xml · llms.txt · assets/img/class-edu 4장) → 이 기록 커밋. main = gh-pages 동기화. Pages build `30ec6df` **built**.
+- 라이브 HTTP 200·md5 로컬 일치: `index.html` `bec7b5aebe09f48cf89af9295f8d5405`(193,986B) · `class.html` `18b42a82e5a813d0afa267f47d7fd390`(95,904B) · `class-apply.html` `6f8df02274ddb5fb09254b9ecd2f7b90`(13,721B) · `mentor.html` `97d098c2dde710a2e9627f77d066cb44`(162,490B) · `sitemap.xml` `5db3c055bb89dcb45e87cda52725b80e` · `llms.txt` `8c4145468255012bf0467f841a49e054` · `class-grooming.jpg` `5c71b65efcbc0d210b36356bc6ca0538` · `class-visit.jpg` `9294521aa636d58e3d8012a9680bc33e` · `class-lecture.jpg` `ccd0e06378eb6a9d27f07b5f3810b063` · `class-students-group.jpg` `cfbf4ef658e133ffb734aa8a092647cb`.
+- **index.html**: `#class-edu`(04 — 클래스 · 교육) 신설 — 보호자 원데이 클래스 6종(위생미용=실사진 `class-grooming.jpg` + 반려견 CPR·무지개다리 펫로스·아로마 케어·업사이클링 양말목·홈 마사지) + 참관교육·강의·학생 실습 3카드(`class-visit`·`class-lecture`·`class-students-group`, vet-apply·mentor 연결) + 카톡 문의·`class-apply.html` 버튼. 상단 메뉴 `클래스·교육`(`.nav-center`) 추가, 커뮤니티 04→05·오시는 길 05→06. `#community` 중복 카드 정리(보호자 원데이 클래스 → `class.html`, 참관·멘토 카드 문구 축약, `vet-apply`·`mentor`·`class-apply` 링크 유지), 푸터에 `클래스·교육 안내` 링크 추가.
+- **class.html**(신규): 히어로 + 같은 6종·참관 3카드 + 이용 안내 3칸(일정·참관 무료·문의) + `class-apply`·`vet-apply`·`mentor` 버튼, 공통 헤더/푸터, canonical·og:url = class.html.
+- **class-apply.html**: 라디오 선택지 3종 추가(아로마 케어·업사이클링 양말목·홈 마사지, `entry.1156570607`, 총 7종), description·og·twitter 설명 4개→7개 클래스로 갱신.
+- **mentor.html**: 학술 논문 탭 신설 — *J Vet Intern Med* 2025;39(1):e17266(`10.1111/jvim.17266`)·*Sensors* 2020;20(15):4075(`10.3390/s20154075`) 공저(장봉환 대표원장·굿모닝펫 공동 이력). 언론·방송 14→20: KBS 〈뉴스광장〉 1부(2023-01-03, ncd=6407147)·MBN 〈뉴스7〉(2023-01-03, 1317242)·MBN 〈뉴스7〉 포커스M(2021-10-06, 1283582)·SBS 뉴스 〈스브스프리미엄〉(2023-12-05)·SBS 〈TV동물농장〉(방영일 미기재)·채널A 〈개밥 주는 남자〉 시즌2 김민교 편(방영일·회차 미기재). 56건→**64건**(+8 카드, 20+21+20+2+1). 수의대 실습생 **158명+**(데일리벳 2023-08-11 인터뷰)는 같은 기사 카드 중복 대신 참관 통계(100여→158명+·`studentTotal` 158)·주요 이력·기존 데일리벳 카드 설명에 반영. 기준일 12월 31일로 갱신.
+- **검증(라이브, 390·1440)**: 4개 페이지 모두 콘솔 에러 0·pageerror 0, `scrollWidth == innerWidth`(1440=1440·390=390). class.html·class-apply 가로 넘침 0, mentor 넘침 목록은 기존 캐러셀 트랙(내부 스크롤)만. `#class-edu` 이미지 4장 `complete`·naturalWidth 정상. class-apply 라디오 7개.
+- 스크린샷: `downloads/gmp_live_class_edu_pc.png` · `downloads/gmp_live_mentor_papers_pc.png` · `downloads/gmp_live_class_apply_mobile.png`.
+- 남긴 것: `class-apply-poster.jpg`(포스터 그림)에 기존 4종 문구가 그림으로 남아 있음(교체 안 함). 158명+ 는 카드가 아닌 통계·이력으로 반영.
+
 ## 2027 새해·1월 휴진 배너(첫 화면 아래) · 휴진일 이용 안내 박스 · good.pet-mate.net/1st 이용가이드 6편 — 2026-12-28 16:2x
 
 - 계기: 부원장님 승인 "제안한 3가지(1월 휴진 카드 상단 배치, 12/22~24 삭제·키오스크/미금 리즌 강조, 1st 가이드 링크 연결)를 홈페이지에 바로 반영해 주세요." 원본 카드 이미지 `attachments/2026-12-28/photo-100e7c8f35c64ed8b1620315e80a927e.jpg`(2048×2048) 날짜·전화번호 1:1 대조.
