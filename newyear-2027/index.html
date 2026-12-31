@@ -180,6 +180,14 @@ a{color:inherit}
 .fin-msg em,.fin-heart em{font-style:normal;color:#ffd696}
 .fin-bless{margin:18px 0 0;font:700 clamp(20px,5.4vw,26px)/1.45 var(--serif);color:#fff2e4;letter-spacing:.04em}
 .fin-sign{margin:10px 0 0;font:400 12.5px var(--serif);letter-spacing:.16em;text-indent:.16em;color:var(--rose)}
+.fin-people{display:flex;justify-content:center;align-items:flex-end;gap:26px;margin:14px 0 0}
+.fin-person{margin:0;display:flex;flex-direction:column;align-items:center}
+.fin-face{display:block;width:52px;height:52px;border-radius:50%;overflow:hidden;border:1.5px solid rgba(238,205,150,.92);box-shadow:0 0 0 3px rgba(255,238,208,.12),0 6px 16px rgba(0,0,0,.3);background:#3a0a0c}
+.fin-face img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.fin-sig{display:flex;align-items:flex-end;justify-content:center;height:40px;line-height:0;margin:6px 0 0}
+.fin-sig img{display:block;width:auto;height:26px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.22))}
+.fin-sig.yoo img{height:40px}
+@media (min-width:760px){.fin-people{gap:32px}.fin-face{width:62px;height:62px}.fin-sig{height:48px}.fin-sig img{height:31px}.fin-sig.yoo img{height:48px}}
 .fin-thanks{margin:16px 0 0;font:700 clamp(17px,4.9vw,21px)/1.6 var(--serif);color:#ffe3b0;letter-spacing:.01em}
 .fin-thanks em{font-style:normal;color:#ffd074;border-bottom:2px solid rgba(255,208,116,.5);padding-bottom:1px}
 .fin-btns{margin:20px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
@@ -218,6 +226,10 @@ main{display:block}
 .gc-msg{margin:12px 0 0;font:400 15.5px/1.92 var(--rounded);color:#2c3542}
 .gc-msg b{font-weight:400;color:var(--crimson)}
 .gc-sign{margin:12px 0 0;font:400 12px var(--serif);letter-spacing:.12em;color:#6f7783}
+.gc-sigs{display:flex;justify-content:center;align-items:flex-end;gap:26px;margin:10px 0 0}
+.gc-sig{display:block;line-height:0}
+.gc-sig img{display:block;width:auto;height:30px;margin:0 auto}
+.gc-sig.yoo img{height:46px}
 .gc-thanks{margin:12px 0 0;font:700 clamp(16.5px,4.6vw,19px)/1.6 var(--serif);color:var(--burgundy);letter-spacing:.01em}
 .gc-thanks em{font-style:normal;color:var(--crimson);border-bottom:2px solid rgba(192,86,33,.45);padding-bottom:1px}
 .nw{white-space:nowrap}
@@ -454,6 +466,16 @@ button.er-sub{font-family:var(--rounded);cursor:pointer;-webkit-tap-highlight-co
       <p class="fin-thanks">2026년, 함께해 주셔서 <em>진심으로 감사</em>했습니다.</p>
       <p class="fin-heart">2027년에도 우리 아이들 <em>스무 살까지</em> 건강하게 지낼 수 있도록 <em>평생 주치의</em> 장봉환 원장님과 모든 직원이 <em>진심</em>을 다해 곁을 지키겠습니다.</p>
       <p class="fin-bless">2027년 새해 복 많이 받으세요.</p>
+      <div class="fin-people">
+        <figure class="fin-person">
+          <span class="fin-face"><img src="assets/face-jang.jpg?v=1" width="52" height="52" alt="장봉환 원장님" loading="lazy" decoding="async"></span>
+          <span class="fin-sig jang"><img src="assets/sig-jang.png?v=1" width="508" height="220" alt="장봉환 원장님 친필 사인" loading="lazy" decoding="async"></span>
+        </figure>
+        <figure class="fin-person">
+          <span class="fin-face"><img src="assets/face-yoo.jpg?v=1" width="52" height="52" alt="유희진 부원장님" loading="lazy" decoding="async"></span>
+          <span class="fin-sig yoo"><img src="assets/sig-yoo.png?v=1" width="774" height="354" alt="유희진 부원장님 친필 사인" loading="lazy" decoding="async"></span>
+        </figure>
+      </div>
       <p class="fin-sign">굿모닝펫동물병원 · 장봉환 원장님 · 유희진 부원장님</p>
       <div class="fin-btns">
         <button class="btn-mini go" id="finNotice" type="button">↓ 1월 진료 안내 보기</button>
@@ -499,6 +521,10 @@ button.er-sub{font-family:var(--rounded);cursor:pointer;-webkit-tap-highlight-co
       <p class="gc-thanks">2026년, 함께해 주셔서 <em>진심으로 감사</em>했습니다.</p>
       <p class="gc-msg">잘 먹고 잘 자고 <b>좋은 아침(굿모닝)</b>을 맞이하길 바라는 <b>진심</b>으로 2003년 이 자리에 개원했습니다. 2027년에도 우리 아이들 <b>스무 살까지</b> 건강하게 지낼 수 있도록 <b>평생 주치의</b> 장봉환 원장님과 모든 직원이 진심을 다해 곁을 지키겠습니다.</p>
       <p class="gc-sign">굿모닝펫동물병원 · 장봉환 원장님 · 유희진 부원장님</p>
+      <div class="gc-sigs" aria-label="두 분 친필 사인">
+        <span class="gc-sig jang"><img src="assets/sig-jang-ink.png?v=1" width="508" height="220" alt="장봉환 원장님 친필 사인" loading="lazy" decoding="async"></span>
+        <span class="gc-sig yoo"><img src="assets/sig-yoo-ink.png?v=1" width="774" height="354" alt="유희진 부원장님 친필 사인" loading="lazy" decoding="async"></span>
+      </div>
     </section>
 
     <section class="card jan-card" id="january" aria-label="1월 진료·휴진 안내">
