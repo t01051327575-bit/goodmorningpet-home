@@ -1,3 +1,16 @@
+## newyear-2027 7차 — OG v6(제주 창가 두 분 커플·누끼 없음·웜 모노톤 흑백·아치형 골드 프레임) — 2026-12-31 15:4x
+
+- 계기(부원장님 12-31 15:2x): "원장님 사진 이상하다 · 우리 둘이 나오는 사진으로 밤숴줘" → v5(원장님 단독 누끼, 경계 이상)를 제주 창가 두 분 커플 사진으로 교체.
+- **og-image.jpg v6** (`work/gmp_newyear_2027_og_v6/build_og_v6.py`, 1200×630, 169,420B, md5 `ad5945364103422bc8c40f566485c657`): v5 디자인 100% 유지(딥 버건디 그라데이션 배경 · 4× 슈퍼샘플 금빛 아치 프레임·크림 매트 · 황금 일출/언덕 · 발바닥 3 · 별 3 · `2027 정미년(丁未年) · 붉은 양의 해` · `새해 복 많이 받으세요` · `굿모닝펫동물병원` · `SINCE 2003 · 진심으로 평생 주치의` · `▶ 눌러서 보기`). 아치 밖은 v5와 동일(우측·좌측 여백 diff 0).
+  - 사진 `attachments/2026-12-31/1000099472-3996666d063d44e9ae1a4ada3ab32822.jpg`(제주 창가 정면 미소) — **누끼 없음**, 창틀·배경째 (347,770)–(1227,2045) 크롭 → 아치 안 비율 370:536 → 웜 모노톤(`work/kakao_red_arch/make_bw.py` `warm_mono`) → UnsharpMask. 두 분 머리·얼굴·어깨·상반신 잘림 없음.
+  - 비교 참고본(배포 안 함): `downloads/gmp_newyear_2027_og_couple_v6_gaze.jpg` — `…1000099473…`(서로 마주 보며 웃는) 크롭 (305,690)–(1235,2037), md5 `6ae4838e2317c43a01549783acb875cd`.
+  - 정본 `downloads/gmp_newyear_2027_og_couple_v6_front.jpg` = `newyear-2027/og-image.jpg` = `work/gmp_newyear_2027/site/og-image.jpg`.
+- **index.html**: `og:image`·`og:image:secure_url`·`twitter:image` **`?v=5` → `?v=6`** (3곳). 다른 HTML·사진·사인·`is.gd/uEC2O7` 무변경.
+- 커밋 `fea993c` → 이 기록 커밋. main = gh-pages 동기화. `is.gd/uEC2O7` 301 → 라이브 유지.
+- 라이브 검증(15:4x KST): `newyear-2027/og-image.jpg` HTTP 200 · md5 `ad5945364103422bc8c40f566485c657`(169,420B) = 로컬, `newyear-2027/index.html` md5 `468ee81d313d02f529c3a3614a73afa9`(91,034B) = 로컬 · `?v=6` 3곳. Pages build `built`(fea993c).
+- 홈페이지 메인(`index.html` / `assets/img/og.jpg` = 매월 자동 교체 브랜드 카드, 12월 와인색 md5 `11d280995994230dad3b23db21f4abd6`)은 변경 없음. `.github/workflows/monthly-thumbnail.yml`이 1/1 00:07 KST에 `og/og-01.jpg`로 자동 교체.
+- 작업 폴더: `work/gmp_newyear_2027_og_v6/` (`og_v6_lib.py` · `build_og_v6.py` · `thumb_check.png` · `sheet_front.jpg`/`sheet_gaze.jpg` · `cand_F5.jpg`/`cand_G5.jpg`).
+
 ## newyear-2027 6차 — 두 분 친필 사인 + 엔딩 원형 사진 2장 · 오픈 수술실 「처치 중」 · OG v5(아치형 창문 + 활짝 웃는 원장님·웜 모노톤) — 2026-12-31 15:2x
 
 - 계기(부원장님 12-31 14:4x): "원장님 실장님 사인이 모두 들어갔으면 좋겠어 우리가 만들 것들에 모두" · "병원용으로 만든 거랑 내 개인용에도 사인 넣어줘". 추가 지시: 엔딩 `2027년 새해 복 많이 받으세요` 아래에 **두 분 얼굴 작은 원형 사진 2개**(`object-fit:cover; object-position:top center`), 390×844 한 화면에 bless·사진·사인·버튼 3개. 이어서 카톡 OG 썸네일을 `?v=5` **아치형 창문 프레임 + 활짝 웃으시는 원장님**으로 교체(배경·문구·금빛 발바닥 3·별 3 유지), "개인톡에 넣은 것처럼 흑백이 더 멋져" → **웜 모노톤**. 마지막으로 오픈 수술실 캡션 "수술중 아니고 처치중".
