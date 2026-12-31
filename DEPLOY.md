@@ -1,3 +1,12 @@
+## newyear-2027 8차 — OG v7(제주 창가 두 분이 서로 마주 보며 웃는 커플 컷) — 2026-12-31 16:0x
+
+- 계기(부원장님 12-31 15:5x): v6(정면 미소) 대신 눈검수 끝낸 2번 컷 — **서로 마주 보며 웃는 커플 컷**으로 교체 지시.
+- **og-image.jpg v7** = `downloads/gmp_newyear_2027_og_couple_v6_gaze.jpg`(1200×630, 166,950B, md5 `6ae4838e2317c43a01549783acb875cd`) 원본 그대로 복사 → `newyear-2027/og-image.jpg` · `work/gmp_newyear_2027/site/og-image.jpg`. v6 디자인(딥 버건디 배경 · 금빛 아치 프레임·크림 매트 · 황금 일출/언덕 · 발바닥 3 · 별 3 · 문구 전부) 유지, 아치 안 사진만 제주 창가에서 서로 마주 보며 웃는 두 분(웜 모노톤 흑백).
+- **index.html**: `og:image`·`og:image:secure_url`·`twitter:image` **`?v=6` → `?v=7`** (3곳). 다른 HTML·문구·사진·사인·`is.gd/uEC2O7` 무변경.
+- 커밋 `daf2ce2` → 이 기록 커밋. main = gh-pages 동기화(둘 다 `daf2ce2` 기준), Pages build `built`. `is.gd/uEC2O7` 301 → 라이브 유지.
+- 라이브 검증(16:0x KST): `newyear-2027/og-image.jpg?v=7` HTTP 200 · 166,950B · md5 `6ae4838e2317c43a01549783acb875cd` = 로컬, `newyear-2027/og-image.jpg`도 동일 md5, `newyear-2027/index.html` HTTP 200 · 91,034B · md5 `a5f9955d607a5a3fccd4c5cf04acb81b` = 로컬 · `?v=7` 3곳·`?v=6` 0곳.
+- 홈페이지 메인(`index.html` / `assets/img/og.jpg`)은 손대지 않음.
+
 ## newyear-2027 7차 — OG v6(제주 창가 두 분 커플·누끼 없음·웜 모노톤 흑백·아치형 골드 프레임) — 2026-12-31 15:4x
 
 - 계기(부원장님 12-31 15:2x): "원장님 사진 이상하다 · 우리 둘이 나오는 사진으로 밤숴줘" → v5(원장님 단독 누끼, 경계 이상)를 제주 창가 두 분 커플 사진으로 교체.
