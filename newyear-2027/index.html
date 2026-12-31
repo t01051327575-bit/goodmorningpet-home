@@ -13,8 +13,8 @@
 <meta property="og:url" content="https://t01051327575-bit.github.io/goodmorningpet-home/newyear-2027/">
 <meta property="og:title" content="2027 새해 인사 · 굿모닝펫">
 <meta property="og:description" content="2026년 감사했습니다 · 1월 휴진 안내">
-<meta property="og:image" content="https://t01051327575-bit.github.io/goodmorningpet-home/newyear-2027/og-image.jpg?v=2">
-<meta property="og:image:secure_url" content="https://t01051327575-bit.github.io/goodmorningpet-home/newyear-2027/og-image.jpg?v=2">
+<meta property="og:image" content="https://t01051327575-bit.github.io/goodmorningpet-home/newyear-2027/og-image.jpg?v=3">
+<meta property="og:image:secure_url" content="https://t01051327575-bit.github.io/goodmorningpet-home/newyear-2027/og-image.jpg?v=3">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="2027 새해 인사 · 굿모닝펫">
 <meta name="twitter:description" content="2026년 감사했습니다 · 1월 휴진 안내">
-<meta name="twitter:image" content="https://t01051327575-bit.github.io/goodmorningpet-home/newyear-2027/og-image.jpg?v=2">
+<meta name="twitter:image" content="https://t01051327575-bit.github.io/goodmorningpet-home/newyear-2027/og-image.jpg?v=3">
 <link rel="canonical" href="https://t01051327575-bit.github.io/goodmorningpet-home/newyear-2027/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23faf7f2'/%3E%3Ccircle cx='32' cy='34' r='15' fill='%23c05621'/%3E%3Cpath d='M4 52 Q20 40 32 48 Q44 40 60 50 L60 64 L4 64Z' fill='%231a365d'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -236,6 +236,7 @@ main{display:block}
 .jf.open{background:#f2f7fc;border-color:#d9e5f2;color:#17365e}
 .jf.rest{background:#fbefee;border-color:#efd3d1;color:#7a1518}
 .jf.re{background:#fff6e3;border-color:#ecd29a;color:#6b3a0c}
+.jan-note{margin:8px 2px 0;font:400 12.5px/1.5 var(--rounded);color:#727c89;text-align:right}
 
 .med-card{background:#fffdf8}
 .med-lede{margin:10px 0 0;font:400 14.5px/1.7 var(--rounded);color:#4d5763}
@@ -267,9 +268,11 @@ main{display:block}
 .er-tel-cap{font:400 11.5px var(--rounded);letter-spacing:.14em;text-indent:.14em;opacity:.9}
 .er-tel b{font:700 clamp(25px,7vw,30px)/1.2 var(--serif);letter-spacing:.03em}
 .er-card.er-simple .er-tel{background:linear-gradient(180deg,#24557f,#1a365d);box-shadow:0 10px 22px rgba(26,54,93,.22)}
-.er-subwrap{margin:10px 0 0}
+.er-subwrap{margin:10px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .er-sub{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;border:1px solid rgba(26,54,93,.24);color:var(--navy);font:400 13.5px var(--rounded);text-decoration:none;background:rgba(255,253,248,.7)}
 .er-note{margin:10px 0 0;font:400 12px/1.6 var(--rounded);color:#727c89}
+button.er-sub{font-family:var(--rounded);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.er-copy.copied{background:#eef4fb;border-color:#8ea9c8}
 
 .links{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:22px 0 0}
 .links a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-decoration:none;text-align:center;font:400 13px/1.45 var(--rounded);color:var(--navy);background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:13px 6px;min-height:70px}
@@ -348,7 +351,7 @@ main{display:block}
         <button class="btn-music" id="btnMusicBig" type="button" aria-pressed="false" aria-label="배경음악 켜기">🎵 음악 켜기</button>
         <div class="p-bot">
           <button class="btn-ghost" id="btnNoticeTop" type="button">↓ 1월 진료·휴진 안내 바로 보기</button>
-          <p class="p-note">사진 26장 · 수노 「스무 살까지」</p>
+          <p class="p-note">사진 43장 · 수노 「스무 살까지」</p>
         </div>
       </div>
     </div>
@@ -416,7 +419,7 @@ main{display:block}
       <div class="tl-edge"><i id="tpFill"></i></div>
       <div class="tl-meta">
         <span class="tm-l">굿모닝펫 2027 새해 인사</span>
-        <span class="tm-r"><b id="hudCount">1 / 26장</b></span>
+        <span class="tm-r"><b id="hudCount">1 / 43장</b></span>
       </div>
     </div>
     <div class="hud-bottom">
@@ -501,17 +504,17 @@ main{display:block}
     <section class="card jan-card" id="january" aria-label="1월 진료·휴진 안내">
       <h3 class="card-h"><span class="sym" aria-hidden="true">◆</span> 1월 진료·휴진 안내</h3>
       <ul class="jan-list">
-        <li class="jl-item jl-open"><p>• 4일(월)·5일(화): 정상 진료</p></li>
         <li class="jl-item jl-rest">
           <p>• 해외학회 참석으로 딱 한 주 쉬고, <span class="nw">18일(월)에</span> 바로 다시 엽니다 ^^</p>
-          <p class="jl-sub">(휴진: 6·7일, 11~14일)</p>
+          <p class="jl-sub">(해외학회 휴진: 1/6(수) · 1/11(월)~13(수) · 목·금·토·일은 정기 휴진)</p>
         </li>
       </ul>
       <ol class="jan-flow" aria-label="1월 일정 한눈에 보기">
         <li class="jf open"><em>1/4(월)·5(화)</em><b>정상 진료</b></li>
-        <li class="jf rest"><em>1/6(수)·7(목) · 1/11(월)~14(목)</em><b>해외학회 휴진</b></li>
+        <li class="jf rest"><em>1/6(수) · 1/11(월)~13(수)</em><b>해외학회 휴진</b></li>
         <li class="jf re"><em>1/18(월)</em><b>다시 진료 시작</b></li>
       </ol>
+      <p class="jan-note">※ 목·금·토·일은 정기 휴진</p>
     </section>
 
     <section class="card med-card" aria-label="상비약·조제약 미리 준비 안내">
@@ -555,6 +558,19 @@ main{display:block}
       <p class="er-note">야간·공휴일 공식 안내 — 응급 시 바로 내원, 일반 문의는 카카오톡 채널</p>
     </section>
 
+    <section class="er-card" aria-label="응급 진료(24시) — 오리 리더스">
+      <p class="er-name"><span aria-hidden="true">🚨</span>응급 진료(24시) · 오리 리더스</p>
+      <a class="er-tel" href="tel:031-711-8275" aria-label="오리 리더스 031-711-8275 전화 걸기">
+        <span class="er-tel-cap">전화 걸기</span>
+        <b>031-711-8275</b>
+      </a>
+      <div class="er-subwrap">
+        <a class="er-sub" href="https://pf.kakao.com/_pxdFdT" target="_blank" rel="noopener"><span aria-hidden="true">💬</span> 리더스 카톡 채널</a>
+        <a class="er-sub" href="https://map.naver.com/p/search/24%EC%8B%9C%EB%B6%84%EB%8B%B9%EB%A6%AC%EB%8D%94%EC%8A%A4%EB%8F%99%EB%AC%BC%EC%9D%98%EB%A3%8C%EC%9B%90" target="_blank" rel="noopener"><span aria-hidden="true">📍</span> 위치 보기</a>
+      </div>
+      <p class="er-note">365일 24시간 운영 · 경기 성남시 분당구 성남대로 45 2층 (오리역 6번 출구)</p>
+    </section>
+
     <section class="er-card er-simple" aria-label="간단 진료 — 미금 리즌">
       <p class="er-name"><span aria-hidden="true">🏥</span>간단 진료 · 미금 리즌</p>
       <a class="er-tel" href="tel:031-718-2282" aria-label="미금 리즌 031-718-2282 전화 걸기">
@@ -563,6 +579,10 @@ main{display:block}
       </a>
       <div class="er-subwrap">
         <a class="er-sub" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%20%EC%84%B1%EB%82%A8%EC%8B%9C%20%EB%B6%84%EB%8B%B9%EA%B5%AC%20%EB%AF%B8%EA%B8%88%EB%A1%9C%20251%20%EC%84%B1%EC%9B%90%EC%83%81%EA%B0%80%EB%8F%99%20201%ED%98%B8" target="_blank" rel="noopener"><span aria-hidden="true">📍</span> 위치 보기</a>
+      </div>
+      <div class="er-subwrap">
+        <a class="er-sub" href="tel:010-7997-2282" aria-label="미금 리즌 병원폰 010-7997-2282 전화 걸기"><span aria-hidden="true">📞</span> 병원폰 010-7997-2282</a>
+        <button type="button" class="er-sub er-copy" id="reasonKakao" aria-label="미금 리즌 카톡 ID mgreason 복사하기"><span aria-hidden="true">💬</span> 카톡 ID mgreason 복사</button>
       </div>
       <p class="er-note">경기 성남시 분당구 미금로 251 성원상가동 201호</p>
     </section>
@@ -587,7 +607,7 @@ main{display:block}
 <audio id="bgm" src="bgm.mp3" preload="auto" loop></audio>
 
 <script>
-const DATA = {"photos":[{"key":"H","s":"photos/01.jpg?v=1","w":1280,"h":591,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"대상의 밤, 굿모닝펫 외관"},{"key":"A","s":"photos/02.jpg?v=1","w":1049,"h":1280,"when":"평생 주치의","cap":"장봉환 원장님"},{"key":"S1","s":"photos/16.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"흰 가운 입은 원장님의 하루"},{"key":"F","s":"photos/03.jpg?v=1","w":1280,"h":960,"when":"오픈 수술실","cap":"최첨단 오픈 수술실, 집도하는 원장님"},{"key":"L","s":"photos/04.jpg?v=1","w":960,"h":1280,"when":"검사실","cap":"한 방울도 놓치지 않고"},{"key":"I","s":"photos/05.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"아이와 눈을 맞추며"},{"key":"G","s":"photos/06.jpg?v=1","w":1280,"h":591,"when":"리셉션","cap":"보호자님을 맞이하며"},{"key":"S2","s":"photos/17.jpg?v=1","w":1280,"h":591,"when":"접수 데스크","cap":"접수 데스크, 보호자님과 마주하며"},{"key":"D","s":"photos/07.jpg?v=1","w":1280,"h":721,"when":"진료실","cap":"카메라 인터뷰"},{"key":"M","s":"photos/08.jpg?v=1","w":821,"h":828,"when":"굿모닝펫 위생미용 클래스","cap":"우리집 강아지, 내 손으로"},{"key":"S3","s":"photos/18.jpg?v=1","w":800,"h":1200,"when":"진심경영","cap":"유희진 부원장님, 흑백 속 미소"},{"key":"B","s":"photos/09.jpg?v=1","w":1280,"h":1158,"when":"2026. 11. 26","cap":"2026 대한민국 반려동물 문화대상 · 교육 부문 대상"},{"key":"J","s":"photos/10.jpg?v=1","w":591,"h":1280,"when":"2026. 11. 26","cap":"문화대상 포토월, 부부가 함께"},{"key":"S4","s":"photos/19.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24","cap":"감사패를 받습니다"},{"key":"Q","s":"photos/11.jpg?v=1","w":1200,"h":900,"when":"International Exchange Program","cap":"세계의 수의사 학생들과, 다 함께"},{"key":"R","s":"photos/12.jpg?v=1","w":1280,"h":955,"when":"1인병원 우수사례","cap":"원장님과 학생들"},{"key":"S5","s":"photos/20.jpg?v=1","w":1280,"h":960,"when":"개원 20주년","cap":"개원 20주년, 빨간 리본을 풀며"},{"key":"S6","s":"photos/21.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"「2.5일만 일하는 장봉환 원장 · 진심경영」"},{"key":"N","s":"photos/13.jpg?v=1","w":960,"h":1280,"when":"동탄역","cap":"직원들과 한 장"},{"key":"S7","s":"photos/22.jpg?v=1","w":1254,"h":1254,"when":"2026. 08. 08 · 세계 고양이의 날","cap":"세계 고양이의 날 — Catch Me 사료기부 챌린지"},{"key":"O","s":"photos/14.jpg?v=1","w":1280,"h":960,"when":"킨텍스","cap":"강연 — 굿모닝펫을 소개합니다"},{"key":"P","s":"photos/15.jpg?v=1","w":1280,"h":721,"when":"2026. 12 · 제주","cap":"제주 AI 캠프, 스크린 속 강연"},{"key":"S8","s":"photos/23.jpg?v=1","w":853,"h":1280,"when":"ARA 총회식","cap":"한국재해동물구조협회 출범식에서, 함께"},{"key":"S9","s":"photos/24.jpg?v=1","w":960,"h":1280,"when":"2026. 08. 29 — 30 · BVC 부산","cap":"BVC 부산 — 감사패 전달"},{"key":"S10","s":"photos/25.jpg?v=1","w":960,"h":1280,"when":"2026 · 함께한 자리","cap":"네이비 수트와 블랙 드레스"},{"key":"S11","s":"photos/26.jpg?v=1","w":554,"h":1200,"when":"병원 로비","cap":"병원 로비에서, 원장님과 귀빈"}]};
+const DATA = {"photos":[{"key":"H","s":"photos/01.jpg?v=1","w":1280,"h":591,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"대상의 밤, 굿모닝펫 외관"},{"key":"A","s":"photos/02.jpg?v=1","w":1049,"h":1280,"when":"평생 주치의","cap":"장봉환 원장님"},{"key":"S1","s":"photos/16.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"흰 가운 입은 원장님의 하루"},{"key":"F","s":"photos/03.jpg?v=1","w":1280,"h":960,"when":"오픈 수술실","cap":"최첨단 오픈 수술실, 집도하는 원장님"},{"key":"X7","s":"photos/27.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"오픈 수술실, 수술 중"},{"key":"L","s":"photos/04.jpg?v=1","w":960,"h":1280,"when":"검사실","cap":"한 방울도 놓치지 않고"},{"key":"X10","s":"photos/28.jpg?v=1","w":591,"h":1280,"when":"X-ray실","cap":"X-ray실, DRGEM 앞에서"},{"key":"I","s":"photos/05.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"아이와 눈을 맞추며"},{"key":"X6","s":"photos/29.jpg?v=1","w":1280,"h":591,"when":"진료실","cap":"귀를 살피는 손길"},{"key":"G","s":"photos/06.jpg?v=1","w":1280,"h":591,"when":"리셉션","cap":"보호자님을 맞이하며"},{"key":"S2","s":"photos/17.jpg?v=1","w":1280,"h":591,"when":"접수 데스크","cap":"접수 데스크, 보호자님과 마주하며"},{"key":"X9","s":"photos/30.jpg?v=1","w":591,"h":1280,"when":"접수 데스크","cap":"접수 데스크, 차트를 정리하며"},{"key":"D","s":"photos/07.jpg?v=1","w":1280,"h":721,"when":"진료실","cap":"카메라 인터뷰"},{"key":"M","s":"photos/08.jpg?v=1","w":821,"h":828,"when":"굿모닝펫 위생미용 클래스","cap":"우리집 강아지, 내 손으로"},{"key":"X3","s":"photos/31.jpg?v=1","w":960,"h":1280,"when":"굿모닝펫 위생미용 클래스","cap":"위생미용 클래스, 직접 배우는 시간"},{"key":"S3","s":"photos/18.jpg?v=1","w":800,"h":1200,"when":"진심경영","cap":"유희진 부원장님, 흑백 속 미소"},{"key":"B","s":"photos/09.jpg?v=1","w":1280,"h":1158,"when":"2026. 11. 26","cap":"2026 대한민국 반려동물 문화대상 · 교육 부문 대상"},{"key":"X1","s":"photos/32.jpg?v=1","w":1077,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 내빈과 함께"},{"key":"J","s":"photos/10.jpg?v=1","w":591,"h":1280,"when":"2026. 11. 26","cap":"문화대상 포토월, 부부가 함께"},{"key":"X2","s":"photos/33.jpg?v=1","w":1280,"h":1182,"when":"개원 기념","cap":"하트 풍선과 꽃다발, 축하의 날"},{"key":"S4","s":"photos/19.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24","cap":"감사패를 받습니다"},{"key":"X8","s":"photos/34.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"「수술중」 — 오픈 수술실"},{"key":"Q","s":"photos/11.jpg?v=1","w":1200,"h":900,"when":"International Exchange Program","cap":"세계의 수의사 학생들과, 다 함께"},{"key":"X11","s":"photos/35.jpg?v=1","w":1280,"h":591,"when":"2026. 10. 13 · 오천동물의료센터","cap":"오천동물의료센터 원장님들과 함께"},{"key":"R","s":"photos/12.jpg?v=1","w":1280,"h":955,"when":"1인병원 우수사례","cap":"원장님과 학생들"},{"key":"X13","s":"photos/36.jpg?v=1","w":1200,"h":900,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"건국대 경영학 세미나 — 「진심경영」"},{"key":"S5","s":"photos/20.jpg?v=1","w":1280,"h":960,"when":"개원 20주년","cap":"개원 20주년, 빨간 리본을 풀며"},{"key":"S6","s":"photos/21.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"「2.5일만 일하는 장봉환 원장 · 진심경영」"},{"key":"X14","s":"photos/37.jpg?v=1","w":900,"h":1200,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"강연장에 띄운 원장님의 하루"},{"key":"N","s":"photos/13.jpg?v=1","w":960,"h":1280,"when":"동탄역","cap":"직원들과 한 장"},{"key":"X15","s":"photos/38.jpg?v=1","w":1200,"h":900,"when":"2026. 07. 08","cap":"「굿모닝펫을 소개합니다」 강연 무대"},{"key":"S7","s":"photos/22.jpg?v=1","w":1254,"h":1254,"when":"2026. 08. 08 · 세계 고양이의 날","cap":"세계 고양이의 날 — Catch Me 사료기부 챌린지"},{"key":"X16","s":"photos/39.jpg?v=1","w":1200,"h":676,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 함께 만세!"},{"key":"O","s":"photos/14.jpg?v=1","w":1280,"h":960,"when":"킨텍스","cap":"강연 — 굿모닝펫을 소개합니다"},{"key":"P","s":"photos/15.jpg?v=1","w":1280,"h":721,"when":"2026. 12 · 제주","cap":"제주 AI 캠프, 스크린 속 강연"},{"key":"S8","s":"photos/23.jpg?v=1","w":853,"h":1280,"when":"ARA 총회식","cap":"한국재해동물구조협회 출범식에서, 함께"},{"key":"X17","s":"photos/40.jpg?v=1","w":554,"h":1200,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 노트북 너머, 다 함께"},{"key":"S9","s":"photos/24.jpg?v=1","w":960,"h":1280,"when":"2026. 08. 29 — 30 · BVC 부산","cap":"BVC 부산 — 감사패 전달"},{"key":"X5","s":"photos/41.jpg?v=1","w":866,"h":1280,"when":"2026. 12 · 제주","cap":"바다가 담긴 창가에서, 나란히"},{"key":"S10","s":"photos/25.jpg?v=1","w":960,"h":1280,"when":"2026 · 함께한 자리","cap":"네이비 수트와 블랙 드레스"},{"key":"X4","s":"photos/42.jpg?v=1","w":748,"h":1280,"when":"2026 · 바다","cap":"바다 앞에서, 아이를 안고"},{"key":"X12","s":"photos/43.jpg?v=1","w":1280,"h":591,"when":"굿모닝펫 외관","cap":"병원 앞에서, 넷이서 파이팅"},{"key":"S11","s":"photos/26.jpg?v=1","w":554,"h":1200,"when":"병원 로비","cap":"병원 로비에서, 원장님과 귀빈"}]};
 const SHARE_URL = "https://is.gd/uEC2O7";
 (function(){
   "use strict";
@@ -1093,6 +1113,27 @@ const SHARE_URL = "https://is.gd/uEC2O7";
     else { showToast("링크: " + url); }
   }
   document.querySelectorAll(".js-copy").forEach(b=>b.addEventListener("click", ()=>copyLink(b)));
+
+  /* ---------- 미금 리즌 카톡 ID(mgreason) 복사 ---------- */
+  const reasonKakao = $("reasonKakao");
+  if(reasonKakao){
+    reasonKakao.addEventListener("click", () => {
+      const kkId = "mgreason";
+      let cp;
+      if(navigator.clipboard && window.isSecureContext && typeof navigator.clipboard.writeText === "function"){ try { cp = navigator.clipboard.writeText(kkId).then(()=>true, ()=>false); } catch(e){ cp = Promise.resolve(false); } }
+      else { cp = Promise.resolve(false); }
+      cp.then(ok => {
+        if(!ok) ok = copyTextFallback(kkId);
+        if(ok){
+          showToast("리즌 카톡 ID(mgreason)가 복사됐어요!");
+          reasonKakao.classList.add("copied");
+          setTimeout(()=>reasonKakao.classList.remove("copied"), 1600);
+        } else {
+          showToast("카톡 ID: mgreason 를 길게 눌러 복사해 주세요.");
+        }
+      });
+    });
+  }
 
   /* ---------- 상비약 칩 선택 → 카톡 요청 문구 복사 + 채널 열기 ---------- */
   const KAKAO_CHAT_URL = "https://pf.kakao.com/_kLQSn";
