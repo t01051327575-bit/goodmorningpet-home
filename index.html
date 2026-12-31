@@ -1540,6 +1540,9 @@ ul,ol{list-style:none}
 .ny-line{margin-top:8px;font-size:13.5px;font-weight:700;color:#FFF7E8;line-height:1.55}
 .ny-lab{display:inline-block;background:#F4D19A;color:#4B1216;font-size:11px;font-weight:800;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:1px}
 .ny-normal{margin-top:2px;font-size:14px;font-weight:800;color:#F4D19A}
+.ny-rest{margin-top:2px;font-size:13px;font-weight:700;color:rgba(253,241,220,.92);line-height:1.5}
+.ny-hours{margin-top:1px;font-size:12px;font-weight:600;color:rgba(253,241,220,.86);line-height:1.5}
+.ny-card .nw{white-space:nowrap}
 .ny-tel{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px;padding-top:10px;border-top:1px solid rgba(244,209,154,.32)}
 .ny-tel a{flex:1 1 140px;display:flex;flex-direction:column;gap:1px;text-decoration:none;background:rgba(0,0,0,.2);border:1px solid rgba(244,209,154,.38);border-radius:10px;padding:6px 10px;font-size:11.5px;font-weight:600;color:rgba(253,241,220,.9);line-height:1.4}
 .ny-tel a b{font-size:14px;font-weight:900;color:#FFF7E8;letter-spacing:.01em;line-height:1.3}
@@ -1667,7 +1670,7 @@ ul,ol{list-style:none}
 
 <div class="notice" id="notice" role="region" aria-label="이달의 주요 소식">
   <div class="notice-inner">
-    <a class="nt-item is-on" href="#care" data-until="2027-01-18"><span class="nt-ico" aria-hidden="true">📢</span><span class="nt-full">1월 6일(수) · 11일(월)~13일(수) 일본 학회 휴진 · 1월 18일(월)부터 정상 진료</span><span class="nt-short">1/6(수)·11(월)~13(수) 휴진 · 1/18 정상 진료</span></a>
+    <a class="nt-item is-on" href="#care" data-until="2027-01-18"><span class="nt-ico" aria-hidden="true">📢</span><span class="nt-full">1월 4일(월)·5일(화) 정상 진료 · 해외학회로 딱 한 주 쉬고 18일(월)에 다시 엽니다(휴진 6·7일, 11~14일)</span><span class="nt-short">1/4(월)·5(화) 정상 진료 · 딱 한 주 쉬고 1/18(월) 오픈</span></a>
     <span class="nt-sep" aria-hidden="true"></span>
     <a class="nt-item" href="#letter" data-until="2026-12-31"><span class="nt-ico" aria-hidden="true">🏆</span><span class="nt-full">원장님 대상 수상 기념, 12월 내원하시는 분들께 감사 떡 증정</span><span class="nt-short">대상 수상 기념, 12월 내원 시 감사 떡 증정</span></a>
   </div>
@@ -1801,17 +1804,19 @@ ul,ol{list-style:none}
       <div class="ny-main">
         <p class="ny-top"><span aria-hidden="true">✦</span> 2027 새해 · 1월 휴진 안내</p>
         <p class="ny-greet">새해 복 많이 받으세요!<small>2027년에도 진심으로 함께하겠습니다</small></p>
-        <p class="ny-big">1.6(수) · 1.11(월)~13(수)</p>
-        <p class="ny-why">일본 학회 참석으로 휴진합니다</p>
+        <p class="ny-big">4일(월)·5일(화) 정상 진료</p>
+        <p class="ny-why">해외학회 참석으로 딱 한 주 쉬고, <span class="nw">18일(월)에 바로 다시 엽니다 ^^</span></p>
+        <p class="ny-rest">(휴진: 6·7일, 11~14일)</p>
       </div>
       <div class="ny-side">
-        <p class="ny-line"><span class="ny-lab">진료일</span>12.28(월)~30(수) · 1.4(월)~5(화)</p>
-        <p class="ny-normal">1.18(월)부터 정상 진료</p>
+        <p class="ny-line"><span class="ny-lab">휴진 기간</span>1월 6일(수)·7일(목) · 11일(월)~14일(목)</p>
+        <p class="ny-normal">휴진 기간에도 진료 없이 물품 구입 가능합니다!</p>
+        <p class="ny-hours">(월~목 09~18시 · 외부 24시 키오스크 365일 이용)</p>
         <p class="ny-tel">
-          <a href="tel:0317812992"><span>휴진일 응급 · 서현 해마루</span><b>031-781-2992</b></a>
-          <a href="tel:0317182282"><span>휴진일 진료 · 미금 리즌</span><b>031-718-2282</b></a>
+          <a href="tel:0317812992"><span>응급 진료 · 서현 해마루</span><b>031-781-2992</b></a>
+          <a href="tel:0317182282"><span>간단 진료 · 미금 리즌</span><b>031-718-2282</b></a>
         </p>
-        <p class="ny-more"><a href="#care">휴진일 물품 구매 · 24시간 키오스크 안내 →</a><a href="assets/img/newyear-2027-card.jpg" target="_blank" rel="noopener">새해 인사 카드 이미지 보기 →</a></p>
+        <p class="ny-more"><a href="#care">휴진 기간 물품 구입 · 24시 키오스크 안내 →</a><a href="newyear-2027/">2027 새해 인사 보기 →</a></p>
       </div>
     </div>
   </div>
@@ -2377,7 +2382,7 @@ ul,ol{list-style:none}
     <header class="sec-head reveal">
       <p class="kicker">03 — 진료 안내</p>
       <h2 class="sec-title">오시기 전에<br>이것만 확인하세요</h2>
-      <p class="sec-lede">진료는 월·화·수. 오전 9시부터 12시까지는 진료와 검진을, 오후 2시부터는 수술을 합니다. 수요일 오후는 휴진입니다. 목요일은 진료 없이 사료·약·영양제 등 물품 구매만 가능합니다. 2027년 1월 6일(수) · 11일(월)~13일(수)은 일본 학회 참석으로 휴진하며, 1월 18일(월)부터 정상 진료합니다.</p>
+      <p class="sec-lede">진료는 월·화·수. 오전 9시부터 12시까지는 진료와 검진을, 오후 2시부터는 수술을 합니다. 수요일 오후는 휴진입니다. 목요일은 진료 없이 사료·약·영양제 등 물품 구매만 가능합니다. 2027년 1월은 4일(월)·5일(화) 정상 진료하고, 해외학회 참석으로 딱 한 주 쉬고 18일(월)에 바로 다시 엽니다. (휴진: 6·7일, 11~14일)</p>
     </header>
 
     <aside class="nonres reveal" aria-label="비예약 대기 안내">
@@ -2389,10 +2394,10 @@ ul,ol{list-style:none}
         <span><span>당일 예약·대기 상황에 따라 <b>조기 마감</b>될 수 있으니, 방문 전에 카카오톡 <b>goodpet</b>으로 먼저 확인해 주세요.</span></span>
       </div>
       <ol class="nr-grid">
-        <li><b>대상 · 운영일</b>월·화·수 진료일에 비예약 대기 접수를 받습니다. 예약이 마감됐거나 당일 내원이 필요할 때 현장에서 접수하실 수 있고, <strong>목요일은 진료 없이 물품 구매만</strong> 가능합니다. <strong>1월 6일(수) · 11일(월)~13일(수)</strong>은 일본 학회 참석으로 휴진합니다.</li>
+        <li><b>대상 · 운영일</b>월·화·수 진료일에 비예약 대기 접수를 받습니다. 예약이 마감됐거나 당일 내원이 필요할 때 현장에서 접수하실 수 있고, <strong>목요일은 진료 없이 물품 구매만</strong> 가능합니다. <strong>4일(월)·5일(화)</strong>는 정상 진료하고, 해외학회 참석으로 <strong>딱 한 주 쉬고 18일(월)에 바로 다시 엽니다</strong>. (휴진: 6·7일, 11~14일)</li>
         <li><b>진료 순서</b><strong>① 응급 ② 확정 예약 ③ 비예약 대기</strong> 순서로 진행합니다. 접수는 08:30–10:30 선착순이며, 예약 환자 진료와 오후 수술 시간 사이에 들어가 대기가 길어질 수 있습니다.</li>
         <li><b>빠른 접수 팁</b>오시기 전이나 대기 중에 카카오톡 <strong>goodpet</strong>으로 아이 이름과 증상을 미리 남겨 주시면, 진료 준비가 한층 빨라집니다.</li>
-        <li><b>응급일 때</b>즉각적인 처치가 필요하면 대기 없이 <strong>바로 내원</strong>해 주세요. 진료가 없는 날·시간에는 차트가 연동된 <strong>서현 해마루이차진료동물병원(24시간 · 031-781-2992)</strong>에서 봅니다. 휴진일 진료는 <strong>미금 리즌(031-718-2282)</strong>에서 봅니다.</li>
+        <li><b>응급일 때</b>즉각적인 처치가 필요하면 대기 없이 <strong>바로 내원</strong>해 주세요. 진료가 없는 날·시간에는 차트가 연동된 <strong>서현 해마루이차진료동물병원(24시간 · 031-781-2992)</strong>에서 봅니다. 간단 진료는 <strong>미금 리즌(031-718-2282)</strong>에서 봅니다.</li>
       </ol>
     </aside>
 
@@ -2437,27 +2442,27 @@ ul,ol{list-style:none}
           </table>
         </div>
 
-        <div class="hd-box reveal" aria-label="휴진일 이용 안내">
-          <p class="hd-kicker">휴진일 이용 안내 · 1월 6일(수) · 11일(월)~13일(수)</p>
+        <div class="hd-box reveal" aria-label="휴진 기간 이용 안내">
+          <p class="hd-kicker">휴진 기간 이용 안내 · 1월 6일(수)·7일(목) · 11일(월)~14일(목)</p>
           <div class="hd-grid">
             <div class="hd-item">
               <span class="hd-ico" aria-hidden="true">🛒</span>
-              <div><p class="hd-t">휴진일 물품 구매</p><p class="hd-d">월~목 <b>09:00~18:00</b><br>사료·약·영양제</p></div>
+              <div><p class="hd-t">휴진 기간에도 물품 구입 가능합니다!</p><p class="hd-d">월~목 <b>09:00~18:00</b> · 점심 13:00~14:00<br>사료·약·영양제</p></div>
             </div>
             <div class="hd-item">
               <span class="hd-ico" aria-hidden="true">🏪</span>
-              <div><p class="hd-t">24시간 키오스크</p><p class="hd-d"><b>365일 24시간</b><br>처방약·일부 용품 픽업</p></div>
+              <div><p class="hd-t">외부 24시 키오스크</p><p class="hd-d"><b>365일 24시간</b><br>처방약·일부 용품 픽업</p></div>
             </div>
             <div class="hd-item">
               <span class="hd-ico" aria-hidden="true">🚑</span>
-              <div><p class="hd-t">휴진일 응급 · 서현 해마루</p><p class="hd-d"><a class="hd-tel" href="tel:0317812992">031-781-2992</a></p></div>
+              <div><p class="hd-t">응급 진료 · 서현 해마루</p><p class="hd-d"><a class="hd-tel" href="tel:0317812992">031-781-2992</a></p></div>
             </div>
             <div class="hd-item">
               <span class="hd-ico" aria-hidden="true">🩺</span>
-              <div><p class="hd-t">휴진일 진료 · 미금 리즌</p><p class="hd-d"><a class="hd-tel" href="tel:0317182282">031-718-2282</a></p></div>
+              <div><p class="hd-t">간단 진료 · 미금 리즌</p><p class="hd-d"><a class="hd-tel" href="tel:0317182282">031-718-2282</a></p></div>
             </div>
           </div>
-          <p class="hd-note">휴진일 물품 구매 전에는 카카오톡 <strong>goodpet</strong>으로 먼저 확인해 주세요. 진료일은 <strong>12월 28일(월)~30일(수) · 1월 4일(월)~5일(화)</strong>, <strong>1월 18일(월)</strong>부터 정상 진료합니다.</p>
+          <p class="hd-note">휴진 기간 물품 구입 전에는 카카오톡 <strong>goodpet</strong>으로 먼저 확인해 주세요. <strong>1월 4일(월)·5일(화)</strong>는 정상 진료하고, 해외학회 참석으로 딱 한 주 쉬고 <strong>18일(월)</strong>에 바로 다시 엽니다. (휴진: 6·7일, 11~14일)</p>
         </div>
 
         <div class="prep-strip">
@@ -2477,8 +2482,8 @@ ul,ol{list-style:none}
       <div class="note-cards reveal">
         <div class="note-card">
           <p class="nc-tag">1월 휴진 안내</p>
-          <p style="margin-bottom:6px"><strong>2027년 1월 6일(수) · 11일(월)~13일(수)은 일본 학회 참석으로 휴진합니다.</strong> 진료일은 <strong>12월 28일(월)~30일(수) · 1월 4일(월)~5일(화)</strong>, <strong>1월 18일(월)</strong>부터 정상 진료합니다.</p>
-          <p>수요일 오후와 목·금·토·일·공휴일은 진료를 하지 않습니다. 금요일은 분야별 전문병원 탐방, 토요일은 국제 소동물 외과 인증 과정 이수로 자리를 비웁니다.</p>
+          <p style="margin-bottom:6px"><strong>1월 4일(월)·5일(화)은 정상 진료합니다.</strong> 해외학회 참석으로 딱 한 주 쉬고, <strong>18일(월)에 바로 다시 엽니다 ^^</strong> (휴진: 6·7일, 11~14일)</p>
+          <p>휴진 기간은 1월 6일(수)·7일(목) · 11일(월)~14일(목)입니다. 수요일 오후와 목·금·토·일·공휴일은 진료를 하지 않습니다. 금요일은 분야별 전문병원 탐방, 토요일은 국제 소동물 외과 인증 과정 이수로 자리를 비웁니다.</p>
         </div>
         <div class="note-card">
           <p class="nc-tag">목요일 · 물품 구매</p>
@@ -2486,7 +2491,7 @@ ul,ol{list-style:none}
         </div>
         <div class="note-card">
           <p class="nc-tag">응급일 때</p>
-          <p>생명이 위급하면 <strong>바로 내원</strong>해 주세요. 진료가 없는 날은 차트가 연동된 <strong>서현 해마루이차진료동물병원(031-781-2992)</strong>에서 봅니다. 휴진일 진료는 <strong>미금 리즌(031-718-2282)</strong>에서 봅니다.</p>
+          <p>생명이 위급하면 <strong>바로 내원</strong>해 주세요. 진료가 없는 날은 차트가 연동된 <strong>서현 해마루이차진료동물병원(031-781-2992)</strong>에서 봅니다. 간단 진료는 <strong>미금 리즌(031-718-2282)</strong>에서 봅니다.</p>
         </div>
         <div class="note-card">
           <p class="nc-tag">무인 키오스크 · 365일 24시간</p>
@@ -2819,8 +2824,8 @@ ul,ol{list-style:none}
           <li><strong>네이버 톡톡</strong> talk.naver.com/WA91S63</li>
           <li><strong>운영</strong> 월–목 09:00–17:00 (직원 업무 시간)</li>
           <li><strong>진료</strong> 월·화·수 09:00–12:00 / 월·화 14:00–18:00 수술</li>
-          <li><strong>응급 협력</strong> 서현 해마루이차진료동물병원 031-781-2992</li>
-          <li><strong>휴진일 진료</strong> 미금 리즌 031-718-2282</li>
+          <li><strong>응급 진료</strong> 서현 해마루이차진료동물병원 031-781-2992</li>
+          <li><strong>간단 진료</strong> 미금 리즌 031-718-2282</li>
         </ul>
       </div>
     </div>
@@ -2842,7 +2847,7 @@ ul,ol{list-style:none}
       <ul class="lt-facts">
         <li><strong>원장님 대상 수상 기념</strong> 12월 내원하시는 보호자님께 감사 떡을 드립니다. (2026 대한민국 반려동물 문화대상 교육 부문 대상 · 뉴스1 대표이사상)</li>
         <li><strong>새 일정·신규 진료 문의</strong> 카카오톡 goodpet으로 남겨 주시면 내년 일정과 비예약 접수를 순서대로 안내드립니다.</li>
-        <li><strong>아이가 갑자기 아프면</strong> 바로 내원하셔도 됩니다. 모든 진료의 최우선은 응급입니다. (휴진일 응급: 서현 해마루이차진료동물병원 031-781-2992 · 휴진일 진료: 미금 리즌 031-718-2282)</li>
+        <li><strong>아이가 갑자기 아프면</strong> 바로 내원하셔도 됩니다. 모든 진료의 최우선은 응급입니다. (응급 진료: 서현 해마루이차진료동물병원 031-781-2992 · 간단 진료: 미금 리즌 031-718-2282)</li>
         <li><strong>예약 없이 오시면</strong> 진료일 08:30–10:30 당일 접수(선착순)로 진료합니다. 조기 마감될 수 있어 오시기 전 카카오톡으로 먼저 확인해 주세요.</li>
       </ul>
       <p class="lt-sign">굿모닝펫동물병원 · 장봉환 대표원장 · 유희진 경영부원장 올림</p>
@@ -2921,7 +2926,7 @@ ul,ol{list-style:none}
       </details>
       <details>
         <summary>오늘은 진료일이 아닌데 응급이에요.</summary>
-        <p>생명이 위급하면 바로 내원해 주세요. 진료가 없는 날은 차트가 연동된 <strong>서현 해마루이차진료동물병원(031-781-2992)</strong>에서 봅니다. 휴진일 진료는 <strong>미금 리즌(031-718-2282)</strong>에서 봅니다. 아이 상태를 바로 확인할 수 있습니다.</p>
+        <p>생명이 위급하면 바로 내원해 주세요. 진료가 없는 날은 차트가 연동된 <strong>서현 해마루이차진료동물병원(031-781-2992)</strong>에서 봅니다. 간단 진료는 <strong>미금 리즌(031-718-2282)</strong>에서 봅니다. 아이 상태를 바로 확인할 수 있습니다.</p>
       </details>
       <details>
         <summary>처방약만 받으러 갈 수도 있나요?</summary>
@@ -3239,8 +3244,8 @@ ul,ol{list-style:none}
     var clock = "현재 " + hangle(now.hour) + ":" + min;
     var d = now.day, h = now.hour + now.minute / 60;
     var state = "closed", label = "휴진";
-    /* 2027년 1월 일정 — 1/6(수)·1/11(월)~13(수) 일본 학회 휴진(휴진일에도 월~목 09:00~18:00 물품 구매 가능), 1/18(월)부터 정상 진료 */
-    var SHOP_ONLY = { "2027-01-06": 1, "2027-01-11": 1, "2027-01-12": 1, "2027-01-13": 1 };
+    /* 2027년 1월 일정 — 1/4(월)·1/5(화) 정상 진료, 해외학회 참석으로 1/6(수)·7(목) · 1/11(월)~14(목) 휴진(휴진 기간에도 월~목 09:00~18:00 물품 구매 가능), 1/18(월)에 바로 다시 엽니다 */
+    var SHOP_ONLY = { "2027-01-06": 1, "2027-01-07": 1, "2027-01-11": 1, "2027-01-12": 1, "2027-01-13": 1, "2027-01-14": 1 };
     var HOLIDAY_OFF = { "2027-01-01": 1 };
     if (SHOP_ONLY[now.ymd]) {
       if (h >= 9 && h < 18) { state = "lunch"; label = "1월 휴진 · 물품 구매 가능"; }
