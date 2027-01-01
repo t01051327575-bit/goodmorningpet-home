@@ -27,7 +27,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23faf7f2'/%3E%3Ccircle cx='32' cy='34' r='15' fill='%23c05621'/%3E%3Cpath d='M4 52 Q20 40 32 48 Q44 40 60 50 L60 64 L4 64Z' fill='%231a365d'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Noto+Serif+SC:wght@400;700&family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+Thai:wght@400;700&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="landing.jpg?v=1">
 <style>
 :root{
@@ -385,9 +385,52 @@ button.er-sub{font-family:var(--rounded);cursor:pointer;-webkit-tap-highlight-co
   *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
   html{scroll-behavior:auto}
 }
+/* ---------- 5개 국어 (KR·EN·中文·日本語·ไทย) ---------- */
+html[lang="en"]{--serif:'Gowun Batang',Georgia,'Times New Roman',serif;--rounded:'Gowun Dodum','Avenir Next','Segoe UI',sans-serif}
+html[lang="zh"]{--serif:'Gowun Batang','Noto Serif SC','Songti SC','STSong',serif;--rounded:'Gowun Dodum','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}
+html[lang="ja"]{--serif:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;--rounded:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif}
+html[lang="th"]{--serif:'Noto Serif Thai','Leelawadee UI',serif;--rounded:'Noto Sans Thai','Leelawadee UI',sans-serif}
+html[lang="zh"] body,html[lang="ja"] body,html[lang="th"] body{word-break:normal}
+html[lang="ja"] body{line-break:strict}
+html[lang="th"] body{line-height:1.85}
+html[lang="th"] *{letter-spacing:0!important;text-indent:0!important}
+html[lang="en"] .p-eyebrow,html[lang="en"] .p-names,html[lang="en"] .p-note,html[lang="en"] .sun-cap,html[lang="en"] .fin-head,html[lang="en"] .gc-kicker,html[lang="en"] .nua-kicker,html[lang="en"] .k-since,html[lang="en"] .fin-sign,html[lang="en"] .gc-sign,html[lang="en"] .intro .kicker,html[lang="en"] .sec-h,html[lang="en"] .er-tel-cap,html[lang="en"] .foot-name,html[lang="en"] .foot-copy,html[lang="en"] .fin-cue-cap,
+html[lang="zh"] .p-eyebrow,html[lang="zh"] .p-names,html[lang="zh"] .p-note,html[lang="zh"] .sun-cap,html[lang="zh"] .fin-head,html[lang="zh"] .gc-kicker,html[lang="zh"] .nua-kicker,html[lang="zh"] .k-since,html[lang="zh"] .fin-sign,html[lang="zh"] .gc-sign,html[lang="zh"] .intro .kicker,html[lang="zh"] .sec-h,html[lang="zh"] .er-tel-cap,html[lang="zh"] .foot-name,html[lang="zh"] .foot-copy,html[lang="zh"] .fin-cue-cap,
+html[lang="ja"] .p-eyebrow,html[lang="ja"] .p-names,html[lang="ja"] .p-note,html[lang="ja"] .sun-cap,html[lang="ja"] .fin-head,html[lang="ja"] .gc-kicker,html[lang="ja"] .nua-kicker,html[lang="ja"] .k-since,html[lang="ja"] .fin-sign,html[lang="ja"] .gc-sign,html[lang="ja"] .intro .kicker,html[lang="ja"] .sec-h,html[lang="ja"] .er-tel-cap,html[lang="ja"] .foot-name,html[lang="ja"] .foot-copy,html[lang="ja"] .fin-cue-cap{letter-spacing:.1em;text-indent:.1em}
+html[lang="en"] .tl-meta,html[lang="zh"] .tl-meta,html[lang="ja"] .tl-meta,html[lang="en"] .cb-when,html[lang="zh"] .cb-when,html[lang="ja"] .cb-when{letter-spacing:.05em}
+html:not([lang="ko"]) .jf{flex-wrap:wrap}
+html:not([lang="ko"]) .jf b{white-space:normal;margin-left:auto}
+html:not([lang="ko"]) .p-title,html:not([lang="ko"]) .intro-h{letter-spacing:.04em}
+
+/* ---------- 언어 전환 바 (한국어 · EN · 中文 · 日本語 · ไทย) ---------- */
+.langsw{position:fixed;z-index:75;top:calc(env(safe-area-inset-top,0px) + 8px);left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:1px;padding:3px 6px;border-radius:999px;background:rgba(255,253,248,.93);border:1px solid rgba(155,44,44,.22);box-shadow:0 4px 14px rgba(90,45,15,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);white-space:nowrap;line-height:1}
+.langsw button{border:0;background:none;color:#6a7686;font:400 11.5px/1 var(--rounded);letter-spacing:0;padding:6px 6px;border-radius:999px;-webkit-tap-highlight-color:transparent}
+.langsw button.on{color:#fff;background:linear-gradient(180deg,#a83232,#8f2525);font-weight:700}
+.langsw i{font-style:normal;color:rgba(26,54,93,.22);font-size:10px;line-height:1}
+html[lang="th"] .langsw button{padding:6px 7px}
+.poster-inner{padding-top:calc(env(safe-area-inset-top,0px) + clamp(48px,6.4vh,60px))}
+body[data-mode="run"] .langsw{background:rgba(8,16,30,.52);border-color:rgba(255,255,255,.26);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+body[data-mode="run"] .langsw button{color:#dfe7f2}
+body[data-mode="run"] .langsw button.on{color:#1a365d;background:#f6efe2}
+body[data-mode="run"] .langsw i{color:rgba(255,255,255,.3)}
+body[data-mode="run"] .tl-meta{padding-top:calc(env(safe-area-inset-top,0px) + 50px)}
+body[data-mode="finale"] .langsw{left:10px;transform:none;background:rgba(40,4,5,.42);border-color:rgba(241,196,189,.4);box-shadow:none}
+body[data-mode="finale"] .langsw button{color:rgba(253,241,233,.78)}
+body[data-mode="finale"] .langsw button.on{color:#5d0d10;background:linear-gradient(180deg,#ffe0a6,#f3b866)}
+body[data-mode="finale"] .langsw i{color:rgba(241,196,189,.42)}
+body.scrolled .langsw{left:0;right:0;top:0;transform:none;border-radius:0;border:0;border-bottom:1px solid var(--line);background:rgba(250,247,242,.95);box-shadow:0 2px 10px rgba(80,60,30,.07);padding:calc(env(safe-area-inset-top,0px) + 7px) 10px 7px;justify-content:center}
+body.scrolled .langsw button{color:#6a7686;font-size:12px;padding:6px 8px}
+body.scrolled .langsw button.on{color:#fff;background:linear-gradient(180deg,#a83232,#8f2525)}
+body.scrolled .langsw i{color:rgba(26,54,93,.22)}
+html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
+#january,#med{scroll-margin-top:54px}
 </style>
 </head>
-<body>
+<body data-mode="poster">
+
+<nav class="langsw" id="langSw" aria-label="언어 선택">
+  <button type="button" data-lang="ko" class="on" aria-current="true" lang="ko">한국어</button><i aria-hidden="true">·</i><button type="button" data-lang="en" lang="en">EN</button><i aria-hidden="true">·</i><button type="button" data-lang="zh" lang="zh">中文</button><i aria-hidden="true">·</i><button type="button" data-lang="ja" lang="ja">日本語</button><i aria-hidden="true">·</i><button type="button" data-lang="th" lang="th">ไทย</button>
+</nav>
 
 <header class="stage" id="stage">
   <div class="ambient" id="ambient"></div>
@@ -690,7 +733,7 @@ button.er-sub{font-family:var(--rounded);cursor:pointer;-webkit-tap-highlight-co
 
     <h3 class="sec-h">휴진 기간 · 응급 및 간단 진료</h3>
 
-    <section class="er-card" aria-label="응급 진료 — 서현 해마루">
+    <section class="er-card" data-er="haemaru" aria-label="응급 진료 — 서현 해마루">
       <p class="er-name"><span aria-hidden="true">🚨</span>응급 진료 · 서현 해마루</p>
       <a class="er-tel" href="tel:031-781-2992" aria-label="서현 해마루 031-781-2992 전화 걸기">
         <span class="er-tel-cap">전화 걸기</span>
@@ -702,7 +745,7 @@ button.er-sub{font-family:var(--rounded);cursor:pointer;-webkit-tap-highlight-co
       <p class="er-note">야간·공휴일 공식 안내 — 응급 시 바로 내원, 일반 문의는 카카오톡 채널</p>
     </section>
 
-    <section class="er-card" aria-label="응급 진료(24시) — 오리 리더스">
+    <section class="er-card" data-er="leaders" aria-label="응급 진료(24시) — 오리 리더스">
       <p class="er-name"><span aria-hidden="true">🚨</span>응급 진료(24시) · 오리 리더스</p>
       <a class="er-tel" href="tel:031-711-8275" aria-label="오리 리더스 031-711-8275 전화 걸기">
         <span class="er-tel-cap">전화 걸기</span>
@@ -715,7 +758,7 @@ button.er-sub{font-family:var(--rounded);cursor:pointer;-webkit-tap-highlight-co
       <p class="er-note">365일 24시간 운영 · 경기 성남시 분당구 성남대로 45 2층 (오리역 6번 출구)</p>
     </section>
 
-    <section class="er-card er-simple" aria-label="간단 진료 — 미금 리즌">
+    <section class="er-card er-simple" data-er="reason" aria-label="간단 진료 — 미금 리즌">
       <p class="er-name"><span aria-hidden="true">🏥</span>간단 진료 · 미금 리즌</p>
       <a class="er-tel" href="tel:031-718-2282" aria-label="미금 리즌 031-718-2282 전화 걸기">
         <span class="er-tel-cap">전화 걸기</span>
@@ -750,9 +793,12 @@ button.er-sub{font-family:var(--rounded);cursor:pointer;-webkit-tap-highlight-co
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <audio id="bgm" src="bgm.mp3" preload="auto" loop></audio>
 
+<script src="i18n.js?v=1"></script>
 <script>
 const DATA = {"photos":[{"key":"H","s":"photos/01.jpg?v=1","w":1280,"h":591,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"대상의 밤, 굿모닝펫 외관"},{"key":"A","s":"photos/02.jpg?v=1","w":1049,"h":1280,"when":"평생 주치의","cap":"장봉환 원장님"},{"key":"S1","s":"photos/16.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"흰 가운 입은 원장님의 하루"},{"key":"F","s":"photos/03.jpg?v=1","w":1280,"h":960,"when":"오픈 수술실","cap":"최첨단 오픈 수술실, 집도하는 원장님"},{"key":"X7","s":"photos/27.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"오픈 수술실, 처치 중"},{"key":"L","s":"photos/04.jpg?v=1","w":960,"h":1280,"when":"검사실","cap":"한 방울도 놓치지 않고"},{"key":"X10","s":"photos/28.jpg?v=1","w":591,"h":1280,"when":"X-ray실","cap":"X-ray실, DRGEM 앞에서"},{"key":"I","s":"photos/05.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"아이와 눈을 맞추며"},{"key":"X6","s":"photos/29.jpg?v=1","w":1280,"h":591,"when":"진료실","cap":"귀를 살피는 손길"},{"key":"G","s":"photos/06.jpg?v=1","w":1280,"h":591,"when":"리셉션","cap":"보호자님을 맞이하며"},{"key":"S2","s":"photos/17.jpg?v=1","w":1280,"h":591,"when":"접수 데스크","cap":"접수 데스크, 보호자님과 마주하며"},{"key":"X9","s":"photos/30.jpg?v=2","w":591,"h":1280,"when":"접수 데스크","cap":"접수 데스크, 차트를 정리하며"},{"key":"D","s":"photos/07.jpg?v=1","w":1280,"h":721,"when":"진료실","cap":"카메라 인터뷰"},{"key":"M","s":"photos/08.jpg?v=1","w":821,"h":828,"when":"굿모닝펫 위생미용 클래스","cap":"우리집 강아지, 내 손으로"},{"key":"X3","s":"photos/31.jpg?v=1","w":960,"h":1280,"when":"굿모닝펫 위생미용 클래스","cap":"위생미용 클래스, 직접 배우는 시간"},{"key":"S3","s":"photos/18.jpg?v=1","w":800,"h":1200,"when":"진심경영","cap":"유희진 부원장님, 흑백 속 미소"},{"key":"B","s":"photos/09.jpg?v=1","w":1280,"h":1158,"when":"2026. 11. 26","cap":"2026 대한민국 반려동물 문화대상 · 교육 부문 대상"},{"key":"X1","s":"photos/32.jpg?v=1","w":1077,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 내빈과 함께"},{"key":"J","s":"photos/10.jpg?v=1","w":591,"h":1280,"when":"2026. 11. 26","cap":"문화대상 포토월, 부부가 함께"},{"key":"X2","s":"photos/33.jpg?v=1","w":1280,"h":1182,"when":"개원 기념","cap":"하트 풍선과 꽃다발, 축하의 날"},{"key":"S4","s":"photos/19.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24","cap":"감사패를 받습니다"},{"key":"X8","s":"photos/34.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"「처치 중」 — 오픈 수술실"},{"key":"Q","s":"photos/11.jpg?v=1","w":1200,"h":900,"when":"International Exchange Program","cap":"세계의 수의사 학생들과, 다 함께"},{"key":"X11","s":"photos/35.jpg?v=1","w":1280,"h":591,"when":"2026. 10. 13 · 오천동물의료센터","cap":"오천동물의료센터 원장님들과 함께"},{"key":"R","s":"photos/12.jpg?v=1","w":1280,"h":955,"when":"1인병원 우수사례","cap":"원장님과 학생들"},{"key":"X13","s":"photos/36.jpg?v=1","w":1200,"h":900,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"건국대 경영학 세미나 — 「진심경영」"},{"key":"S5","s":"photos/20.jpg?v=1","w":1280,"h":960,"when":"개원 20주년","cap":"개원 20주년, 빨간 리본을 풀며"},{"key":"S6","s":"photos/21.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"「건국대 세미나 · 진심경영」"},{"key":"X14","s":"photos/37.jpg?v=1","w":900,"h":1200,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"강연장에 띄운 원장님의 하루"},{"key":"N","s":"photos/13.jpg?v=1","w":960,"h":1280,"when":"동탄역","cap":"직원들과 한 장"},{"key":"X15","s":"photos/38.jpg?v=1","w":1200,"h":900,"when":"2026. 07. 08","cap":"「굿모닝펫을 소개합니다」 강연 무대"},{"key":"S7","s":"photos/22.jpg?v=1","w":1254,"h":1254,"when":"2026. 08. 08 · 세계 고양이의 날","cap":"세계 고양이의 날 — Catch Me 사료기부 챌린지"},{"key":"X16","s":"photos/39.jpg?v=1","w":1200,"h":676,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 함께 만세!"},{"key":"O","s":"photos/14.jpg?v=1","w":1280,"h":960,"when":"킨텍스","cap":"강연 — 굿모닝펫을 소개합니다"},{"key":"P","s":"photos/15.jpg?v=1","w":1280,"h":721,"when":"2026. 12 · 제주","cap":"제주 AI 캠프, 스크린 속 강연"},{"key":"S8","s":"photos/23.jpg?v=1","w":853,"h":1280,"when":"ARA 총회식","cap":"한국재해동물구조협회 출범식에서, 함께"},{"key":"X17","s":"photos/40.jpg?v=1","w":554,"h":1200,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 노트북 너머, 다 함께"},{"key":"S9","s":"photos/24.jpg?v=1","w":960,"h":1280,"when":"2026. 08. 29 — 30 · BVC 부산","cap":"BVC 부산 — 감사패 전달"},{"key":"X5","s":"photos/41.jpg?v=1","w":866,"h":1280,"when":"2026. 12 · 제주","cap":"바다가 담긴 창가에서, 나란히"},{"key":"S10","s":"photos/25.jpg?v=1","w":960,"h":1280,"when":"2026 · 함께한 자리","cap":"네이비 수트와 블랙 드레스"},{"key":"X4","s":"photos/42.jpg?v=1","w":748,"h":1280,"when":"2026 · 바다","cap":"바다 앞에서, 아이를 안고"},{"key":"X12","s":"photos/43.jpg?v=1","w":1280,"h":591,"when":"굿모닝펫 외관","cap":"병원 앞에서, 넷이서 파이팅"},{"key":"S11","s":"photos/26.jpg?v=1","w":554,"h":1200,"when":"병원 로비","cap":"병원 로비에서, 원장님과 귀빈"},{"key":"S12","s":"photos/44.jpg?v=1","w":1280,"h":868,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상 수상자들, 모두 함께"},{"key":"S13","s":"photos/45.jpg?v=1","w":960,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 귀빈들과 함께"},{"key":"S14","s":"photos/46.jpg?v=1","w":1280,"h":829,"when":"2026. 01. 06 · 너와함개냥","cap":"너와함개냥 의료봉사, 다섯이서"},{"key":"S15","s":"photos/47.jpg?v=1","w":898,"h":507,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"제2회 수의학도를 위한 경영학 세미나, 다 함께"},{"key":"S16","s":"photos/48.jpg?v=1","w":602,"h":402,"when":"2026. 09 · 충북대 수의과대학","cap":"충북대 수의대 특강, 학생들과 함께"},{"key":"S17","s":"photos/49.jpg?v=1","w":1280,"h":756,"when":"2026. 09. 03 · 중국 루이첸","cap":"중국 루이첸 방문단, 병원 앞에서"},{"key":"S18","s":"photos/50.jpg?v=1","w":1280,"h":1150,"when":"개원 기념","cap":"개원 기념, 스태프들과 함께"},{"key":"F1","s":"photos/51.jpg?v=1","w":1280,"h":960,"when":"가족","cap":"차 안에서, 셋이서 환하게"},{"key":"F2","s":"photos/52.jpg?v=1","w":960,"h":1280,"when":"홍콩 출장 · 여행","cap":"장봉환 원장님과 지훈 선생님"},{"key":"F3","s":"photos/53.jpg?v=1","w":1280,"h":961,"when":"가족 여행 · 사세보","cap":"빨간 LOVE 앞에서, 넷이서"},{"key":"F4","s":"photos/54.jpg?v=1","w":1280,"h":854,"when":"가족","cap":"엄마와 딸, 흑백 속에서"},{"key":"F5","s":"photos/55.jpg?v=1","w":1280,"h":853,"when":"함께","cap":"큰 크루즈 앞에서, 마주 보는 두 사람"},{"key":"F6","s":"photos/56.jpg?v=1","w":1260,"h":1100,"when":"2027. 1. 1 · 새해","cap":"2027년 새해, 굿모닝펫 전 직원"}]};
 const SHARE_URL = "https://is.gd/uEC2O7";
+const LIVE_PAGE_BASE = "https://t01051327575-bit.github.io/goodmorningpet-home/newyear-2027/";
+const I18N = window.NYI18N;
 (function(){
   "use strict";
   const P = DATA.photos, N = P.length;
@@ -1015,7 +1061,7 @@ const SHARE_URL = "https://is.gd/uEC2O7";
     inEl.classList.remove("on", "kb-a", "kb-b");
     inEl.style.transitionDuration = "0ms";
     inEl.style.zIndex = 3;
-    inEl.alt = p.cap;
+    inEl.alt = I18N.photo(p).cap;
     if(inEl.getAttribute("src") !== p.s) inEl.src = p.s;
     outEl.style.zIndex = 2;
     void inEl.offsetWidth;
@@ -1035,9 +1081,10 @@ const SHARE_URL = "https://is.gd/uEC2O7";
     idx = i;
     showPhoto(i);
     updateFit();
-    $("hudCap").textContent = p.cap;
-    $("hudWhen").textContent = p.when;
-    $("hudCount").textContent = (i + 1) + " / " + N + "장";
+    const tr = I18N.photo(p);
+    $("hudCap").textContent = tr.cap;
+    $("hudWhen").textContent = tr.when;
+    $("hudCount").textContent = I18N.fmt("hudCount", {n: i + 1});
     paintProgress(0);
     for(let k = 1; k <= 4; k++) preload(i + k);
   }
@@ -1068,7 +1115,7 @@ const SHARE_URL = "https://is.gd/uEC2O7";
 
   function setToggleIcon(){
     $("btnToggle").textContent = playing ? "❚❚" : "▶";
-    $("btnToggle").setAttribute("aria-label", playing ? "일시정지" : "재생");
+    $("btnToggle").setAttribute("aria-label", I18N.t(playing ? "togglePauseAria" : "togglePlayAria"));
   }
   function pause(){
     if(!playing) return;
@@ -1094,6 +1141,7 @@ const SHARE_URL = "https://is.gd/uEC2O7";
   function showFinale(){
     playing = false; clearTimeout(loadWait); clearTimeout(timer); cancelAnimationFrame(rafId);
     mode = "finale";
+    document.body.setAttribute("data-mode", "finale");
     hud.classList.remove("show");
     stage.classList.remove("running");
     stage.classList.add("finale-on");
@@ -1104,6 +1152,7 @@ const SHARE_URL = "https://is.gd/uEC2O7";
   function startPlay(from){
     clearTimeout(loadWait); clearTimeout(timer); cancelAnimationFrame(rafId);
     mode = "run"; playing = true;
+    document.body.setAttribute("data-mode", "run");
     finSequenceReset();
     finale.classList.remove("show"); finale.hidden = true;
     stage.classList.remove("finale-on");
@@ -1186,13 +1235,13 @@ const SHARE_URL = "https://is.gd/uEC2O7";
   function paintBgm(){
     const on = musicOn();
     document.querySelectorAll(".js-bgm").forEach(b => {
-      b.textContent = on ? "🔊 음악" : "🔇 음소거";
+      b.textContent = I18N.t(on ? "bgmOn" : "bgmOff");
       b.setAttribute("aria-pressed", on ? "true" : "false");
       b.classList.toggle("off", !on);
     });
     const big = $("btnMusicBig");
     if(big){
-      big.textContent = on ? "🔊 음악 끄기" : "🎵 음악 켜기";
+      big.textContent = I18N.t(on ? "musicOffBig" : "musicOn");
       big.setAttribute("aria-pressed", on ? "true" : "false");
       big.classList.toggle("on", on);
       if(on) big.classList.remove("attn");
@@ -1245,10 +1294,22 @@ const SHARE_URL = "https://is.gd/uEC2O7";
   const finVideo = $("finVideo"), finVPlay = $("finVPlay"), finSound = $("finSound"), finSkip = $("finSkip");
   const finCueWrap = $("finCueWrap"), finCue = $("finCue");
   const finLines = Array.from(document.querySelectorAll(".fin-line"));
-  const finSeq = finLines.map(p => {
-    const g = p.querySelector(".ghost");
-    return { plain: (g || p).textContent, html: p.getAttribute("data-html") || (g || p).textContent };
-  });
+  let finSeg = null;
+  try { if(window.Intl && Intl.Segmenter) finSeg = new Intl.Segmenter(document.documentElement.lang || undefined, {granularity: "grapheme"}); } catch(e){ finSeg = null; }
+  function finSplitGraphemes(str){
+    if(finSeg){ const out = []; for(const s of finSeg.segment(str)) out.push(s.segment); return out; }
+    return Array.from(str);
+  }
+  function finBuildSeq(){
+    return finLines.map(p => {
+      const tmp = document.createElement("div");
+      const html = p.getAttribute("data-html") || "";
+      tmp.innerHTML = html;
+      const plain = tmp.textContent || "";
+      return { plain: plain, html: html, gr: finSplitGraphemes(plain) };
+    });
+  }
+  let finSeq = finBuildSeq();
   const finStepEls = [finPeople, finSign, finBtns];
   let finPhase = "idle";           /* idle → rise → video → typing → done */
   let finTimers = [], finTypeT = null, finWarmT = null, finCueHideT = null;
@@ -1350,7 +1411,7 @@ const SHARE_URL = "https://is.gd/uEC2O7";
   function finPaintSound(){
     if(!finSound) return;
     const muted = finVideo.muted || finVideo.volume === 0;
-    finSound.textContent = muted ? "🔊 소리 켜기" : "🔇 소리 끄기";
+    finSound.textContent = I18N.t(muted ? "finSoundOn" : "finSoundOff");
     finSound.setAttribute("aria-pressed", muted ? "false" : "true");
     finSound.classList.toggle("attn", muted);
     finSound.classList.toggle("quiet", !muted);
@@ -1393,6 +1454,7 @@ const SHARE_URL = "https://is.gd/uEC2O7";
     finAudio();
     finEndScene();
   });
+  finPaintSound();
 
   /* --- ④ 타자기 --- */
   function finResetLetter(){
@@ -1411,6 +1473,9 @@ const SHARE_URL = "https://is.gd/uEC2O7";
     finAudio();
     const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const CARET = '<i class="caret" aria-hidden="true"></i>';
+    /* 글자소(grapheme cluster) 단위 타이핑 — 태국어 성조·모음, 한글 조합이 중간에 끊기지 않음 */
+    const totalG = Math.max(1, finSeq.reduce((a, s) => a + s.gr.length, 0));
+    const baseD = Math.max(52, Math.min(116, 15000 / totalG));   /* 전체 타자 시간이 언어와 무관하게 ≈15초 */
     let li = 0, ci = 0;
     function step(){
       if(finPhase !== "typing") return;
@@ -1420,14 +1485,15 @@ const SHARE_URL = "https://is.gd/uEC2O7";
         const prev = finLines[li - 1].querySelector(".tx");
         if(prev) prev.innerHTML = finSeq[li - 1].html;
       }
-      const plain = finSeq[li].plain;
-      if(ci < plain.length){
-        const ch = plain.charAt(ci); ci++;
-        tx.innerHTML = esc(plain.slice(0, ci)) + CARET;
-        if(ch !== " ") finClack("key");
-        let d = 92 + Math.random() * 46;                 /* 더 느리고 또박또박(≈ 8글자/초) */
-        if(ch === "." || ch === ",") d += 240;
-        if(ch === " ") d += 30;
+      const gr = finSeq[li].gr;
+      if(ci < gr.length){
+        const ch = gr[ci]; ci++;
+        tx.innerHTML = esc(gr.slice(0, ci).join("")) + CARET;
+        const isSp = (ch === " " || ch === "\u00a0");
+        if(!isSp) finClack("key");
+        let d = baseD * (0.82 + Math.random() * 0.36);
+        if(ch === "." || ch === "," || ch === "。" || ch === "、" || ch === "，" || ch === "！" || ch === "？" || ch === "…") d += 240;
+        if(isSp) d += 30;
         finTypeT = setTimeout(step, d);
       } else {
         tx.innerHTML = finSeq[li].html + CARET;
@@ -1581,6 +1647,8 @@ const SHARE_URL = "https://is.gd/uEC2O7";
   const toast = $("toast"); let toastT = null;
   function showToast(msg, ms){ toast.textContent = msg; toast.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(()=>toast.classList.remove("show"), ms || 2200); }
   function shareUrl(){
+    const lg = I18N.lang();
+    if(lg !== "ko") return LIVE_PAGE_BASE + "?lang=" + lg;   /* is.gd 는 쿼리를 넘기지 않아, 언어별 링크는 라이브 원주소로 */
     if(SHARE_URL && SHARE_URL.indexOf("__") !== 0) return SHARE_URL;
     return location.href.split("#")[0].split("?")[0];
   }
@@ -1594,8 +1662,8 @@ const SHARE_URL = "https://is.gd/uEC2O7";
         document.body.appendChild(ta); ta.select(); ok = document.execCommand("copy"); document.body.removeChild(ta);
       } catch(e){}
     }
-    if(ok){ showToast("링크가 복사됐습니다 ✓  " + url.replace(/^https?:\/\//, "")); if(btn){ const t = btn.textContent; btn.classList.add("done"); btn.textContent = "복사됨 ✓"; setTimeout(()=>{ btn.classList.remove("done"); btn.textContent = t; }, 1800); } }
-    else { showToast("링크: " + url); }
+    if(ok){ showToast(I18N.t("toastLinkCopied") + url.replace(/^https?:\/\//, "")); if(btn){ btn.classList.add("done"); btn.textContent = I18N.t("copied"); setTimeout(()=>{ btn.classList.remove("done"); btn.textContent = I18N.t("copyLink"); }, 1800); } }
+    else { showToast(I18N.t("toastLinkIs") + url); }
   }
   document.querySelectorAll(".js-copy").forEach(b=>b.addEventListener("click", ()=>copyLink(b)));
 
@@ -1610,11 +1678,11 @@ const SHARE_URL = "https://is.gd/uEC2O7";
       cp.then(ok => {
         if(!ok) ok = copyTextFallback(kkId);
         if(ok){
-          showToast("리즌 카톡 ID(mgreason)가 복사됐어요!");
+          showToast(I18N.t("reasonToastOk"));
           reasonKakao.classList.add("copied");
           setTimeout(()=>reasonKakao.classList.remove("copied"), 1600);
         } else {
-          showToast("카톡 ID: mgreason 를 길게 눌러 복사해 주세요.");
+          showToast(I18N.t("reasonToastFail"));
         }
       });
     });
@@ -1632,9 +1700,9 @@ const SHARE_URL = "https://is.gd/uEC2O7";
   }
   function updateMed(){
     const n = medSelected().length;
-    medCtaLabel.textContent = n ? "선택한 " + n + "종 카톡으로 요청하기" : "클릭해서 카톡에 보내기";
+    medCtaLabel.textContent = n ? I18N.fmt("medCtaN", {n: n}) : I18N.t("medCtaDefault");
     medCta.classList.toggle("has-sel", n > 0);
-    medCta.setAttribute("aria-label", medCtaLabel.textContent + " — 요청 문구를 복사하고 굿모닝펫 카톡 채널을 엽니다");
+    medCta.setAttribute("aria-label", medCtaLabel.textContent + I18N.t("medCtaAriaSuffix"));
     if(!medFallback.hidden) medFallback.textContent = medMessage();
   }
   medChips.forEach(b => b.addEventListener("click", () => {
@@ -1663,10 +1731,10 @@ const SHARE_URL = "https://is.gd/uEC2O7";
       if(!ok) ok = copyTextFallback(msg);
       if(ok){
         medFallback.hidden = true;
-        showToast("문구가 복사됐어요! 열리는 카톡 채팅창에 그대로 붙여 넣어 보내주세요 😊", 4200);
+        showToast(I18N.t("medToastOk"), 4200);
       } else {
         medFallback.textContent = msg; medFallback.hidden = false;
-        showToast("문구 복사가 안 됐어요. 아래 문구를 길게 눌러 복사해 주세요.", 4200);
+        showToast(I18N.t("medToastFail"), 4200);
         setTimeout(()=>medFallback.scrollIntoView({block:"center", behavior: reduced ? "auto" : "smooth"}), 60);
       }
       if(!win){ location.href = KAKAO_CHAT_URL; }
@@ -1757,6 +1825,22 @@ const SHARE_URL = "https://is.gd/uEC2O7";
     });
   });
 
+  /* ---------- 5개 국어 전환 — 캡션·버튼·편지·문구 즉시 갱신 ---------- */
+  function refreshLang(){
+    try{
+      if(idx >= 0){ const tr = I18N.photo(P[idx]); $("hudCap").textContent = tr.cap; $("hudWhen").textContent = tr.when; $("hudCount").textContent = I18N.fmt("hudCount", {n: idx + 1}); }
+      else { $("hudCount").textContent = I18N.fmt("hudCount", {n: 1}); }
+      setToggleIcon();
+      paintBgm();
+      finPaintSound();
+      updateMed();
+      finSeq = finBuildSeq();
+      finLines.forEach((p, i) => { const g = p.querySelector(".ghost"); if(g) g.innerHTML = finSeq[i].html; });
+      if(finPhase === "typing") finStartTyping();
+    }catch(e){}
+  }
+  window.addEventListener("ny-lang", refreshLang);
+
   /* ---------- to-top ---------- */
   const toTop = $("toTop");
   let ticking = false;
@@ -1766,6 +1850,7 @@ const SHARE_URL = "https://is.gd/uEC2O7";
       ticking = false;
       const y = window.scrollY || window.pageYOffset;
       toTop.classList.toggle("show", y > stage.offsetHeight * 0.75);
+      document.body.classList.toggle("scrolled", y > stage.offsetHeight * 0.5);
       finCueOnScroll(y);
     });
   }
@@ -1778,9 +1863,9 @@ const SHARE_URL = "https://is.gd/uEC2O7";
 (function(){
   var v = document.querySelector(".js-nua"), b = document.querySelector(".js-nua-sound"), p = document.querySelector(".js-nua-play");
   if(!v || !b) return;
-  var ON = b.getAttribute("data-on") || "🔊 소리 켜기", OFF = b.getAttribute("data-off") || "🔇 음소거";
   function paint(){
     var on = !v.muted;
+    var ON = b.getAttribute("data-on") || "🔊 소리 켜기", OFF = b.getAttribute("data-off") || "🔇 음소거";
     b.textContent = on ? OFF : ON;
     b.classList.toggle("on", on);
     b.setAttribute("aria-pressed", on ? "true" : "false");
@@ -1807,6 +1892,7 @@ const SHARE_URL = "https://is.gd/uEC2O7";
   v.addEventListener("volumechange", paint);
   v.addEventListener("play", paint);
   v.addEventListener("pause", paint);
+  window.addEventListener("ny-lang", paint);
   paint();
 })();
 </script>
