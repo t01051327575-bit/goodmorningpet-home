@@ -112,7 +112,17 @@ a{color:inherit}
 @keyframes attn{0%,100%{box-shadow:0 0 0 0 rgba(168,50,50,.45),0 10px 24px rgba(155,44,44,.3)}55%{box-shadow:0 0 0 12px rgba(168,50,50,0),0 10px 24px rgba(155,44,44,.3)}}
 .p-bot{display:flex;flex-direction:column;align-items:center;margin-top:8px}
 .btn-ghost{border:0;background:none;color:var(--navy);font:400 13px var(--rounded);letter-spacing:.06em;padding:6px 10px;border-bottom:1px solid rgba(26,54,93,.3)}
-.p-note{margin:6px 0 0;font:400 10.5px var(--serif);color:#5f6a78;letter-spacing:.14em;text-indent:.14em}
+.p-note{margin:5px 0 0;font:400 10.5px var(--serif);color:#5f6a78;letter-spacing:.14em;text-indent:.14em}
+/* ---------- 포스터 퀵 점프 알약 버튼 4개 (새해 인사·휴진 안내·상비약 신청·병원·길천사) ---------- */
+.pq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;width:min(100%,304px);margin:1px auto 0}
+.pq-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:38px;padding:9px 9px;border:1px solid rgba(26,54,93,.16);border-radius:999px;background:linear-gradient(180deg,rgba(255,253,248,.97),rgba(255,246,232,.9));color:var(--navy);font:400 13px/1.15 var(--rounded);letter-spacing:.01em;white-space:nowrap;box-shadow:0 3px 10px rgba(120,60,20,.13);-webkit-tap-highlight-color:transparent;transition:transform .12s ease,box-shadow .2s ease}
+.pq-btn .pq-i{font-size:12px;line-height:1}
+.pq-btn:active{transform:scale(.97);box-shadow:0 2px 6px rgba(120,60,20,.14)}
+.pq-btn.go{background:linear-gradient(180deg,#fff4db,#ffe2ab);border-color:rgba(168,127,44,.42);color:#5d0d10;font-weight:700}
+.pq-btn.cat{background:linear-gradient(180deg,rgba(255,250,240,.97),rgba(246,226,196,.92))}
+html[lang="en"] .pq-btn{font-size:12px;padding:9px 6px;gap:4px}
+html[lang="th"] .pq-btn{font-size:11.5px;padding:9px 5px;gap:3px}
+html[lang="ja"] .pq-btn{font-size:12.5px;padding:9px 6px;gap:4px}
 .edge-bar{position:absolute;left:0;right:0;bottom:0;height:5px;z-index:5;background:linear-gradient(90deg,#9b2c2c 0 50%,#1a365d 50% 100%)}
 
 /* ---------- poster pets (멍멍 · 야옹) ---------- */
@@ -260,6 +270,33 @@ a{color:inherit}
 @keyframes cueBob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
 @keyframes cueRing{0%{opacity:.8;transform:scale(.88)}70%{opacity:0;transform:scale(1.16)}100%{opacity:0;transform:scale(1.16)}}
 #january,#med{scroll-margin-top:14px}
+
+/* ---------- street cats chapter (#streetCats) — #finale 바로 앞 소챕터 ---------- */
+.streetcats{position:absolute;inset:0;z-index:7;opacity:0;transition:opacity .8s ease;overflow-y:auto;overflow-x:hidden;color:var(--ivory);
+  background:linear-gradient(180deg,#781417 0%,var(--burgundy) 44%,#4c090c 100%);display:flex;flex-direction:column;align-items:center;text-align:center}
+.streetcats.show{opacity:1}
+.streetcats::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background:radial-gradient(72% 40% at 50% 0%,rgba(255,196,120,.22) 0%,rgba(255,150,80,.07) 55%,rgba(255,150,80,0) 80%)}
+.sc-inner{position:relative;z-index:2;flex:1 0 auto;width:100%;max-width:460px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:calc(env(safe-area-inset-top,0px) + clamp(50px,7.4vh,66px)) 22px calc(env(safe-area-inset-bottom,0px) + clamp(14px,2.4vh,24px))}
+.sc-head{display:flex;flex-direction:column;align-items:center;gap:6px;margin:0;font:400 12px var(--serif);letter-spacing:.28em;text-indent:.28em;color:var(--rose)}
+.sc-head .k-since{color:var(--rose);border-color:rgba(241,196,189,.55);background:rgba(255,247,238,.07)}
+.sc-rule{display:block;width:34px;height:1px;background:rgba(241,196,189,.6);margin:11px auto 12px}
+.sc-h{margin:0;font:400 clamp(18.5px,5vw,24px)/1.56 var(--serif);color:#fff2e4;letter-spacing:.03em}
+.sc-h em{font-style:normal;color:#ffd696}
+.sc-lede{margin:11px 0 0;font:400 clamp(13px,3.55vw,15px)/1.85 var(--rounded);color:#fbe4d4;letter-spacing:.01em}
+.sc-card{margin:15px 0 0;padding:7px 7px 0;border-radius:18px;background:linear-gradient(160deg,rgba(255,236,206,.18),rgba(255,214,150,.07));border:1px solid rgba(249,216,166,.42);box-shadow:0 14px 30px rgba(18,0,0,.38);display:flex;flex-direction:column;align-items:center}
+.sc-vframe{position:relative;width:min(44vw,186px);aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#2a0a0a;box-shadow:inset 0 0 0 1px rgba(255,226,176,.18)}
+.sc-video{display:block;width:100%;height:100%;object-fit:cover;background:#2a0a0a}
+.sc-vplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;display:none;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:62px;height:62px;border-radius:50%;border:1.5px solid rgba(255,255,255,.88);background:rgba(24,8,6,.5);color:#fff7ea;font:400 9.5px/1.2 var(--rounded);letter-spacing:.02em;padding:0;-webkit-tap-highlight-color:transparent;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:0 4px 18px rgba(0,0,0,.32)}
+.sc-vplay.show{display:flex}
+.sc-vplay b{font:400 18px/1 var(--serif);padding-left:3px}
+.sc-cap{margin:9px 0 0;padding:0 10px 10px;font:400 11.5px/1.55 var(--serif);letter-spacing:.05em;color:#f3d3ac}
+.sc-note{margin:11px 0 0;font:400 12px/1.5 var(--rounded);color:rgba(253,232,206,.82);letter-spacing:.02em}
+.sc-btns{margin:13px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+.sc-btns .btn-mini{border:1px solid rgba(241,196,189,.36);border-radius:999px;background:transparent;color:var(--ivory);font:400 12.5px var(--rounded);letter-spacing:.01em;padding:10px 13px;white-space:nowrap}
+.sc-btns .btn-mini.go{background:linear-gradient(180deg,#ffe0a6,#f3b866);border-color:#ffe6b4;color:#5d0d10;font-weight:700;padding:11px 15px;box-shadow:0 6px 18px rgba(60,10,0,.32)}
+.sc-btns .btn-mini:active{transform:scale(.97)}
+@media (max-height:640px){.sc-vframe{width:min(34vw,150px)}}
 
 /* ---------- notice (main) ---------- */
 main{display:block}
@@ -414,10 +451,10 @@ body[data-mode="run"] .langsw button{color:#dfe7f2}
 body[data-mode="run"] .langsw button.on{color:#1a365d;background:#f6efe2}
 body[data-mode="run"] .langsw i{color:rgba(255,255,255,.3)}
 body[data-mode="run"] .tl-meta{padding-top:calc(env(safe-area-inset-top,0px) + 50px)}
-body[data-mode="finale"] .langsw{left:10px;transform:none;background:rgba(40,4,5,.42);border-color:rgba(241,196,189,.4);box-shadow:none}
-body[data-mode="finale"] .langsw button{color:rgba(253,241,233,.78)}
-body[data-mode="finale"] .langsw button.on{color:#5d0d10;background:linear-gradient(180deg,#ffe0a6,#f3b866)}
-body[data-mode="finale"] .langsw i{color:rgba(241,196,189,.42)}
+body[data-mode="finale"] .langsw,body[data-mode="streetcats"] .langsw{left:10px;transform:none;background:rgba(40,4,5,.42);border-color:rgba(241,196,189,.4);box-shadow:none}
+body[data-mode="finale"] .langsw button,body[data-mode="streetcats"] .langsw button{color:rgba(253,241,233,.78)}
+body[data-mode="finale"] .langsw button.on,body[data-mode="streetcats"] .langsw button.on{color:#5d0d10;background:linear-gradient(180deg,#ffe0a6,#f3b866)}
+body[data-mode="finale"] .langsw i,body[data-mode="streetcats"] .langsw i{color:rgba(241,196,189,.42)}
 body.scrolled .langsw{left:0;right:0;top:0;transform:none;border-radius:0;border:0;border-bottom:1px solid var(--line);background:rgba(250,247,242,.95);box-shadow:0 2px 10px rgba(80,60,30,.07);padding:calc(env(safe-area-inset-top,0px) + 7px) 10px 7px;justify-content:center}
 body.scrolled .langsw button{color:#6a7686;font-size:12px;padding:6px 8px}
 body.scrolled .langsw button.on{color:#fff;background:linear-gradient(180deg,#a83232,#8f2525)}
@@ -478,8 +515,13 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
         <p class="sun-cap"><span class="ico">▶</span>음악과 함께 보기</p>
         <button class="btn-music" id="btnMusicBig" type="button" aria-pressed="false" aria-label="배경음악 켜기">🎵 음악 켜기</button>
         <div class="p-bot">
-          <button class="btn-ghost" id="btnNoticeTop" type="button">↓ 1월 진료·휴진 안내 바로 보기</button>
-          <p class="p-note">사진 56장 · 수노 「스무 살까지」</p>
+          <div class="pq" id="posterQuick" role="group" aria-label="바로 가기">
+            <button class="pq-btn go" id="pqFinale" type="button"><span class="pq-i" aria-hidden="true">🌅</span><span class="pq-l">새해 인사</span></button>
+            <button class="pq-btn" id="pqJan" type="button"><span class="pq-i" aria-hidden="true">📅</span><span class="pq-l">휴진 안내</span></button>
+            <button class="pq-btn" id="pqMed" type="button"><span class="pq-i" aria-hidden="true">💊</span><span class="pq-l">상비약 신청</span></button>
+            <button class="pq-btn cat" id="pqCats" type="button"><span class="pq-i" aria-hidden="true">🐾</span><span class="pq-l">병원·길천사</span></button>
+          </div>
+          <p class="p-note">사진 64장 · 수노 「스무 살까지」</p>
         </div>
       </div>
     </div>
@@ -547,7 +589,7 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
       <div class="tl-edge"><i id="tpFill"></i></div>
       <div class="tl-meta">
         <span class="tm-l">굿모닝펫 2027 새해 인사</span>
-        <span class="tm-r"><b id="hudCount">1 / 56장</b></span>
+        <span class="tm-r"><b id="hudCount">1 / 64장</b></span>
       </div>
     </div>
     <div class="hud-bottom">
@@ -577,6 +619,27 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
       </div>
     </div>
   </div>
+
+  <section class="streetcats" id="streetCats" hidden aria-label="길천사들 — 말없는 자리에서도">
+    <div class="sc-inner">
+      <p class="sc-head"><span class="k-since">GOODMORNING PET</span><span>길천사들</span></p>
+      <span class="sc-rule" aria-hidden="true"></span>
+      <h2 class="sc-h">말없는 자리에서도,<br>길천사들 곁을 지키던 날들</h2>
+      <p class="sc-lede">아침이면 어김없이 그 자리에 있던 아이들.<br>눈높이를 맞추고, 조용히 한 끼를 챙겨 온 손길을 담았습니다.</p>
+      <figure class="sc-card">
+        <div class="sc-vframe">
+          <video class="sc-video" id="scVideo" src="streetcats-video.mp4" poster="streetcats-video-poster.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" aria-label="냥이집 앞 치즈 아이가 손끝 간식을 먹는 영상 — 9초"></video>
+          <button class="sc-vplay" id="scVPlay" type="button" aria-label="치즈 아이 영상 재생"><b aria-hidden="true">▶</b><span>영상 보기</span></button>
+        </div>
+        <figcaption class="sc-cap">냥이집 앞 치즈 아이, 손끝의 간식 한입 · 9초</figcaption>
+      </figure>
+      <p class="sc-note" id="scNote" hidden>잠시 후 새해 인사로 이어집니다</p>
+      <div class="sc-btns">
+        <button class="btn-mini go" id="scGo" type="button">2027 새해 인사 보기 →</button>
+        <button class="btn-mini" id="scAgain" type="button">↺ 사진 처음부터 보기</button>
+      </div>
+    </div>
+  </section>
 
   <section class="finale" id="finale" hidden aria-label="2027년 새해 인사">
     <button class="bgm-float js-bgm" id="finBgm" type="button" aria-label="배경음악 켜기·끄기" aria-pressed="true">🔊 음악</button>
@@ -795,7 +858,7 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
 
 <script src="i18n.js?v=1"></script>
 <script>
-const DATA = {"photos":[{"key":"H","s":"photos/01.jpg?v=1","w":1280,"h":591,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"대상의 밤, 굿모닝펫 외관"},{"key":"A","s":"photos/02.jpg?v=1","w":1049,"h":1280,"when":"평생 주치의","cap":"장봉환 원장님"},{"key":"S1","s":"photos/16.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"흰 가운 입은 원장님의 하루"},{"key":"F","s":"photos/03.jpg?v=1","w":1280,"h":960,"when":"오픈 수술실","cap":"최첨단 오픈 수술실, 집도하는 원장님"},{"key":"X7","s":"photos/27.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"오픈 수술실, 처치 중"},{"key":"L","s":"photos/04.jpg?v=1","w":960,"h":1280,"when":"검사실","cap":"한 방울도 놓치지 않고"},{"key":"X10","s":"photos/28.jpg?v=1","w":591,"h":1280,"when":"X-ray실","cap":"X-ray실, DRGEM 앞에서"},{"key":"I","s":"photos/05.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"아이와 눈을 맞추며"},{"key":"X6","s":"photos/29.jpg?v=1","w":1280,"h":591,"when":"진료실","cap":"귀를 살피는 손길"},{"key":"G","s":"photos/06.jpg?v=1","w":1280,"h":591,"when":"리셉션","cap":"보호자님을 맞이하며"},{"key":"S2","s":"photos/17.jpg?v=1","w":1280,"h":591,"when":"접수 데스크","cap":"접수 데스크, 보호자님과 마주하며"},{"key":"X9","s":"photos/30.jpg?v=2","w":591,"h":1280,"when":"접수 데스크","cap":"접수 데스크, 차트를 정리하며"},{"key":"D","s":"photos/07.jpg?v=1","w":1280,"h":721,"when":"진료실","cap":"카메라 인터뷰"},{"key":"M","s":"photos/08.jpg?v=1","w":821,"h":828,"when":"굿모닝펫 위생미용 클래스","cap":"우리집 강아지, 내 손으로"},{"key":"X3","s":"photos/31.jpg?v=1","w":960,"h":1280,"when":"굿모닝펫 위생미용 클래스","cap":"위생미용 클래스, 직접 배우는 시간"},{"key":"S3","s":"photos/18.jpg?v=1","w":800,"h":1200,"when":"진심경영","cap":"유희진 부원장님, 흑백 속 미소"},{"key":"B","s":"photos/09.jpg?v=1","w":1280,"h":1158,"when":"2026. 11. 26","cap":"2026 대한민국 반려동물 문화대상 · 교육 부문 대상"},{"key":"X1","s":"photos/32.jpg?v=1","w":1077,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 내빈과 함께"},{"key":"J","s":"photos/10.jpg?v=1","w":591,"h":1280,"when":"2026. 11. 26","cap":"문화대상 포토월, 부부가 함께"},{"key":"X2","s":"photos/33.jpg?v=1","w":1280,"h":1182,"when":"개원 기념","cap":"하트 풍선과 꽃다발, 축하의 날"},{"key":"S4","s":"photos/19.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24","cap":"감사패를 받습니다"},{"key":"X8","s":"photos/34.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"「처치 중」 — 오픈 수술실"},{"key":"Q","s":"photos/11.jpg?v=1","w":1200,"h":900,"when":"International Exchange Program","cap":"세계의 수의사 학생들과, 다 함께"},{"key":"X11","s":"photos/35.jpg?v=1","w":1280,"h":591,"when":"2026. 10. 13 · 오천동물의료센터","cap":"오천동물의료센터 원장님들과 함께"},{"key":"R","s":"photos/12.jpg?v=1","w":1280,"h":955,"when":"1인병원 우수사례","cap":"원장님과 학생들"},{"key":"X13","s":"photos/36.jpg?v=1","w":1200,"h":900,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"건국대 경영학 세미나 — 「진심경영」"},{"key":"S5","s":"photos/20.jpg?v=1","w":1280,"h":960,"when":"개원 20주년","cap":"개원 20주년, 빨간 리본을 풀며"},{"key":"S6","s":"photos/21.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"「건국대 세미나 · 진심경영」"},{"key":"X14","s":"photos/37.jpg?v=1","w":900,"h":1200,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"강연장에 띄운 원장님의 하루"},{"key":"N","s":"photos/13.jpg?v=1","w":960,"h":1280,"when":"동탄역","cap":"직원들과 한 장"},{"key":"X15","s":"photos/38.jpg?v=1","w":1200,"h":900,"when":"2026. 07. 08","cap":"「굿모닝펫을 소개합니다」 강연 무대"},{"key":"S7","s":"photos/22.jpg?v=1","w":1254,"h":1254,"when":"2026. 08. 08 · 세계 고양이의 날","cap":"세계 고양이의 날 — Catch Me 사료기부 챌린지"},{"key":"X16","s":"photos/39.jpg?v=1","w":1200,"h":676,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 함께 만세!"},{"key":"O","s":"photos/14.jpg?v=1","w":1280,"h":960,"when":"킨텍스","cap":"강연 — 굿모닝펫을 소개합니다"},{"key":"P","s":"photos/15.jpg?v=1","w":1280,"h":721,"when":"2026. 12 · 제주","cap":"제주 AI 캠프, 스크린 속 강연"},{"key":"S8","s":"photos/23.jpg?v=1","w":853,"h":1280,"when":"ARA 총회식","cap":"한국재해동물구조협회 출범식에서, 함께"},{"key":"X17","s":"photos/40.jpg?v=1","w":554,"h":1200,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 노트북 너머, 다 함께"},{"key":"S9","s":"photos/24.jpg?v=1","w":960,"h":1280,"when":"2026. 08. 29 — 30 · BVC 부산","cap":"BVC 부산 — 감사패 전달"},{"key":"X5","s":"photos/41.jpg?v=1","w":866,"h":1280,"when":"2026. 12 · 제주","cap":"바다가 담긴 창가에서, 나란히"},{"key":"S10","s":"photos/25.jpg?v=1","w":960,"h":1280,"when":"2026 · 함께한 자리","cap":"네이비 수트와 블랙 드레스"},{"key":"X4","s":"photos/42.jpg?v=1","w":748,"h":1280,"when":"2026 · 바다","cap":"바다 앞에서, 아이를 안고"},{"key":"X12","s":"photos/43.jpg?v=1","w":1280,"h":591,"when":"굿모닝펫 외관","cap":"병원 앞에서, 넷이서 파이팅"},{"key":"S11","s":"photos/26.jpg?v=1","w":554,"h":1200,"when":"병원 로비","cap":"병원 로비에서, 원장님과 귀빈"},{"key":"S12","s":"photos/44.jpg?v=1","w":1280,"h":868,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상 수상자들, 모두 함께"},{"key":"S13","s":"photos/45.jpg?v=1","w":960,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 귀빈들과 함께"},{"key":"S14","s":"photos/46.jpg?v=1","w":1280,"h":829,"when":"2026. 01. 06 · 너와함개냥","cap":"너와함개냥 의료봉사, 다섯이서"},{"key":"S15","s":"photos/47.jpg?v=1","w":898,"h":507,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"제2회 수의학도를 위한 경영학 세미나, 다 함께"},{"key":"S16","s":"photos/48.jpg?v=1","w":602,"h":402,"when":"2026. 09 · 충북대 수의과대학","cap":"충북대 수의대 특강, 학생들과 함께"},{"key":"S17","s":"photos/49.jpg?v=1","w":1280,"h":756,"when":"2026. 09. 03 · 중국 루이첸","cap":"중국 루이첸 방문단, 병원 앞에서"},{"key":"S18","s":"photos/50.jpg?v=1","w":1280,"h":1150,"when":"개원 기념","cap":"개원 기념, 스태프들과 함께"},{"key":"F1","s":"photos/51.jpg?v=1","w":1280,"h":960,"when":"가족","cap":"차 안에서, 셋이서 환하게"},{"key":"F2","s":"photos/52.jpg?v=1","w":960,"h":1280,"when":"홍콩 출장 · 여행","cap":"장봉환 원장님과 지훈 선생님"},{"key":"F3","s":"photos/53.jpg?v=1","w":1280,"h":961,"when":"가족 여행 · 사세보","cap":"빨간 LOVE 앞에서, 넷이서"},{"key":"F4","s":"photos/54.jpg?v=1","w":1280,"h":854,"when":"가족","cap":"엄마와 딸, 흑백 속에서"},{"key":"F5","s":"photos/55.jpg?v=1","w":1280,"h":853,"when":"함께","cap":"큰 크루즈 앞에서, 마주 보는 두 사람"},{"key":"F6","s":"photos/56.jpg?v=1","w":1260,"h":1100,"when":"2027. 1. 1 · 새해","cap":"2027년 새해, 굿모닝펫 전 직원"}]};
+const DATA = {"photos":[{"key":"H","s":"photos/01.jpg?v=1","w":1280,"h":591,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"대상의 밤, 굿모닝펫 외관"},{"key":"A","s":"photos/02.jpg?v=1","w":1049,"h":1280,"when":"평생 주치의","cap":"장봉환 원장님"},{"key":"S1","s":"photos/16.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"흰 가운 입은 원장님의 하루"},{"key":"F","s":"photos/03.jpg?v=1","w":1280,"h":960,"when":"오픈 수술실","cap":"최첨단 오픈 수술실, 집도하는 원장님"},{"key":"X7","s":"photos/27.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"오픈 수술실, 처치 중"},{"key":"L","s":"photos/04.jpg?v=1","w":960,"h":1280,"when":"검사실","cap":"한 방울도 놓치지 않고"},{"key":"X10","s":"photos/28.jpg?v=1","w":591,"h":1280,"when":"X-ray실","cap":"X-ray실, DRGEM 앞에서"},{"key":"I","s":"photos/05.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"아이와 눈을 맞추며"},{"key":"X6","s":"photos/29.jpg?v=1","w":1280,"h":591,"when":"진료실","cap":"귀를 살피는 손길"},{"key":"G","s":"photos/06.jpg?v=1","w":1280,"h":591,"when":"리셉션","cap":"보호자님을 맞이하며"},{"key":"S2","s":"photos/17.jpg?v=1","w":1280,"h":591,"when":"접수 데스크","cap":"접수 데스크, 보호자님과 마주하며"},{"key":"X9","s":"photos/30.jpg?v=2","w":591,"h":1280,"when":"접수 데스크","cap":"접수 데스크, 차트를 정리하며"},{"key":"D","s":"photos/07.jpg?v=1","w":1280,"h":721,"when":"진료실","cap":"카메라 인터뷰"},{"key":"M","s":"photos/08.jpg?v=1","w":821,"h":828,"when":"굿모닝펫 위생미용 클래스","cap":"우리집 강아지, 내 손으로"},{"key":"X3","s":"photos/31.jpg?v=1","w":960,"h":1280,"when":"굿모닝펫 위생미용 클래스","cap":"위생미용 클래스, 직접 배우는 시간"},{"key":"S3","s":"photos/18.jpg?v=1","w":800,"h":1200,"when":"진심경영","cap":"유희진 부원장님, 흑백 속 미소"},{"key":"B","s":"photos/09.jpg?v=1","w":1280,"h":1158,"when":"2026. 11. 26","cap":"2026 대한민국 반려동물 문화대상 · 교육 부문 대상"},{"key":"X1","s":"photos/32.jpg?v=1","w":1077,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 내빈과 함께"},{"key":"J","s":"photos/10.jpg?v=1","w":591,"h":1280,"when":"2026. 11. 26","cap":"문화대상 포토월, 부부가 함께"},{"key":"X2","s":"photos/33.jpg?v=1","w":1280,"h":1182,"when":"개원 기념","cap":"하트 풍선과 꽃다발, 축하의 날"},{"key":"S4","s":"photos/19.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24","cap":"감사패를 받습니다"},{"key":"X8","s":"photos/34.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"「처치 중」 — 오픈 수술실"},{"key":"Q","s":"photos/11.jpg?v=1","w":1200,"h":900,"when":"International Exchange Program","cap":"세계의 수의사 학생들과, 다 함께"},{"key":"X11","s":"photos/35.jpg?v=1","w":1280,"h":591,"when":"2026. 10. 13 · 오천동물의료센터","cap":"오천동물의료센터 원장님들과 함께"},{"key":"R","s":"photos/12.jpg?v=1","w":1280,"h":955,"when":"1인병원 우수사례","cap":"원장님과 학생들"},{"key":"X13","s":"photos/36.jpg?v=1","w":1200,"h":900,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"건국대 경영학 세미나 — 「진심경영」"},{"key":"S5","s":"photos/20.jpg?v=1","w":1280,"h":960,"when":"개원 20주년","cap":"개원 20주년, 빨간 리본을 풀며"},{"key":"S6","s":"photos/21.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"「건국대 세미나 · 진심경영」"},{"key":"X14","s":"photos/37.jpg?v=1","w":900,"h":1200,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"강연장에 띄운 원장님의 하루"},{"key":"N","s":"photos/13.jpg?v=1","w":960,"h":1280,"when":"동탄역","cap":"직원들과 한 장"},{"key":"X15","s":"photos/38.jpg?v=1","w":1200,"h":900,"when":"2026. 07. 08","cap":"「굿모닝펫을 소개합니다」 강연 무대"},{"key":"S7","s":"photos/22.jpg?v=1","w":1254,"h":1254,"when":"2026. 08. 08 · 세계 고양이의 날","cap":"세계 고양이의 날 — Catch Me 사료기부 챌린지"},{"key":"X16","s":"photos/39.jpg?v=1","w":1200,"h":676,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 함께 만세!"},{"key":"O","s":"photos/14.jpg?v=1","w":1280,"h":960,"when":"킨텍스","cap":"강연 — 굿모닝펫을 소개합니다"},{"key":"P","s":"photos/15.jpg?v=1","w":1280,"h":721,"when":"2026. 12 · 제주","cap":"제주 AI 캠프, 스크린 속 강연"},{"key":"S8","s":"photos/23.jpg?v=1","w":853,"h":1280,"when":"ARA 총회식","cap":"한국재해동물구조협회 출범식에서, 함께"},{"key":"X17","s":"photos/40.jpg?v=1","w":554,"h":1200,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 노트북 너머, 다 함께"},{"key":"S9","s":"photos/24.jpg?v=1","w":960,"h":1280,"when":"2026. 08. 29 — 30 · BVC 부산","cap":"BVC 부산 — 감사패 전달"},{"key":"X5","s":"photos/41.jpg?v=1","w":866,"h":1280,"when":"2026. 12 · 제주","cap":"바다가 담긴 창가에서, 나란히"},{"key":"S10","s":"photos/25.jpg?v=1","w":960,"h":1280,"when":"2026 · 함께한 자리","cap":"네이비 수트와 블랙 드레스"},{"key":"X4","s":"photos/42.jpg?v=1","w":748,"h":1280,"when":"2026 · 바다","cap":"바다 앞에서, 아이를 안고"},{"key":"X12","s":"photos/43.jpg?v=1","w":1280,"h":591,"when":"굿모닝펫 외관","cap":"병원 앞에서, 넷이서 파이팅"},{"key":"S11","s":"photos/26.jpg?v=1","w":554,"h":1200,"when":"병원 로비","cap":"병원 로비에서, 원장님과 귀빈"},{"key":"S12","s":"photos/44.jpg?v=1","w":1280,"h":868,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상 수상자들, 모두 함께"},{"key":"S13","s":"photos/45.jpg?v=1","w":960,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 귀빈들과 함께"},{"key":"S14","s":"photos/46.jpg?v=1","w":1280,"h":829,"when":"2026. 01. 06 · 너와함개냥","cap":"너와함개냥 의료봉사, 다섯이서"},{"key":"S15","s":"photos/47.jpg?v=1","w":898,"h":507,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"제2회 수의학도를 위한 경영학 세미나, 다 함께"},{"key":"S16","s":"photos/48.jpg?v=1","w":602,"h":402,"when":"2026. 09 · 충북대 수의과대학","cap":"충북대 수의대 특강, 학생들과 함께"},{"key":"S17","s":"photos/49.jpg?v=1","w":1280,"h":756,"when":"2026. 09. 03 · 중국 루이첸","cap":"중국 루이첸 방문단, 병원 앞에서"},{"key":"S18","s":"photos/50.jpg?v=1","w":1280,"h":1150,"when":"개원 기념","cap":"개원 기념, 스태프들과 함께"},{"key":"F1","s":"photos/51.jpg?v=1","w":1280,"h":960,"when":"가족","cap":"차 안에서, 셋이서 환하게"},{"key":"F2","s":"photos/52.jpg?v=1","w":960,"h":1280,"when":"홍콩 출장 · 여행","cap":"장봉환 원장님과 지훈 선생님"},{"key":"F3","s":"photos/53.jpg?v=1","w":1280,"h":961,"when":"가족 여행 · 사세보","cap":"빨간 LOVE 앞에서, 넷이서"},{"key":"F4","s":"photos/54.jpg?v=1","w":1280,"h":854,"when":"가족","cap":"엄마와 딸, 흑백 속에서"},{"key":"F5","s":"photos/55.jpg?v=1","w":1280,"h":853,"when":"함께","cap":"큰 크루즈 앞에서, 마주 보는 두 사람"},{"key":"F6","s":"photos/56.jpg?v=1","w":1260,"h":1100,"when":"2027. 1. 1 · 새해","cap":"2027년 새해, 굿모닝펫 전 직원"},{"key":"SC1","s":"photos/57.jpg?v=1","w":1265,"h":881,"when":"길천사들","cap":"냥이집을 찾아온 아이"},{"key":"SC2","s":"photos/58.jpg?v=1","w":1167,"h":1280,"when":"길천사들","cap":"조용히 챙겨 온 한 끼"},{"key":"SC3","s":"photos/59.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"바위 위 아이도 한입"},{"key":"SC4","s":"photos/60.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"한 봉지 더 챙겨 와서"},{"key":"SC5","s":"photos/61.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"간식까지 손끝에서"},{"key":"SC6","s":"photos/62.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"손끝에 앞발을 얹고"},{"key":"SC7","s":"photos/63.jpg?v=1","w":1002,"h":1280,"when":"길천사들","cap":"눈높이를 맞추고"},{"key":"SC8","s":"photos/64.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"길 따라 졸졸, 작은 발걸음"}]};
 const SHARE_URL = "https://is.gd/uEC2O7";
 const LIVE_PAGE_BASE = "https://t01051327575-bit.github.io/goodmorningpet-home/newyear-2027/";
 const I18N = window.NYI18N;
@@ -1136,10 +1199,11 @@ const I18N = window.NYI18N;
     clearTimeout(timer); cancelAnimationFrame(rafId);
     playing = false; elapsed = frameDur;
     paintProgress(1);
-    loadWait = setTimeout(() => { if(mode === "run") showFinale(); }, Math.max(800, Math.round(speed * 0.9)));
+    loadWait = setTimeout(() => { if(mode === "run") showStreetCats(true); }, Math.max(800, Math.round(speed * 0.9)));
   }
   function showFinale(){
     playing = false; clearTimeout(loadWait); clearTimeout(timer); cancelAnimationFrame(rafId);
+    hideStreetCats();
     mode = "finale";
     document.body.setAttribute("data-mode", "finale");
     hud.classList.remove("show");
@@ -1151,6 +1215,7 @@ const I18N = window.NYI18N;
   }
   function startPlay(from){
     clearTimeout(loadWait); clearTimeout(timer); cancelAnimationFrame(rafId);
+    hideStreetCats();
     mode = "run"; playing = true;
     document.body.setAttribute("data-mode", "run");
     finSequenceReset();
@@ -1177,7 +1242,7 @@ const I18N = window.NYI18N;
 
   /* ---------- controls ---------- */
   poster.addEventListener("click", (e) => {
-    if(e.target.closest("#btnMusicBig") || e.target.closest("#btnNoticeTop") || e.target.closest(".poster-pets")) return;
+    if(e.target.closest("#btnMusicBig") || e.target.closest(".pq") || e.target.closest(".poster-pets")) return;
     startPlay(0);
   });
   $("btnToggle").addEventListener("click", (e) => {
@@ -1219,7 +1284,7 @@ const I18N = window.NYI18N;
     const el = document.getElementById("notice");
     if(el) el.scrollIntoView({behavior: reduced ? "auto" : "smooth"});
   }
-  $("btnNoticeTop").addEventListener("click", (e) => { e.stopPropagation(); toNotice(); });
+  $("btnNoticeTop") && $("btnNoticeTop").addEventListener("click", (e) => { e.stopPropagation(); toNotice(); });
   $("finNotice").addEventListener("click", toNotice);
   document.addEventListener("keydown", (e) => {
     if(mode !== "run") return;
@@ -1642,6 +1707,81 @@ const I18N = window.NYI18N;
   });
   $("jmpJan").addEventListener("click", (e) => { e.stopPropagation(); finJumpSection("january", true); });
   $("jmpMed").addEventListener("click", (e) => { e.stopPropagation(); finJumpSection("med", true); });
+
+  /* ---------- 길천사 소챕터 (#streetCats) — 슬라이드 맨 뒤 · #finale 바로 앞 ---------- */
+  const scEl = $("streetCats"), scVideo = $("scVideo"), scVPlay = $("scVPlay"), scNote = $("scNote"), scGo = $("scGo"), scAgain = $("scAgain");
+  let scTimer = null, scAuto = false;
+  function scPaintPlay(){
+    if(!scVPlay || !scVideo) return;
+    scVPlay.classList.toggle("show", scVideo.paused && !scVideo.ended);
+  }
+  function scCancelAuto(){
+    scAuto = false; clearTimeout(scTimer); scTimer = null;
+    if(scNote) scNote.hidden = true;
+  }
+  function scPlay(){
+    if(!scVideo) return;
+    try{ scVideo.muted = true; }catch(e){}
+    let p = null;
+    try{ p = scVideo.play(); }catch(e){ p = null; }
+    if(p && p.then) p.then(scPaintPlay, scPaintPlay); else scPaintPlay();
+  }
+  function showStreetCats(autoAdvance){
+    clearTimeout(loadWait); clearTimeout(timer); cancelAnimationFrame(rafId);
+    playing = false;
+    mode = "streetcats";
+    document.body.setAttribute("data-mode", "streetcats");
+    hud.classList.remove("show");
+    stage.classList.remove("running");
+    stage.classList.add("finale-on");
+    poster.classList.add("hide");
+    finale.classList.remove("show"); finale.hidden = true;
+    if(!scEl) return;
+    scEl.hidden = false;
+    requestAnimationFrame(() => requestAnimationFrame(() => scEl.classList.add("show")));
+    try{ scVideo.currentTime = 0; }catch(e){}
+    scPlay();
+    scCancelAuto();
+    if(autoAdvance){
+      scAuto = true;
+      if(scNote) scNote.hidden = false;
+      /* 영상 한 바퀴(9.4초)를 다 보여 준 뒤, 잠시 뒤 #finale 로 부드럽게 이어집니다 */
+      scTimer = setTimeout(() => { if(mode === "streetcats" && scAuto) showFinale(); }, 10600);
+    }
+  }
+  function hideStreetCats(){
+    scCancelAuto();
+    if(!scEl || scEl.hidden) return;
+    scEl.classList.remove("show");
+    scEl.hidden = true;
+    try{ scVideo.pause(); }catch(e){}
+  }
+  if(scVideo){
+    scVideo.addEventListener("play", scPaintPlay);
+    scVideo.addEventListener("pause", scPaintPlay);
+    scVideo.addEventListener("ended", scPaintPlay);
+    scVideo.addEventListener("pointerdown", scCancelAuto);
+    scVideo.addEventListener("click", scCancelAuto);
+    scPaintPlay();
+  }
+  if(scVPlay) scVPlay.addEventListener("click", (e) => { e.stopPropagation(); scCancelAuto(); scPlay(); });
+  if(scGo) scGo.addEventListener("click", (e) => { e.stopPropagation(); scCancelAuto(); showFinale(); });
+  if(scAgain) scAgain.addEventListener("click", (e) => { e.stopPropagation(); scCancelAuto(); startPlay(0); });
+
+  /* --- 포스터 퀵 점프 알약 버튼 4개 — 슬라이드쇼를 시작하지 않고 해당 안내로 이동 --- */
+  const pqFinale = $("pqFinale"), pqJan = $("pqJan"), pqMed = $("pqMed"), pqCats = $("pqCats");
+  if(pqFinale) pqFinale.addEventListener("click", (e) => {
+    e.stopPropagation();
+    showFinale();
+    window.scrollTo({top: 0, behavior: reduced ? "auto" : "smooth"});
+  });
+  if(pqJan) pqJan.addEventListener("click", (e) => { e.stopPropagation(); finJumpSection("january", false); });
+  if(pqMed) pqMed.addEventListener("click", (e) => { e.stopPropagation(); finJumpSection("med", false); });
+  if(pqCats) pqCats.addEventListener("click", (e) => {
+    e.stopPropagation();
+    showStreetCats(false);
+    window.scrollTo({top: 0, behavior: reduced ? "auto" : "smooth"});
+  });
 
   /* ---------- copy link ---------- */
   const toast = $("toast"); let toastT = null;
