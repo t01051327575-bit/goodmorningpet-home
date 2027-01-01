@@ -220,7 +220,25 @@ main{display:block}
 .card-h .sym{color:var(--crimson);margin-right:7px;font-weight:400}
 .sec-h{margin:26px 0 10px;font:400 12px var(--serif);letter-spacing:.26em;text-indent:.26em;color:var(--crimson);text-align:center}
 
-.greet-card{background:linear-gradient(180deg,#fff9f3,#fffdf8);border-color:#ecd9c8}
+.greet-card{background:linear-gradient(180deg,#fff9f3,#fffdf8);border-color:#ecd9c8;overflow:hidden;isolation:isolate}
+.greet-card::before{content:"";position:absolute;left:50%;bottom:-48%;width:min(150%,620px);aspect-ratio:2/1;transform:translateX(-50%);border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(closest-side,rgba(244,158,96,.34) 0%,rgba(240,146,92,.2) 38%,rgba(243,182,132,.08) 62%,rgba(243,182,132,0) 100%);animation:gcDawn 10s ease-in-out infinite alternate}
+.greet-card::after{content:"";position:absolute;left:50%;bottom:0;width:132px;height:132px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle at 50% 45%,rgba(246,181,124,.95) 0%,rgba(235,144,89,.66) 36%,rgba(222,116,68,.3) 60%,rgba(222,116,68,0) 82%);filter:blur(1.5px);opacity:.26;transform:translate(-50%,44%);animation:gcSun 12s ease-in-out infinite alternate}
+.greet-card>*{position:relative;z-index:1}
+@keyframes gcDawn{0%{opacity:.5;transform:translateX(-50%) scale(.9)}100%{opacity:1;transform:translateX(-50%) scale(1.08)}}
+@keyframes gcSun{0%{opacity:.1;transform:translate(-50%,80%)}100%{opacity:.28;transform:translate(-50%,32%)}}
+@media (prefers-reduced-motion: reduce){.greet-card::before,.greet-card::after{animation:none}.greet-card::before{opacity:.75}.greet-card::after{opacity:.22}}
+
+/* ---------- nua morning video card ---------- */
+.nua-card{background:linear-gradient(180deg,#fffaf4,#fffdf8);border-color:#ecd9c8;padding:20px 16px 18px}
+.nua-kicker{margin:0;text-align:center;font:400 10.5px var(--serif);letter-spacing:.28em;text-indent:.28em;color:var(--crimson)}
+.nua-h{margin:7px 0 0;text-align:center;font:700 clamp(17px,4.7vw,20px)/1.5 var(--serif);color:var(--navy);letter-spacing:.02em}
+.nua-frame{position:relative;margin:13px 0 0;padding:7px;border-radius:14px;background:linear-gradient(160deg,#fbf1e1,#f6e3c8 55%,#f1d6b0);border:1px solid #e3c99a;box-shadow:0 10px 24px rgba(120,80,30,.14)}
+.nua-screen{position:relative;border-radius:9px;overflow:hidden;background:#1a1208;aspect-ratio:16/9}
+.nua-video{display:block;width:100%;height:100%;object-fit:cover;background:#f4ecdd}
+.nua-sound{position:absolute;right:9px;bottom:9px;z-index:2;display:inline-flex;align-items:center;gap:5px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(24,16,10,.7);color:#fff8ee;font:400 12.5px/1 var(--rounded);letter-spacing:.02em;padding:9px 13px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.28);-webkit-tap-highlight-color:transparent}
+.nua-sound:active{transform:scale(.96)}
+.nua-sound.on{background:rgba(255,247,232,.94);color:var(--burgundy);border-color:rgba(107,15,18,.3)}
+.nua-cap{margin:10px 0 0;text-align:center;font:400 11.5px/1.5 var(--serif);letter-spacing:.06em;color:#8a6a3a}
 .gc-kicker{display:flex;flex-direction:column;align-items:center;gap:6px;margin:0;font:400 11.5px var(--serif);letter-spacing:.28em;text-indent:.28em;color:var(--crimson)}
 .k-since{font:700 10.5px/1.2 var(--serif);letter-spacing:.24em;text-indent:.24em;color:var(--burgundy);padding:3px 11px 2px;border:1px solid rgba(107,15,18,.34);border-radius:999px;background:rgba(255,247,238,.75)}
 .gc-msg{margin:12px 0 0;font:400 15.5px/1.92 var(--rounded);color:#2c3542}
@@ -525,6 +543,18 @@ button.er-sub{font-family:var(--rounded);cursor:pointer;-webkit-tap-highlight-co
         <span class="gc-sig jang"><img src="assets/sig-jang-ink.png?v=1" width="508" height="220" alt="장봉환 원장님 친필 사인" loading="lazy" decoding="async"></span>
         <span class="gc-sig yoo"><img src="assets/sig-yoo-ink.png?v=1" width="774" height="354" alt="유희진 부원장님 친필 사인" loading="lazy" decoding="async"></span>
       </div>
+    </section>
+
+    <section class="card nua-card" id="nua" aria-label="누아의 아침 — 2027 새해 20초 영상">
+      <p class="nua-kicker">GOODMORNING PET · 20초</p>
+      <h3 class="nua-h">누아와 함께 맞는 2027년의 아침</h3>
+      <div class="nua-frame">
+        <div class="nua-screen">
+          <video class="nua-video js-nua" src="nua-morning-v4.mp4" poster="nua-morning-v4-poster.jpg" width="1280" height="720" autoplay muted loop playsinline preload="metadata" aria-label="아침 햇살 속 누아의 인사 — 20초 영상"></video>
+          <button type="button" class="nua-sound js-nua-sound" data-on="🔊 소리 켜기" data-off="🔇 음소거" aria-pressed="false">🔊 소리 켜기</button>
+        </div>
+      </div>
+      <p class="nua-cap">해 뜨는 아침, 누아가 콕 건네는 인사 · 20초</p>
     </section>
 
     <section class="card jan-card" id="january" aria-label="1월 진료·휴진 안내">
@@ -1312,6 +1342,28 @@ const SHARE_URL = "https://is.gd/uEC2O7";
   window.addEventListener("scroll", onScroll, {passive:true});
   toTop.addEventListener("click", ()=>window.scrollTo({top:0, behavior: reduced ? "auto" : "smooth"}));
   onScroll();
+})();
+</script>
+<script>
+(function(){
+  var v = document.querySelector(".js-nua"), b = document.querySelector(".js-nua-sound");
+  if(!v || !b) return;
+  var ON = b.getAttribute("data-on") || "🔊 소리 켜기", OFF = b.getAttribute("data-off") || "🔇 음소거";
+  function paint(){
+    var on = !v.muted;
+    b.textContent = on ? OFF : ON;
+    b.classList.toggle("on", on);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+  function tryPlay(){ try { var p = v.play(); if(p && p.catch) p.catch(function(){}); } catch(e){} }
+  b.addEventListener("click", function(){
+    v.muted = !v.muted;
+    if(!v.muted && v.paused) tryPlay();
+    paint();
+  });
+  v.addEventListener("volumechange", paint);
+  v.addEventListener("canplay", function(){ if(v.paused && v.muted) tryPlay(); });
+  paint();
 })();
 </script>
 </body>
