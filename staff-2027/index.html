@@ -31,12 +31,33 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .sec{position:relative;height:100vh;height:100svh;overflow:hidden;isolation:isolate;display:flex;flex-direction:column}
 
 /* ───────── 오프닝 */
-.stage{align-items:center;justify-content:center;padding:26px 20px 20px;
+.stage{align-items:center;justify-content:center;padding:calc(20px + env(safe-area-inset-top)) 20px calc(32svh + 6px);
   background:radial-gradient(120% 62% at 50% 40%, #8f2024 0%, #74151a 34%, #5a0c10 62%, #3f0609 100%)}
-.stage::before{content:"";position:absolute;left:50%;top:34%;width:150vw;height:150vw;max-width:1400px;max-height:1400px;
+.stage::before{content:"";position:absolute;left:50%;top:30%;width:150vw;height:150vw;max-width:1400px;max-height:min(1400px,100svh);
   transform:translate(-50%,-50%);border-radius:50%;
   background:radial-gradient(circle, rgba(236,150,104,.30) 0%, rgba(236,150,104,.12) 42%, transparent 68%);pointer-events:none;z-index:0}
+/* 첫 화면 해 — 화면 아래 지평선 너머에서 따뜻한 금빛 해가 천천히 떠오른다 */
+.p-sky{position:absolute;left:0;right:0;bottom:0;height:62%;z-index:1;pointer-events:none;overflow:hidden}
+.p-sky-in{position:relative;width:100%;max-width:640px;height:100%;margin:0 auto}
+.ps-glow{position:absolute;left:50%;top:64.4%;width:170vw;max-width:760px;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);
+  background:radial-gradient(circle, rgba(255,214,140,.52) 0%, rgba(255,176,96,.28) 26%, rgba(255,140,80,.11) 46%, rgba(255,140,80,0) 66%);
+  animation:psGlowIn 3.2s ease-out .15s both, psGlowPulse 7s ease-in-out 3.8s infinite}
+.ps-rays{position:absolute;left:50%;top:64.4%;width:150vw;max-width:680px;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);opacity:.55;
+  background:repeating-conic-gradient(from 0deg, rgba(255,224,164,.13) 0deg 1.6deg, rgba(255,224,164,0) 1.6deg 10deg);
+  -webkit-mask:radial-gradient(circle, transparent 0 16%, #000 22%, rgba(0,0,0,.5) 46%, transparent 72%);
+  mask:radial-gradient(circle, transparent 0 16%, #000 22%, rgba(0,0,0,.5) 46%, transparent 72%);
+  animation:psRaysIn 3.4s ease-out .25s both, psRaysSpin 90s linear infinite}
+.ps-sun{position:absolute;left:50%;top:64.4%;width:clamp(96px,30vw,132px);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);
+  background:radial-gradient(circle at 50% 34%, #fffbe9 0%, #ffecb4 20%, #ffd078 44%, #ffa552 72%, #f0703c 100%);
+  box-shadow:0 0 26px 8px rgba(255,196,116,.55),0 0 66px 22px rgba(255,150,80,.30),inset 0 0 18px rgba(255,250,230,.55);
+  animation:psSunRise 2.6s cubic-bezier(.22,.72,.25,1) .2s both}
+@keyframes psSunRise{0%{transform:translate(-50%,calc(-50% + 92px));opacity:0}16%{opacity:.92}100%{transform:translate(-50%,-50%);opacity:1}}
+@keyframes psGlowIn{0%{opacity:0;transform:translate(-50%,-50%) scale(.72)}100%{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes psGlowPulse{0%,100%{opacity:1}50%{opacity:.82}}
+@keyframes psRaysIn{0%{opacity:0}100%{opacity:.55}}
+@keyframes psRaysSpin{0%{transform:translate(-50%,-50%) rotate(0deg)}100%{transform:translate(-50%,-50%) rotate(360deg)}}
 .sun-land{position:absolute;left:0;right:0;bottom:0;width:100%;height:42%;z-index:1;pointer-events:none}
+.p-sky .sun-land{height:74%}
 .poster{position:relative;z-index:2;width:100%;max-width:430px;text-align:center;color:#fdf1e9;display:flex;flex-direction:column;align-items:center}
 .p-eng{font:600 12.5px/1 var(--rounded);letter-spacing:.42em;color:var(--gold-l);margin:0 0 18px}
 .p-rule{display:flex;align-items:center;gap:12px;width:100%;max-width:290px;margin:0 auto 24px}
@@ -56,7 +77,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
   border:1px solid rgba(236,196,150,.45);transition:transform .18s ease}
 .play:hover{transform:translateY(-2px)}
 .play svg{width:13px;height:15px;fill:#fff7ee}
-.p-foot{margin-top:34px;text-align:center;color:#fdf1e9}
+.p-foot{margin-top:34px;text-align:center;color:#fdf1e9;text-shadow:0 1px 10px rgba(64,10,8,.5)}
 .p-foot strong{display:block;font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.14em}
 .p-foot span{display:block;margin-top:5px;font-size:11px;letter-spacing:.24em;color:var(--gold-l)}
 
@@ -90,8 +111,6 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .frame img{width:100%;height:auto;max-height:60svh;object-fit:contain;border-radius:12px;background:#efe7d8}
 .cap{width:100%;max-width:450px;text-align:center;color:#fdf1e9}
 .cap b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(17px,5vw,22px);line-height:1.4}
-.bar{height:2px;background:rgba(246,220,200,.22);border-radius:2px;overflow:hidden;width:100%;max-width:440px}
-.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold-l),var(--rose))}
 .tl-ui{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;flex:none}
 .tl-ui button{height:46px;min-width:46px;border-radius:23px;display:grid;place-items:center;color:#fdf1e9;
   background:rgba(255,236,220,.14);border:1px solid rgba(246,220,200,.42)}
@@ -232,6 +251,15 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .sr{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 @media (max-height:760px){
+  .stage{padding-top:calc(16px + env(safe-area-inset-top));padding-bottom:calc(31svh + 4px)}
+  .p-eng{margin-bottom:12px}
+  .p-rule{margin-bottom:15px}
+  .p-years{line-height:1.12}
+  .p-title{margin-top:13px;line-height:1.22}
+  .p-sub{margin-top:10px}
+  .play{margin-top:22px}
+  .p-foot{margin-top:22px}
+  .p-foot strong{line-height:1.35}
   .sun-stage{width:min(86vw,48svh,360px)}
   .sun-cap{margin-top:12px}
   .t-head{margin-bottom:9px}
@@ -309,6 +337,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
   .sun-scene.rise .sun-halo,.sun-scene.rise .sun-rays{opacity:1!important}
 }
 @media (min-width:760px){
+  .p-sky-in{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
   .poster{max-width:470px}.frame{max-width:470px;padding:10px}
   .pola{max-width:350px}.frame img{max-height:64svh}
   .f-photo{width:min(360px,44svh)}
@@ -319,22 +348,25 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 
 <!-- ══════════ 오프닝 ══════════ -->
 <section class="sec stage" id="stage" aria-label="2026년을 함께해 준 우리 직원에게 — 새해 인사">
-  <svg class="sun-land" viewBox="0 0 400 244" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
-    <defs>
-      <radialGradient id="sunG" cx="50%" cy="38%" r="62%">
-        <stop offset="0%" stop-color="#f7b377"/><stop offset="58%" stop-color="#ea9058"/><stop offset="100%" stop-color="#d8763c"/>
-      </radialGradient>
-      <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a8624c"/><stop offset="100%" stop-color="#8d4a3a"/></linearGradient>
-      <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#82483a"/><stop offset="100%" stop-color="#6c362b"/></linearGradient>
-      <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5d2a22"/><stop offset="100%" stop-color="#4a1e18"/></linearGradient>
-      <linearGradient id="m4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d1512"/><stop offset="100%" stop-color="#2d0f0d"/></linearGradient>
-    </defs>
-    <circle cx="290" cy="150" r="46" fill="url(#sunG)"/>
-    <path d="M0 176 L34 158 L70 170 L104 140 L146 168 L182 150 L226 172 L266 146 L306 168 L346 154 L400 174 L400 244 L0 244 Z" fill="url(#m1)" opacity=".82"/>
-    <path d="M0 196 L44 176 L88 190 L130 168 L176 192 L220 176 L268 196 L314 178 L360 196 L400 186 L400 244 L0 244 Z" fill="url(#m2)" opacity=".9"/>
-    <path d="M0 214 Q60 200 120 212 T240 210 T400 214 L400 244 L0 244 Z" fill="url(#m3)"/>
-    <path d="M0 230 Q80 220 160 228 T400 228 L400 244 L0 244 Z" fill="url(#m4)"/>
-  </svg>
+  <div class="p-sky" aria-hidden="true">
+    <div class="p-sky-in">
+    <span class="ps-glow"></span>
+    <span class="ps-rays"></span>
+    <span class="ps-sun"></span>
+    <svg class="sun-land" viewBox="0 0 400 244" preserveAspectRatio="xMidYMax slice" focusable="false">
+      <defs>
+        <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a8624c"/><stop offset="100%" stop-color="#8d4a3a"/></linearGradient>
+        <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#82483a"/><stop offset="100%" stop-color="#6c362b"/></linearGradient>
+        <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5d2a22"/><stop offset="100%" stop-color="#4a1e18"/></linearGradient>
+        <linearGradient id="m4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d1512"/><stop offset="100%" stop-color="#2d0f0d"/></linearGradient>
+      </defs>
+      <path d="M0 176 L34 158 L70 170 L104 140 L146 168 L182 150 L226 172 L266 146 L306 168 L346 154 L400 174 L400 244 L0 244 Z" fill="url(#m1)" opacity=".82"/>
+      <path d="M0 196 L44 176 L88 190 L130 168 L176 192 L220 176 L268 196 L314 178 L360 196 L400 186 L400 244 L0 244 Z" fill="url(#m2)" opacity=".9"/>
+      <path d="M0 214 Q60 200 120 212 T240 210 T400 214 L400 244 L0 244 Z" fill="url(#m3)"/>
+      <path d="M0 230 Q80 220 160 228 T400 228 L400 244 L0 244 Z" fill="url(#m4)"/>
+    </svg>
+    </div>
+  </div>
 
   <div class="poster">
     <p class="p-eng">GOODMORNING PET</p>
@@ -371,7 +403,6 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
     <div class="tl-card">
       <div class="frame"><img id="shot" alt="" width="944" height="1180" decoding="async"></div>
       <div class="cap"><b id="cap"></b></div>
-      <div class="bar" aria-hidden="true"><i id="prog"></i></div>
     </div>
     <div class="tl-ui">
       <button id="prev" type="button" aria-label="이전 사진 ‹"><svg viewBox="0 0 24 24"><path d="M15.5 4.5 8 12l7.5 7.5 1.5-1.6L10.9 12 17 5.9z"/></svg></button>
@@ -530,7 +561,7 @@ const CH_SHORT = { A: "배움과 나눔", B: "굿모닝펫의 하루", H: "우�
   const $ = id => document.getElementById(id);
   const stage=$("stage"), tl=$("tl"), letter=$("letter"), sun=$("sun"), thanks=$("thanks"), end=$("end");
   const sv=$("sunVideo");
-  const shot=$("shot"), amb=$("amb"), cap=$("cap"), chEl=$("ch"), cnt=$("cnt"), prog=$("prog");
+  const shot=$("shot"), amb=$("amb"), cap=$("cap"), chEl=$("ch"), cnt=$("cnt");
   const whenEl=$("when"), flowTicks=$("flowTicks"), flowLeg=$("flowLeg"), scrubEl=$("scrub");
   const bgm=$("bgm"), live=$("live");
   const N=DATA.length;
@@ -581,16 +612,11 @@ const CH_SHORT = { A: "배움과 나눔", B: "굿모닝펫의 하루", H: "우�
     chEl.textContent = "2026 → 2027 · 한 해의 시간들";
     cnt.textContent=String(i+1).padStart(2,"0")+" / "+String(N).padStart(2,"0");
     amb.style.backgroundImage=`url("${d.s}")`;
-    prog.style.transition="none"; prog.style.width="0%";
     paintFlow();
     preload(i+1); preload(i+2);
     live.textContent=(i+1)+"번째 사진, "+d.cap+" — "+whenOf(d);
     const last = (i===N-1);
     $("next").setAttribute("aria-label", last ? "다음 화면 — 영준쌤 카드 보기" : "다음 사진 ›");
-    if(playing && !paused){
-      void prog.offsetWidth;
-      prog.style.transition=`width ${STEP}ms linear`; prog.style.width="100%";
-    }
   }
   function go(el){
     [stage,tl,letter,sun,thanks,end].forEach(s=>{ if(s) s.hidden = (s!==el); });
@@ -806,6 +832,13 @@ const CH_SHORT = { A: "배움과 나눔", B: "굿모닝펫의 하루", H: "우�
     sunScene.classList.remove("rise"); sunScene.classList.add("pre");
     thanksPhase="idle"; resetTyping();
     go(stage);
+    replayIntro();
+  }
+  /* 첫 화면으로 돌아오면 해가 다시 떠오르도록 연출을 처음부터 재생 */
+  function replayIntro(){
+    document.querySelectorAll("#stage .ps-sun, #stage .ps-glow, #stage .ps-rays").forEach(el=>{
+      el.style.animation="none"; void el.offsetWidth; el.style.animation="";
+    });
   }
 
   $("btnPlay").addEventListener("click", startPlay);
@@ -819,8 +852,7 @@ const CH_SHORT = { A: "배움과 나눔", B: "굿모닝펫의 하루", H: "우�
   $("pause").addEventListener("click", e=>{
     paused=!paused;
     e.currentTarget.textContent = paused ? "이어보기" : "일시정지";
-    if(paused){ const w=prog.getBoundingClientRect().width; prog.style.transition="none"; prog.style.width=w+"px"; }
-    else { void prog.offsetWidth; prog.style.transition=`width ${STEP}ms linear`; prog.style.width="100%"; resetTimer(); }
+    if(!paused) resetTimer();
   });
   shot.addEventListener("click", ()=>{
     if(Date.now()-swAt < 450) return;               /* 방금 스와이프한 뒤 따라오는 클릭은 무시 */
