@@ -174,6 +174,13 @@ html[lang="ja"] .pq-btn{font-size:12.5px;padding:9px 6px;gap:4px}
 .speeds{display:flex;gap:4px;background:rgba(8,16,30,.34);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:3px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .speeds button{border:0;background:none;color:#dfe7f2;font:400 11px var(--rounded);letter-spacing:.02em;padding:6px 9px;border-radius:999px;white-space:nowrap}
 .speeds button.on{background:#f6efe2;color:#1a365d;font-weight:700}
+.scrub{width:min(100%,330px);display:flex;align-items:center;justify-content:center;padding:0 2px}
+.scrub input[type=range]{--p:0%;-webkit-appearance:none;appearance:none;width:100%;height:22px;margin:0;padding:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.scrub input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:999px;background:linear-gradient(90deg,#f9d8a6 0,#f9d8a6 var(--p),rgba(255,255,255,.3) var(--p),rgba(255,255,255,.3) 100%)}
+.scrub input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-5.5px;border-radius:50%;background:#f9d8a6;border:0;box-shadow:0 0 0 3px rgba(249,216,166,.25),0 2px 6px rgba(0,0,0,.4)}
+.scrub input[type=range]::-moz-range-track{height:3px;border-radius:999px;background:rgba(255,255,255,.3)}
+.scrub input[type=range]::-moz-range-progress{height:3px;border-radius:999px;background:#f9d8a6}
+.scrub input[type=range]::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:#f9d8a6;box-shadow:0 0 0 3px rgba(249,216,166,.25),0 2px 6px rgba(0,0,0,.4)}
 .bgm-btn{border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(8,16,30,.4);color:#fff;font:400 12px var(--rounded);letter-spacing:.04em;padding:8px 13px;white-space:nowrap;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .bgm-btn.off{color:#cdd6e2}
 .jump-bar{display:inline-flex;align-items:stretch;border:1px solid rgba(255,255,255,.26);border-radius:999px;background:rgba(8,16,30,.46);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);overflow:hidden}
@@ -226,14 +233,11 @@ html[lang="ja"] .pq-btn{font-size:12.5px;padding:9px 6px;gap:4px}
 /* ---------- finale v2: ② 해 뜨기 · ③ 해 속 누아 영상 · ④ 타자기 편지 ---------- */
 .fin-scene{flex:1 1 auto;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2px 0 4px;transition:opacity .5s ease,transform .55s ease}
 .fin-scene.leaving{opacity:0;transform:translateY(-14px) scale(1.04);pointer-events:none}
-.fin-sun{position:relative;width:min(82vw,330px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 38%,#fff6d8 0%,#ffe2a0 16%,#ffc46a 38%,#f8904c 62%,#dc4d36 86%,#b52f2c 100%);box-shadow:0 0 38px 8px rgba(255,176,96,.42),0 0 88px 26px rgba(255,120,70,.18),inset 0 0 26px rgba(255,244,214,.35);display:flex;align-items:center;justify-content:center;z-index:1;animation:finSunRise 1.8s cubic-bezier(.35,.15,.3,1) both}
+.fin-sun{position:relative;width:min(82vw,330px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 38%,#fff6d8 0%,#ffe2a0 16%,#ffc46a 38%,#f8904c 62%,#dc4d36 86%,#b52f2c 100%);box-shadow:0 0 38px 8px rgba(255,176,96,.42),0 0 88px 26px rgba(255,120,70,.18),inset 0 0 26px rgba(255,244,214,.35);display:flex;align-items:center;justify-content:center;z-index:1}
 .fin-sun::before{content:"";position:absolute;inset:-17%;border-radius:50%;z-index:-1;pointer-events:none;background:radial-gradient(circle,rgba(255,196,120,.46) 0%,rgba(255,150,80,.24) 42%,rgba(255,130,70,.08) 64%,rgba(255,130,70,0) 78%)}
 @keyframes finSunRise{0%{transform:translateY(82vh) scale(.86);opacity:0}14%{opacity:1}100%{transform:translateY(0) scale(1);opacity:1}}
 .fin-vframe{position:relative;width:72%;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#2a0a0a;z-index:1;box-shadow:0 0 0 3px rgba(255,244,222,.96),0 0 0 9px rgba(255,210,130,.22),0 12px 30px rgba(60,8,0,.45)}
-.fin-video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 46%;background:#2a0a0a}
-.fin-vplay{position:absolute;inset:0;z-index:3;display:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:0;border-radius:50%;background:rgba(24,8,6,.5);color:#fff7ea;font:400 12.5px var(--rounded);letter-spacing:.04em;-webkit-tap-highlight-color:transparent}
-.fin-vplay.show{display:flex}
-.fin-vplay b{font:400 28px/1 var(--serif);padding-left:4px}
+.fin-couple{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 42%;background:#2a0a0a;opacity:0;transform:scale(1.12);will-change:opacity,transform}
 .fin-scap{position:relative;z-index:2;margin:13px 0 0;font:400 12px var(--serif);letter-spacing:.08em;color:#fbe7c8;text-align:center;text-shadow:0 1px 8px rgba(58,8,6,.7);animation:finCtrlIn .6s ease 1.4s both}
 .fin-vctrl{position:relative;z-index:2;margin:10px 0 0;display:flex;flex-direction:column;align-items:center;gap:7px;animation:finCtrlIn .6s ease 1.55s both}
 @keyframes finCtrlIn{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}
@@ -258,7 +262,28 @@ html[lang="ja"] .pq-btn{font-size:12.5px;padding:9px 6px;gap:4px}
 @keyframes caretBlink{0%,49%{opacity:1}50%,100%{opacity:0}}
 .fin-step{transition:opacity .8s ease,transform .8s ease}
 .fin-step.pre{opacity:0;transform:translateY(12px);pointer-events:none}
-.finale[data-phase="rise"] .fin-land,.finale[data-phase="video"] .fin-land{z-index:3}
+/* ---------- finale v3: 3·2·1 카운트다운 · 해 속 부부 사진 · 1번 음성 ---------- */
+.fin-count{position:absolute;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;pointer-events:none;text-align:center}
+.fin-count[hidden]{display:none}
+.fc-num{display:block;font:700 clamp(96px,30vw,140px)/1 var(--serif);color:#ffe3a6;letter-spacing:0;text-shadow:0 0 30px rgba(255,190,110,.66),0 6px 20px rgba(60,8,0,.55);opacity:0}
+.fin-count.on .fc-num{animation:fcNumPop 700ms cubic-bezier(.25,.6,.3,1) both}
+@keyframes fcNumPop{0%{opacity:0;transform:scale(.58)}20%{opacity:1;transform:scale(1.06)}68%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.96)}}
+.fc-sub{margin:0;font:400 13.5px/1.5 var(--serif);letter-spacing:.1em;text-indent:.1em;color:#fbe7c8;text-shadow:0 1px 8px rgba(58,8,6,.7);opacity:0;transition:opacity .45s ease}
+.fin-count.on .fc-sub{opacity:1}
+.fin-scene.rise .fin-sun{animation:finSunRise 2.6s cubic-bezier(.3,.08,.25,1) both}
+.fin-scene.rise .fin-couple{animation:finCoupleIn 1.7s cubic-bezier(.22,.6,.3,1) .55s both}
+@keyframes finCoupleIn{0%{opacity:0;transform:scale(1.14)}100%{opacity:1;transform:scale(1)}}
+.fin-btns .fin-voice{transition:background .3s ease,color .3s ease,border-color .3s ease}
+.fin-btns .fin-voice.playing{background:rgba(255,236,206,.22);border-color:#ffe6b4;color:#fff2e4}
+.fin-btns .fin-voice.urge{background:linear-gradient(180deg,#fff3cf 0%,#f7cd74 100%);border-color:#ffe6b4;color:#5d0d10;font-weight:700;animation:voiceUrge 1.15s ease-in-out infinite}
+@keyframes voiceUrge{0%,100%{box-shadow:0 8px 22px rgba(0,0,0,.32),0 0 0 4px rgba(255,214,140,.2)}50%{box-shadow:0 10px 30px rgba(0,0,0,.36),0 0 0 10px rgba(255,214,140,.46)}}
+@media (prefers-reduced-motion: reduce){
+  .fin-count.on .fc-num{animation:none !important;opacity:1 !important;transform:none !important}
+  .fin-count.on .fc-sub{transition:none}
+}
+.finale[data-phase="count"] .fin-land,.finale[data-phase="rise"] .fin-land{z-index:3}
+.fin-head,.fin-rule{transition:opacity .5s ease}
+.finale[data-phase="count"] .fin-head,.finale[data-phase="count"] .fin-rule{opacity:0}
 /* 금빛 스크롤 안내 — #finale 하단, 아래 1월 진료·휴진·응급 안내로 이어짐 */
 .fin-cue-wrap{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);z-index:30;display:flex;flex-direction:column;align-items:center;gap:7px;pointer-events:none;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
 .fin-cue-wrap.show{opacity:1;transform:none}
@@ -607,9 +632,12 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
         </div>
         <div class="ctrl-row">
           <div class="speeds" role="group" aria-label="재생 속도">
-            <button type="button" data-speed="850">0.85s</button><button type="button" data-speed="1000" class="on">1.0s</button><button type="button" data-speed="1500">1.5s</button>
+            <button type="button" data-speed="400">0.4s</button><button type="button" data-speed="850">0.85s</button><button type="button" data-speed="1000" class="on">1.0s</button><button type="button" data-speed="1500">1.5s</button>
           </div>
           <button class="bgm-btn js-bgm" id="btnBgm" type="button" aria-label="배경음악 켜기·끄기" aria-pressed="true">🔊 음악</button>
+        </div>
+        <div class="scrub">
+          <input id="scrub" type="range" min="0" max="63" step="1" value="0" aria-label="사진 위치 — 끌어서 원하는 장으로 바로 이동">
         </div>
         <div class="jump-bar" role="group" aria-label="바로 가기">
           <button class="jump-btn jn" id="jmpFinale" type="button" aria-label="새해 인사로 바로 가기">새해인사</button>
@@ -625,7 +653,7 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
       <p class="sc-head"><span class="k-since">GOODMORNING PET</span><span>길천사들</span></p>
       <span class="sc-rule" aria-hidden="true"></span>
       <h2 class="sc-h">말없는 자리에서도,<br>길천사들 곁을 지키던 날들</h2>
-      <p class="sc-lede">곁을 주지 않던 길천사가<br>원장님에게 다가오던 영광스러운 날입니다.<br>진심으로 함께 하겠습니다.</p>
+      <p class="sc-lede">곁을 주지 않던 길천사가<br>원장님에게 다가오던 영광스러운 날입니다.<br><br>저희도 그 천사들의 용기처럼<br>2027년에도 변함없이 진심으로 함께 하겠습니다.</p>
       <figure class="sc-card">
         <div class="sc-vframe">
           <video class="sc-video" id="scVideo" src="streetcats-video.mp4" poster="streetcats-video-poster.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" aria-label="냥이집 앞 치즈 아이가 손끝 간식을 먹는 영상 — 9초"></video>
@@ -648,17 +676,21 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
       <p class="fin-head"><span class="k-since">SINCE 2003</span><span>2027 정미년(丁未年) · 새해 인사</span></p>
       <span class="fin-rule" aria-hidden="true"></span>
 
-      <!-- ② 해가 떠오르며 ③ 그 해 안에 누아 20초 영상 -->
+      <!-- ① 3 · 2 · 1 카운트다운 (해가 뜨기 직전) -->
+      <div class="fin-count" id="finCount" hidden aria-hidden="true">
+        <span class="fc-num" id="fcNum">3</span>
+        <span class="fc-sub" id="fcSub">2027년의 해가 곧 떠오릅니다</span>
+      </div>
+
+      <!-- ② 큰 금빛 해가 떠오르며 ③ 그 해 안에 부부 사진 -->
       <div class="fin-scene" id="finScene">
         <div class="fin-sun" id="finSun">
           <div class="fin-vframe">
-            <video class="fin-video" id="finVideo" src="nua-morning-v4.mp4" poster="nua-morning-v4-poster.jpg" width="1280" height="720" muted playsinline preload="metadata" aria-label="아침 햇살 속 누아의 인사 — 20초 영상"></video>
-            <button class="fin-vplay" id="finVPlay" type="button" aria-label="누아 영상 재생"><b aria-hidden="true">▶</b><span>누아 영상 보기</span></button>
+            <img class="fin-couple" src="assets/couple-sun.jpg?v=1" width="720" height="720" alt="제주 바다 앞에서 함께 미소 짓는 장봉환 원장님과 유희진 부원장님" loading="eager" decoding="async">
           </div>
         </div>
-        <p class="fin-scap">해 뜨는 아침, 누아가 콕 건네는 인사 · 20초</p>
+        <p class="fin-scap">2027년의 첫 해가, 두 사람 위로 떠오릅니다</p>
         <div class="fin-vctrl">
-          <button class="fin-sound" id="finSound" type="button" aria-pressed="false">🔊 소리 켜기</button>
           <button class="fin-skip" id="finSkip" type="button">건너뛰기 · 편지 바로 보기 →</button>
         </div>
       </div>
@@ -681,12 +713,15 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
           <span class="fin-sig yoo"><img src="assets/sig-yoo-name.png?v=1" width="313" height="145" alt="유희진 부원장님 친필 이름" loading="lazy" decoding="async"></span>
         </figure>
       </div>
-      <p class="fin-sign fin-step" id="finSign" hidden>장봉환 · 유희진</p>
+      <p class="fin-sign fin-step" id="finSign" hidden>장봉환 · 유희진 드림</p>
       <div class="fin-btns fin-step" id="finBtns" hidden>
         <button class="btn-mini go" id="finNotice" type="button">↓ 1월 진료 안내 보기</button>
+        <button class="btn-mini fin-voice" id="finVoice" type="button" aria-pressed="false">▶ 인사·목소리 듣기</button>
         <button class="btn-copy js-copy" type="button">링크 복사</button>
         <button class="btn-mini" id="finReplay" type="button">↺ 다시 보기</button>
       </div>
+      <!-- ⑤ 1번 음성(부원장님) — 파일 하나만 교체: assets/heejin-voice.mp3 -->
+      <audio id="heejinVoice" preload="auto" src="assets/heejin-voice.mp3?v=2"></audio>
     </div>
     <div class="fin-land"><svg viewBox="0 -24 400 244" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
 <defs>
@@ -808,19 +843,6 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
       <p class="er-note">야간·공휴일 공식 안내 — 응급 시 바로 내원, 일반 문의는 카카오톡 채널</p>
     </section>
 
-    <section class="er-card" data-er="leaders" aria-label="응급 진료(24시) — 오리 리더스">
-      <p class="er-name"><span aria-hidden="true">🚨</span>응급 진료(24시) · 오리 리더스</p>
-      <a class="er-tel" href="tel:031-711-8275" aria-label="오리 리더스 031-711-8275 전화 걸기">
-        <span class="er-tel-cap">전화 걸기</span>
-        <b>031-711-8275</b>
-      </a>
-      <div class="er-subwrap">
-        <a class="er-sub" href="https://pf.kakao.com/_pxdFdT" target="_blank" rel="noopener"><span aria-hidden="true">💬</span> 리더스 카톡 채널</a>
-        <a class="er-sub" href="https://map.naver.com/p/search/24%EC%8B%9C%EB%B6%84%EB%8B%B9%EB%A6%AC%EB%8D%94%EC%8A%A4%EB%8F%99%EB%AC%BC%EC%9D%98%EB%A3%8C%EC%9B%90" target="_blank" rel="noopener"><span aria-hidden="true">📍</span> 위치 보기</a>
-      </div>
-      <p class="er-note">365일 24시간 운영 · 경기 성남시 분당구 성남대로 45 2층 (오리역 6번 출구)</p>
-    </section>
-
     <section class="er-card er-simple" data-er="reason" aria-label="간단 진료 — 미금 리즌">
       <p class="er-name"><span aria-hidden="true">🏥</span>간단 진료 · 미금 리즌</p>
       <a class="er-tel" href="tel:031-718-2282" aria-label="미금 리즌 031-718-2282 전화 걸기">
@@ -835,6 +857,19 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
         <button type="button" class="er-sub er-copy" id="reasonKakao" aria-label="미금 리즌 카톡 ID mgreason 복사하기"><span aria-hidden="true">💬</span> 카톡 ID mgreason 복사</button>
       </div>
       <p class="er-note">경기 성남시 분당구 미금로 251 성원상가동 201호</p>
+    </section>
+
+    <section class="er-card" data-er="leaders" aria-label="응급 진료(24시) — 오리 리더스">
+      <p class="er-name"><span aria-hidden="true">🚨</span>응급 진료(24시) · 오리 리더스</p>
+      <a class="er-tel" href="tel:031-711-8275" aria-label="오리 리더스 031-711-8275 전화 걸기">
+        <span class="er-tel-cap">전화 걸기</span>
+        <b>031-711-8275</b>
+      </a>
+      <div class="er-subwrap">
+        <a class="er-sub" href="https://pf.kakao.com/_pxdFdT" target="_blank" rel="noopener"><span aria-hidden="true">💬</span> 리더스 카톡 채널</a>
+        <a class="er-sub" href="https://map.naver.com/p/search/24%EC%8B%9C%EB%B6%84%EB%8B%B9%EB%A6%AC%EB%8D%94%EC%8A%A4%EB%8F%99%EB%AC%BC%EC%9D%98%EB%A3%8C%EC%9B%90" target="_blank" rel="noopener"><span aria-hidden="true">📍</span> 위치 보기</a>
+      </div>
+      <p class="er-note">365일 24시간 운영 · 경기 성남시 분당구 성남대로 45 2층 (오리역 6번 출구)</p>
     </section>
 
     <nav class="links" aria-label="바로가기">
@@ -856,7 +891,7 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <audio id="bgm" src="bgm.mp3" preload="auto" loop></audio>
 
-<script src="i18n.js?v=3"></script>
+<script src="i18n.js?v=4"></script>
 <script>
 const DATA = {"photos":[{"key":"H","s":"photos/01.jpg?v=1","w":1280,"h":591,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"대상의 밤, 굿모닝펫 외관"},{"key":"A","s":"photos/02.jpg?v=1","w":1049,"h":1280,"when":"평생 주치의","cap":"장봉환 원장님"},{"key":"S1","s":"photos/16.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"흰 가운 입은 원장님의 하루"},{"key":"F","s":"photos/03.jpg?v=1","w":1280,"h":960,"when":"오픈 수술실","cap":"최첨단 오픈 수술실, 집도하는 원장님"},{"key":"X7","s":"photos/27.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"오픈 수술실, 처치 중"},{"key":"L","s":"photos/04.jpg?v=1","w":960,"h":1280,"when":"검사실","cap":"한 방울도 놓치지 않고"},{"key":"X10","s":"photos/28.jpg?v=1","w":591,"h":1280,"when":"X-ray실","cap":"X-ray실, DRGEM 앞에서"},{"key":"I","s":"photos/05.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"아이와 눈을 맞추며"},{"key":"X6","s":"photos/29.jpg?v=1","w":1280,"h":591,"when":"진료실","cap":"귀를 살피는 손길"},{"key":"G","s":"photos/06.jpg?v=1","w":1280,"h":591,"when":"리셉션","cap":"보호자님을 맞이하며"},{"key":"S2","s":"photos/17.jpg?v=1","w":1280,"h":591,"when":"접수 데스크","cap":"접수 데스크, 보호자님과 마주하며"},{"key":"X9","s":"photos/30.jpg?v=2","w":591,"h":1280,"when":"접수 데스크","cap":"접수 데스크, 차트를 정리하며"},{"key":"D","s":"photos/07.jpg?v=1","w":1280,"h":721,"when":"진료실","cap":"카메라 인터뷰"},{"key":"M","s":"photos/08.jpg?v=1","w":821,"h":828,"when":"굿모닝펫 위생미용 클래스","cap":"우리집 강아지, 내 손으로"},{"key":"X3","s":"photos/31.jpg?v=1","w":960,"h":1280,"when":"굿모닝펫 위생미용 클래스","cap":"위생미용 클래스, 직접 배우는 시간"},{"key":"S3","s":"photos/18.jpg?v=1","w":800,"h":1200,"when":"진심경영","cap":"유희진 부원장님, 흑백 속 미소"},{"key":"B","s":"photos/09.jpg?v=1","w":1280,"h":1158,"when":"2026. 11. 26","cap":"2026 대한민국 반려동물 문화대상 · 교육 부문 대상"},{"key":"X1","s":"photos/32.jpg?v=1","w":1077,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 내빈과 함께"},{"key":"J","s":"photos/10.jpg?v=1","w":591,"h":1280,"when":"2026. 11. 26","cap":"문화대상 포토월, 부부가 함께"},{"key":"X2","s":"photos/33.jpg?v=1","w":1280,"h":1182,"when":"개원 기념","cap":"하트 풍선과 꽃다발, 축하의 날"},{"key":"S4","s":"photos/19.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24","cap":"감사패를 받습니다"},{"key":"X8","s":"photos/34.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"「처치 중」 — 오픈 수술실"},{"key":"Q","s":"photos/11.jpg?v=1","w":1200,"h":900,"when":"International Exchange Program","cap":"세계의 수의사 학생들과, 다 함께"},{"key":"X11","s":"photos/35.jpg?v=1","w":1280,"h":591,"when":"2026. 10. 13 · 오천동물의료센터","cap":"오천동물의료센터 원장님들과 함께"},{"key":"R","s":"photos/12.jpg?v=1","w":1280,"h":955,"when":"1인병원 우수사례","cap":"원장님과 학생들"},{"key":"X13","s":"photos/36.jpg?v=1","w":1200,"h":900,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"건국대 경영학 세미나 — 「진심경영」"},{"key":"S5","s":"photos/20.jpg?v=1","w":1280,"h":960,"when":"개원 20주년","cap":"개원 20주년, 빨간 리본을 풀며"},{"key":"S6","s":"photos/21.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"「건국대 세미나 · 진심경영」"},{"key":"X14","s":"photos/37.jpg?v=1","w":900,"h":1200,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"강연장에 띄운 원장님의 하루"},{"key":"N","s":"photos/13.jpg?v=1","w":960,"h":1280,"when":"동탄역","cap":"직원들과 한 장"},{"key":"X15","s":"photos/38.jpg?v=1","w":1200,"h":900,"when":"2026. 07. 08","cap":"「굿모닝펫을 소개합니다」 강연 무대"},{"key":"S7","s":"photos/22.jpg?v=1","w":1254,"h":1254,"when":"2026. 08. 08 · 세계 고양이의 날","cap":"세계 고양이의 날 — Catch Me 사료기부 챌린지"},{"key":"X16","s":"photos/39.jpg?v=1","w":1200,"h":676,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 함께 만세!"},{"key":"O","s":"photos/14.jpg?v=1","w":1280,"h":960,"when":"킨텍스","cap":"강연 — 굿모닝펫을 소개합니다"},{"key":"P","s":"photos/15.jpg?v=1","w":1280,"h":721,"when":"2026. 12 · 제주","cap":"제주 AI 캠프, 스크린 속 강연"},{"key":"S8","s":"photos/23.jpg?v=1","w":853,"h":1280,"when":"ARA 총회식","cap":"한국재해동물구조협회 출범식에서, 함께"},{"key":"X17","s":"photos/40.jpg?v=1","w":554,"h":1200,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 노트북 너머, 다 함께"},{"key":"S9","s":"photos/24.jpg?v=1","w":960,"h":1280,"when":"2026. 08. 29 — 30 · BVC 부산","cap":"BVC 부산 — 감사패 전달"},{"key":"X5","s":"photos/41.jpg?v=1","w":866,"h":1280,"when":"2026. 12 · 제주","cap":"바다가 담긴 창가에서, 나란히"},{"key":"S10","s":"photos/25.jpg?v=1","w":960,"h":1280,"when":"2026 · 함께한 자리","cap":"네이비 수트와 블랙 드레스"},{"key":"X4","s":"photos/42.jpg?v=1","w":748,"h":1280,"when":"2026 · 바다","cap":"바다 앞에서, 아이를 안고"},{"key":"X12","s":"photos/43.jpg?v=1","w":1280,"h":591,"when":"굿모닝펫 외관","cap":"병원 앞에서, 넷이서 파이팅"},{"key":"S11","s":"photos/26.jpg?v=1","w":554,"h":1200,"when":"병원 로비","cap":"병원 로비에서, 원장님과 귀빈"},{"key":"S12","s":"photos/44.jpg?v=1","w":1280,"h":868,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상 수상자들, 모두 함께"},{"key":"S13","s":"photos/45.jpg?v=1","w":960,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 귀빈들과 함께"},{"key":"S14","s":"photos/46.jpg?v=1","w":1280,"h":829,"when":"2026. 01. 06 · 너와함개냥","cap":"너와함개냥 의료봉사, 다섯이서"},{"key":"S15","s":"photos/47.jpg?v=1","w":898,"h":507,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"제2회 수의학도를 위한 경영학 세미나, 다 함께"},{"key":"S16","s":"photos/48.jpg?v=1","w":602,"h":402,"when":"2026. 09 · 충북대 수의과대학","cap":"충북대 수의대 특강, 학생들과 함께"},{"key":"S17","s":"photos/49.jpg?v=1","w":1280,"h":756,"when":"2026. 09. 03 · 중국 루이첸","cap":"중국 루이첸 방문단, 병원 앞에서"},{"key":"S18","s":"photos/50.jpg?v=1","w":1280,"h":1150,"when":"개원 기념","cap":"개원 기념, 스태프들과 함께"},{"key":"F1","s":"photos/51.jpg?v=1","w":1280,"h":960,"when":"가족","cap":"차 안에서, 셋이서 환하게"},{"key":"F2","s":"photos/52.jpg?v=1","w":960,"h":1280,"when":"홍콩 출장 · 여행","cap":"장봉환 원장님과 지훈 선생님"},{"key":"F3","s":"photos/53.jpg?v=1","w":1280,"h":961,"when":"가족 여행 · 사세보","cap":"빨간 LOVE 앞에서, 넷이서"},{"key":"F4","s":"photos/54.jpg?v=1","w":1280,"h":854,"when":"가족","cap":"엄마와 딸, 흑백 속에서"},{"key":"F5","s":"photos/55.jpg?v=1","w":1280,"h":853,"when":"함께","cap":"큰 크루즈 앞에서, 마주 보는 두 사람"},{"key":"F6","s":"photos/56.jpg?v=1","w":1260,"h":1100,"when":"2027. 1. 1 · 새해","cap":"2027년 새해, 굿모닝펫 전 직원"},{"key":"SC1","s":"photos/57.jpg?v=1","w":1265,"h":881,"when":"길천사들","cap":"냥이집을 찾아온 아이"},{"key":"SC2","s":"photos/58.jpg?v=1","w":1167,"h":1280,"when":"길천사들","cap":"조용히 챙겨 온 한 끼"},{"key":"SC3","s":"photos/59.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"바위 위 아이도 한입"},{"key":"SC4","s":"photos/60.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"한 봉지 더 챙겨 와서"},{"key":"SC5","s":"photos/61.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"간식까지 손끝에서"},{"key":"SC6","s":"photos/62.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"손끝에 앞발을 얹고"},{"key":"SC7","s":"photos/63.jpg?v=1","w":1002,"h":1280,"when":"길천사들","cap":"눈높이를 맞추고"},{"key":"SC8","s":"photos/64.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"길 따라 졸졸, 작은 발걸음"}]};
 const SHARE_URL = "https://is.gd/uEC2O7";
@@ -1092,6 +1127,13 @@ const I18N = window.NYI18N;
     const v = ((idx + frac) / N) * 100;
     $("tpFill").style.width = Math.max(0, Math.min(100, v)).toFixed(2) + "%";
   }
+  function paintScrub(i){
+    const el = $("scrub");
+    if(!el) return;
+    el.max = N - 1;
+    el.value = i;
+    el.style.setProperty("--p", ((i / Math.max(1, N - 1)) * 100).toFixed(1) + "%");
+  }
   function startRaf(){
     cancelAnimationFrame(rafId);
     const loop = (ts) => {
@@ -1149,6 +1191,7 @@ const I18N = window.NYI18N;
     $("hudWhen").textContent = tr.when;
     $("hudCount").textContent = I18N.fmt("hudCount", {n: i + 1});
     paintProgress(0);
+    paintScrub(i);
     for(let k = 1; k <= 4; k++) preload(i + k);
   }
 
@@ -1279,6 +1322,42 @@ const I18N = window.NYI18N;
       }
     });
   });
+  /* ---------- 좌·우 스와이프: 왼쪽으로 밀면 다음 장, 오른쪽으로 밀면 이전 장 (세로 스크롤·HUD 터치 제외) ---------- */
+  let swX = 0, swY = 0, swOn = false;
+  stage.addEventListener("touchstart", (e) => {
+    if(mode !== "run" || !e.touches || e.touches.length !== 1){ swOn = false; return; }
+    if(e.target && e.target.closest && e.target.closest(".hud, .jump-bar")){ swOn = false; return; }
+    swX = e.touches[0].clientX; swY = e.touches[0].clientY; swOn = true;
+  }, {passive:true});
+  stage.addEventListener("touchend", (e) => {
+    if(!swOn || mode !== "run"){ swOn = false; return; }
+    swOn = false;
+    const t = e.changedTouches && e.changedTouches[0]; if(!t) return;
+    const dx = t.clientX - swX, dy = t.clientY - swY;
+    if(Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.4){
+      if(dx < 0) $("btnNext").click(); else $("btnPrev").click();
+    }
+  }, {passive:true});
+  stage.addEventListener("touchcancel", () => { swOn = false; }, {passive:true});
+
+  /* ---------- 진행 바(스크럽): 탭·드래그로 원하는 장으로 바로 이동 ---------- */
+  const scrubEl = $("scrub");
+  if(scrubEl){
+    scrubEl.max = N - 1;
+    scrubEl.addEventListener("input", (e) => {
+      e.stopPropagation();
+      if(mode !== "run") return;
+      const i = Math.max(0, Math.min(N - 1, parseInt(scrubEl.value, 10) || 0));
+      if(playing){
+        clearTimeout(timer);
+        elapsed = 0; frameDur = speed;
+        displayPhoto(i);
+        frameStart = performance.now();
+        startRaf(); scheduleNext();
+      } else displayPhoto(i);
+    });
+    scrubEl.addEventListener("click", (e) => e.stopPropagation());
+  }
   $("finReplay").addEventListener("click", () => startPlay(0));
   function toNotice(){
     const el = document.getElementById("notice");
@@ -1334,8 +1413,14 @@ const I18N = window.NYI18N;
   }
   function toggleBgm(){
     if(bgmFailed) return;
-    if(bgm.paused){ bgmMuted = false; bgmHold = false; tryPlayBgm(); }
-    else { bgmMuted = true; bgm.pause(); clearInterval(volT); paintBgm(); }
+    if(bgm.paused){
+      bgmMuted = false; bgmHold = false; tryPlayBgm();
+      if(finVPending){ finVPending = false; finVTried = false; finPlayVoice(true); }   /* 음소거 중 대기하던 음성 재생 */
+    }
+    else {
+      bgmMuted = true; bgm.pause(); clearInterval(volT); paintBgm();
+      if(finVoiceAudio && !finVoiceAudio.paused){ try{ finVoiceAudio.pause(); finVoiceAudio.currentTime = 0; }catch(e){} }
+    }
   }
   document.querySelectorAll(".js-bgm").forEach(b => b.addEventListener("click", (e) => { e.stopPropagation(); toggleBgm(); }));
   $("btnMusicBig").addEventListener("click", (e) => { e.stopPropagation(); toggleBgm(); });
@@ -1354,9 +1439,10 @@ const I18N = window.NYI18N;
   });
 
 
-  /* ---------- finale v2 시퀀스: ① BGM 페이드아웃 → ② 큰 해 뜨기 → ③ 해 속 누아 영상 → ④ 타자기 편지 → ⑤ 사인·버튼 + BGM 스웰 ---------- */
+  /* ---------- finale v3 시퀀스: ① BGM 페이드아웃 → ② 3·2·1 카운트다운 → ③ 큰 해 뜨기 + 해 속 부부 사진 → ④ 타자기 편지 → ⑤ 1번 음성 → 사인·버튼 + BGM 스웰 ---------- */
   const finScene = $("finScene"), finLetter = $("finLetter"), finPeople = $("finPeople"), finSign = $("finSign"), finBtns = $("finBtns");
-  const finVideo = $("finVideo"), finVPlay = $("finVPlay"), finSound = $("finSound"), finSkip = $("finSkip");
+  const finSkip = $("finSkip"), finCount = $("finCount"), fcNum = $("fcNum");
+  const finVoiceAudio = $("heejinVoice"), finVoiceBtn = $("finVoice");
   const finCueWrap = $("finCueWrap"), finCue = $("finCue");
   const finLines = Array.from(document.querySelectorAll(".fin-line"));
   let finSeg = null;
@@ -1376,7 +1462,7 @@ const I18N = window.NYI18N;
   }
   let finSeq = finBuildSeq();
   const finStepEls = [finPeople, finSign, finBtns];
-  let finPhase = "idle";           /* idle → rise → video → typing → done */
+  let finPhase = "idle";           /* idle → count → rise → typing → done */
   let finTimers = [], finTypeT = null, finWarmT = null, finCueHideT = null;
   let finCtx = null, finMaster = null, finLastClack = 0;
 
@@ -1472,54 +1558,86 @@ const I18N = window.NYI18N;
     paintBgm();
   }
 
-  /* --- ③ 영상: 소리 켜고 자동재생 시도 → 막히면 음소거 재생 + 큰 '🔊 소리 켜기' → 그것도 막히면 ▶ 버튼 --- */
-  function finPaintSound(){
-    if(!finSound) return;
-    const muted = finVideo.muted || finVideo.volume === 0;
-    finSound.textContent = I18N.t(muted ? "finSoundOn" : "finSoundOff");
-    finSound.setAttribute("aria-pressed", muted ? "false" : "true");
-    finSound.classList.toggle("attn", muted);
-    finSound.classList.toggle("quiet", !muted);
-  }
-  function finPlayMutedFallback(){
-    finVideo.muted = true; finPaintSound();
-    let q = null;
-    try{ q = finVideo.play(); }catch(e){ q = null; }
-    if(q && q.then) q.catch(() => { if(finPhase === "video") finVPlay.classList.add("show"); });
-  }
-  function finVideoAutoplay(){
-    finVPlay.classList.remove("show");
-    try{ finVideo.currentTime = 0; }catch(e){}
-    finVideo.muted = false; finVideo.volume = 0.95; finPaintSound();
-    let p = null;
-    try{ p = finVideo.play(); }catch(e){ p = null; }
-    if(p && p.then) p.then(() => finPaintSound(), () => { if(finPhase === "video") finPlayMutedFallback(); });
-    else finPaintSound();
-  }
-  finVideo.addEventListener("ended", () => { if(finPhase === "video" || finPhase === "rise") finEndScene(); });
-  finVideo.addEventListener("error", () => { if(finPhase === "video" || finPhase === "rise") finEndScene(); });
-  finSound.addEventListener("click", (e) => {
-    e.stopPropagation();
-    finAudio();
-    finVideo.muted = !finVideo.muted;
-    if(!finVideo.muted && finVideo.paused && finVPlay.classList.contains("show") === false){ try{ const q = finVideo.play(); if(q && q.catch) q.catch(()=>{}); }catch(e){} }
-    finPaintSound();
-  });
-  finVPlay.addEventListener("click", (e) => {
-    e.stopPropagation();
-    finAudio();
-    finVPlay.classList.remove("show");
-    finVideo.muted = false; finPaintSound();
-    let p = null;
-    try{ p = finVideo.play(); }catch(e){ p = null; }
-    if(p && p.catch) p.catch(() => { finPlayMutedFallback(); });
-  });
+  /* --- ③ 해 속 부부 사진 — 커트 없이 머무는 동안 해가 뜨고 사진이 비친다 --- */
   finSkip.addEventListener("click", (e) => {
     e.stopPropagation();
     finAudio();
     finEndScene();
   });
-  finPaintSound();
+
+  /* --- ⑤ 1번 음성(부원장님) — 타이핑이 끝난 직후 자동 재생(BGM 덕킹) → 끝나면 음악 스웰.
+     자동 재생이 막히면 '▶ 인사·목소리 듣기' 버튼이 금빛으로 빛나며 안내, 첫 터치·클릭에 다시 시도 --- */
+  let finVTried = false, finVBlocked = false, finVPlaying = false, finVPending = false;
+  function finPaintVoice(){
+    if(!finVoiceBtn) return;
+    finVoiceBtn.classList.toggle("playing", !!finVPlaying);
+    finVoiceBtn.classList.toggle("urge", !finVPlaying && !!finVBlocked);
+    finVoiceBtn.setAttribute("aria-pressed", finVPlaying ? "true" : "false");
+  }
+  function finResetVoice(){
+    finVTried = false; finVBlocked = false; finVPlaying = false; finVPending = false;
+    if(finVoiceAudio){ try{ finVoiceAudio.pause(); finVoiceAudio.currentTime = 0; }catch(e){} }
+    finPaintVoice();
+  }
+  function finDuckBgm(ms){ if(bgmFailed || bgmMuted) return; fadeBgmTo(0.09, ms || 600); }
+  function finVoiceStart(){
+    finVPlaying = true; finVBlocked = false;
+    finPaintVoice();
+    finDuckBgm(600);
+  }
+  function finVoiceBlocked(){
+    finVPlaying = false; finVBlocked = true;
+    finPaintVoice();
+    if(bgmHold){ bgmHold = false; finSwellBgm(); }      /* 음성이 막히면 음악 스웰로 마무리 */
+  }
+  function finPlayVoice(force){
+    if(!finVoiceAudio || finVPlaying) return;
+    if(!force && finVTried) return;
+    if(!force && bgmMuted){ finVPending = true; return; }   /* 음소거 중이면 켤 때까지 대기 */
+    finVTried = true; finVPending = false;
+    try{
+      finVoiceAudio.muted = false; finVoiceAudio.volume = 1;
+      try{ finVoiceAudio.currentTime = 0; }catch(e){}
+      const p = finVoiceAudio.play();
+      if(p && p.then) p.then(() => finVoiceStart()).catch(() => finVoiceBlocked());
+      else finVoiceStart();
+    }catch(e){ finVoiceBlocked(); }
+  }
+  function finRetryVoice(){
+    if(!finVoiceAudio || !finVBlocked || finVPlaying || bgmMuted) return;
+    try{
+      finVoiceAudio.muted = false; finVoiceAudio.volume = 1;
+      const p = finVoiceAudio.play();
+      if(p && p.then) p.then(() => finVoiceStart()).catch(() => finPaintVoice());
+      else finVoiceStart();
+    }catch(e){ finPaintVoice(); }
+  }
+  if(finVoiceBtn){
+    finVoiceBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if(!finVoiceAudio) return;
+      finAudio();
+      finVTried = false; finVBlocked = false; finVPending = false; finVPlaying = false;
+      finPaintVoice();
+      try{ finVoiceAudio.pause(); finVoiceAudio.currentTime = 0; }catch(e2){}
+      finPlayVoice(true);
+    });
+  }
+  if(finVoiceAudio){
+    finVoiceAudio.addEventListener("ended", () => {
+      finVPlaying = false; finPaintVoice();
+      bgmHold = false;
+      finSwellBgm();                      /* 음성 끝 → 배경음악 스웰 */
+    });
+    finVoiceAudio.addEventListener("playing", () => {
+      if(!finVPlaying){ finVPlaying = true; finVBlocked = false; finPaintVoice(); }
+    });
+    finVoiceAudio.addEventListener("pause", () => {
+      if(!finVoiceAudio.ended && finVPlaying){ finVPlaying = false; finPaintVoice(); }
+    });
+  }
+  ["pointerdown","touchstart","keydown"].forEach(ev => document.addEventListener(ev, finRetryVoice, {passive:true}));
+  finPaintVoice();
 
   /* --- ④ 타자기 --- */
   function finResetLetter(){
@@ -1540,7 +1658,7 @@ const I18N = window.NYI18N;
     const CARET = '<i class="caret" aria-hidden="true"></i>';
     /* 글자소(grapheme cluster) 단위 타이핑 — 태국어 성조·모음, 한글 조합이 중간에 끊기지 않음 */
     const totalG = Math.max(1, finSeq.reduce((a, s) => a + s.gr.length, 0));
-    const baseD = Math.max(52, Math.min(116, 15000 / totalG));   /* 전체 타자 시간이 언어와 무관하게 ≈15초 */
+    const baseD = Math.max(78, Math.min(165, 20000 / totalG));   /* 느린 타자기 — 전체 타자 시간이 언어와 무관하게 ≈20초(개인 카드와 같은 결) */
     let li = 0, ci = 0;
     function step(){
       if(finPhase !== "typing") return;
@@ -1580,16 +1698,14 @@ const I18N = window.NYI18N;
       finStepEls.forEach(el => el.classList.remove("pre"));
       finCueShow();
     }));
-    if(bgmHold){ bgmHold = false; finSwellBgm(); }
+    finPlayVoice();      /* 타이핑 끝 → 1번 음성 → 끝나면(또는 막히면) 음악 스웰 */
   }
 
-  /* --- 해·영상 무대 → 편지로 넘김 --- */
+  /* --- 해·부부 사진 무대 → 편지로 넘김 --- */
   function finEndScene(){
-    if(finPhase !== "video" && finPhase !== "rise") return;
+    if(finPhase !== "rise") return;
     finPhase = "between";
     finClearTimers();
-    try{ finVideo.pause(); }catch(e){}
-    finVPlay.classList.remove("show");
     finScene.classList.add("leaving");
     finLater(() => {
       finScene.hidden = true;
@@ -1603,40 +1719,52 @@ const I18N = window.NYI18N;
     clearTimeout(finWarmT);
     finPauseLowerNua();
     finLoadKeys();
-    try{ finVideo.pause(); }catch(e){}
-    finVPlay.classList.remove("show");
-    finale.setAttribute("data-phase", "rise");
-    finPhase = "rise";
+    finResetVoice();
+    finPhase = "count";
+    finale.setAttribute("data-phase", "count");
     finHideCue();
-    if(reduced){ finReducedFinal(); return; }
-    finScene.hidden = false;
-    finScene.classList.remove("leaving");
+    finScene.hidden = true;
+    finScene.classList.remove("leaving", "rise");
     finLetter.hidden = true;
     finResetLetter();
     finStepEls.forEach(el => { el.hidden = true; el.classList.add("pre"); });
-    const sun = $("finSun");
-    if(sun){ sun.style.animation = "none"; void sun.offsetWidth; sun.style.animation = ""; }
-    finHoldBgm(600);                        /* ① */
-    finLater(() => {                        /* ② 해가 거의 다 오른 뒤 ③ 영상 시작 */
-      if(finPhase === "rise"){
-        finPhase = "video";
-        finale.setAttribute("data-phase", "video");
-        finVideoAutoplay();
-      }
-    }, 1150);
+    finHoldBgm(600);                        /* ① BGM 잠시 멈춤 */
+    finRunCountdown();                      /* ② 3 · 2 · 1 카운트다운 */
   }
 
-  function finReducedFinal(){
-    finPhase = "done";
-    finale.setAttribute("data-phase", "done");
-    finScene.hidden = true;
-    finLetter.hidden = false;
-    finResetLetter();
-    finLines.forEach((p, i) => { const g = p.querySelector(".ghost"); if(g) g.innerHTML = finSeq[i].html; });
-    finStepEls.forEach(el => { el.hidden = false; el.classList.remove("pre"); });
-    bgmHold = false;
-    if(!bgmMuted && !bgm.paused) fadeBgmTo(0.55, 1400);
-    finCueShow();
+  /* ② 3 · 2 · 1 카운트다운 — 한 박자 0.7초 × 3 = 2.1초, 금빛 숫자가 떠올랐다 사라진 뒤 바로 해가 뜬다
+     (prefers-reduced-motion 에서도 숫자는 그대로 보이고 해·부부 사진·타이핑으로 이어진다) */
+  const FIN_BEAT = 700, FIN_LEAD = 650;      /* 페이드 인 여유 0.65초 + 한 박자 0.7초 × 3 = 2.1초 */
+  function finRunCountdown(){
+    finCount.hidden = false;
+    finCount.classList.remove("on");
+    const nums = ["3", "2", "1"];
+    nums.forEach((n, i) => {
+      finLater(() => {
+        if(finPhase !== "count") return;
+        fcNum.textContent = n;
+        finCount.classList.remove("on");
+        void finCount.offsetWidth;
+        finCount.classList.add("on");
+      }, FIN_LEAD + i * FIN_BEAT);
+    });
+    finLater(() => {
+      if(finPhase !== "count") return;
+      finCount.classList.remove("on");
+      finLater(() => { finCount.hidden = true; }, 260);
+      finStartRise();
+    }, FIN_LEAD + nums.length * FIN_BEAT);
+  }
+
+  /* ③ 큰 금빛 해가 떠오르고 그 해 안에 부부 사진 */
+  function finStartRise(){
+    if(finPhase !== "count") return;
+    finPhase = "rise";
+    finale.setAttribute("data-phase", "rise");
+    finScene.hidden = false;
+    void finScene.offsetWidth;
+    finScene.classList.add("rise");
+    finLater(() => { if(finPhase === "rise") finEndScene(); }, 3300);
   }
 
   function finPauseLowerNua(){ document.querySelectorAll("video.js-nua").forEach(v => { try{ v.pause(); }catch(e){} }); }
@@ -1644,12 +1772,12 @@ const I18N = window.NYI18N;
     finClearTimers();
     clearTimeout(finWarmT);
     finPauseLowerNua();
+    finResetVoice();
     finPhase = "idle";
     bgmHold = false;
-    try{ finVideo.pause(); }catch(e){}
-    finVPlay.classList.remove("show");
+    if(finCount){ finCount.hidden = true; finCount.classList.remove("on"); }
     finScene.hidden = false;
-    finScene.classList.remove("leaving");
+    finScene.classList.remove("leaving", "rise");
     finLetter.hidden = true;
     finResetLetter();
     finStepEls.forEach(el => { el.hidden = true; el.classList.add("pre"); });
@@ -1660,7 +1788,7 @@ const I18N = window.NYI18N;
     clearTimeout(finWarmT);
     finWarmT = setTimeout(() => {
       if(mode !== "run") return;
-      try{ finVideo.preload = "auto"; finVideo.load(); }catch(e){}
+      try{ if(finVoiceAudio){ finVoiceAudio.preload = "auto"; finVoiceAudio.load(); } }catch(e){}
     }, 2600);
   }
 
@@ -1972,7 +2100,7 @@ const I18N = window.NYI18N;
       else { $("hudCount").textContent = I18N.fmt("hudCount", {n: 1}); }
       setToggleIcon();
       paintBgm();
-      finPaintSound();
+      finPaintVoice();
       updateMed();
       finSeq = finBuildSeq();
       finLines.forEach((p, i) => { const g = p.querySelector(".ghost"); if(g) g.innerHTML = finSeq[i].html; });
