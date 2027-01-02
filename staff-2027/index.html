@@ -760,6 +760,7 @@ const CH_SHORT = { A: "배움과 나눔", B: "굿모닝펫의 하루", H: "우�
       if(ci<gr.length){
         const ch=gr[ci]; ci++;
         tx.innerHTML=esc(gr.slice(0,ci).join(""))+CARET;
+        if(li===T_SEQ.length-1 && ci===1){ requestAnimationFrame(()=>tSign.classList.remove("pre")); }   /* 마지막 줄을 쓰기 시작하면 친필 사인이 서서히 */
         let d=baseD*(0.82+Math.random()*0.36);
         if(".,。、，！？…".indexOf(ch)>=0) d+=260;
         tTypeT=setTimeout(step, d);
