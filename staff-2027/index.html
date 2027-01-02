@@ -28,7 +28,7 @@ img{display:block;max-width:100%}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 :focus-visible{outline:2px solid var(--rose);outline-offset:3px}
 [hidden]{display:none!important}
-.sec{position:relative;min-height:100svh;overflow:hidden;isolation:isolate;display:flex;flex-direction:column}
+.sec{position:relative;height:100vh;height:100svh;overflow:hidden;isolation:isolate;display:flex;flex-direction:column}
 
 /* ───────── 오프닝 */
 .stage{align-items:center;justify-content:center;padding:26px 20px 20px;
@@ -68,7 +68,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .tl-in{position:relative;z-index:3;flex:1;display:flex;flex-direction:column;padding:calc(12px + env(safe-area-inset-top)) 14px calc(12px + env(safe-area-inset-bottom))}
 .tl-head{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#f6dcc8;font-size:13px;letter-spacing:.05em}
 .tl-head .cnt{font-variant-numeric:tabular-nums;color:rgba(246,220,200,.7)}
-.tl-card{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:6px 0}
+.tl-card{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:6px 0}
 .frame{width:100%;max-width:440px;background:#fffdf8;border-radius:18px;padding:8px;
   box-shadow:0 20px 42px rgba(0,0,0,.46),0 0 0 1px rgba(226,190,126,.5)}
 .frame img{width:100%;height:auto;max-height:60svh;object-fit:contain;border-radius:12px;background:#efe7d8}
@@ -77,48 +77,61 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .cap i{display:block;margin-top:5px;font-style:normal;font-size:12.5px;color:var(--gold-l)}
 .bar{height:2px;background:rgba(246,220,200,.22);border-radius:2px;overflow:hidden;width:100%;max-width:440px}
 .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold-l),var(--rose))}
-.tl-ui{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:12px}
-.tl-ui button{height:44px;min-width:44px;border-radius:22px;display:grid;place-items:center;color:#fdf1e9;
-  background:rgba(255,236,220,.12);border:1px solid rgba(246,220,200,.32)}
-.tl-ui svg{width:16px;height:16px;fill:currentColor}
-.tl-ui .wide{padding:0 18px;font-size:14px;letter-spacing:.04em;display:inline-flex;align-items:center}
-.tl-hint{margin:8px 0 0;text-align:center;font-size:11px;color:rgba(246,220,200,.5)}
+.tl-ui{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;flex:none}
+.tl-ui button{height:46px;min-width:46px;border-radius:23px;display:grid;place-items:center;color:#fdf1e9;
+  background:rgba(255,236,220,.14);border:1px solid rgba(246,220,200,.42)}
+.tl-ui svg{width:19px;height:19px;fill:currentColor}
+.tl-ui .wide{padding:0 15px;font-size:14px;letter-spacing:.03em;display:inline-flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap}
+.tl-ui .go{display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:0 15px;font-size:14px;font-weight:700;letter-spacing:.02em;color:#5d0d10;
+  background:linear-gradient(180deg,#f7dfb4,#e8c182);border:1px solid rgba(255,242,220,.85);
+  box-shadow:0 6px 16px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.6)}
+.tl-ui .go span{line-height:1}
+.tl-hint{margin:8px 0 0;text-align:center;font-size:11px;color:rgba(246,220,200,.55)}
+
+/* 공용 — 스크롤 본문 + 하단 고정 버튼 (카톡 인앱 낮은 화면에서도 버튼이 항상 보임) */
+.body-scroll{position:relative;z-index:2;flex:1 1 auto;min-height:0;width:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  display:flex;flex-direction:column;align-items:center}
+.body-in{width:100%;max-width:440px;margin:auto 0;display:flex;flex-direction:column;align-items:center}
+.actbar{position:relative;z-index:3;flex:none;width:100%;display:flex;justify-content:center;align-items:center;
+  padding:8px 16px calc(10px + env(safe-area-inset-bottom))}
 
 /* ───────── 영준쌤 카드 */
-.letter{background:radial-gradient(118% 58% at 50% 30%, #8a1c21 0%, #71151a 36%, #560b0f 66%, #3d0608 100%);
-  align-items:center;justify-content:center;padding:calc(26px + env(safe-area-inset-top)) 18px calc(22px + env(safe-area-inset-bottom));text-align:center}
+.letter{background:radial-gradient(118% 58% at 50% 30%, #8a1c21 0%, #71151a 36%, #560b0f 66%, #3d0608 100%);text-align:center}
+.letter .body-scroll{padding:calc(18px + env(safe-area-inset-top)) 18px 2px}
+.letter .body-in{max-width:430px}
 .l-ol{font-size:13px;letter-spacing:.28em;color:var(--gold-l);margin:0 0 8px}
 .l-rule{width:130px;height:1px;background:linear-gradient(90deg,transparent,#ba8c5c,transparent);margin:0 auto 16px}
-.pola{position:relative;width:100%;max-width:min(318px,40svh);background:#fdfaf3;border-radius:4px;padding:14px 14px 0;
+.pola{position:relative;width:100%;max-width:min(318px,40svh);background:#fdfaf3;border-radius:4px;padding:12px;
   box-shadow:0 22px 44px rgba(0,0,0,.5);transform:rotate(-1.3deg)}
 .pola img{width:100%;height:auto;border-radius:2px}
-.pola .pen{font-family:var(--pen);font-size:23px;color:#604a34;padding:8px 0 12px;letter-spacing:.02em}
 .l-msg{margin:20px 0 0;font-size:clamp(15px,4.4vw,18px);color:#fdf1e9;line-height:1.85;letter-spacing:.01em}
 .l-msg span{display:block}
 .l-msg .l-gap{height:.6em}
-.letter.long{padding-top:calc(16px + env(safe-area-inset-top));padding-bottom:calc(12px + env(safe-area-inset-bottom))}
 .letter.long .l-ol{margin-bottom:4px}
 .letter.long .l-rule{margin-bottom:10px}
 .letter.long .pola{max-width:min(208px,26svh)}
 .letter.long .l-msg{margin-top:12px;font-size:clamp(13.5px,3.8vw,15.5px);line-height:1.62}
 .letter.long .l-msg .l-gap{height:.5em}
-.letter.long .l-next{margin-top:14px}
-.l-next{margin-top:26px;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;
-  color:#fdf1e9;background:rgba(255,236,220,.1);border:1px solid rgba(246,220,200,.34);font-size:14px}
-.l-foot{margin-top:auto;padding-top:16px;color:#e8c79c;font-size:11px;letter-spacing:.26em}
+.l-next{margin:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:12px 28px;border-radius:999px;
+  color:#5d0d10;background:linear-gradient(180deg,#f8e2ba,#e8c182);border:1px solid rgba(255,242,220,.85);
+  font-size:15px;font-weight:700;letter-spacing:.04em;white-space:nowrap;
+  box-shadow:0 10px 24px rgba(0,0,0,.36),inset 0 1px 0 rgba(255,255,255,.6)}
+.l-next span{font-size:16px;line-height:1}
+.l-foot{margin-top:14px;color:#e8c79c;font-size:11px;letter-spacing:.26em}
 
 /* ───────── 누아의 아침 (브랜드 영상) ───────── */
-.nua{background:radial-gradient(118% 58% at 50% 34%, #8a1c21 0%, #71151a 36%, #560b0f 66%, #3d0608 100%);
-  align-items:center;justify-content:center;padding:calc(26px + env(safe-area-inset-top)) 16px calc(22px + env(safe-area-inset-bottom));text-align:center}
+.nua{background:radial-gradient(118% 58% at 50% 34%, #8a1c21 0%, #71151a 36%, #560b0f 66%, #3d0608 100%);text-align:center}
+.nua .body-scroll{padding:calc(18px + env(safe-area-inset-top)) 16px 2px}
+.nua .body-in{max-width:820px}
 .nua-frame{position:relative;width:100%;max-width:820px;background:#fdfaf3;border-radius:14px;padding:8px;
   box-shadow:0 22px 44px rgba(0,0,0,.5),0 0 0 1px rgba(226,190,126,.55)}
 .nua-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;background:#f4ecdd;object-fit:contain}
-.nua-cap{margin:16px 0 0;font-size:12.5px;letter-spacing:.2em;color:var(--gold-l)}
+.nua-cap{margin:14px 0 0;font-size:12.5px;letter-spacing:.2em;color:var(--gold-l)}
 .nua a{color:var(--gold-l)}
 
 /* ───────── 엔딩 편지 */
-.end{align-items:center;justify-content:center;padding:calc(26px + env(safe-area-inset-top)) 18px calc(20px + env(safe-area-inset-bottom));
-  background:radial-gradient(122% 60% at 50% 32%, #8a1c21 0%, #71151a 36%, #560b0f 64%, #3d0608 100%)}
+.end{background:radial-gradient(122% 60% at 50% 32%, #8a1c21 0%, #71151a 36%, #560b0f 64%, #3d0608 100%);text-align:center}
+.end .body-scroll{padding:calc(14px + env(safe-area-inset-top)) 18px 2px}
 .end .sun-land{height:36%}
 .card{position:relative;z-index:2;width:100%;max-width:400px;background:linear-gradient(180deg,#fffcf5,#f9efdc);
   border-radius:24px;padding:26px 22px 22px;text-align:center;
@@ -146,19 +159,65 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .end-f{position:relative;z-index:2;margin-top:16px;text-align:center;color:#e8c79c}
 .end-f .wm{font-size:11.5px;letter-spacing:.38em;color:#f0d4a8}
 .end-f .yr{margin-top:5px;font-size:11.5px;letter-spacing:.18em;color:rgba(232,199,156,.7)}
-.end-ui{position:relative;z-index:2;display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;justify-content:center}
-.end-ui button{padding:10px 16px;border-radius:999px;font-size:13px;color:#fdf1e9;background:rgba(255,236,220,.1);
-  border:1px solid rgba(246,220,200,.3)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.end-ui{position:relative;z-index:2;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.end-ui button{padding:11px 16px;border-radius:999px;font-size:13px;color:#fdf1e9;background:rgba(255,236,220,.12);
+  border:1px solid rgba(246,220,200,.42)}
+.sr{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-height:760px){
   .card{padding:20px 18px 18px}
   .c-big{font-size:clamp(28px,8.6vw,38px)}
   .sigs{margin:14px 0 0}
   .c-foot{margin-top:14px}
+  .frame img{max-height:56svh}
+  .tl-card{gap:10px}
+  .tl-ui{margin-top:10px;gap:7px}
+  .tl-ui button{height:44px;min-width:44px}
+  .tl-ui .wide,.tl-ui .go{padding:0 13px;font-size:13.5px}
+  .tl-hint{margin-top:6px}
   .pola{max-width:min(268px,34svh)}
   .l-ol{margin-bottom:4px}.l-rule{margin-bottom:10px}
   .l-msg{margin-top:14px;font-size:15px;line-height:1.7}
-  .l-next{margin-top:16px;padding:10px 18px}
+}
+@media (max-height:700px){
+  .letter .body-scroll{padding-top:calc(10px + env(safe-area-inset-top))}
+  .letter .l-ol{font-size:11.5px;letter-spacing:.24em;margin-bottom:3px}
+  .letter .l-rule{margin-bottom:7px}
+  .letter.long .pola{max-width:min(176px,25svh);padding:9px}
+  .letter.long .l-msg{margin-top:8px;font-size:clamp(12.2px,3.5vw,14px);line-height:1.48}
+  .letter.long .l-msg .l-gap{height:.42em}
+  .letter .l-foot{display:none}
+  .l-next{min-height:44px;padding:10px 24px;font-size:14.5px}
+  .actbar{padding-top:6px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+  .tl-hint{display:none}
+  .tl-card{gap:8px;padding:4px 0}
+  .frame img{max-height:55svh}
+  .cap b{font-size:clamp(16px,4.8vw,20px)}
+  .nua .body-scroll{padding-top:calc(10px + env(safe-area-inset-top))}
+  .nua-cap{margin-top:10px}
+  .nua .l-foot{display:none}
+  .end .body-scroll{padding-top:calc(10px + env(safe-area-inset-top))}
+  .card{padding:17px 16px 15px;border-radius:20px}
+  .c-top{font-size:12px;margin-bottom:7px}
+  .c-big{font-size:clamp(26px,8vw,36px)}
+  .c-heart{margin:9px auto}
+  .c-27{font-size:clamp(22px,6.6vw,30px)}
+  .c-cheer{margin-top:8px;padding:5px 15px;font-size:clamp(13px,3.9vw,16px)}
+  .c-mid{margin-top:10px;font-size:12.5px}
+  .c-mid2{margin-top:4px;font-size:16.5px}
+  .sigs{margin-top:11px}
+  .sig.jang img{width:clamp(78px,22vw,100px)}
+  .sig.yoo img{width:clamp(98px,28vw,122px)}
+  .sig span{font-size:10.5px}
+  .c-foot{margin-top:10px;padding-top:9px}
+  .c-foot strong{font-size:16px}
+  .c-foot span{font-size:9.5px;margin-top:2px}
+  .end-f{margin-top:9px}
+  .end-f .wm,.end-f .yr{font-size:10.5px}
+  .end-ui{gap:6px}
+  .end-ui button{padding:10px 14px;font-size:12.5px}
+}
+@media (max-height:620px){
+  .end-f{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (min-width:760px){
@@ -214,10 +273,10 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
       <div class="bar" aria-hidden="true"><i id="prog"></i></div>
     </div>
     <div class="tl-ui">
-      <button id="prev" type="button" aria-label="이전 사진"><svg viewBox="0 0 24 24"><path d="M15.5 4.5 8 12l7.5 7.5 1.5-1.6L10.9 12 17 5.9z"/></svg></button>
+      <button id="prev" type="button" aria-label="이전 사진 ‹"><svg viewBox="0 0 24 24"><path d="M15.5 4.5 8 12l7.5 7.5 1.5-1.6L10.9 12 17 5.9z"/></svg></button>
       <button id="pause" class="wide" type="button" aria-label="잠시 멈추기">일시정지</button>
-      <button id="next" type="button" aria-label="다음 사진"><svg viewBox="0 0 24 24"><path d="M8.5 4.5 16 12l-7.5 7.5L7 17.9 13.1 12 7 5.9z"/></svg></button>
-      <button id="skip" type="button" aria-label="편지 보기"><svg viewBox="0 0 24 24"><path d="M5 5h2v14H5zM9 5l9 7-9 7z"/></svg></button>
+      <button id="next" type="button" aria-label="다음 사진 ›"><svg viewBox="0 0 24 24"><path d="M8.5 4.5 16 12l-7.5 7.5L7 17.9 13.1 12 7 5.9z"/></svg></button>
+      <button id="skip" class="go" type="button" aria-label="다음 화면 — 영준쌤 카드 보기">다음으로 <span aria-hidden="true">→</span></button>
     </div>
     <p class="tl-hint">사진을 눌러도 다음 장으로 넘어가요</p>
   </div>
@@ -225,30 +284,41 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 
 <!-- ══════════ 영준쌤 카드 ══════════ -->
 <section class="sec letter" id="letter" hidden aria-label="영준쌤이 보낸 카드">
-  <p class="l-ol">한 장의 카드</p>
-  <div class="l-rule" aria-hidden="true"></div>
-  <div class="pola">
-    <img src="assets/letter-youngjun.jpg" alt="김영준 님이 보낸 손편지 카드 — 항상 바쁘게 살겠습니다, 감사합니다" width="727" height="1182">
-    <div class="pen">김영준 드림</div>
+  <div class="body-scroll">
+    <div class="body-in">
+      <p class="l-ol">한 장의 카드</p>
+      <div class="l-rule" aria-hidden="true"></div>
+      <div class="pola">
+        <img src="assets/letter-youngjun.jpg" alt="김영준 님이 보낸 손편지 카드 — 항상 바르게 살겠습니다, 감사합니다" width="727" height="1182">
+      </div>
+      <div class="l-msg" id="lmsg"></div>
+      <div class="l-foot">GOODMORNING PET · 2026 → 2027</div>
+    </div>
   </div>
-  <div class="l-msg" id="lmsg"></div>
-  <button class="l-next" id="toNua" type="button">누아의 아침 보기 <span aria-hidden="true">→</span></button>
-  <div class="l-foot">GOODMORNING PET · 2026 → 2027</div>
+  <div class="actbar">
+    <button class="l-next" id="toNua" type="button" aria-label="다음 화면 — 누아의 아침 보기">다음으로 <span aria-hidden="true">→</span></button>
+  </div>
 </section>
 
 <!-- ══════════ 누아의 아침 (브랜드 영상) ══════════ -->
 <section class="sec nua" id="nua" hidden aria-label="누아 — 굿모닝펫 20초 브랜드 영상">
-  <p class="l-ol">누아의 아침</p>
-  <div class="l-rule" aria-hidden="true"></div>
-  <div class="nua-frame">
-    <video id="nuaVideo" controls playsinline preload="metadata" poster="assets/nua-poster.jpg" width="960" height="540">
-      <source src="nua-morning-20s.mp4" type="video/mp4">
-      브라우저가 영상을 재생하지 못하면 <a href="nua-morning-20s.mp4">여기서 영상 보기</a>
-    </video>
+  <div class="body-scroll">
+    <div class="body-in">
+      <p class="l-ol">누아의 아침</p>
+      <div class="l-rule" aria-hidden="true"></div>
+      <div class="nua-frame">
+        <video id="nuaVideo" controls playsinline preload="metadata" poster="assets/nua-poster.jpg" width="960" height="540">
+          <source src="nua-morning-20s.mp4" type="video/mp4">
+          브라우저가 영상을 재생하지 못하면 <a href="nua-morning-20s.mp4">여기서 영상 보기</a>
+        </video>
+      </div>
+      <p class="nua-cap">굿모닝펫동물병원 · 20초</p>
+      <div class="l-foot">GOODMORNING PET · 2026 → 2027</div>
+    </div>
   </div>
-  <p class="nua-cap">굿모닝펫동물병원 · 20초</p>
-  <button class="l-next" id="toEnd" type="button">편지 보기 <span aria-hidden="true">→</span></button>
-  <div class="l-foot">GOODMORNING PET · 2026 → 2027</div>
+  <div class="actbar">
+    <button class="l-next" id="toEnd" type="button" aria-label="다음 화면 — 엔딩 편지 보기">다음으로 <span aria-hidden="true">→</span></button>
+  </div>
 </section>
 
 <!-- ══════════ 엔딩 편지 ══════════ -->
@@ -263,28 +333,33 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
     <path d="M0 226 Q84 216 168 224 T400 224 L400 244 L0 244 Z" fill="#2d0f0d"/>
   </svg>
 
-  <div class="card">
-    <p class="c-top">2026년을 함께해 준, 우리 직원에게</p>
-    <p class="c-big">고마워요,<br>수고 많았어요</p>
-    <div class="c-heart" aria-hidden="true"><i></i>
-      <svg viewBox="0 0 24 24"><path d="M12 21c-4.6-2.9-7.5-5.4-7.5-8.6A4 4 0 0 1 12 10a4 4 0 0 1 7.5 2.4c0 3.2-2.9 5.7-7.5 8.6z"/></svg>
-      <i></i></div>
-    <p class="c-27">2027년도 함께해요</p>
-    <p class="c-cheer">모두 사랑해요, 2027 화이팅!</p>
-    <p class="c-mid">'좋은 아침(굿모닝)'을 바라는 진심으로</p>
-    <p class="c-mid2">평생 주치의</p>
-    <div class="sigs">
-      <span class="sig jang"><img src="assets/sig-jang.png" alt="장봉환 원장님 친필 사인" style="height:auto"><span>장봉환 원장님</span></span>
-      <span class="sig yoo"><img src="assets/sig-yoo.png" alt="유희진 부원장님 친필 사인" style="height:auto"><span>유희진 부원장님</span></span>
+  <div class="body-scroll">
+    <div class="body-in">
+      <div class="card">
+        <p class="c-top">2026년을 함께해 준, 우리 직원에게</p>
+        <p class="c-big">고마워요,<br>수고 많았어요</p>
+        <div class="c-heart" aria-hidden="true"><i></i>
+          <svg viewBox="0 0 24 24"><path d="M12 21c-4.6-2.9-7.5-5.4-7.5-8.6A4 4 0 0 1 12 10a4 4 0 0 1 7.5 2.4c0 3.2-2.9 5.7-7.5 8.6z"/></svg>
+          <i></i></div>
+        <p class="c-27">2027년도 함께해요</p>
+        <p class="c-cheer">모두 사랑해요, 2027 화이팅!</p>
+        <p class="c-mid">'좋은 아침(굿모닝)'을 바라는 진심으로</p>
+        <p class="c-mid2">평생 주치의</p>
+        <div class="sigs">
+          <span class="sig jang"><img src="assets/sig-jang.png" alt="장봉환 원장님 친필 사인" style="height:auto"><span>장봉환 원장님</span></span>
+          <span class="sig yoo"><img src="assets/sig-yoo.png" alt="유희진 부원장님 친필 사인" style="height:auto"><span>유희진 부원장님</span></span>
+        </div>
+        <div class="c-foot"><strong>굿모닝펫동물병원</strong><span>SINCE 2003</span></div>
+      </div>
+      <div class="end-f"><div class="wm">GOODMORNING PET</div><div class="yr">2026 → 2027</div></div>
     </div>
-    <div class="c-foot"><strong>굿모닝펫동물병원</strong><span>SINCE 2003</span></div>
   </div>
-
-  <div class="end-f"><div class="wm">GOODMORNING PET</div><div class="yr">2026 → 2027</div></div>
-  <div class="end-ui">
-    <button id="again" type="button">처음부터 다시</button>
-    <button id="backLetter" type="button">카드 다시 보기</button>
-    <button id="music" type="button" aria-pressed="false">음악 끄기</button>
+  <div class="actbar">
+    <div class="end-ui">
+      <button id="again" type="button">처음부터 다시</button>
+      <button id="backLetter" type="button">카드 다시 보기</button>
+      <button id="music" type="button" aria-pressed="false">음악 끄기</button>
+    </div>
   </div>
 </section>
 
@@ -335,6 +410,8 @@ const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수�
     prog.style.transition="none"; prog.style.width="0%";
     preload(i+1); preload(i+2);
     live.textContent=(i+1)+"번째 사진, "+d.cap;
+    const last = (i===N-1);
+    $("next").setAttribute("aria-label", last ? "다음 화면 — 영준쌤 카드 보기" : "다음 사진 ›");
     if(playing && !paused){
       void prog.offsetWidth;
       prog.style.transition=`width ${STEP}ms linear`; prog.style.width="100%";
@@ -342,8 +419,14 @@ const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수�
   }
   function go(el){
     [stage,tl,letter,nua,end].forEach(s=>{ if(s) s.hidden = (s!==el); });
+    document.querySelectorAll(".body-scroll").forEach(e=>{ e.scrollTop=0; });
     window.scrollTo(0,0);
   }
+  function nextPhoto(){
+    if(i>=N-1){ toLetter(); return; }
+    show(i+1);
+  }
+  function prevPhoto(){ show(i-1); }
   function syncMusicLabel(){
     $("music").textContent = bgm.paused ? "음악 켜기" : "음악 끄기";
     $("music").setAttribute("aria-pressed", bgm.paused ? "true" : "false");
@@ -351,7 +434,7 @@ const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수�
   function startPlay(){
     playing=true; paused=false; $("pause").textContent="일시정지";
     go(tl); show(i);
-    clearInterval(timer); timer=setInterval(()=>{ if(!paused) show(i+1); }, STEP);
+    clearInterval(timer); timer=setInterval(()=>{ if(paused) return; if(i>=N-1){ toLetter(); return; } show(i+1); }, STEP);
     if(bgm.paused) bgm.play().catch(()=>{});
   }
   function toLetter(){
@@ -374,8 +457,8 @@ const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수�
   }
 
   $("btnPlay").addEventListener("click", startPlay);
-  $("next").addEventListener("click", ()=>show(i+1));
-  $("prev").addEventListener("click", ()=>show(i-1));
+  $("next").addEventListener("click", nextPhoto);
+  $("prev").addEventListener("click", prevPhoto);
   $("skip").addEventListener("click", toLetter);
   $("toNua").addEventListener("click", toNua);
   $("toEnd").addEventListener("click", toEnd);
@@ -387,7 +470,7 @@ const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수�
     if(paused){ const w=prog.getBoundingClientRect().width; prog.style.transition="none"; prog.style.width=w+"px"; }
     else { void prog.offsetWidth; prog.style.transition=`width ${STEP}ms linear`; prog.style.width="100%"; }
   });
-  shot.addEventListener("click", ()=>{ if(playing&&!paused) show(i+1); });
+  shot.addEventListener("click", ()=>{ if(playing&&!paused) nextPhoto(); });
   $("again").addEventListener("click", restart);
   $("music").addEventListener("click", e=>{
     if(bgm.paused){ bgm.play().catch(()=>{}); } else { bgm.pause(); }
@@ -395,8 +478,8 @@ const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수�
   });
   document.addEventListener("keydown", e=>{
     if(tl.hidden) return;
-    if(e.key==="ArrowRight") show(i+1);
-    if(e.key==="ArrowLeft") show(i-1);
+    if(e.key==="ArrowRight") nextPhoto();
+    if(e.key==="ArrowLeft") prevPhoto();
     if(e.key==="Escape") toLetter();
   });
   preload(0); preload(1);
