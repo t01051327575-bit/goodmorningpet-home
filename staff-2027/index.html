@@ -68,13 +68,28 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .tl-in{position:relative;z-index:3;flex:1;display:flex;flex-direction:column;padding:calc(12px + env(safe-area-inset-top)) 14px calc(12px + env(safe-area-inset-bottom))}
 .tl-head{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#f6dcc8;font-size:13px;letter-spacing:.05em}
 .tl-head .cnt{font-variant-numeric:tabular-nums;color:rgba(246,220,200,.7)}
+/* 시간의 흐름 — 날짜/시기 라벨 + 35장 진행 바(스크럽) + 챕터 구간 */
+.tl-flow{flex:none;width:100%;max-width:440px;margin:8px auto 0}
+.flow-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:5px}
+.when{display:inline-flex;align-items:center;gap:6px;min-width:0;flex:1 1 auto;font-size:12px;letter-spacing:.03em;color:var(--gold-l);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.when::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--rose);box-shadow:0 0 8px rgba(241,196,189,.85)}
+.flow-tag{flex:none;font-size:10.5px;letter-spacing:.16em;color:rgba(246,220,200,.5)}
+.flow-bars{position:relative;height:24px;display:flex;align-items:center}
+.flow-ticks{display:flex;gap:5px;width:100%;height:12px;align-items:center;pointer-events:none}
+.fseg{display:flex;gap:2px;align-items:center;height:100%;min-width:0}
+.ftk{flex:1;min-width:0;height:4px;border-radius:2px;background:rgba(246,220,200,.22);transition:background .2s ease,height .2s ease}
+.ftk.done{background:linear-gradient(90deg,#d9b26e,#b98a3e)}
+.ftk.cur{height:10px;border-radius:3px;background:linear-gradient(180deg,#fff3e2,#efc98f);box-shadow:0 0 8px rgba(243,206,152,.8)}
+.flow-range{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;opacity:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:none}
+.flow-leg{display:flex;gap:5px;margin-top:4px;font-size:10.5px;letter-spacing:.02em;color:rgba(246,220,200,.46);line-height:1.3}
+.flow-leg span{min-width:0;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .2s ease}
+.flow-leg span.on{color:var(--gold-l);font-weight:700}
 .tl-card{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:6px 0}
 .frame{width:100%;max-width:440px;background:#fffdf8;border-radius:18px;padding:8px;
   box-shadow:0 20px 42px rgba(0,0,0,.46),0 0 0 1px rgba(226,190,126,.5)}
 .frame img{width:100%;height:auto;max-height:60svh;object-fit:contain;border-radius:12px;background:#efe7d8}
 .cap{width:100%;max-width:450px;text-align:center;color:#fdf1e9}
 .cap b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(17px,5vw,22px);line-height:1.4}
-.cap i{display:block;margin-top:5px;font-style:normal;font-size:12.5px;color:var(--gold-l)}
 .bar{height:2px;background:rgba(246,220,200,.22);border-radius:2px;overflow:hidden;width:100%;max-width:440px}
 .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold-l),var(--rose))}
 .tl-ui{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;flex:none}
@@ -86,6 +101,12 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
   background:linear-gradient(180deg,#f7dfb4,#e8c182);border:1px solid rgba(255,242,220,.85);
   box-shadow:0 6px 16px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.6)}
 .tl-ui .go span{line-height:1}
+/* 재생 속도 칩 — 0.4s / 0.85s / 1.0s / 1.7s(기본) */
+.tl-speeds{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:8px;flex:none}
+.tl-speeds button{height:32px;min-width:52px;padding:0 10px;border-radius:999px;font-size:12px;letter-spacing:.02em;color:#f6dcc8;
+  background:rgba(255,236,220,.12);border:1px solid rgba(246,220,200,.36);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tl-speeds button.on{color:#5d0d10;font-weight:700;background:linear-gradient(180deg,#f8e2ba,#e8c182);border-color:rgba(255,242,220,.85);
+  box-shadow:0 4px 12px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.6)}
 .tl-hint{margin:8px 0 0;text-align:center;font-size:11px;color:rgba(246,220,200,.55)}
 
 /* 공용 — 스크롤 본문 + 하단 고정 버튼 (카톡 인앱 낮은 화면에서도 버튼이 항상 보임) */
@@ -168,11 +189,13 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
   .c-big{font-size:clamp(28px,8.6vw,38px)}
   .sigs{margin:14px 0 0}
   .c-foot{margin-top:14px}
-  .frame img{max-height:56svh}
+  .frame img{max-height:54svh}
   .tl-card{gap:10px}
   .tl-ui{margin-top:10px;gap:7px}
   .tl-ui button{height:44px;min-width:44px}
   .tl-ui .wide,.tl-ui .go{padding:0 13px;font-size:13.5px}
+  .tl-speeds{margin-top:7px}
+  .tl-speeds button{height:31px;min-width:50px;font-size:11.5px}
   .tl-hint{margin-top:6px}
   .pola{max-width:min(268px,34svh)}
   .l-ol{margin-bottom:4px}.l-rule{margin-bottom:10px}
@@ -190,8 +213,15 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
   .actbar{padding-top:6px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
   .tl-hint{display:none}
   .tl-card{gap:8px;padding:4px 0}
-  .frame img{max-height:55svh}
-  .cap b{font-size:clamp(16px,4.8vw,20px)}
+  .frame img{max-height:50svh}
+  .cap b{font-size:clamp(15.5px,4.6vw,19px)}
+  .tl-flow{margin-top:6px}
+  .flow-meta{margin-bottom:3px}
+  .when{font-size:11.5px}
+  .flow-bars{height:22px}
+  .flow-leg{margin-top:3px;font-size:10px}
+  .tl-speeds{margin-top:6px}
+  .tl-speeds button{height:30px;min-width:48px}
   .nua .body-scroll{padding-top:calc(10px + env(safe-area-inset-top))}
   .nua-cap{margin-top:10px}
   .nua .l-foot{display:none}
@@ -266,10 +296,22 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 <section class="sec tl" id="tl" hidden aria-label="2026년의 기록 — 사진 35장">
   <div class="amb" id="amb" aria-hidden="true"></div>
   <div class="tl-in">
-    <div class="tl-head"><span class="ch" id="ch">2026 · 배움과 나눔</span><span class="cnt" id="cnt">01 / 35</span></div>
+    <div class="tl-head"><span class="ch" id="ch">2026 → 2027 · 한 해의 시간들</span><span class="cnt" id="cnt">01 / 35</span></div>
+    <!-- 시간의 흐름: 날짜/시기 라벨 + 35장 진행 바(탭·드래그 스크럽) + 세 구간 -->
+    <div class="tl-flow" id="flow" aria-label="시간의 흐름 — 2026년 사진 35장 진행 바">
+      <div class="flow-meta">
+        <span class="when" id="when">2026. 6. 24 · 건국대</span>
+        <span class="flow-tag" aria-hidden="true">시간의 흐름</span>
+      </div>
+      <div class="flow-bars">
+        <div class="flow-ticks" id="flowTicks" aria-hidden="true"></div>
+        <input id="scrub" class="flow-range" type="range" min="0" max="34" step="1" value="0" aria-label="사진 위치 — 끌어서 원하는 장으로 바로 이동">
+      </div>
+      <div class="flow-leg" id="flowLeg" aria-hidden="true"></div>
+    </div>
     <div class="tl-card">
       <div class="frame"><img id="shot" alt="" width="944" height="1180" decoding="async"></div>
-      <div class="cap"><b id="cap"></b><i id="sub"></i></div>
+      <div class="cap"><b id="cap"></b></div>
       <div class="bar" aria-hidden="true"><i id="prog"></i></div>
     </div>
     <div class="tl-ui">
@@ -278,7 +320,13 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
       <button id="next" type="button" aria-label="다음 사진 ›"><svg viewBox="0 0 24 24"><path d="M8.5 4.5 16 12l-7.5 7.5L7 17.9 13.1 12 7 5.9z"/></svg></button>
       <button id="skip" class="go" type="button" aria-label="다음 화면 — 영준쌤 카드 보기">다음으로 <span aria-hidden="true">→</span></button>
     </div>
-    <p class="tl-hint">사진을 눌러도 다음 장으로 넘어가요</p>
+    <div class="tl-speeds" id="speeds" role="group" aria-label="재생 속도">
+      <button type="button" data-ms="400">0.4s</button>
+      <button type="button" data-ms="850">0.85s</button>
+      <button type="button" data-ms="1000">1.0s</button>
+      <button type="button" data-ms="1700" class="on" aria-pressed="true">1.7s</button>
+    </div>
+    <p class="tl-hint">좌·우로 밀거나 사진을 눌러도 넘어가요</p>
   </div>
 </section>
 
@@ -363,7 +411,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
   </div>
 </section>
 
-<audio id="bgm" src="bgm.mp3" loop preload="none"></audio>
+<audio id="bgm" src="bgm.mp3?v=2" loop preload="none"></audio>
 <p class="sr" id="live" aria-live="polite"></p>
 
 <script>
@@ -384,32 +432,69 @@ const MESSAGE = [
   "사랑해요. 정말 수고 많았어요."
 ];
 const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수의학도를 위한 경영학 세미나","sub":"2026. 6. 24 · 건국대"},{"s":"photos/02.jpg","w":944,"h":629,"ch":"A","cap":"유희진 부원장님의 발표 — 진심경영","sub":"2026. 6. 24 · 건국대 경영학 세미나"},{"s":"photos/03.jpg","w":944,"h":629,"ch":"A","cap":"원장님의 건강검진 이야기","sub":"2026. 6. 24 · 건국대 경영학 세미나"},{"s":"photos/04.jpg","w":944,"h":708,"ch":"A","cap":"「굿모닝펫을 소개합니다」 강연","sub":"2026. 7. 8"},{"s":"photos/05.jpg","w":944,"h":629,"ch":"A","cap":"부산 BVC — 유희진 부원장님의 발표","sub":"2026. 8. 29"},{"s":"photos/06.jpg","w":944,"h":656,"ch":"A","cap":"「주 2.5일 진료」, 원장님의 발표","sub":"2026. 8. 29 · 부산 BVC"},{"s":"photos/07.jpg","w":944,"h":630,"ch":"A","cap":"중국 루이첸 방문단, 병원 앞에서","sub":"2026. 9. 3"},{"s":"photos/08.jpg","w":944,"h":629,"ch":"A","cap":"운영 시스템을 소개하며","sub":"2026. 9. 3 · 중국 루이첸 방문단"},{"s":"photos/09.jpg","w":600,"h":594,"ch":"A","cap":"진료실을 함께 둘러보며","sub":"2026. 9. 3 · 중국 루이첸 방문단"},{"s":"photos/10.jpg","w":944,"h":630,"ch":"A","cap":"충북대 수의대 특강, 학생들과 함께","sub":"2026. 9"},{"s":"photos/11.jpg","w":944,"h":708,"ch":"A","cap":"세계의 수의사 학생들과","sub":"International Exchange Program"},{"s":"photos/12.jpg","w":944,"h":704,"ch":"A","cap":"「1인병원 우수사례」, 원장님과 학생들","sub":"2026"},{"s":"photos/13.jpg","w":944,"h":708,"ch":"A","cap":"킨텍스 — 굿모닝펫을 소개합니다","sub":"2026"},{"s":"photos/14.jpg","w":944,"h":640,"ch":"A","cap":"2026 대한민국 반려동물 문화대상","sub":"교육 부문 대상 · 2026. 11. 26"},{"s":"photos/15.jpg","w":944,"h":708,"ch":"A","cap":"제주 AI 부트캠프 — 유희진의 강연","sub":"2026. 12"},{"s":"photos/16.jpg","w":944,"h":629,"ch":"A","cap":"수업 현장, 노트북 너머","sub":"2026. 12 · 제주 AI 부트캠프"},{"s":"photos/17.jpg","w":944,"h":952,"ch":"A","cap":"굿모닝펫 위생미용 클래스","sub":"우리집 강아지, 내 손으로"},{"s":"photos/18.jpg","w":944,"h":1180,"ch":"A","cap":"직접 배우는 시간","sub":"굿모닝펫 위생미용 클래스"},{"s":"photos/19.jpg","w":944,"h":1180,"ch":"B","cap":"검사실 — 한 방울도 놓치지 않고","sub":null},{"s":"photos/20.jpg","w":944,"h":1180,"ch":"B","cap":"오픈 수술실, 함께하는 시간","sub":null},{"s":"photos/21.jpg","w":944,"h":1180,"ch":"B","cap":"「처치 중」 — 오픈 수술실","sub":null},{"s":"photos/22.jpg","w":944,"h":1180,"ch":"B","cap":"굿모닝펫 데스크, 오늘도 굿모닝","sub":null},{"s":"photos/23.jpg","w":944,"h":629,"ch":"B","cap":"보호자님을 맞이하는 자리","sub":null},{"s":"photos/24.jpg","w":944,"h":629,"ch":"B","cap":"카메라 앞에서도 진심","sub":null},{"s":"photos/25.jpg","w":944,"h":1180,"ch":"B","cap":"동탄역에서, 직원들과 한 장","sub":null},{"s":"photos/26.jpg","w":944,"h":709,"ch":"B","cap":"사세보 「LOVE」 앞에서, 넷이서","sub":null},{"s":"photos/27.jpg","w":944,"h":708,"ch":"B","cap":"차 안에서도, 환하게","sub":null},{"s":"photos/28.jpg","w":944,"h":848,"ch":"B","cap":"개원 기념, 스태프들과 함께","sub":null},{"s":"photos/29.jpg","w":944,"h":630,"ch":"B","cap":"너와함개냥 의료봉사, 다섯이서","sub":"2026. 1. 6"},{"s":"photos/30.jpg","w":944,"h":629,"ch":"B","cap":"제주 AI 캠프 — 함께 만세!","sub":"2026. 12"},{"s":"photos/31.jpg","w":944,"h":629,"ch":"H","cap":"진료실에서, 늘 아이 곁에","sub":null},{"s":"photos/32.jpg","w":944,"h":1180,"ch":"H","cap":"아이의 눈을 맞춰 주는 손길","sub":null},{"s":"photos/33.jpg","w":944,"h":1180,"ch":"H","cap":"먼 바다까지, 함께","sub":null},{"s":"photos/34.jpg","w":944,"h":751,"ch":"H","cap":"생일을 함께 축하해 준 직원들","sub":null},{"s":"photos/35.jpg","w":944,"h":824,"ch":"H","cap":"전원 한 장, 함께라서 고마워","sub":null}];
+/* 2026년의 세 구간 — 타임라인 범례와 날짜/시기 라벨에 사용 */
+const CH_LABEL = { A: "2026 · 배움과 나눔", B: "2026 · 굿모닝펫의 하루", H: "2026 · 함께해 준 우리 직원" };
+const CH_SHORT = { A: "배움과 나눔", B: "굿모닝펫의 하루", H: "우리 직원" };
 (function(){
   "use strict";
   const $ = id => document.getElementById(id);
   const stage=$("stage"), tl=$("tl"), letter=$("letter"), nua=$("nua"), end=$("end");
   const nv=$("nuaVideo");
-  const shot=$("shot"), amb=$("amb"), cap=$("cap"), sub=$("sub"), chEl=$("ch"), cnt=$("cnt"), prog=$("prog");
+  const shot=$("shot"), amb=$("amb"), cap=$("cap"), chEl=$("ch"), cnt=$("cnt"), prog=$("prog");
+  const whenEl=$("when"), flowTicks=$("flowTicks"), flowLeg=$("flowLeg"), scrubEl=$("scrub");
   const bgm=$("bgm"), live=$("live");
-  const N=DATA.length, STEP=1700;
-  let i=0, timer=null, playing=false, paused=false;
+  const N=DATA.length;
+  let STEP=1700, i=0, timer=null, playing=false, paused=false;
+  let ticks=[], legs={}, swX=0, swY=0, swOn=false, swAt=0;
 
   bgm.volume=0.72;
   $("lmsg").innerHTML = MESSAGE.map(s=> s ? `<span>${s}</span>` : `<span class="l-gap"></span>`).join("");
   letter.classList.toggle("long", MESSAGE.filter(s=>s).length >= 6);
 
+  /* 시간의 흐름 — 사진 35장을 세 구간(배움과 나눔 18 · 굿모닝펫의 하루 12 · 우리 직원 5)으로 묶어 한 줄에 */
+  (function buildFlow(){
+    const groups=[];
+    DATA.forEach((d,k)=>{
+      const last=groups[groups.length-1];
+      if(!last || last.ch!==d.ch) groups.push({ch:d.ch, ks:[k]});
+      else last.ks.push(k);
+    });
+    groups.forEach(g=>{
+      const seg=document.createElement("span"); seg.className="fseg"; seg.style.flex=String(g.ks.length);
+      g.ks.forEach(k=>{
+        const t=document.createElement("i"); t.className="ftk"; seg.appendChild(t); ticks[k]=t;
+      });
+      flowTicks.appendChild(seg);
+      const lb=document.createElement("span"); lb.textContent=CH_SHORT[g.ch]||CH_LABEL[g.ch]||"";
+      lb.style.flex=String(g.ks.length); flowLeg.appendChild(lb); legs[g.ch]=lb;
+    });
+    if(scrubEl) scrubEl.max=String(N-1);
+  })();
+
   function preload(k){ if(k>=0&&k<N){ const im=new Image(); im.src=DATA[k].s; } }
+  function paintFlow(){
+    for(let k=0;k<N;k++){
+      const t=ticks[k]; if(!t) continue;
+      t.classList.toggle("cur", k===i);
+      t.classList.toggle("done", k<i);
+    }
+    Object.keys(legs).forEach(ch=>legs[ch].classList.toggle("on", ch===DATA[i].ch));
+    if(scrubEl) scrubEl.value=String(i);
+  }
+  function whenOf(d){ return d.sub || CH_LABEL[d.ch] || "2026 · 한 해의 기록"; }
   function show(k){
     i=(k+N)%N;
     const d=DATA[i];
     shot.src=d.s; shot.alt=d.cap+(d.sub?" — "+d.sub:"");
-    cap.textContent=d.cap; sub.textContent=d.sub||""; sub.hidden=!d.sub;
-    chEl.textContent = d.ch==="A" ? "2026 · 배움과 나눔" : d.ch==="B" ? "2026 · 굿모닝펫의 하루" : "2026 · 함께해 준 우리 직원";
+    cap.textContent=d.cap;
+    whenEl.textContent=whenOf(d); whenEl.title=whenOf(d);
+    chEl.textContent = "2026 → 2027 · 한 해의 시간들";
     cnt.textContent=String(i+1).padStart(2,"0")+" / "+String(N).padStart(2,"0");
     amb.style.backgroundImage=`url("${d.s}")`;
     prog.style.transition="none"; prog.style.width="0%";
+    paintFlow();
     preload(i+1); preload(i+2);
-    live.textContent=(i+1)+"번째 사진, "+d.cap;
+    live.textContent=(i+1)+"번째 사진, "+d.cap+" — "+whenOf(d);
     const last = (i===N-1);
     $("next").setAttribute("aria-label", last ? "다음 화면 — 영준쌤 카드 보기" : "다음 사진 ›");
     if(playing && !paused){
@@ -422,11 +507,20 @@ const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수�
     document.querySelectorAll(".body-scroll").forEach(e=>{ e.scrollTop=0; });
     window.scrollTo(0,0);
   }
+  function resetTimer(){
+    clearInterval(timer); timer=null;
+    if(!playing) return;
+    timer=setInterval(()=>{ if(paused) return; if(i>=N-1){ toLetter(); return; } show(i+1); }, STEP);
+  }
   function nextPhoto(){
     if(i>=N-1){ toLetter(); return; }
     show(i+1);
   }
   function prevPhoto(){ show(i-1); }
+  function stepPhoto(dir){
+    if(dir>0) nextPhoto(); else prevPhoto();
+    if(playing && !paused) resetTimer();
+  }
   function syncMusicLabel(){
     $("music").textContent = bgm.paused ? "음악 켜기" : "음악 끄기";
     $("music").setAttribute("aria-pressed", bgm.paused ? "true" : "false");
@@ -434,7 +528,7 @@ const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수�
   function startPlay(){
     playing=true; paused=false; $("pause").textContent="일시정지";
     go(tl); show(i);
-    clearInterval(timer); timer=setInterval(()=>{ if(paused) return; if(i>=N-1){ toLetter(); return; } show(i+1); }, STEP);
+    resetTimer();
     if(bgm.paused) bgm.play().catch(()=>{});
   }
   function toLetter(){
@@ -457,8 +551,8 @@ const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수�
   }
 
   $("btnPlay").addEventListener("click", startPlay);
-  $("next").addEventListener("click", nextPhoto);
-  $("prev").addEventListener("click", prevPhoto);
+  $("next").addEventListener("click", ()=>{ stepPhoto(1); });
+  $("prev").addEventListener("click", ()=>{ stepPhoto(-1); });
   $("skip").addEventListener("click", toLetter);
   $("toNua").addEventListener("click", toNua);
   $("toEnd").addEventListener("click", toEnd);
@@ -468,21 +562,79 @@ const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수�
     paused=!paused;
     e.currentTarget.textContent = paused ? "이어보기" : "일시정지";
     if(paused){ const w=prog.getBoundingClientRect().width; prog.style.transition="none"; prog.style.width=w+"px"; }
-    else { void prog.offsetWidth; prog.style.transition=`width ${STEP}ms linear`; prog.style.width="100%"; }
+    else { void prog.offsetWidth; prog.style.transition=`width ${STEP}ms linear`; prog.style.width="100%"; resetTimer(); }
   });
-  shot.addEventListener("click", ()=>{ if(playing&&!paused) nextPhoto(); });
+  shot.addEventListener("click", ()=>{
+    if(Date.now()-swAt < 450) return;               /* 방금 스와이프한 뒤 따라오는 클릭은 무시 */
+    if(playing && !paused) stepPhoto(1);
+  });
   $("again").addEventListener("click", restart);
   $("music").addEventListener("click", e=>{
     if(bgm.paused){ bgm.play().catch(()=>{}); } else { bgm.pause(); }
     syncMusicLabel();
   });
+
+  /* 재생 속도 칩 — 0.4s / 0.85s / 1.0s / 1.7s */
+  document.querySelectorAll("#speeds button").forEach(b=>{
+    b.addEventListener("click", e=>{
+      e.stopPropagation();
+      STEP=parseInt(b.dataset.ms,10)||1700;
+      document.querySelectorAll("#speeds button").forEach(x=>{
+        const on=(x===b); x.classList.toggle("on", on); x.setAttribute("aria-pressed", on?"true":"false");
+      });
+      if(playing && !paused){ show(i); resetTimer(); }
+    });
+  });
+
+  /* 좌·우 스와이프 — 왼쪽으로 밀면 다음 장, 오른쪽으로 밀면 이전 장 (버튼·타임라인·속도 칩 위 터치는 제외) */
+  tl.addEventListener("touchstart", e=>{
+    if(!playing || !e.touches || e.touches.length!==1){ swOn=false; return; }
+    const t=e.target;
+    if(t && t.closest && t.closest("button, input, .tl-ui, .tl-speeds, .tl-flow")){ swOn=false; return; }
+    swX=e.touches[0].clientX; swY=e.touches[0].clientY; swOn=true;
+  }, {passive:true});
+  tl.addEventListener("touchend", e=>{
+    if(!swOn || !playing){ swOn=false; return; }
+    swOn=false;
+    const t=e.changedTouches && e.changedTouches[0]; if(!t) return;
+    const dx=t.clientX-swX, dy=t.clientY-swY;
+    if(Math.abs(dx)>40 && Math.abs(dx)>Math.abs(dy)*1.4){
+      swAt=Date.now();
+      stepPhoto(dx<0 ? 1 : -1);
+    }
+  }, {passive:true});
+  tl.addEventListener("touchcancel", ()=>{ swOn=false; }, {passive:true});
+
+  /* 진행 바(스크럽) — 탭·드래그로 35장 중 원하는 장으로 바로 이동 */
+  if(scrubEl){
+    scrubEl.addEventListener("input", e=>{
+      e.stopPropagation();
+      const k=Math.max(0, Math.min(N-1, parseInt(scrubEl.value,10)||0));
+      if(k===i) return;
+      show(k);
+      if(playing && !paused) resetTimer();
+    });
+    scrubEl.addEventListener("click", e=>e.stopPropagation());
+    scrubEl.addEventListener("change", e=>e.stopPropagation());
+  }
+
   document.addEventListener("keydown", e=>{
     if(tl.hidden) return;
-    if(e.key==="ArrowRight") nextPhoto();
-    if(e.key==="ArrowLeft") prevPhoto();
+    if(e.target===scrubEl) return;                  /* 진행 바에 포커스가 있으면 화살표는 스크럽이 처리 */
+    if(e.key==="ArrowRight") stepPhoto(1);
+    if(e.key==="ArrowLeft") stepPhoto(-1);
     if(e.key==="Escape") toLetter();
   });
   preload(0); preload(1);
+  /* 나머지 사진은 한가할 때 미리 받아 스크럽·스와이프가 끊기지 않게 */
+  let warm=2;
+  function warmNext(){
+    if(warm>=N) return;
+    preload(warm); warm++;
+    if(window.requestIdleCallback) requestIdleCallback(warmNext, {timeout:600});
+    else setTimeout(warmNext, 120);
+  }
+  window.addEventListener("load", ()=>setTimeout(warmNext, 200));
 })();
 </script>
 </body>
