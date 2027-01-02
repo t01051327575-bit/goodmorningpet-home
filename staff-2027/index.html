@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026년을 함께해 준 우리 직원에게 🩷</title>
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#5d0d10">
+<meta name="description" content="고마워요, 수고 많았어요 · 2027년도 함께해요 — 굿모닝펫동물병원">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235d0d10'/%3E%3Cpath d='M32 46c-8-5-13-9.5-13-15a7 7 0 0 1 13-3.5A7 7 0 0 1 45 31c0 5.5-5 10-13 15z' fill='%23f1c4bd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+:root{
+  --burgundy:#6b0f12;--burgundy-deep:#4a0709;--ink-burg:#6d1013;
+  --gold:#a87f2c;--gold-l:#e2be7e;--gold-p:#ecd09c;--rose:#f1c4bd;
+  --ink:#27313e;
+  --serif:'Gowun Batang','Nanum Myeongjo','Apple SD Gothic Neo',serif;
+  --rounded:'Gowun Dodum','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --pen:'Nanum Pen Script','Gowun Dodum',cursive;
+}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--burgundy-deep);color:var(--ink);font:16px/1.7 var(--rounded);overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+[hidden]{display:none!important}
+.sec{position:relative;min-height:100svh;overflow:hidden;isolation:isolate;display:flex;flex-direction:column}
+
+/* ───────── 오프닝 */
+.stage{align-items:center;justify-content:center;padding:26px 20px 20px;
+  background:radial-gradient(120% 62% at 50% 40%, #8f2024 0%, #74151a 34%, #5a0c10 62%, #3f0609 100%)}
+.stage::before{content:"";position:absolute;left:50%;top:34%;width:150vw;height:150vw;max-width:1400px;max-height:1400px;
+  transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(circle, rgba(236,150,104,.30) 0%, rgba(236,150,104,.12) 42%, transparent 68%);pointer-events:none;z-index:0}
+.sun-land{position:absolute;left:0;right:0;bottom:0;width:100%;height:42%;z-index:1;pointer-events:none}
+.poster{position:relative;z-index:2;width:100%;max-width:430px;text-align:center;color:#fdf1e9;display:flex;flex-direction:column;align-items:center}
+.p-eng{font:600 12.5px/1 var(--rounded);letter-spacing:.42em;color:var(--gold-l);margin:0 0 18px}
+.p-rule{display:flex;align-items:center;gap:12px;width:100%;max-width:290px;margin:0 auto 24px}
+.p-rule i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold-l))}
+.p-rule i:last-child{background:linear-gradient(90deg,var(--gold-l),transparent)}
+.p-rule svg{width:15px;height:15px;flex:none;fill:var(--rose)}
+.p-years{display:flex;align-items:center;justify-content:center;gap:12px;font-family:var(--serif);font-weight:700}
+.p-years .y26{font-size:clamp(40px,12.5vw,56px);color:#fdf1e9}
+.p-years .arw{font-size:clamp(24px,7vw,32px);color:var(--gold-l);line-height:1}
+.p-years .y27{font-size:clamp(40px,12.5vw,56px);color:var(--gold-p)}
+.p-title{font-family:var(--serif);font-weight:700;font-size:clamp(28px,8.6vw,38px);letter-spacing:.14em;margin:20px 0 0;color:#fdf1e9}
+.p-sub{font-size:clamp(13px,3.6vw,15px);color:var(--gold-l);letter-spacing:.08em;margin:13px 0 0}
+.p-sub2{font-size:13px;color:rgba(240,200,170,.8);margin:3px 0 0}
+.play{display:inline-flex;align-items:center;gap:10px;margin-top:32px;padding:15px 28px;border-radius:999px;
+  background:linear-gradient(180deg,#a8272c,#7d1418);color:#fff7ee;font-size:16px;
+  box-shadow:0 12px 30px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,225,205,.30);
+  border:1px solid rgba(236,196,150,.45);transition:transform .18s ease}
+.play:hover{transform:translateY(-2px)}
+.play svg{width:13px;height:15px;fill:#fff7ee}
+.p-foot{margin-top:34px;text-align:center;color:#fdf1e9}
+.p-foot strong{display:block;font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.14em}
+.p-foot span{display:block;margin-top:5px;font-size:11px;letter-spacing:.24em;color:var(--gold-l)}
+
+/* ───────── 사진 타임랩스 */
+.tl{background:#4a0709}
+.amb{position:absolute;inset:-40px;background:#3b0507 center/cover no-repeat;filter:blur(26px) brightness(.40) saturate(1.05);transform:scale(1.14);z-index:0}
+.tl::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:linear-gradient(180deg,rgba(20,2,4,.74) 0%,rgba(20,2,4,.20) 13%,transparent 26%,transparent 66%,rgba(20,2,4,.55) 88%,rgba(20,2,4,.9) 100%)}
+.tl-in{position:relative;z-index:3;flex:1;display:flex;flex-direction:column;padding:calc(12px + env(safe-area-inset-top)) 14px calc(12px + env(safe-area-inset-bottom))}
+.tl-head{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#f6dcc8;font-size:13px;letter-spacing:.05em}
+.tl-head .cnt{font-variant-numeric:tabular-nums;color:rgba(246,220,200,.7)}
+.tl-card{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:6px 0}
+.frame{width:100%;max-width:440px;background:#fffdf8;border-radius:18px;padding:8px;
+  box-shadow:0 20px 42px rgba(0,0,0,.46),0 0 0 1px rgba(226,190,126,.5)}
+.frame img{width:100%;height:auto;max-height:60svh;object-fit:contain;border-radius:12px;background:#efe7d8}
+.cap{width:100%;max-width:450px;text-align:center;color:#fdf1e9}
+.cap b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(17px,5vw,22px);line-height:1.4}
+.cap i{display:block;margin-top:5px;font-style:normal;font-size:12.5px;color:var(--gold-l)}
+.bar{height:2px;background:rgba(246,220,200,.22);border-radius:2px;overflow:hidden;width:100%;max-width:440px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold-l),var(--rose))}
+.tl-ui{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:12px}
+.tl-ui button{height:44px;min-width:44px;border-radius:22px;display:grid;place-items:center;color:#fdf1e9;
+  background:rgba(255,236,220,.12);border:1px solid rgba(246,220,200,.32)}
+.tl-ui svg{width:16px;height:16px;fill:currentColor}
+.tl-ui .wide{padding:0 18px;font-size:14px;letter-spacing:.04em;display:inline-flex;align-items:center}
+.tl-hint{margin:8px 0 0;text-align:center;font-size:11px;color:rgba(246,220,200,.5)}
+
+/* ───────── 영준쌤 카드 */
+.letter{background:radial-gradient(118% 58% at 50% 30%, #8a1c21 0%, #71151a 36%, #560b0f 66%, #3d0608 100%);
+  align-items:center;justify-content:center;padding:calc(26px + env(safe-area-inset-top)) 18px calc(22px + env(safe-area-inset-bottom));text-align:center}
+.l-ol{font-size:13px;letter-spacing:.28em;color:var(--gold-l);margin:0 0 8px}
+.l-rule{width:130px;height:1px;background:linear-gradient(90deg,transparent,#ba8c5c,transparent);margin:0 auto 16px}
+.pola{position:relative;width:100%;max-width:min(318px,40svh);background:#fdfaf3;border-radius:4px;padding:14px 14px 0;
+  box-shadow:0 22px 44px rgba(0,0,0,.5);transform:rotate(-1.3deg)}
+.pola img{width:100%;height:auto;border-radius:2px}
+.pola .pen{font-family:var(--pen);font-size:23px;color:#604a34;padding:8px 0 12px;letter-spacing:.02em}
+.l-msg{margin:20px 0 0;font-size:clamp(15px,4.4vw,18px);color:#fdf1e9;line-height:1.85;letter-spacing:.01em}
+.l-msg span{display:block}
+.l-msg .l-gap{height:.6em}
+.letter.long{padding-top:calc(16px + env(safe-area-inset-top));padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+.letter.long .l-ol{margin-bottom:4px}
+.letter.long .l-rule{margin-bottom:10px}
+.letter.long .pola{max-width:min(208px,26svh)}
+.letter.long .l-msg{margin-top:12px;font-size:clamp(13.5px,3.8vw,15.5px);line-height:1.62}
+.letter.long .l-msg .l-gap{height:.5em}
+.letter.long .l-next{margin-top:14px}
+.l-next{margin-top:26px;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;
+  color:#fdf1e9;background:rgba(255,236,220,.1);border:1px solid rgba(246,220,200,.34);font-size:14px}
+.l-foot{margin-top:auto;padding-top:16px;color:#e8c79c;font-size:11px;letter-spacing:.26em}
+
+/* ───────── 누아의 아침 (브랜드 영상) ───────── */
+.nua{background:radial-gradient(118% 58% at 50% 34%, #8a1c21 0%, #71151a 36%, #560b0f 66%, #3d0608 100%);
+  align-items:center;justify-content:center;padding:calc(26px + env(safe-area-inset-top)) 16px calc(22px + env(safe-area-inset-bottom));text-align:center}
+.nua-frame{position:relative;width:100%;max-width:820px;background:#fdfaf3;border-radius:14px;padding:8px;
+  box-shadow:0 22px 44px rgba(0,0,0,.5),0 0 0 1px rgba(226,190,126,.55)}
+.nua-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;background:#f4ecdd;object-fit:contain}
+.nua-cap{margin:16px 0 0;font-size:12.5px;letter-spacing:.2em;color:var(--gold-l)}
+.nua a{color:var(--gold-l)}
+
+/* ───────── 엔딩 편지 */
+.end{align-items:center;justify-content:center;padding:calc(26px + env(safe-area-inset-top)) 18px calc(20px + env(safe-area-inset-bottom));
+  background:radial-gradient(122% 60% at 50% 32%, #8a1c21 0%, #71151a 36%, #560b0f 64%, #3d0608 100%)}
+.end .sun-land{height:36%}
+.card{position:relative;z-index:2;width:100%;max-width:400px;background:linear-gradient(180deg,#fffcf5,#f9efdc);
+  border-radius:24px;padding:26px 22px 22px;text-align:center;
+  box-shadow:0 26px 54px rgba(0,0,0,.46),0 0 0 1px rgba(190,150,92,.85)}
+.card::before{content:"";position:absolute;inset:10px;border-radius:16px;border:1px solid rgba(214,184,134,.8);pointer-events:none}
+.c-top{font-size:13px;letter-spacing:.05em;color:#96703f;margin:0 0 12px}
+.c-big{font-family:var(--serif);font-weight:700;color:var(--ink-burg);margin:0;font-size:clamp(32px,9.2vw,42px);line-height:1.28}
+.c-heart{display:flex;align-items:center;gap:11px;margin:14px auto;max-width:240px}
+.c-heart i{flex:1;height:1px;background:linear-gradient(90deg,transparent,#c4a26c)}
+.c-heart i:last-child{background:linear-gradient(90deg,#c4a26c,transparent)}
+.c-heart svg{width:14px;height:14px;fill:#d67a82;flex:none}
+.c-27{font-family:var(--serif);font-weight:700;color:var(--ink-burg);margin:0;font-size:clamp(25px,7.2vw,32px);line-height:1.34}
+.c-cheer{display:inline-block;margin:12px auto 0;padding:6px 18px;border-radius:999px;background:#fae4b8;border:1.5px solid #c49c5c;
+  font-family:var(--serif);font-weight:700;font-size:clamp(14px,4.1vw,17px);letter-spacing:.01em;color:#6e1216;white-space:nowrap}
+.c-mid{margin:15px 0 0;font-size:13.5px;color:#96703f}
+.c-mid2{margin:6px 0 0;font-family:var(--serif);font-weight:700;font-size:18px;letter-spacing:.22em;color:#6a2320}
+.sigs{display:flex;align-items:flex-end;justify-content:center;gap:4px;margin:20px 0 0}
+.sig{display:flex;flex-direction:column;align-items:center;gap:3px}
+.sig.jang img{width:clamp(92px,26vw,112px)}
+.sig.yoo img{width:clamp(114px,32vw,142px)}
+.sig span{font-size:11px;color:#a5895f}
+.c-foot{margin:18px 0 0;padding-top:14px;border-top:1px solid rgba(214,184,134,.55)}
+.c-foot strong{display:block;font-family:var(--serif);font-weight:700;font-size:18px;letter-spacing:.12em;color:var(--ink-burg)}
+.c-foot span{display:block;margin-top:4px;font-size:10px;letter-spacing:.28em;color:#a5895f}
+.end-f{position:relative;z-index:2;margin-top:16px;text-align:center;color:#e8c79c}
+.end-f .wm{font-size:11.5px;letter-spacing:.38em;color:#f0d4a8}
+.end-f .yr{margin-top:5px;font-size:11.5px;letter-spacing:.18em;color:rgba(232,199,156,.7)}
+.end-ui{position:relative;z-index:2;display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;justify-content:center}
+.end-ui button{padding:10px 16px;border-radius:999px;font-size:13px;color:#fdf1e9;background:rgba(255,236,220,.1);
+  border:1px solid rgba(246,220,200,.3)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-height:760px){
+  .card{padding:20px 18px 18px}
+  .c-big{font-size:clamp(28px,8.6vw,38px)}
+  .sigs{margin:14px 0 0}
+  .c-foot{margin-top:14px}
+  .pola{max-width:min(268px,34svh)}
+  .l-ol{margin-bottom:4px}.l-rule{margin-bottom:10px}
+  .l-msg{margin-top:14px;font-size:15px;line-height:1.7}
+  .l-next{margin-top:16px;padding:10px 18px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media (min-width:760px){
+  .poster{max-width:470px}.frame{max-width:470px;padding:10px}.card{max-width:420px}
+  .pola{max-width:350px}.frame img{max-height:64svh}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════ 오프닝 ══════════ -->
+<section class="sec stage" id="stage" aria-label="2026년을 함께해 준 우리 직원에게 — 새해 인사">
+  <svg class="sun-land" viewBox="0 0 400 244" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="sunG" cx="50%" cy="38%" r="62%">
+        <stop offset="0%" stop-color="#f7b377"/><stop offset="58%" stop-color="#ea9058"/><stop offset="100%" stop-color="#d8763c"/>
+      </radialGradient>
+      <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a8624c"/><stop offset="100%" stop-color="#8d4a3a"/></linearGradient>
+      <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#82483a"/><stop offset="100%" stop-color="#6c362b"/></linearGradient>
+      <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5d2a22"/><stop offset="100%" stop-color="#4a1e18"/></linearGradient>
+      <linearGradient id="m4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d1512"/><stop offset="100%" stop-color="#2d0f0d"/></linearGradient>
+    </defs>
+    <circle cx="290" cy="150" r="46" fill="url(#sunG)"/>
+    <path d="M0 176 L34 158 L70 170 L104 140 L146 168 L182 150 L226 172 L266 146 L306 168 L346 154 L400 174 L400 244 L0 244 Z" fill="url(#m1)" opacity=".82"/>
+    <path d="M0 196 L44 176 L88 190 L130 168 L176 192 L220 176 L268 196 L314 178 L360 196 L400 186 L400 244 L0 244 Z" fill="url(#m2)" opacity=".9"/>
+    <path d="M0 214 Q60 200 120 212 T240 210 T400 214 L400 244 L0 244 Z" fill="url(#m3)"/>
+    <path d="M0 230 Q80 220 160 228 T400 228 L400 244 L0 244 Z" fill="url(#m4)"/>
+  </svg>
+
+  <div class="poster">
+    <p class="p-eng">GOODMORNING PET</p>
+    <div class="p-rule" aria-hidden="true"><i></i>
+      <svg viewBox="0 0 24 24"><path d="M12 21c-4.6-2.9-7.5-5.4-7.5-8.6A4 4 0 0 1 12 10a4 4 0 0 1 7.5 2.4c0 3.2-2.9 5.7-7.5 8.6z"/></svg>
+      <i></i></div>
+    <div class="p-years"><span class="y26">2026</span><span class="arw" aria-hidden="true">→</span><span class="y27">2027</span></div>
+    <h1 class="p-title">한 해의 시간들</h1>
+    <p class="p-sub">직원에게 드리는 2026년의 기록</p>
+    <p class="p-sub2">강의실에서, 진료실에서, 함께한 모든 자리</p>
+    <button class="play" id="btnPlay" type="button" aria-label="음악과 함께 사진 35장 보기 — 재생 시작">
+      <svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg> 음악과 함께 보기</button>
+    <div class="p-foot"><strong>굿모닝펫동물병원</strong><span>SINCE 2003 · 평생 주치의</span></div>
+  </div>
+</section>
+
+<!-- ══════════ 사진 타임랩스 ══════════ -->
+<section class="sec tl" id="tl" hidden aria-label="2026년의 기록 — 사진 35장">
+  <div class="amb" id="amb" aria-hidden="true"></div>
+  <div class="tl-in">
+    <div class="tl-head"><span class="ch" id="ch">2026 · 배움과 나눔</span><span class="cnt" id="cnt">01 / 35</span></div>
+    <div class="tl-card">
+      <div class="frame"><img id="shot" alt="" width="944" height="1180" decoding="async"></div>
+      <div class="cap"><b id="cap"></b><i id="sub"></i></div>
+      <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+    </div>
+    <div class="tl-ui">
+      <button id="prev" type="button" aria-label="이전 사진"><svg viewBox="0 0 24 24"><path d="M15.5 4.5 8 12l7.5 7.5 1.5-1.6L10.9 12 17 5.9z"/></svg></button>
+      <button id="pause" class="wide" type="button" aria-label="잠시 멈추기">일시정지</button>
+      <button id="next" type="button" aria-label="다음 사진"><svg viewBox="0 0 24 24"><path d="M8.5 4.5 16 12l-7.5 7.5L7 17.9 13.1 12 7 5.9z"/></svg></button>
+      <button id="skip" type="button" aria-label="편지 보기"><svg viewBox="0 0 24 24"><path d="M5 5h2v14H5zM9 5l9 7-9 7z"/></svg></button>
+    </div>
+    <p class="tl-hint">사진을 눌러도 다음 장으로 넘어가요</p>
+  </div>
+</section>
+
+<!-- ══════════ 영준쌤 카드 ══════════ -->
+<section class="sec letter" id="letter" hidden aria-label="영준쌤이 보낸 카드">
+  <p class="l-ol">한 장의 카드</p>
+  <div class="l-rule" aria-hidden="true"></div>
+  <div class="pola">
+    <img src="assets/letter-youngjun.jpg" alt="김영준 님이 보낸 손편지 카드 — 항상 바쁘게 살겠습니다, 감사합니다" width="727" height="1182">
+    <div class="pen">김영준 드림</div>
+  </div>
+  <div class="l-msg" id="lmsg"></div>
+  <button class="l-next" id="toNua" type="button">누아의 아침 보기 <span aria-hidden="true">→</span></button>
+  <div class="l-foot">GOODMORNING PET · 2026 → 2027</div>
+</section>
+
+<!-- ══════════ 누아의 아침 (브랜드 영상) ══════════ -->
+<section class="sec nua" id="nua" hidden aria-label="누아 — 굿모닝펫 20초 브랜드 영상">
+  <p class="l-ol">누아의 아침</p>
+  <div class="l-rule" aria-hidden="true"></div>
+  <div class="nua-frame">
+    <video id="nuaVideo" controls playsinline preload="metadata" poster="assets/nua-poster.jpg" width="960" height="540">
+      <source src="nua-morning-20s.mp4" type="video/mp4">
+      브라우저가 영상을 재생하지 못하면 <a href="nua-morning-20s.mp4">여기서 영상 보기</a>
+    </video>
+  </div>
+  <p class="nua-cap">굿모닝펫동물병원 · 20초</p>
+  <button class="l-next" id="toEnd" type="button">편지 보기 <span aria-hidden="true">→</span></button>
+  <div class="l-foot">GOODMORNING PET · 2026 → 2027</div>
+</section>
+
+<!-- ══════════ 엔딩 편지 ══════════ -->
+<section class="sec end" id="end" hidden aria-label="2026년을 함께해 준 우리 직원에게 — 편지">
+  <svg class="sun-land" viewBox="0 0 400 244" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <defs><radialGradient id="sunG2" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#f2ab74"/><stop offset="60%" stop-color="#e08a55"/><stop offset="100%" stop-color="#c26c38"/>
+    </radialGradient></defs>
+    <circle cx="200" cy="168" r="58" fill="url(#sunG2)"/>
+    <path d="M0 190 L40 170 L78 184 L116 160 L156 184 L196 166 L238 186 L280 164 L320 184 L360 172 L400 190 L400 244 L0 244 Z" fill="#5d2a22" opacity=".8"/>
+    <path d="M0 208 Q64 194 128 206 T256 204 T400 208 L400 244 L0 244 Z" fill="#431a15" opacity=".92"/>
+    <path d="M0 226 Q84 216 168 224 T400 224 L400 244 L0 244 Z" fill="#2d0f0d"/>
+  </svg>
+
+  <div class="card">
+    <p class="c-top">2026년을 함께해 준, 우리 직원에게</p>
+    <p class="c-big">고마워요,<br>수고 많았어요</p>
+    <div class="c-heart" aria-hidden="true"><i></i>
+      <svg viewBox="0 0 24 24"><path d="M12 21c-4.6-2.9-7.5-5.4-7.5-8.6A4 4 0 0 1 12 10a4 4 0 0 1 7.5 2.4c0 3.2-2.9 5.7-7.5 8.6z"/></svg>
+      <i></i></div>
+    <p class="c-27">2027년도 함께해요</p>
+    <p class="c-cheer">모두 사랑해요, 2027 화이팅!</p>
+    <p class="c-mid">'좋은 아침(굿모닝)'을 바라는 진심으로</p>
+    <p class="c-mid2">평생 주치의</p>
+    <div class="sigs">
+      <span class="sig jang"><img src="assets/sig-jang.png" alt="장봉환 원장님 친필 사인" style="height:auto"><span>장봉환 원장님</span></span>
+      <span class="sig yoo"><img src="assets/sig-yoo.png" alt="유희진 부원장님 친필 사인" style="height:auto"><span>유희진 부원장님</span></span>
+    </div>
+    <div class="c-foot"><strong>굿모닝펫동물병원</strong><span>SINCE 2003</span></div>
+  </div>
+
+  <div class="end-f"><div class="wm">GOODMORNING PET</div><div class="yr">2026 → 2027</div></div>
+  <div class="end-ui">
+    <button id="again" type="button">처음부터 다시</button>
+    <button id="backLetter" type="button">카드 다시 보기</button>
+    <button id="music" type="button" aria-pressed="false">음악 끄기</button>
+  </div>
+</section>
+
+<audio id="bgm" src="bgm.mp3" loop preload="none"></audio>
+<p class="sr" id="live" aria-live="polite"></p>
+
+<script>
+/* 직원에게 전하고 싶은 메시지 — 이 배열만 고치면 영상·카드 문구가 함께 바뀝니다. */
+const MESSAGE = [
+  "영준 학생에게 작은 카드를 받았습니다.",
+  "‘항상 바르게 살겠습니다’ 그 한 줄 앞에서",
+  "2003년에 굿모닝펫을 처음 열었던",
+  "밝은 해가 뜨는 아침을 다시 떠올렸어요.",
+  "",
+  "굿모닝은 직원, 보호자, 그리고 아이들까지",
+  "모두의 좋은 아침을 위해 가꾼 정원입니다.",
+  "",
+  "김수진, 이미연, 문은지, 윤민서 선생님.",
+  "올 한 해도 그 정원을 진심으로 지켜 줘서 고마워요.",
+  "모두의 좋은 아침이 평생 이어질 수 있도록",
+  "2027년에도 진심을 다하겠습니다.",
+  "사랑해요. 정말 수고 많았어요."
+];
+const DATA = [{"s":"photos/01.jpg","w":944,"h":630,"ch":"A","cap":"제2회 수의학도를 위한 경영학 세미나","sub":"2026. 6. 24 · 건국대"},{"s":"photos/02.jpg","w":944,"h":629,"ch":"A","cap":"유희진 부원장님의 발표 — 진심경영","sub":"2026. 6. 24 · 건국대 경영학 세미나"},{"s":"photos/03.jpg","w":944,"h":629,"ch":"A","cap":"원장님의 건강검진 이야기","sub":"2026. 6. 24 · 건국대 경영학 세미나"},{"s":"photos/04.jpg","w":944,"h":708,"ch":"A","cap":"「굿모닝펫을 소개합니다」 강연","sub":"2026. 7. 8"},{"s":"photos/05.jpg","w":944,"h":629,"ch":"A","cap":"부산 BVC — 유희진 부원장님의 발표","sub":"2026. 8. 29"},{"s":"photos/06.jpg","w":944,"h":656,"ch":"A","cap":"「주 2.5일 진료」, 원장님의 발표","sub":"2026. 8. 29 · 부산 BVC"},{"s":"photos/07.jpg","w":944,"h":630,"ch":"A","cap":"중국 루이첸 방문단, 병원 앞에서","sub":"2026. 9. 3"},{"s":"photos/08.jpg","w":944,"h":629,"ch":"A","cap":"운영 시스템을 소개하며","sub":"2026. 9. 3 · 중국 루이첸 방문단"},{"s":"photos/09.jpg","w":600,"h":594,"ch":"A","cap":"진료실을 함께 둘러보며","sub":"2026. 9. 3 · 중국 루이첸 방문단"},{"s":"photos/10.jpg","w":944,"h":630,"ch":"A","cap":"충북대 수의대 특강, 학생들과 함께","sub":"2026. 9"},{"s":"photos/11.jpg","w":944,"h":708,"ch":"A","cap":"세계의 수의사 학생들과","sub":"International Exchange Program"},{"s":"photos/12.jpg","w":944,"h":704,"ch":"A","cap":"「1인병원 우수사례」, 원장님과 학생들","sub":"2026"},{"s":"photos/13.jpg","w":944,"h":708,"ch":"A","cap":"킨텍스 — 굿모닝펫을 소개합니다","sub":"2026"},{"s":"photos/14.jpg","w":944,"h":640,"ch":"A","cap":"2026 대한민국 반려동물 문화대상","sub":"교육 부문 대상 · 2026. 11. 26"},{"s":"photos/15.jpg","w":944,"h":708,"ch":"A","cap":"제주 AI 부트캠프 — 유희진의 강연","sub":"2026. 12"},{"s":"photos/16.jpg","w":944,"h":629,"ch":"A","cap":"수업 현장, 노트북 너머","sub":"2026. 12 · 제주 AI 부트캠프"},{"s":"photos/17.jpg","w":944,"h":952,"ch":"A","cap":"굿모닝펫 위생미용 클래스","sub":"우리집 강아지, 내 손으로"},{"s":"photos/18.jpg","w":944,"h":1180,"ch":"A","cap":"직접 배우는 시간","sub":"굿모닝펫 위생미용 클래스"},{"s":"photos/19.jpg","w":944,"h":1180,"ch":"B","cap":"검사실 — 한 방울도 놓치지 않고","sub":null},{"s":"photos/20.jpg","w":944,"h":1180,"ch":"B","cap":"오픈 수술실, 함께하는 시간","sub":null},{"s":"photos/21.jpg","w":944,"h":1180,"ch":"B","cap":"「처치 중」 — 오픈 수술실","sub":null},{"s":"photos/22.jpg","w":944,"h":1180,"ch":"B","cap":"굿모닝펫 데스크, 오늘도 굿모닝","sub":null},{"s":"photos/23.jpg","w":944,"h":629,"ch":"B","cap":"보호자님을 맞이하는 자리","sub":null},{"s":"photos/24.jpg","w":944,"h":629,"ch":"B","cap":"카메라 앞에서도 진심","sub":null},{"s":"photos/25.jpg","w":944,"h":1180,"ch":"B","cap":"동탄역에서, 직원들과 한 장","sub":null},{"s":"photos/26.jpg","w":944,"h":709,"ch":"B","cap":"사세보 「LOVE」 앞에서, 넷이서","sub":null},{"s":"photos/27.jpg","w":944,"h":708,"ch":"B","cap":"차 안에서도, 환하게","sub":null},{"s":"photos/28.jpg","w":944,"h":848,"ch":"B","cap":"개원 기념, 스태프들과 함께","sub":null},{"s":"photos/29.jpg","w":944,"h":630,"ch":"B","cap":"너와함개냥 의료봉사, 다섯이서","sub":"2026. 1. 6"},{"s":"photos/30.jpg","w":944,"h":629,"ch":"B","cap":"제주 AI 캠프 — 함께 만세!","sub":"2026. 12"},{"s":"photos/31.jpg","w":944,"h":629,"ch":"H","cap":"진료실에서, 늘 아이 곁에","sub":null},{"s":"photos/32.jpg","w":944,"h":1180,"ch":"H","cap":"아이의 눈을 맞춰 주는 손길","sub":null},{"s":"photos/33.jpg","w":944,"h":1180,"ch":"H","cap":"먼 바다까지, 함께","sub":null},{"s":"photos/34.jpg","w":944,"h":751,"ch":"H","cap":"생일을 함께 축하해 준 직원들","sub":null},{"s":"photos/35.jpg","w":944,"h":824,"ch":"H","cap":"전원 한 장, 함께라서 고마워","sub":null}];
+(function(){
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const stage=$("stage"), tl=$("tl"), letter=$("letter"), nua=$("nua"), end=$("end");
+  const nv=$("nuaVideo");
+  const shot=$("shot"), amb=$("amb"), cap=$("cap"), sub=$("sub"), chEl=$("ch"), cnt=$("cnt"), prog=$("prog");
+  const bgm=$("bgm"), live=$("live");
+  const N=DATA.length, STEP=1700;
+  let i=0, timer=null, playing=false, paused=false;
+
+  bgm.volume=0.72;
+  $("lmsg").innerHTML = MESSAGE.map(s=> s ? `<span>${s}</span>` : `<span class="l-gap"></span>`).join("");
+  letter.classList.toggle("long", MESSAGE.filter(s=>s).length >= 6);
+
+  function preload(k){ if(k>=0&&k<N){ const im=new Image(); im.src=DATA[k].s; } }
+  function show(k){
+    i=(k+N)%N;
+    const d=DATA[i];
+    shot.src=d.s; shot.alt=d.cap+(d.sub?" — "+d.sub:"");
+    cap.textContent=d.cap; sub.textContent=d.sub||""; sub.hidden=!d.sub;
+    chEl.textContent = d.ch==="A" ? "2026 · 배움과 나눔" : d.ch==="B" ? "2026 · 굿모닝펫의 하루" : "2026 · 함께해 준 우리 직원";
+    cnt.textContent=String(i+1).padStart(2,"0")+" / "+String(N).padStart(2,"0");
+    amb.style.backgroundImage=`url("${d.s}")`;
+    prog.style.transition="none"; prog.style.width="0%";
+    preload(i+1); preload(i+2);
+    live.textContent=(i+1)+"번째 사진, "+d.cap;
+    if(playing && !paused){
+      void prog.offsetWidth;
+      prog.style.transition=`width ${STEP}ms linear`; prog.style.width="100%";
+    }
+  }
+  function go(el){
+    [stage,tl,letter,nua,end].forEach(s=>{ if(s) s.hidden = (s!==el); });
+    window.scrollTo(0,0);
+  }
+  function syncMusicLabel(){
+    $("music").textContent = bgm.paused ? "음악 켜기" : "음악 끄기";
+    $("music").setAttribute("aria-pressed", bgm.paused ? "true" : "false");
+  }
+  function startPlay(){
+    playing=true; paused=false; $("pause").textContent="일시정지";
+    go(tl); show(i);
+    clearInterval(timer); timer=setInterval(()=>{ if(!paused) show(i+1); }, STEP);
+    if(bgm.paused) bgm.play().catch(()=>{});
+  }
+  function toLetter(){
+    playing=false; clearInterval(timer); timer=null;
+    nv.pause();
+    go(letter);
+  }
+  function toNua(){
+    playing=false; clearInterval(timer); timer=null;
+    go(nua);
+    if(!bgm.paused){ bgm.pause(); }
+    syncMusicLabel();
+    nv.play().catch(()=>{});
+  }
+  function toEnd(){ nv.pause(); go(end); }
+  function restart(){
+    clearInterval(timer); timer=null; i=0; playing=false; paused=false;
+    nv.pause(); try{ nv.currentTime=0; }catch(_){}
+    go(stage);
+  }
+
+  $("btnPlay").addEventListener("click", startPlay);
+  $("next").addEventListener("click", ()=>show(i+1));
+  $("prev").addEventListener("click", ()=>show(i-1));
+  $("skip").addEventListener("click", toLetter);
+  $("toNua").addEventListener("click", toNua);
+  $("toEnd").addEventListener("click", toEnd);
+  nv.addEventListener("play", ()=>{ if(!bgm.paused){ bgm.pause(); syncMusicLabel(); } });
+  $("backLetter").addEventListener("click", toLetter);
+  $("pause").addEventListener("click", e=>{
+    paused=!paused;
+    e.currentTarget.textContent = paused ? "이어보기" : "일시정지";
+    if(paused){ const w=prog.getBoundingClientRect().width; prog.style.transition="none"; prog.style.width=w+"px"; }
+    else { void prog.offsetWidth; prog.style.transition=`width ${STEP}ms linear`; prog.style.width="100%"; }
+  });
+  shot.addEventListener("click", ()=>{ if(playing&&!paused) show(i+1); });
+  $("again").addEventListener("click", restart);
+  $("music").addEventListener("click", e=>{
+    if(bgm.paused){ bgm.play().catch(()=>{}); } else { bgm.pause(); }
+    syncMusicLabel();
+  });
+  document.addEventListener("keydown", e=>{
+    if(tl.hidden) return;
+    if(e.key==="ArrowRight") show(i+1);
+    if(e.key==="ArrowLeft") show(i-1);
+    if(e.key==="Escape") toLetter();
+  });
+  preload(0); preload(1);
+})();
+</script>
+</body>
+</html>
