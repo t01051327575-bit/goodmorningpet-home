@@ -188,6 +188,13 @@ html[lang="ja"] .pq-btn{font-size:12.5px;padding:9px 6px;gap:4px}
 .jump-btn+.jump-btn{border-left:1px solid rgba(255,255,255,.2)}
 .jump-btn:active{background:rgba(255,255,255,.18)}
 .jump-btn.jn{color:#ffe1aa}
+/* ---------- 슬라이드쇼 좌·우 화살표(‹ / ›) — 사진 가장자리, 재생 중에만 보임 (개인 카드 라이트박스 화살표와 같은 결) ---------- */
+.ss-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:42px;height:56px;border-radius:12px;border:1px solid rgba(255,255,255,.26);background:rgba(8,16,30,.34);color:#fff;font:400 30px/1 var(--serif);display:flex;align-items:center;justify-content:center;padding:0;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .35s ease,background .2s ease,transform .1s ease;-webkit-tap-highlight-color:transparent}
+.ss-arrow.prev{left:8px}
+.ss-arrow.next{right:8px}
+body[data-mode="run"] .ss-arrow{opacity:1;pointer-events:auto}
+.ss-arrow:active{transform:translateY(-50%) scale(.94);background:rgba(8,16,30,.52)}
+@media (min-width:760px){.ss-arrow{width:48px;height:64px;font-size:34px}.ss-arrow.prev{left:20px}.ss-arrow.next{right:20px}}
 
 /* ---------- finale (burgundy card) ---------- */
 .finale{position:absolute;inset:0;z-index:8;background:linear-gradient(180deg,#711114 0%,var(--burgundy) 42%,var(--burgundy-deep) 100%);color:var(--ivory);
@@ -321,6 +328,27 @@ html[lang="ja"] .pq-btn{font-size:12.5px;padding:9px 6px;gap:4px}
 .sc-btns .btn-mini{border:1px solid rgba(241,196,189,.36);border-radius:999px;background:transparent;color:var(--ivory);font:400 12.5px var(--rounded);letter-spacing:.01em;padding:10px 13px;white-space:nowrap}
 .sc-btns .btn-mini.go{background:linear-gradient(180deg,#ffe0a6,#f3b866);border-color:#ffe6b4;color:#5d0d10;font-weight:700;padding:11px 15px;box-shadow:0 6px 18px rgba(60,10,0,.32)}
 .sc-btns .btn-mini:active{transform:scale(.97)}
+/* ---------- 길천사들 사진 갤러리(영상 바로 아래 · 2열) + 크게 보기 ---------- */
+.sc-gal{width:100%;margin:14px 0 0}
+.sc-gal-cap{margin:0 0 8px;font:400 12px var(--serif);letter-spacing:.08em;color:#f3d3ac}
+.sc-gal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.sc-shot{position:relative;display:block;width:100%;aspect-ratio:1/1;padding:0;border-radius:12px;overflow:hidden;border:1px solid rgba(249,216,166,.42);background:#2a0a0a;box-shadow:0 8px 18px rgba(18,0,0,.32);-webkit-tap-highlight-color:transparent}
+.sc-shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%;transition:transform .3s ease}
+.sc-shot:active{transform:scale(.985)}
+.sc-shot:active img{transform:scale(1.04)}
+.sc-lb{position:fixed;inset:0;z-index:80;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 58px) 14px calc(env(safe-area-inset-bottom,0px) + 22px);background:rgba(14,3,4,.95);color:#fff4e6;opacity:0;transition:opacity .25s ease;touch-action:none}
+.sc-lb.show{opacity:1}
+.sc-lb[hidden]{display:none}
+.sc-lb-stage{position:relative;display:flex;align-items:center;justify-content:center;width:100%;flex:1 1 auto;min-height:0}
+.sc-lb-img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.6)}
+.sc-lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:56px;border-radius:12px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.1);color:#fff;font:400 28px/1 var(--serif);display:flex;align-items:center;justify-content:center;padding:0;-webkit-tap-highlight-color:transparent}
+.sc-lb-nav.prev{left:0}
+.sc-lb-nav.next{right:0}
+.sc-lb-close{position:absolute;top:calc(env(safe-area-inset-top,0px) + 12px);right:14px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;font-size:16px;line-height:1;z-index:2}
+.sc-lb-cap{margin:12px 0 0;font:400 14.5px/1.5 var(--serif);text-align:center;color:#fff4e6}
+.sc-lb-count{margin:5px 0 0;font:400 11.5px var(--serif);letter-spacing:.14em;color:rgba(249,216,166,.85)}
+body.lb-open{overflow:hidden}
+@media (min-width:760px){.sc-gal-grid{gap:12px}}
 @media (max-height:640px){.sc-vframe{width:min(34vw,150px)}}
 
 /* ---------- notice (main) ---------- */
@@ -648,6 +676,10 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
     </div>
   </div>
 
+  <!-- 슬라이드쇼 이전/다음 화살표(‹ / ›) — 사진 양옆 가장자리, 슬라이드 재생 중에만 보임 -->
+  <button class="ss-arrow prev" id="ssPrev" type="button" aria-label="이전 사진">‹</button>
+  <button class="ss-arrow next" id="ssNext" type="button" aria-label="다음 사진">›</button>
+
   <section class="streetcats" id="streetCats" hidden aria-label="길천사들 — 말없는 자리에서도">
     <div class="sc-inner">
       <p class="sc-head"><span class="k-since">GOODMORNING PET</span><span>길천사들</span></p>
@@ -656,11 +688,25 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
       <p class="sc-lede">곁을 주지 않던 길천사가<br>원장님에게 다가오던 영광스러운 날입니다.<br><br>저희도 그 천사들의 용기처럼<br>2027년에도 변함없이 진심으로 함께 하겠습니다.</p>
       <figure class="sc-card">
         <div class="sc-vframe">
-          <video class="sc-video" id="scVideo" src="streetcats-video.mp4" poster="streetcats-video-poster.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" aria-label="냥이집 앞 치즈 아이가 손끝 간식을 먹는 영상 — 9초"></video>
+          <video class="sc-video" id="scVideo" src="streetcats-video.mp4?v=2" poster="streetcats-video-poster.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" aria-label="냥이집 앞 치즈 아이가 손끝 간식을 먹는 영상 — 6초"></video>
           <button class="sc-vplay" id="scVPlay" type="button" aria-label="치즈 아이 영상 재생"><b aria-hidden="true">▶</b><span>영상 보기</span></button>
         </div>
-        <figcaption class="sc-cap">냥이집 앞 치즈 아이, 손끝의 간식 한입 · 9초</figcaption>
+        <figcaption class="sc-cap">냥이집 앞 치즈 아이, 손끝의 간식 한입 · 6초</figcaption>
       </figure>
+      <!-- 길천사들 사진 갤러리 — 영상 바로 아래 · 2열, 사진을 누르면 크게 보기 -->
+      <div class="sc-gal" id="scGal" role="group" aria-label="길천사들 사진 갤러리">
+        <p class="sc-gal-cap" id="scGalCap">길천사들 사진 8장 · 눌러서 크게 보기</p>
+        <div class="sc-gal-grid">
+          <button class="sc-shot" type="button" data-k="SC1" data-cap="냥이집을 찾아온 아이" aria-label="냥이집을 찾아온 아이"><img src="photos/57.jpg?v=1" alt="냥이집을 찾아온 아이" loading="lazy" decoding="async"></button>
+          <button class="sc-shot" type="button" data-k="SC2" data-cap="조용히 챙겨 온 한 끼" aria-label="조용히 챙겨 온 한 끼"><img src="photos/58.jpg?v=1" alt="조용히 챙겨 온 한 끼" loading="lazy" decoding="async"></button>
+          <button class="sc-shot" type="button" data-k="SC3" data-cap="바위 위 아이도 한입" aria-label="바위 위 아이도 한입"><img src="photos/59.jpg?v=1" alt="바위 위 아이도 한입" loading="lazy" decoding="async"></button>
+          <button class="sc-shot" type="button" data-k="SC4" data-cap="한 봉지 더 챙겨 와서" aria-label="한 봉지 더 챙겨 와서"><img src="photos/60.jpg?v=1" alt="한 봉지 더 챙겨 와서" loading="lazy" decoding="async"></button>
+          <button class="sc-shot" type="button" data-k="SC5" data-cap="간식까지 손끝에서" aria-label="간식까지 손끝에서"><img src="photos/61.jpg?v=1" alt="간식까지 손끝에서" loading="lazy" decoding="async"></button>
+          <button class="sc-shot" type="button" data-k="SC6" data-cap="손끝에 앞발을 얹고" aria-label="손끝에 앞발을 얹고"><img src="photos/62.jpg?v=1" alt="손끝에 앞발을 얹고" loading="lazy" decoding="async"></button>
+          <button class="sc-shot" type="button" data-k="SC7" data-cap="눈높이를 맞추고" aria-label="눈높이를 맞추고"><img src="photos/63.jpg?v=1" alt="눈높이를 맞추고" loading="lazy" decoding="async"></button>
+          <button class="sc-shot" type="button" data-k="SC8" data-cap="길 따라 졸졸, 작은 발걸음" aria-label="길 따라 졸졸, 작은 발걸음"><img src="photos/64.jpg?v=1" alt="길 따라 졸졸, 작은 발걸음" loading="lazy" decoding="async"></button>
+        </div>
+      </div>
       <p class="sc-note" id="scNote" hidden>잠시 후 새해 인사로 이어집니다</p>
       <div class="sc-btns">
         <button class="btn-mini go" id="scGo" type="button">2027 새해 인사 보기 →</button>
@@ -698,7 +744,8 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
       <!-- ④ 타자기 편지 -->
       <div class="fin-letter" id="finLetter" hidden>
         <p class="fin-line" data-html="2026년, 함께해 주셔서 <em>진심으로 감사</em>했습니다."><span class="ghost">2026년, 함께해 주셔서 진심으로 감사했습니다.</span><span class="tx" aria-hidden="true"></span></p>
-        <p class="fin-line" data-html="잘 먹고 잘 자고 <em>좋은 아침(굿모닝)</em>을 맞이하길 바라는 <em>진심</em>으로"><span class="ghost">잘 먹고 잘 자고 좋은 아침(굿모닝)을 맞이하길 바라는 진심으로</span><span class="tx" aria-hidden="true"></span></p>
+        <p class="fin-line" data-html="잘 먹고 잘 자고 <em>좋은 아침(굿모닝)</em>을 맞이하길 바라는 마음으로 2003년에 <em>문을 열었습니다</em>."><span class="ghost">잘 먹고 잘 자고 좋은 아침(굿모닝)을 맞이하길 바라는 마음으로 2003년에 문을 열었습니다.</span><span class="tx" aria-hidden="true"></span></p>
+        <p class="fin-line" data-html="늘 <em>한마음 한뜻으로</em> 우리 아이 <em>평생을</em> 지키겠습니다."><span class="ghost">늘 한마음 한뜻으로 우리 아이 평생을 지키겠습니다.</span><span class="tx" aria-hidden="true"></span></p>
         <p class="fin-line" data-html="2027년에도 우리 아이들 <em>스무 살까지</em> 진심을 다해 곁을 지키겠습니다."><span class="ghost">2027년에도 우리 아이들 스무 살까지 진심을 다해 곁을 지키겠습니다.</span><span class="tx" aria-hidden="true"></span></p>
         <p class="fin-line bless" data-html="2027년 새해 복 많이 받으세요."><span class="ghost">2027년 새해 복 많이 받으세요.</span><span class="tx" aria-hidden="true"></span></p>
       </div>
@@ -716,12 +763,11 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
       <p class="fin-sign fin-step" id="finSign" hidden>장봉환 · 유희진 드림</p>
       <div class="fin-btns fin-step" id="finBtns" hidden>
         <button class="btn-mini go" id="finNotice" type="button">↓ 1월 진료 안내 보기</button>
-        <button class="btn-mini fin-voice" id="finVoice" type="button" aria-pressed="false">▶ 인사·목소리 듣기</button>
         <button class="btn-copy js-copy" type="button">링크 복사</button>
         <button class="btn-mini" id="finReplay" type="button">↺ 다시 보기</button>
       </div>
-      <!-- ⑤ 1번 음성(부원장님) — 파일 하나만 교체: assets/heejin-voice.mp3 -->
-      <audio id="heejinVoice" preload="auto" src="assets/heejin-voice.mp3?v=2"></audio>
+      <!-- v11 — 인사 목소리 제거(이상한 소리) · audio 슬롯은 src 비움(나중에 진짜 녹음이 생기면 src 만 넣으면 재생) -->
+      <audio id="heejinVoice" preload="none"></audio>
     </div>
     <div class="fin-land"><svg viewBox="0 -24 400 244" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
 <defs>
@@ -887,11 +933,23 @@ html[lang="ja"] .fin-line.bless{font-size:clamp(17px,4.7vw,23px)}
   </footer>
 </main>
 
+<!-- 길천사들 사진 크게 보기(라이트박스) -->
+<div class="sc-lb" id="scLb" hidden role="dialog" aria-modal="true" aria-label="길천사들 사진 크게 보기">
+  <button class="sc-lb-close" id="scLbClose" type="button" aria-label="사진 닫기">✕</button>
+  <div class="sc-lb-stage">
+    <img class="sc-lb-img" id="scLbImg" alt="">
+    <button class="sc-lb-nav prev" id="scLbPrev" type="button" aria-label="이전 사진">‹</button>
+    <button class="sc-lb-nav next" id="scLbNext" type="button" aria-label="다음 사진">›</button>
+  </div>
+  <p class="sc-lb-cap" id="scLbCap"></p>
+  <p class="sc-lb-count" id="scLbCount">1 / 8</p>
+</div>
+
 <button class="totop" id="toTop" type="button" aria-label="맨 위로">↑</button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <audio id="bgm" src="bgm.mp3" preload="auto" loop></audio>
 
-<script src="i18n.js?v=4"></script>
+<script src="i18n.js?v=5"></script>
 <script>
 const DATA = {"photos":[{"key":"H","s":"photos/01.jpg?v=1","w":1280,"h":591,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"대상의 밤, 굿모닝펫 외관"},{"key":"A","s":"photos/02.jpg?v=1","w":1049,"h":1280,"when":"평생 주치의","cap":"장봉환 원장님"},{"key":"S1","s":"photos/16.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"흰 가운 입은 원장님의 하루"},{"key":"F","s":"photos/03.jpg?v=1","w":1280,"h":960,"when":"오픈 수술실","cap":"최첨단 오픈 수술실, 집도하는 원장님"},{"key":"X7","s":"photos/27.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"오픈 수술실, 처치 중"},{"key":"L","s":"photos/04.jpg?v=1","w":960,"h":1280,"when":"검사실","cap":"한 방울도 놓치지 않고"},{"key":"X10","s":"photos/28.jpg?v=1","w":591,"h":1280,"when":"X-ray실","cap":"X-ray실, DRGEM 앞에서"},{"key":"I","s":"photos/05.jpg?v=1","w":591,"h":1280,"when":"진료실","cap":"아이와 눈을 맞추며"},{"key":"X6","s":"photos/29.jpg?v=1","w":1280,"h":591,"when":"진료실","cap":"귀를 살피는 손길"},{"key":"G","s":"photos/06.jpg?v=1","w":1280,"h":591,"when":"리셉션","cap":"보호자님을 맞이하며"},{"key":"S2","s":"photos/17.jpg?v=1","w":1280,"h":591,"when":"접수 데스크","cap":"접수 데스크, 보호자님과 마주하며"},{"key":"X9","s":"photos/30.jpg?v=2","w":591,"h":1280,"when":"접수 데스크","cap":"접수 데스크, 차트를 정리하며"},{"key":"D","s":"photos/07.jpg?v=1","w":1280,"h":721,"when":"진료실","cap":"카메라 인터뷰"},{"key":"M","s":"photos/08.jpg?v=1","w":821,"h":828,"when":"굿모닝펫 위생미용 클래스","cap":"우리집 강아지, 내 손으로"},{"key":"X3","s":"photos/31.jpg?v=1","w":960,"h":1280,"when":"굿모닝펫 위생미용 클래스","cap":"위생미용 클래스, 직접 배우는 시간"},{"key":"S3","s":"photos/18.jpg?v=1","w":800,"h":1200,"when":"진심경영","cap":"유희진 부원장님, 흑백 속 미소"},{"key":"B","s":"photos/09.jpg?v=1","w":1280,"h":1158,"when":"2026. 11. 26","cap":"2026 대한민국 반려동물 문화대상 · 교육 부문 대상"},{"key":"X1","s":"photos/32.jpg?v=1","w":1077,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 내빈과 함께"},{"key":"J","s":"photos/10.jpg?v=1","w":591,"h":1280,"when":"2026. 11. 26","cap":"문화대상 포토월, 부부가 함께"},{"key":"X2","s":"photos/33.jpg?v=1","w":1280,"h":1182,"when":"개원 기념","cap":"하트 풍선과 꽃다발, 축하의 날"},{"key":"S4","s":"photos/19.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24","cap":"감사패를 받습니다"},{"key":"X8","s":"photos/34.jpg?v=1","w":591,"h":1280,"when":"오픈 수술실","cap":"「처치 중」 — 오픈 수술실"},{"key":"Q","s":"photos/11.jpg?v=1","w":1200,"h":900,"when":"International Exchange Program","cap":"세계의 수의사 학생들과, 다 함께"},{"key":"X11","s":"photos/35.jpg?v=1","w":1280,"h":591,"when":"2026. 10. 13 · 오천동물의료센터","cap":"오천동물의료센터 원장님들과 함께"},{"key":"R","s":"photos/12.jpg?v=1","w":1280,"h":955,"when":"1인병원 우수사례","cap":"원장님과 학생들"},{"key":"X13","s":"photos/36.jpg?v=1","w":1200,"h":900,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"건국대 경영학 세미나 — 「진심경영」"},{"key":"S5","s":"photos/20.jpg?v=1","w":1280,"h":960,"when":"개원 20주년","cap":"개원 20주년, 빨간 리본을 풀며"},{"key":"S6","s":"photos/21.jpg?v=1","w":1280,"h":960,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"「건국대 세미나 · 진심경영」"},{"key":"X14","s":"photos/37.jpg?v=1","w":900,"h":1200,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"강연장에 띄운 원장님의 하루"},{"key":"N","s":"photos/13.jpg?v=1","w":960,"h":1280,"when":"동탄역","cap":"직원들과 한 장"},{"key":"X15","s":"photos/38.jpg?v=1","w":1200,"h":900,"when":"2026. 07. 08","cap":"「굿모닝펫을 소개합니다」 강연 무대"},{"key":"S7","s":"photos/22.jpg?v=1","w":1254,"h":1254,"when":"2026. 08. 08 · 세계 고양이의 날","cap":"세계 고양이의 날 — Catch Me 사료기부 챌린지"},{"key":"X16","s":"photos/39.jpg?v=1","w":1200,"h":676,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 함께 만세!"},{"key":"O","s":"photos/14.jpg?v=1","w":1280,"h":960,"when":"킨텍스","cap":"강연 — 굿모닝펫을 소개합니다"},{"key":"P","s":"photos/15.jpg?v=1","w":1280,"h":721,"when":"2026. 12 · 제주","cap":"제주 AI 캠프, 스크린 속 강연"},{"key":"S8","s":"photos/23.jpg?v=1","w":853,"h":1280,"when":"ARA 총회식","cap":"한국재해동물구조협회 출범식에서, 함께"},{"key":"X17","s":"photos/40.jpg?v=1","w":554,"h":1200,"when":"2026. 12 · 제주","cap":"제주 AI 캠프 — 노트북 너머, 다 함께"},{"key":"S9","s":"photos/24.jpg?v=1","w":960,"h":1280,"when":"2026. 08. 29 — 30 · BVC 부산","cap":"BVC 부산 — 감사패 전달"},{"key":"X5","s":"photos/41.jpg?v=1","w":866,"h":1280,"when":"2026. 12 · 제주","cap":"바다가 담긴 창가에서, 나란히"},{"key":"S10","s":"photos/25.jpg?v=1","w":960,"h":1280,"when":"2026 · 함께한 자리","cap":"네이비 수트와 블랙 드레스"},{"key":"X4","s":"photos/42.jpg?v=1","w":748,"h":1280,"when":"2026 · 바다","cap":"바다 앞에서, 아이를 안고"},{"key":"X12","s":"photos/43.jpg?v=1","w":1280,"h":591,"when":"굿모닝펫 외관","cap":"병원 앞에서, 넷이서 파이팅"},{"key":"S11","s":"photos/26.jpg?v=1","w":554,"h":1200,"when":"병원 로비","cap":"병원 로비에서, 원장님과 귀빈"},{"key":"S12","s":"photos/44.jpg?v=1","w":1280,"h":868,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상 수상자들, 모두 함께"},{"key":"S13","s":"photos/45.jpg?v=1","w":960,"h":1280,"when":"2026. 11. 26 · 대한민국 반려동물 문화대상","cap":"문화대상의 밤, 귀빈들과 함께"},{"key":"S14","s":"photos/46.jpg?v=1","w":1280,"h":829,"when":"2026. 01. 06 · 너와함개냥","cap":"너와함개냥 의료봉사, 다섯이서"},{"key":"S15","s":"photos/47.jpg?v=1","w":898,"h":507,"when":"2026. 06. 24 · 건국대 경영학 세미나","cap":"제2회 수의학도를 위한 경영학 세미나, 다 함께"},{"key":"S16","s":"photos/48.jpg?v=1","w":602,"h":402,"when":"2026. 09 · 충북대 수의과대학","cap":"충북대 수의대 특강, 학생들과 함께"},{"key":"S17","s":"photos/49.jpg?v=1","w":1280,"h":756,"when":"2026. 09. 03 · 중국 루이첸","cap":"중국 루이첸 방문단, 병원 앞에서"},{"key":"S18","s":"photos/50.jpg?v=1","w":1280,"h":1150,"when":"개원 기념","cap":"개원 기념, 스태프들과 함께"},{"key":"F1","s":"photos/51.jpg?v=1","w":1280,"h":960,"when":"가족","cap":"차 안에서, 셋이서 환하게"},{"key":"F2","s":"photos/52.jpg?v=1","w":960,"h":1280,"when":"홍콩 출장 · 여행","cap":"장봉환 원장님과 지훈 선생님"},{"key":"F3","s":"photos/53.jpg?v=1","w":1280,"h":961,"when":"가족 여행 · 사세보","cap":"빨간 LOVE 앞에서, 넷이서"},{"key":"F4","s":"photos/54.jpg?v=1","w":1280,"h":854,"when":"가족","cap":"엄마와 딸, 흑백 속에서"},{"key":"F5","s":"photos/55.jpg?v=1","w":1280,"h":853,"when":"함께","cap":"큰 크루즈 앞에서, 마주 보는 두 사람"},{"key":"F6","s":"photos/56.jpg?v=1","w":1260,"h":1100,"when":"2027. 1. 1 · 새해","cap":"2027년 새해, 굿모닝펫 전 직원"},{"key":"SC1","s":"photos/57.jpg?v=1","w":1265,"h":881,"when":"길천사들","cap":"냥이집을 찾아온 아이"},{"key":"SC2","s":"photos/58.jpg?v=1","w":1167,"h":1280,"when":"길천사들","cap":"조용히 챙겨 온 한 끼"},{"key":"SC3","s":"photos/59.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"바위 위 아이도 한입"},{"key":"SC4","s":"photos/60.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"한 봉지 더 챙겨 와서"},{"key":"SC5","s":"photos/61.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"간식까지 손끝에서"},{"key":"SC6","s":"photos/62.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"손끝에 앞발을 얹고"},{"key":"SC7","s":"photos/63.jpg?v=1","w":1002,"h":1280,"when":"길천사들","cap":"눈높이를 맞추고"},{"key":"SC8","s":"photos/64.jpg?v=1","w":591,"h":1280,"when":"길천사들","cap":"길 따라 졸졸, 작은 발걸음"}]};
 const SHARE_URL = "https://is.gd/uEC2O7";
@@ -1310,6 +1368,10 @@ const I18N = window.NYI18N;
     } else endSequence();
   });
   $("btnRestart").addEventListener("click", (e) => { e.stopPropagation(); startPlay(0); });
+  /* ---------- 슬라이드쇼 좌·우 화살표(‹ / ›) — 기존 이전/다음 버튼과 같은 동작 ---------- */
+  const ssPrev = $("ssPrev"), ssNext = $("ssNext");
+  if(ssPrev) ssPrev.addEventListener("click", (e) => { e.stopPropagation(); $("btnPrev").click(); });
+  if(ssNext) ssNext.addEventListener("click", (e) => { e.stopPropagation(); $("btnNext").click(); });
   document.querySelectorAll(".speeds button").forEach(b => {
     b.addEventListener("click", (e) => {
       e.stopPropagation();
@@ -1326,7 +1388,7 @@ const I18N = window.NYI18N;
   let swX = 0, swY = 0, swOn = false;
   stage.addEventListener("touchstart", (e) => {
     if(mode !== "run" || !e.touches || e.touches.length !== 1){ swOn = false; return; }
-    if(e.target && e.target.closest && e.target.closest(".hud, .jump-bar")){ swOn = false; return; }
+    if(e.target && e.target.closest && e.target.closest(".hud, .jump-bar, .ss-arrow")){ swOn = false; return; }
     swX = e.touches[0].clientX; swY = e.touches[0].clientY; swOn = true;
   }, {passive:true});
   stage.addEventListener("touchend", (e) => {
@@ -1590,7 +1652,9 @@ const I18N = window.NYI18N;
     finPaintVoice();
     if(bgmHold){ bgmHold = false; finSwellBgm(); }      /* 음성이 막히면 음악 스웰로 마무리 */
   }
+  function hasFinVoice(){ return !!(finVoiceAudio && finVoiceAudio.getAttribute("src")); }
   function finPlayVoice(force){
+    if(!hasFinVoice()){ bgmHold = false; finSwellBgm(); return; }
     if(!finVoiceAudio || finVPlaying) return;
     if(!force && finVTried) return;
     if(!force && bgmMuted){ finVPending = true; return; }   /* 음소거 중이면 켤 때까지 대기 */
@@ -1604,6 +1668,7 @@ const I18N = window.NYI18N;
     }catch(e){ finVoiceBlocked(); }
   }
   function finRetryVoice(){
+    if(!hasFinVoice()) return;
     if(!finVoiceAudio || !finVBlocked || finVPlaying || bgmMuted) return;
     try{
       finVoiceAudio.muted = false; finVoiceAudio.volume = 1;
@@ -1698,7 +1763,8 @@ const I18N = window.NYI18N;
       finStepEls.forEach(el => el.classList.remove("pre"));
       finCueShow();
     }));
-    finPlayVoice();      /* 타이핑 끝 → 1번 음성 → 끝나면(또는 막히면) 음악 스웰 */
+    if(hasFinVoice()) finPlayVoice();
+    else { bgmHold = false; finSwellBgm(); }   /* v11 — 목소리 없이, 타이핑이 끝나면 배경음만 따뜻하게 스웰 → 사인·마무리 */
   }
 
   /* --- 해·부부 사진 무대 → 편지로 넘김 --- */
@@ -1788,7 +1854,7 @@ const I18N = window.NYI18N;
     clearTimeout(finWarmT);
     finWarmT = setTimeout(() => {
       if(mode !== "run") return;
-      try{ if(finVoiceAudio){ finVoiceAudio.preload = "auto"; finVoiceAudio.load(); } }catch(e){}
+      try{ if(hasFinVoice()){ finVoiceAudio.preload = "auto"; finVoiceAudio.load(); } }catch(e){}
     }, 2600);
   }
 
@@ -1873,12 +1939,13 @@ const I18N = window.NYI18N;
     if(autoAdvance){
       scAuto = true;
       if(scNote) scNote.hidden = false;
-      /* 영상 한 바퀴(9.4초)를 다 보여 준 뒤, 잠시 뒤 #finale 로 부드럽게 이어집니다 */
-      scTimer = setTimeout(() => { if(mode === "streetcats" && scAuto) showFinale(); }, 10600);
+      /* 영상 한 바퀴(6초)를 다 보여 준 뒤, 잠시 뒤 #finale 로 부드럽게 이어집니다 */
+      scTimer = setTimeout(() => { if(mode === "streetcats" && scAuto) showFinale(); }, 7200);
     }
   }
   function hideStreetCats(){
     scCancelAuto();
+    if(typeof scLbHide === "function") scLbHide();
     if(!scEl || scEl.hidden) return;
     scEl.classList.remove("show");
     scEl.hidden = true;
@@ -1895,6 +1962,62 @@ const I18N = window.NYI18N;
   if(scVPlay) scVPlay.addEventListener("click", (e) => { e.stopPropagation(); scCancelAuto(); scPlay(); });
   if(scGo) scGo.addEventListener("click", (e) => { e.stopPropagation(); scCancelAuto(); showFinale(); });
   if(scAgain) scAgain.addEventListener("click", (e) => { e.stopPropagation(); scCancelAuto(); startPlay(0); });
+
+  /* ---------- 길천사들 사진 갤러리 + 크게 보기(라이트박스) ---------- */
+  const scShots = Array.from(document.querySelectorAll(".sc-shot"));
+  const scLb = $("scLb"), scLbImg = $("scLbImg"), scLbCap = $("scLbCap"), scLbCount = $("scLbCount");
+  let scLbI = -1;
+  function scShotTr(i){
+    const b = scShots[i]; if(!b) return { when: "", cap: "" };
+    return I18N.photo({ key: b.getAttribute("data-k"), when: "", cap: b.getAttribute("data-cap") || "" });
+  }
+  function paintScGal(){
+    scShots.forEach((b, i) => {
+      const tr = scShotTr(i);
+      b.setAttribute("aria-label", tr.cap);
+      const im = b.querySelector("img"); if(im) im.alt = tr.cap;
+    });
+    if(scLbI >= 0) scLbPaint();
+  }
+  function scLbPaint(){
+    if(scLbI < 0 || scLbI >= scShots.length) return;
+    const b = scShots[scLbI], tr = scShotTr(scLbI), im = b.querySelector("img");
+    scLbImg.src = im ? im.getAttribute("src") : "";
+    scLbImg.alt = tr.cap;
+    scLbCap.textContent = tr.cap;
+    scLbCount.textContent = (scLbI + 1) + " / " + scShots.length;
+  }
+  function scLbShow(i){
+    if(!scLb || !scShots.length) return;
+    scCancelAuto();
+    scLbI = (i + scShots.length) % scShots.length;
+    scLbPaint();
+    scLb.hidden = false;
+    document.body.classList.add("lb-open");
+    requestAnimationFrame(() => requestAnimationFrame(() => scLb.classList.add("show")));
+  }
+  function scLbHide(){
+    if(!scLb || scLbI < 0) return;
+    scLbI = -1;
+    scLb.classList.remove("show");
+    document.body.classList.remove("lb-open");
+    setTimeout(() => { if(scLbI < 0) scLb.hidden = true; }, 260);
+  }
+  scShots.forEach((b, i) => b.addEventListener("click", (e) => { e.stopPropagation(); scLbShow(i); }));
+  if(scLb){
+    const lbClose = $("scLbClose"), lbPrev = $("scLbPrev"), lbNext = $("scLbNext");
+    if(lbClose) lbClose.addEventListener("click", (e) => { e.stopPropagation(); scLbHide(); });
+    if(lbPrev) lbPrev.addEventListener("click", (e) => { e.stopPropagation(); scLbShow(scLbI - 1); });
+    if(lbNext) lbNext.addEventListener("click", (e) => { e.stopPropagation(); scLbShow(scLbI + 1); });
+    scLb.addEventListener("click", (e) => { if(e.target === scLb || (e.target.classList && e.target.classList.contains("sc-lb-stage"))) scLbHide(); });
+    document.addEventListener("keydown", (e) => {
+      if(scLbI < 0) return;
+      if(e.key === "Escape"){ e.preventDefault(); e.stopPropagation(); scLbHide(); }
+      else if(e.key === "ArrowLeft"){ e.preventDefault(); e.stopPropagation(); scLbShow(scLbI - 1); }
+      else if(e.key === "ArrowRight"){ e.preventDefault(); e.stopPropagation(); scLbShow(scLbI + 1); }
+    }, true);
+  }
+  paintScGal();
 
   /* --- 포스터 퀵 점프 알약 버튼 4개 — 슬라이드쇼를 시작하지 않고 해당 안내로 이동 --- */
   const pqFinale = $("pqFinale"), pqJan = $("pqJan"), pqMed = $("pqMed"), pqCats = $("pqCats");
@@ -2104,6 +2227,7 @@ const I18N = window.NYI18N;
       updateMed();
       finSeq = finBuildSeq();
       finLines.forEach((p, i) => { const g = p.querySelector(".ghost"); if(g) g.innerHTML = finSeq[i].html; });
+      paintScGal();
       if(finPhase === "typing") finStartTyping();
     }catch(e){}
   }
