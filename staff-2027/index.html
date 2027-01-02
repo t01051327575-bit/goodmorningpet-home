@@ -140,55 +140,106 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .l-next span{font-size:16px;line-height:1}
 .l-foot{margin-top:14px;color:#e8c79c;font-size:11px;letter-spacing:.26em}
 
-/* ───────── 누아의 아침 (브랜드 영상) ───────── */
-.nua{background:radial-gradient(118% 58% at 50% 34%, #8a1c21 0%, #71151a 36%, #560b0f 66%, #3d0608 100%);text-align:center}
-.nua .body-scroll{padding:calc(18px + env(safe-area-inset-top)) 16px 2px}
-.nua .body-in{max-width:820px}
-.nua-frame{position:relative;width:100%;max-width:820px;background:#fdfaf3;border-radius:14px;padding:8px;
-  box-shadow:0 22px 44px rgba(0,0,0,.5),0 0 0 1px rgba(226,190,126,.55)}
-.nua-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;background:#f4ecdd;object-fit:contain}
-.nua-cap{margin:14px 0 0;font-size:12.5px;letter-spacing:.2em;color:var(--gold-l)}
-.nua a{color:var(--gold-l)}
+/* ───────── 3 · 2 · 1 → 큰 금빛 해 속 누아의 아침 ───────── */
+.sun{background:radial-gradient(120% 62% at 50% 42%, #8f2024 0%, #74151a 34%, #5a0c10 64%, #3b0608 100%);text-align:center}
+.sun .body-scroll{padding:calc(14px + env(safe-area-inset-top)) 16px 2px;overflow:hidden}
+.sun .body-in{max-width:440px}
+.s-top{margin:0 0 10px;font:400 11.5px/1.4 var(--serif);letter-spacing:.3em;text-indent:.3em;color:var(--gold-l)}
+.sun-scene{width:100%;display:flex;flex-direction:column;align-items:center;opacity:1;transition:opacity .4s ease}
+.sun-scene.pre{opacity:0}
+.sun-stage{position:relative;width:min(86vw,48svh,380px);aspect-ratio:1;display:flex;align-items:center;justify-content:center}
+.sun-halo{position:absolute;inset:-22%;border-radius:50%;pointer-events:none;z-index:0;opacity:0;
+  background:radial-gradient(circle, rgba(255,204,128,.52) 0%, rgba(255,156,84,.26) 40%, rgba(255,130,70,.08) 62%, rgba(255,130,70,0) 78%)}
+.sun-rays{position:absolute;inset:-18%;border-radius:50%;pointer-events:none;z-index:0;opacity:0;
+  background:repeating-conic-gradient(from 0deg, rgba(255,220,160,.20) 0deg 2.2deg, rgba(255,220,160,0) 2.2deg 11.25deg);
+  -webkit-mask:radial-gradient(circle, transparent 0 50%, #000 56%, transparent 78%);
+  mask:radial-gradient(circle, transparent 0 50%, #000 56%, transparent 78%)}
+.sun-disc{position:relative;z-index:1;width:100%;height:100%;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 50% 36%, #fff8de 0%, #ffe6a8 14%, #ffc66c 34%, #f9914c 60%, #dd5038 86%, #b52f2c 100%);
+  box-shadow:0 0 40px 10px rgba(255,176,96,.44),0 0 96px 30px rgba(255,120,70,.20),inset 0 0 30px rgba(255,244,214,.42)}
+.sun-vframe{position:relative;z-index:1;width:80%;height:80%;border-radius:50%;overflow:hidden;background:#2a0a0a;
+  box-shadow:0 0 0 3px rgba(255,244,222,.96),0 0 0 9px rgba(255,210,130,.24),0 12px 30px rgba(60,8,0,.42)}
+.sun-vframe video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 46%;background:#2a0a0a}
+.sun-cap{margin:14px 0 0;font:400 13px/1.5 var(--serif);letter-spacing:.06em;color:#fbe7c8;text-shadow:0 1px 8px rgba(58,8,6,.7);
+  opacity:0;transition:opacity .8s ease}
+.sun-ctrl{margin-top:10px;display:flex;align-items:center;justify-content:center;gap:8px;opacity:0;transition:opacity .8s ease}
+.sun-scene.rise .sun-cap{opacity:1;transition-delay:1.9s}
+.sun-scene.rise .sun-ctrl{opacity:1;transition-delay:2.1s}
+.sun-sound{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:7px 16px;border-radius:999px;
+  border:1px solid rgba(255,226,176,.75);background:rgba(255,236,206,.14);color:#fff1d4;font-size:13px;letter-spacing:.02em;
+  -webkit-tap-highlight-color:transparent}
+.sun-sound.on{background:linear-gradient(180deg,#f8e2ba,#e8c182);border-color:rgba(255,242,220,.9);color:#5d0d10;font-weight:700}
+.sun-scene.rise .sun-disc{animation:sunRise 2.6s cubic-bezier(.3,.08,.25,1) both}
+.sun-scene.rise .sun-halo{animation:sunHalo 3s ease both}
+.sun-scene.rise .sun-rays{animation:sunHalo 3s ease both,sunRays 24s linear 1s infinite}
+@keyframes sunRise{0%{transform:translateY(72svh) scale(.86);opacity:0}14%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes sunHalo{0%{opacity:0}60%{opacity:1}100%{opacity:1}}
+@keyframes sunRays{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+.sun-count{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;pointer-events:none;text-align:center}
+.sun-count[hidden]{display:none}
+.sc-num{display:block;font:700 clamp(96px,30vw,146px)/1 var(--serif);color:#ffe3a6;letter-spacing:0;
+  text-shadow:0 0 34px rgba(255,190,110,.68),0 6px 20px rgba(60,8,0,.55);opacity:0}
+.sun-count.on .sc-num{animation:scNumPop 700ms cubic-bezier(.25,.6,.3,1) both}
+@keyframes scNumPop{0%{opacity:0;transform:scale(.58)}20%{opacity:1;transform:scale(1.06)}68%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.96)}}
+.sc-sub{margin:0;font:400 13.5px/1.5 var(--serif);letter-spacing:.12em;text-indent:.12em;color:#fbe7c8;text-shadow:0 1px 8px rgba(58,8,6,.7);opacity:0;transition:opacity .45s ease}
+.sun-count.on .sc-sub{opacity:1}
 
-/* ───────── 엔딩 편지 */
-.end{background:radial-gradient(122% 60% at 50% 32%, #8a1c21 0%, #71151a 36%, #560b0f 64%, #3d0608 100%);text-align:center}
-.end .body-scroll{padding:calc(14px + env(safe-area-inset-top)) 18px 2px}
-.end .sun-land{height:36%}
-.card{position:relative;z-index:2;width:100%;max-width:400px;background:linear-gradient(180deg,#fffcf5,#f9efdc);
-  border-radius:24px;padding:26px 22px 22px;text-align:center;
-  box-shadow:0 26px 54px rgba(0,0,0,.46),0 0 0 1px rgba(190,150,92,.85)}
-.card::before{content:"";position:absolute;inset:10px;border-radius:16px;border:1px solid rgba(214,184,134,.8);pointer-events:none}
-.c-top{font-size:13px;letter-spacing:.05em;color:#96703f;margin:0 0 12px}
-.c-big{font-family:var(--serif);font-weight:700;color:var(--ink-burg);margin:0;font-size:clamp(32px,9.2vw,42px);line-height:1.28}
-.c-heart{display:flex;align-items:center;gap:11px;margin:14px auto;max-width:240px}
-.c-heart i{flex:1;height:1px;background:linear-gradient(90deg,transparent,#c4a26c)}
-.c-heart i:last-child{background:linear-gradient(90deg,#c4a26c,transparent)}
-.c-heart svg{width:14px;height:14px;fill:#d67a82;flex:none}
-.c-27{font-family:var(--serif);font-weight:700;color:var(--ink-burg);margin:0;font-size:clamp(25px,7.2vw,32px);line-height:1.34}
-.c-cheer{display:inline-block;margin:12px auto 0;padding:6px 18px;border-radius:999px;background:#fae4b8;border:1.5px solid #c49c5c;
-  font-family:var(--serif);font-weight:700;font-size:clamp(14px,4.1vw,17px);letter-spacing:.01em;color:#6e1216;white-space:nowrap}
-.c-mid{margin:15px 0 0;font-size:13.5px;color:#96703f}
-.c-mid2{margin:6px 0 0;font-family:var(--serif);font-weight:700;font-size:18px;letter-spacing:.22em;color:#6a2320}
-.sigs{display:flex;align-items:flex-end;justify-content:center;gap:4px;margin:20px 0 0}
-.sig{display:flex;flex-direction:column;align-items:center;gap:3px}
-.sig.jang img{width:clamp(92px,26vw,112px)}
-.sig.yoo img{width:clamp(114px,32vw,142px)}
-.sig span{font-size:11px;color:#a5895f}
-.c-foot{margin:18px 0 0;padding-top:14px;border-top:1px solid rgba(214,184,134,.55)}
-.c-foot strong{display:block;font-family:var(--serif);font-weight:700;font-size:18px;letter-spacing:.12em;color:var(--ink-burg)}
-.c-foot span{display:block;margin-top:4px;font-size:10px;letter-spacing:.28em;color:#a5895f}
-.end-f{position:relative;z-index:2;margin-top:16px;text-align:center;color:#e8c79c}
-.end-f .wm{font-size:11.5px;letter-spacing:.38em;color:#f0d4a8}
-.end-f .yr{margin-top:5px;font-size:11.5px;letter-spacing:.18em;color:rgba(232,199,156,.7)}
-.end-ui{position:relative;z-index:2;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
-.end-ui button{padding:11px 16px;border-radius:999px;font-size:13px;color:#fdf1e9;background:rgba(255,236,220,.12);
-  border:1px solid rgba(246,220,200,.42)}
+/* ───────── 타이핑 엔딩 편지 + 친필 사인 ───────── */
+.thanks{background:radial-gradient(122% 60% at 50% 32%, #8a1c21 0%, #71151a 36%, #560b0f 64%, #3d0608 100%);text-align:center}
+.thanks .sun-land{height:34%}
+.thanks .body-scroll{padding:calc(16px + env(safe-area-inset-top)) 20px 2px}
+.thanks .body-in{max-width:420px}
+.t-head{margin:0 0 12px;font:400 12.5px/1.5 var(--serif);letter-spacing:.12em;color:var(--gold-l)}
+.t-rule{width:130px;height:1px;background:linear-gradient(90deg,transparent,#ba8c5c,transparent);margin:0 auto 18px}
+.t-letter{position:relative;width:100%;margin:0 auto}
+.t-line{position:relative;margin:0;font:400 clamp(15px,4.1vw,17px)/1.9 var(--rounded);color:#fdf1e9;letter-spacing:.01em}
+.t-line+.t-line{margin-top:clamp(8px,2.4vw,12px)}
+.t-line em{font-style:normal;color:#ffd696}
+.t-letter.typing .ghost{visibility:hidden}
+.t-line .tx{display:none}
+.t-letter.typing .tx{display:block;position:absolute;left:0;top:0;width:100%;text-align:center}
+.t-line.bless{margin-top:clamp(12px,3vw,16px);font:700 clamp(19px,5.2vw,24px)/1.5 var(--serif);color:#fff2e4;letter-spacing:.02em}
+.caret{display:inline-block;width:2px;height:1.02em;margin-left:2px;vertical-align:-.16em;background:#ffd696;box-shadow:0 0 8px rgba(255,214,150,.75);animation:caretBlink 1.02s steps(1,end) infinite}
+@keyframes caretBlink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.t-sign{margin:18px auto 0;display:flex;flex-direction:column;align-items:center;gap:6px;transition:opacity .9s ease,transform .9s ease}
+.t-sign.pre{opacity:0;transform:translateY(10px);pointer-events:none}
+.t-sigs{display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.t-sig{display:flex;flex-direction:column;align-items:center}
+.t-sig.jang img{width:clamp(94px,26vw,116px);height:auto}
+.t-sig.yoo img{width:clamp(116px,32vw,142px);height:auto}
+.t-from{font:400 13px/1.5 var(--serif);letter-spacing:.1em;color:#f0d4a8}
+.t-foot{margin-top:12px;color:rgba(232,199,156,.72);font-size:10.5px;letter-spacing:.26em}
+
+/* ───────── 마무리 — 우리 부부 사진 ───────── */
+.fin{background:radial-gradient(122% 62% at 50% 30%, #8a1c21 0%, #71151a 36%, #560b0f 64%, #3d0608 100%);text-align:center}
+.fin::before{content:"";position:absolute;left:50%;top:30%;width:150vw;height:150vw;max-width:1200px;max-height:1200px;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;z-index:0;
+  background:radial-gradient(circle, rgba(255,190,110,.22) 0%, rgba(255,150,80,.09) 42%, transparent 68%)}
+.fin .body-scroll{padding:calc(14px + env(safe-area-inset-top)) 18px 2px}
+.fin .body-in{max-width:420px}
+.f-overline{margin:0 0 12px;font:400 11.5px/1.5 var(--serif);letter-spacing:.3em;text-indent:.3em;color:var(--gold-l)}
+.f-photo{position:relative;margin:0 auto;padding:7px;border-radius:24px;width:min(86vw,44svh,336px);
+  background:linear-gradient(140deg,#fff3d6 0%,#e9c17c 30%,#b9853a 62%,#f1d39a 100%);
+  box-shadow:0 24px 46px rgba(0,0,0,.5),0 0 0 1px rgba(255,238,206,.6),0 0 48px rgba(255,180,100,.24)}
+.f-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:18px;object-fit:cover;object-position:50% 42%}
+.f-msg{margin:16px 0 0;font:700 clamp(19px,5.3vw,24px)/1.45 var(--serif);color:#fff2e4;letter-spacing:.02em}
+.f-msg em{font-style:normal;color:#ffd696}
+.f-from{margin:8px 0 0;font:400 13px/1.5 var(--serif);letter-spacing:.1em;color:#f0d4a8}
+.f-foot{margin-top:8px;font-size:10.5px;letter-spacing:.24em;color:rgba(232,199,156,.7)}
+.fin-ui{position:relative;z-index:2;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center}
+.fin-ui .l-next{padding:11px 22px;min-height:46px}
+.fin-ui .ghostbtn{padding:11px 15px;border-radius:999px;font-size:13px;color:#fdf1e9;background:rgba(255,236,220,.12);
+  border:1px solid rgba(246,220,200,.42);letter-spacing:.02em;-webkit-tap-highlight-color:transparent}
 .sr{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
 @media (max-height:760px){
-  .card{padding:20px 18px 18px}
-  .c-big{font-size:clamp(28px,8.6vw,38px)}
-  .sigs{margin:14px 0 0}
-  .c-foot{margin-top:14px}
+  .sun-stage{width:min(86vw,48svh,360px)}
+  .sun-cap{margin-top:12px}
+  .t-head{margin-bottom:9px}
+  .t-rule{margin-bottom:13px}
+  .t-line{line-height:1.82}
+  .t-sign{margin-top:14px}
+  .f-photo{width:min(84vw,44svh,322px)}
+  .f-msg{margin-top:13px}
   .frame img{max-height:54svh}
   .tl-card{gap:10px}
   .tl-ui{margin-top:10px;gap:7px}
@@ -222,37 +273,45 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
   .flow-leg{margin-top:3px;font-size:10px}
   .tl-speeds{margin-top:6px}
   .tl-speeds button{height:30px;min-width:48px}
-  .nua .body-scroll{padding-top:calc(10px + env(safe-area-inset-top))}
-  .nua-cap{margin-top:10px}
-  .nua .l-foot{display:none}
-  .end .body-scroll{padding-top:calc(10px + env(safe-area-inset-top))}
-  .card{padding:17px 16px 15px;border-radius:20px}
-  .c-top{font-size:12px;margin-bottom:7px}
-  .c-big{font-size:clamp(26px,8vw,36px)}
-  .c-heart{margin:9px auto}
-  .c-27{font-size:clamp(22px,6.6vw,30px)}
-  .c-cheer{margin-top:8px;padding:5px 15px;font-size:clamp(13px,3.9vw,16px)}
-  .c-mid{margin-top:10px;font-size:12.5px}
-  .c-mid2{margin-top:4px;font-size:16.5px}
-  .sigs{margin-top:11px}
-  .sig.jang img{width:clamp(78px,22vw,100px)}
-  .sig.yoo img{width:clamp(98px,28vw,122px)}
-  .sig span{font-size:10.5px}
-  .c-foot{margin-top:10px;padding-top:9px}
-  .c-foot strong{font-size:16px}
-  .c-foot span{font-size:9.5px;margin-top:2px}
-  .end-f{margin-top:9px}
-  .end-f .wm,.end-f .yr{font-size:10.5px}
-  .end-ui{gap:6px}
-  .end-ui button{padding:10px 14px;font-size:12.5px}
+  .sun .body-scroll{padding-top:calc(8px + env(safe-area-inset-top))}
+  .s-top{margin-bottom:5px;font-size:11px}
+  .sun-cap{margin-top:10px;font-size:12.5px}
+  .sun-ctrl{margin-top:8px}
+  .sun-sound{min-height:34px;padding:6px 14px;font-size:12px}
+  .sc-sub{font-size:12.5px}
+  .thanks .body-scroll{padding-top:calc(10px + env(safe-area-inset-top))}
+  .t-head{margin-bottom:7px;font-size:11.5px}
+  .t-rule{margin-bottom:10px}
+  .t-line{font-size:clamp(13.5px,3.9vw,15px);line-height:1.62}
+  .t-line+.t-line{margin-top:6px}
+  .t-line.bless{margin-top:9px;font-size:clamp(17px,4.7vw,21px)}
+  .t-sign{margin-top:10px}
+  .t-sig.jang img{width:clamp(84px,23vw,102px)}
+  .t-sig.yoo img{width:clamp(104px,29vw,126px)}
+  .t-foot{display:none}
+  .fin .body-scroll{padding-top:calc(10px + env(safe-area-inset-top))}
+  .f-overline{margin-bottom:8px;font-size:11px}
+  .f-photo{width:min(80vw,44svh,308px);padding:6px;border-radius:20px}
+  .f-photo img{border-radius:15px}
+  .f-msg{margin-top:11px;font-size:clamp(17px,4.9vw,21px)}
+  .f-from{margin-top:6px;font-size:12px}
+  .f-foot{margin-top:5px;font-size:10px}
+  .fin-ui{gap:6px}
+  .fin-ui .ghostbtn{padding:10px 13px;font-size:12.5px}
 }
 @media (max-height:620px){
-  .end-f{display:none}
+  .t-foot,.f-foot{display:none}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  .sun-count.on .sc-num{opacity:1!important;transform:none!important}
+  .sun-scene.rise .sun-cap,.sun-scene.rise .sun-ctrl{opacity:1!important}
+  .sun-scene.rise .sun-halo,.sun-scene.rise .sun-rays{opacity:1!important}
+}
 @media (min-width:760px){
-  .poster{max-width:470px}.frame{max-width:470px;padding:10px}.card{max-width:420px}
+  .poster{max-width:470px}.frame{max-width:470px;padding:10px}
   .pola{max-width:350px}.frame img{max-height:64svh}
+  .f-photo{width:min(360px,44svh)}
 }
 </style>
 </head>
@@ -344,33 +403,46 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
     </div>
   </div>
   <div class="actbar">
-    <button class="l-next" id="toNua" type="button" aria-label="다음 화면 — 누아의 아침 보기">다음으로 <span aria-hidden="true">→</span></button>
+    <button class="l-next" id="toSun" type="button" aria-label="다음 화면 — 3·2·1 카운트다운과 누아의 아침 보기">다음으로 <span aria-hidden="true">→</span></button>
   </div>
 </section>
 
-<!-- ══════════ 누아의 아침 (브랜드 영상) ══════════ -->
-<section class="sec nua" id="nua" hidden aria-label="누아 — 굿모닝펫 20초 브랜드 영상">
+<!-- ══════════ 3 · 2 · 1 → 큰 금빛 해 속 누아의 아침 ══════════ -->
+<section class="sec sun" id="sun" hidden aria-label="2027년의 해가 떠오르며 누아의 아침이 열립니다">
   <div class="body-scroll">
     <div class="body-in">
-      <p class="l-ol">누아의 아침</p>
-      <div class="l-rule" aria-hidden="true"></div>
-      <div class="nua-frame">
-        <video id="nuaVideo" controls playsinline preload="metadata" poster="assets/nua-poster.jpg" width="960" height="540">
-          <source src="nua-morning-20s.mp4" type="video/mp4">
-          브라우저가 영상을 재생하지 못하면 <a href="nua-morning-20s.mp4">여기서 영상 보기</a>
-        </video>
+      <p class="s-top">GOODMORNING PET · 2027</p>
+      <div class="sun-scene pre" id="sunScene">
+        <div class="sun-stage">
+          <span class="sun-halo" aria-hidden="true"></span>
+          <span class="sun-rays" aria-hidden="true"></span>
+          <div class="sun-disc">
+            <div class="sun-vframe">
+              <video id="sunVideo" muted playsinline preload="metadata" poster="assets/nua-poster.jpg" width="1920" height="1080" aria-label="해 안에 비친 누아의 아침 — 20초 영상">
+                <source src="nua-morning-20s.mp4" type="video/mp4">
+                브라우저가 영상을 재생하지 못하면 <a href="nua-morning-20s.mp4">여기서 영상 보기</a>
+              </video>
+            </div>
+          </div>
+        </div>
+        <p class="sun-cap">2027년의 첫 해가 떠올랐습니다</p>
+        <div class="sun-ctrl">
+          <button class="sun-sound" id="sunSound" type="button" aria-pressed="false" aria-label="누아 영상 소리 켜기">🔇 소리 켜기</button>
+        </div>
       </div>
-      <p class="nua-cap">굿모닝펫동물병원 · 20초</p>
-      <div class="l-foot">GOODMORNING PET · 2026 → 2027</div>
     </div>
   </div>
   <div class="actbar">
-    <button class="l-next" id="toEnd" type="button" aria-label="다음 화면 — 엔딩 편지 보기">다음으로 <span aria-hidden="true">→</span></button>
+    <button class="l-next" id="sunNext" type="button" aria-label="다음 화면 — 타이핑 편지 보기">다음으로 <span aria-hidden="true">→</span></button>
+  </div>
+  <div class="sun-count" id="sunCount" hidden aria-hidden="true">
+    <span class="sc-num" id="scNum">3</span>
+    <span class="sc-sub">2027년의 첫 아침</span>
   </div>
 </section>
 
-<!-- ══════════ 엔딩 편지 ══════════ -->
-<section class="sec end" id="end" hidden aria-label="2026년을 함께해 준 우리 직원에게 — 편지">
+<!-- ══════════ 타이핑 엔딩 편지 + 친필 사인 ══════════ -->
+<section class="sec thanks" id="thanks" hidden aria-label="2026년을 함께해 준 우리 직원에게 — 편지">
   <svg class="sun-land" viewBox="0 0 400 244" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
     <defs><radialGradient id="sunG2" cx="50%" cy="38%" r="62%">
       <stop offset="0%" stop-color="#f2ab74"/><stop offset="60%" stop-color="#e08a55"/><stop offset="100%" stop-color="#c26c38"/>
@@ -383,30 +455,48 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 
   <div class="body-scroll">
     <div class="body-in">
-      <div class="card">
-        <p class="c-top">2026년을 함께해 준, 우리 직원에게</p>
-        <p class="c-big">고마워요,<br>수고 많았어요</p>
-        <div class="c-heart" aria-hidden="true"><i></i>
-          <svg viewBox="0 0 24 24"><path d="M12 21c-4.6-2.9-7.5-5.4-7.5-8.6A4 4 0 0 1 12 10a4 4 0 0 1 7.5 2.4c0 3.2-2.9 5.7-7.5 8.6z"/></svg>
-          <i></i></div>
-        <p class="c-27">2027년도 함께해요</p>
-        <p class="c-cheer">모두 사랑해요, 2027 화이팅!</p>
-        <p class="c-mid">'좋은 아침(굿모닝)'을 바라는 진심으로</p>
-        <p class="c-mid2">평생 주치의</p>
-        <div class="sigs">
-          <span class="sig jang"><img src="assets/sig-jang.png" alt="장봉환 원장님 친필 사인" style="height:auto"><span>장봉환 원장님</span></span>
-          <span class="sig yoo"><img src="assets/sig-yoo.png" alt="유희진 부원장님 친필 사인" style="height:auto"><span>유희진 부원장님</span></span>
-        </div>
-        <div class="c-foot"><strong>굿모닝펫동물병원</strong><span>SINCE 2003</span></div>
+      <p class="t-head">2026년을 함께해 준, 우리 직원에게</p>
+      <div class="t-rule" aria-hidden="true"></div>
+      <div class="t-letter" id="tLetter">
+        <p class="t-line" data-html="2026년, 한 해 동안 함께해 주셔서 <em>진심으로 고마워요</em>."><span class="ghost">2026년, 한 해 동안 함께해 주셔서 진심으로 고마워요.</span><span class="tx" aria-hidden="true"></span></p>
+        <p class="t-line" data-html="‘좋은 아침(굿모닝)’을 바라는 마음으로 2003년에 <em>문을 열었습니다</em>."><span class="ghost">‘좋은 아침(굿모닝)’을 바라는 마음으로 2003년에 문을 열었습니다.</span><span class="tx" aria-hidden="true"></span></p>
+        <p class="t-line" data-html="직원, 보호자, 그리고 아이들 모두의 좋은 아침을 위해 <em>한마음 한뜻으로</em> 지켜 온 한 해였어요."><span class="ghost">직원, 보호자, 그리고 아이들 모두의 좋은 아침을 위해 한마음 한뜻으로 지켜 온 한 해였어요.</span><span class="tx" aria-hidden="true"></span></p>
+        <p class="t-line" data-html="2027년에도 <em>함께해요</em>. 모두 사랑해요, 2027 화이팅!"><span class="ghost">2027년에도 함께해요. 모두 사랑해요, 2027 화이팅!</span><span class="tx" aria-hidden="true"></span></p>
+        <p class="t-line bless" data-html="2027년 새해 복 많이 받으세요."><span class="ghost">2027년 새해 복 많이 받으세요.</span><span class="tx" aria-hidden="true"></span></p>
       </div>
-      <div class="end-f"><div class="wm">GOODMORNING PET</div><div class="yr">2026 → 2027</div></div>
+      <div class="t-sign pre" id="tSign">
+        <div class="t-sigs">
+          <span class="t-sig jang"><img src="assets/sig-jang.png" alt="장봉환 원장님 친필 사인" width="508" height="220"></span>
+          <span class="t-sig yoo"><img src="assets/sig-yoo.png" alt="유희진 부원장님 친필 사인" width="774" height="354"></span>
+        </div>
+        <div class="t-from">장봉환 · 유희진 드림</div>
+      </div>
+      <div class="t-foot">GOODMORNING PET · 2026 → 2027</div>
     </div>
   </div>
   <div class="actbar">
-    <div class="end-ui">
-      <button id="again" type="button">처음부터 다시</button>
-      <button id="backLetter" type="button">카드 다시 보기</button>
-      <button id="music" type="button" aria-pressed="false">음악 끄기</button>
+    <button class="l-next" id="thanksNext" type="button" aria-label="다음 화면 — 우리 부부 사진 마무리 보기">다음으로 <span aria-hidden="true">→</span></button>
+  </div>
+</section>
+
+<!-- ══════════ 마무리 — 우리 부부 사진 ══════════ -->
+<section class="sec fin" id="end" hidden aria-label="2027년 새해 인사 — 장봉환 · 유희진 드림">
+  <div class="body-scroll">
+    <div class="body-in">
+      <p class="f-overline">GOODMORNING PET · 2027</p>
+      <div class="f-photo">
+        <img src="assets/couple-sun.jpg" alt="제주 바다 앞에서 함께 미소 짓는 장봉환 원장님과 유희진 부원장님" width="720" height="720" loading="lazy" decoding="async">
+      </div>
+      <p class="f-msg">2027년에도 <em>진심으로</em>, 평생 함께해요</p>
+      <p class="f-from">장봉환 · 유희진 드림</p>
+      <div class="f-foot">굿모닝펫동물병원 · SINCE 2003</div>
+    </div>
+  </div>
+  <div class="actbar">
+    <div class="fin-ui">
+      <button class="l-next" id="again" type="button">처음부터 다시 보기</button>
+      <button class="ghostbtn" id="music" type="button" aria-pressed="false">음악 끄기</button>
+      <button class="ghostbtn" id="backThanks" type="button">엔딩 편지 다시 보기</button>
     </div>
   </div>
 </section>
@@ -438,8 +528,8 @@ const CH_SHORT = { A: "배움과 나눔", B: "굿모닝펫의 하루", H: "우�
 (function(){
   "use strict";
   const $ = id => document.getElementById(id);
-  const stage=$("stage"), tl=$("tl"), letter=$("letter"), nua=$("nua"), end=$("end");
-  const nv=$("nuaVideo");
+  const stage=$("stage"), tl=$("tl"), letter=$("letter"), sun=$("sun"), thanks=$("thanks"), end=$("end");
+  const sv=$("sunVideo");
   const shot=$("shot"), amb=$("amb"), cap=$("cap"), chEl=$("ch"), cnt=$("cnt"), prog=$("prog");
   const whenEl=$("when"), flowTicks=$("flowTicks"), flowLeg=$("flowLeg"), scrubEl=$("scrub");
   const bgm=$("bgm"), live=$("live");
@@ -503,7 +593,7 @@ const CH_SHORT = { A: "배움과 나눔", B: "굿모닝펫의 하루", H: "우�
     }
   }
   function go(el){
-    [stage,tl,letter,nua,end].forEach(s=>{ if(s) s.hidden = (s!==el); });
+    [stage,tl,letter,sun,thanks,end].forEach(s=>{ if(s) s.hidden = (s!==el); });
     document.querySelectorAll(".body-scroll").forEach(e=>{ e.scrollTop=0; });
     window.scrollTo(0,0);
   }
@@ -533,20 +623,187 @@ const CH_SHORT = { A: "배움과 나눔", B: "굿모닝펫의 하루", H: "우�
   }
   function toLetter(){
     playing=false; clearInterval(timer); timer=null;
-    nv.pause();
+    sv.pause();
     go(letter);
+    try{ sv.preload="auto"; sv.load(); }catch(_){}      /* 편지 읽는 동안 누아 영상을 미리 받아 둔다 */
   }
-  function toNua(){
+
+  /* ───── 엔딩 5단 — ①슬라이드쇼 ②영준 편지 ③3·2·1→금빛 해 속 누아 ④타이핑 편지 ⑤부부 사진 ───── */
+  const sunCount=$("sunCount"), scNum=$("scNum"), sunScene=$("sunScene"), sunSound=$("sunSound"), sunNext=$("sunNext");
+  const tLetter=$("tLetter"), tSign=$("tSign"), thanksNext=$("thanksNext"), backThanks=$("backThanks");
+  const tLines=Array.from(document.querySelectorAll(".t-line"));
+  let sunTimers=[], sunPhase="idle", bgmBySun=false, autoT=null, sunBlocked=false;
+
+  function sunLater(fn,ms){ const t=setTimeout(fn,ms); sunTimers.push(t); return t; }
+  function sunClearTimers(){ sunTimers.forEach(clearTimeout); sunTimers=[]; clearTimeout(autoT); autoT=null; }
+
+  /* 누아 영상 — 기본 음소거 자동재생, '소리 켜기' 배지로 소리만 켜고 끈다(켜면 BGM은 잠시 멈춤) */
+  function paintSunSound(){
+    const on=!sv.muted;
+    sunSound.textContent = on ? "🔊 소리 끄기" : "🔇 소리 켜기";
+    sunSound.setAttribute("aria-label", on ? "누아 영상 소리 끄기" : "누아 영상 소리 켜기");
+    sunSound.setAttribute("aria-pressed", on ? "true" : "false");
+    sunSound.classList.toggle("on", on);
+  }
+  function setSunMuted(muted){
+    sv.muted=muted;
+    if(muted){
+      if(bgmBySun){ bgmBySun=false; if(bgm.paused) bgm.play().catch(()=>{}); syncMusicLabel(); }
+    } else if(!bgm.paused){
+      bgm.pause(); bgmBySun=true; syncMusicLabel();
+    }
+    paintSunSound();
+  }
+  function sunTryPlay(){
+    if(!sun || sun.hidden) return;
+    let p=null;
+    try{ p=sv.play(); }catch(_){ p=null; }
+    if(p && p.then){ p.then(()=>{ sunBlocked=false; }, ()=>{ sunBlocked=true; }); }
+  }
+  sunSound.addEventListener("click", e=>{
+    e.stopPropagation();
+    setSunMuted(!sv.muted);
+    if(sv.paused && sunPhase!=="count") sunTryPlay();
+  });
+  document.addEventListener("pointerdown", ()=>{ if(sunBlocked && sun && !sun.hidden) sunTryPlay(); }, {passive:true});
+  sv.addEventListener("ended", ()=>{
+    if(!sun || sun.hidden) return;
+    clearTimeout(autoT);
+    autoT=setTimeout(()=>{ if(sun && !sun.hidden) openThanks(); }, 900);   /* 영상이 끝나면 잠시 뒤 편지로 */
+  });
+
+  function openSun(){
     playing=false; clearInterval(timer); timer=null;
-    go(nua);
-    if(!bgm.paused){ bgm.pause(); }
-    syncMusicLabel();
-    nv.play().catch(()=>{});
+    sunClearTimers();
+    sunPhase="count";
+    sunCount.hidden=false; sunCount.classList.remove("on");
+    sunScene.classList.remove("rise"); sunScene.classList.add("pre");
+    sv.muted=true; bgmBySun=false; sunBlocked=false; paintSunSound();
+    try{ sv.currentTime=0; }catch(_){}
+    go(sun);
+    sunTryPlay();                                  /* 클릭 직후라 음소거 재생이 바로 시작된다 */
+    const nums=["3","2","1"], LEAD=650, BEAT=700;
+    nums.forEach((n,k)=>sunLater(()=>{
+      if(sunPhase!=="count") return;
+      scNum.textContent=n; live.textContent=n;
+      sunCount.classList.remove("on"); void sunCount.offsetWidth; sunCount.classList.add("on");
+    }, LEAD+k*BEAT));
+    sunLater(()=>{
+      if(sunPhase!=="count") return;
+      sunCount.classList.remove("on");
+      sunLater(()=>{ sunCount.hidden=true; }, 260);
+      startSunRise();
+    }, LEAD+nums.length*BEAT);
   }
-  function toEnd(){ nv.pause(); go(end); }
+
+  function startSunRise(){
+    if(sunPhase!=="count") return;
+    sunPhase="rise";
+    sunScene.classList.remove("pre");
+    void sunScene.offsetWidth;
+    sunScene.classList.add("rise");
+    try{ if(sv.currentTime>0.05) sv.currentTime=0; }catch(_){}   /* 해가 떠오르는 순간 처음부터 */
+    sunTryPlay();
+    sunLater(()=>{ if(sunPhase==="rise") sunPhase="play"; }, 2700);
+  }
+
+  function openThanks(){
+    sunClearTimers();
+    sunPhase="idle";
+    sv.pause(); try{ sv.currentTime=0; }catch(_){}
+    if(!sv.muted) sv.muted=true;
+    if(bgmBySun){ bgmBySun=false; if(bgm.paused) bgm.play().catch(()=>{}); syncMusicLabel(); }
+    paintSunSound();
+    sunCount.hidden=true; sunCount.classList.remove("on");
+    sunScene.classList.remove("rise"); sunScene.classList.add("pre");
+    go(thanks);
+    startTyping();
+  }
+
+  /* ④ 타이핑 편지 — 한 글자씩(글자소 단위), 끝나면 친필 사인 페이드인 */
+  let tSeg=null;
+  try{ if(window.Intl && Intl.Segmenter) tSeg=new Intl.Segmenter("ko",{granularity:"grapheme"}); }catch(_){ tSeg=null; }
+  function tSplit(str){
+    if(tSeg){ const out=[]; for(const g of tSeg.segment(str)) out.push(g.segment); return out; }
+    return Array.from(str);
+  }
+  const T_SEQ=tLines.map(p=>{
+    const html=p.getAttribute("data-html")||"";
+    const tmp=document.createElement("div"); tmp.innerHTML=html;
+    return {html:html, gr:tSplit(tmp.textContent||"")};
+  });
+  let thanksPhase="idle", tTypeT=null;
+  function resetTyping(){
+    clearTimeout(tTypeT); tTypeT=null;
+    tLetter.classList.remove("typing");
+    tLines.forEach(p=>{ const tx=p.querySelector(".tx"); if(tx) tx.innerHTML=""; });
+    tSign.classList.add("pre");
+  }
+  function startTyping(){
+    if(thanksPhase==="typing") return;
+    thanksPhase="typing";
+    clearTimeout(tTypeT);
+    tLines.forEach(p=>{ const tx=p.querySelector(".tx"); if(tx) tx.innerHTML=""; });
+    tLetter.classList.remove("typing"); void tLetter.offsetWidth; tLetter.classList.add("typing");
+    tSign.classList.add("pre");
+    const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    const CARET='<i class="caret" aria-hidden="true"></i>';
+    const totalG=Math.max(1, T_SEQ.reduce((a,s)=>a+s.gr.length,0));
+    const baseD=Math.max(68, Math.min(150, 16000/totalG));      /* 느린 타자기 — 전체 ≈16초 */
+    let li=0, ci=0;
+    function step(){
+      if(thanksPhase!=="typing") return;
+      if(li>=T_SEQ.length){ typingDone(); return; }
+      const p=tLines[li], tx=p.querySelector(".tx");
+      if(ci===0 && li>0){ const prev=tLines[li-1].querySelector(".tx"); if(prev) prev.innerHTML=T_SEQ[li-1].html; }
+      const gr=T_SEQ[li].gr;
+      if(ci<gr.length){
+        const ch=gr[ci]; ci++;
+        tx.innerHTML=esc(gr.slice(0,ci).join(""))+CARET;
+        let d=baseD*(0.82+Math.random()*0.36);
+        if(".,。、，！？…".indexOf(ch)>=0) d+=260;
+        tTypeT=setTimeout(step, d);
+      } else {
+        tx.innerHTML=T_SEQ[li].html+CARET;
+        li++; ci=0;
+        tTypeT=setTimeout(step, li>=T_SEQ.length ? 300 : 620);
+      }
+    }
+    step();
+  }
+  function typingDone(){
+    if(thanksPhase==="done") return;
+    thanksPhase="done";
+    clearTimeout(tTypeT); tTypeT=null;
+    tLetter.classList.remove("typing");
+    tLines.forEach(p=>{ const tx=p.querySelector(".tx"); if(tx) tx.innerHTML=""; });
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{ tSign.classList.remove("pre"); }));
+  }
+  thanks.addEventListener("click", e=>{
+    if(e.target && e.target.closest && e.target.closest("button")) return;
+    if(thanksPhase==="typing") typingDone();      /* 편지를 누르면 바로 다 보여 줌 */
+  });
+
+  function openEnd(){
+    if(thanksPhase==="typing") typingDone();
+    go(end);
+    syncMusicLabel();
+  }
+  function backToThanks(){
+    go(thanks);
+    if(thanksPhase!=="done") typingDone();
+  }
+
   function restart(){
     clearInterval(timer); timer=null; i=0; playing=false; paused=false;
-    nv.pause(); try{ nv.currentTime=0; }catch(_){}
+    sunClearTimers();
+    sunPhase="idle";
+    sv.pause(); try{ sv.currentTime=0; }catch(_){}
+    if(!sv.muted) sv.muted=true;
+    bgmBySun=false; paintSunSound();
+    sunCount.hidden=true; sunCount.classList.remove("on");
+    sunScene.classList.remove("rise"); sunScene.classList.add("pre");
+    thanksPhase="idle"; resetTyping();
     go(stage);
   }
 
@@ -554,10 +811,10 @@ const CH_SHORT = { A: "배움과 나눔", B: "굿모닝펫의 하루", H: "우�
   $("next").addEventListener("click", ()=>{ stepPhoto(1); });
   $("prev").addEventListener("click", ()=>{ stepPhoto(-1); });
   $("skip").addEventListener("click", toLetter);
-  $("toNua").addEventListener("click", toNua);
-  $("toEnd").addEventListener("click", toEnd);
-  nv.addEventListener("play", ()=>{ if(!bgm.paused){ bgm.pause(); syncMusicLabel(); } });
-  $("backLetter").addEventListener("click", toLetter);
+  $("toSun").addEventListener("click", openSun);
+  $("sunNext").addEventListener("click", openThanks);
+  $("thanksNext").addEventListener("click", openEnd);
+  $("backThanks").addEventListener("click", backToThanks);
   $("pause").addEventListener("click", e=>{
     paused=!paused;
     e.currentTarget.textContent = paused ? "이어보기" : "일시정지";
